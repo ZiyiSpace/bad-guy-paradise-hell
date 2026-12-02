@@ -1,0 +1,10 @@
+{
+  "outputs/js/part-two-teeth.js": "e38446f244cf8d89fb8de81595b01bcf85a5319ab67ec96dc778811fadec0ed5",
+  "outputs/js/core.js": "1de8ea323ef9343baeeeb441c32bbbad6b511c7786cc9388e0b669ac74f2a414",
+  "outputs/js/levels.js": "b0d7966af48e8ca7f07441695fcc1250c4a8b3d397f1e25804d64784e89c7fa6",
+  "outputs/index.html": "183fa543d489a5d0756f623b108a4f4335433f65c8ea9b99ed362ba79b14b5bf",
+  "tests/poki-thirteenth/browser-runner.mjs": "7939374933ab635fe580130231807980873ae4d40863e0420e69b49c28fdda99",
+  "tests/poki-thirteenth/native-runner.mjs": "02c32164d26cf3ffe8614d4c47d625c943ed2b7c654273f1a97557e3afd3bf2c",
+  "outputs/js/render.js": "4e5f96039a98be6427af817f76648d0a9384cff5341a322b13f37816db1d2e7e",
+  "tests/poki-thirteenth/third-comparison.py": "c85b646030df24e32b4a4c15f35317871ac5b11751311e90c9a55c422f982f3c"
+}

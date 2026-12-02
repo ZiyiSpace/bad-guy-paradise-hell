@@ -1,0 +1,31 @@
+{
+  "native": "poki-third-ninth-fifth-native-route-1795821294768.json",
+  "region": [
+    0,
+    80,
+    960,
+    460
+  ],
+  "cases": [
+    {
+      "name": "initial",
+      "source": "poki3-ninth5-complete-route-r2-1-target-0.png",
+      "local": "3-9-5-native-route-1795821294768-phase-0.png",
+      "sourceSolid": 24877,
+      "localSolid": 24877,
+      "differences": 0,
+      "differenceBounds": null
+    },
+    {
+      "name": "shifted-door",
+      "source": "poki3-ninth5-complete-route-r2-44-target-7.png",
+      "local": "3-9-5-native-route-1795821294768-phase-7.png",
+      "sourceSolid": 24849,
+      "localSolid": 24849,
+      "differences": 0,
+      "differenceBounds": null
+    }
+  ],
+  "scope": "Native browser solid pixels below HUD, including dashed steps and moving goal.",
+  "pending": "Initial transition geometry, timing, fractional edges, actor clipping and phone."
+}

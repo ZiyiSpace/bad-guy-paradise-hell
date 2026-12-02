@@ -1,0 +1,5 @@
+{ id: '2-2-5', mode: 'main', end: 'won', cause: '', time: 19.10833333333289, filled: true, returned: true, landings: [ 'top-shelf', 'delivery-box', 'second-shelf', 'third-shelf', 'fourth-shelf', 'last-shelf', 'left-floor', 'filled-pit', 'right-floor' ] }
+{ id: '2-2-5', mode: 'miss-box', end: 'dead', cause: 'spike', time: 9.225000000000117, filled: false, returned: false, landings: [ 'top-shelf', 'delivery-box', 'second-shelf', 'third-shelf', 'fourth-shelf', 'last-shelf', 'left-floor' ] }
+{ id: '2-2-5', mode: 'wait-return', end: 'dead', cause: 'saw', time: 27.316666666665757, filled: true, returned: true, landings: [ 'top-shelf', 'delivery-box', 'second-shelf', 'third-shelf', 'fourth-shelf', 'last-shelf', 'left-floor', 'filled-pit', 'right-floor' ] }
+{ reset: 'passed' }
+

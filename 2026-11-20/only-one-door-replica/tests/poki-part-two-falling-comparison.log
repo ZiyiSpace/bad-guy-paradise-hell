@@ -1,0 +1,182 @@
+{
+  "method": "Source PNG and current browser PNG independently compared by exact teal pixels.",
+  "ready_for_1_to_1": false,
+  "results": [
+    {
+      "name": "first-initial",
+      "source": "poki2-sixth1-left-refuge-1-initial.png",
+      "local": "2-6-1-initial-falling-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          850,
+          318,
+          50,
+          45
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "first-cleared-platform",
+      "source": "poki2-sixth1-left-refuge-18-rain-cleared.png",
+      "local": "2-6-1-phase-2-falling-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          850,
+          318,
+          50,
+          45
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "second-initial-stairs-and-spikes",
+      "source": "poki2-sixth2-last-refuge-route-1-initial.png",
+      "local": "2-6-2-initial-falling-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          24,
+          102,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "retained-foot-0",
+      "source": "poki2-sixth2-last-refuge-route-27-last-pots-cleared.png",
+      "local": "2-6-2-phase-23-falling-browser-main.png",
+      "region": [
+        750,
+        318,
+        36,
+        42
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "retained-foot-1",
+      "source": "poki2-sixth2-last-refuge-route-27-last-pots-cleared.png",
+      "local": "2-6-2-phase-23-falling-browser-main.png",
+      "region": [
+        534,
+        318,
+        36,
+        30
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "retained-foot-2",
+      "source": "poki2-sixth2-last-refuge-route-27-last-pots-cleared.png",
+      "local": "2-6-2-phase-23-falling-browser-main.png",
+      "region": [
+        318,
+        252,
+        36,
+        36
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "retained-foot-3",
+      "source": "poki2-sixth2-last-refuge-route-27-last-pots-cleared.png",
+      "local": "2-6-2-phase-23-falling-browser-main.png",
+      "region": [
+        174,
+        174,
+        36,
+        42
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "difference_bounds": null
+    },
+    {
+      "name": "falling-outline-translated",
+      "source_bounds": [
+        750,
+        315,
+        36,
+        36
+      ],
+      "local_bounds": [
+        750,
+        165,
+        36,
+        36
+      ],
+      "solid_mask_differences": 0,
+      "limitation": "Translation compares the current falling silhouette, not native drop timing."
+    }
+  ],
+  "standing_and_carriage": [
+    {
+      "id": "first-foot",
+      "local_standing_y": 297,
+      "source_standing_range": [
+        291,
+        303
+      ]
+    },
+    {
+      "id": "pit-foot",
+      "local_standing_y": 300,
+      "source_standing_range": [
+        291,
+        303
+      ]
+    },
+    {
+      "id": "upper-foot",
+      "local_standing_y": 231,
+      "source_standing_range": [
+        219,
+        231
+      ]
+    },
+    {
+      "id": "last-foot",
+      "local_standing_y": 150,
+      "source_standing_range": [
+        147,
+        159
+      ]
+    },
+    {
+      "id": "pit-moving-support",
+      "local_carried_frames": 21,
+      "source_evidence": "Source edge-pot-route demonstrates jumping from a moving foothold; main route waits for stable support."
+    }
+  ],
+  "timing_limit": "Source rAF capture wall time is not native timing. Trigger thresholds, drop speed and fragment motion remain reconstructed."
+}

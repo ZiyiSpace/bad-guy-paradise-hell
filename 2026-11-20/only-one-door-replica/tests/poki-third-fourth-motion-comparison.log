@@ -1,0 +1,54 @@
+{
+  speed: 0.6,
+  status: 'dead',
+  cause: 'saw',
+  phase: 1,
+  time: 2.308333333333328,
+  x: 408.16666666666345,
+  y: 115
+}
+{
+  speed: 0.8,
+  status: 'dead',
+  cause: 'saw',
+  phase: 8,
+  time: 4.400000000000008,
+  x: 267.6944444444448,
+  y: 403
+}
+{
+  speed: 1,
+  status: 'dead',
+  cause: 'saw',
+  phase: 8,
+  time: 3.874999999999989,
+  x: 217.69444444444474,
+  y: 403
+}
+{
+  speed: 1.2,
+  status: 'dead',
+  cause: 'saw',
+  phase: 1,
+  time: 1.1083333333333318,
+  x: 530.3888888888854,
+  y: 115
+}
+{
+  speed: 1.6,
+  status: 'dead',
+  cause: 'saw',
+  phase: 1,
+  time: 1.8166666666666627,
+  x: 397.0555555555524,
+  y: 115
+}
+{
+  speed: 2,
+  status: 'dead',
+  cause: 'saw',
+  phase: 1,
+  time: 0.3000000000000001,
+  x: 780.3888888888882,
+  y: 115
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "case": "initial",
+    "source": "poki3-fifth-door-fourth-native-r4-door-brake-0-entry.png",
+    "compared": 490873,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "current renderer geometry including flat ceiling, buttons and raised exit step",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "raised",
+    "source": "poki3-fifth-door-fourth-native-r4-door-brake-2-frame-12.png",
+    "compared": 488934,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "current renderer geometry including flat ceiling, buttons and raised exit step",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "pressed",
+    "source": "poki3-fifth-door-fourth-native-r4-door-brake-6-frame-48.png",
+    "compared": 489065,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "current renderer geometry including flat ceiling, buttons and raised exit step",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "right-raised",
+    "source": "poki3-fifth-door-fourth-native-r4-door-brake-10-frame-72.png",
+    "compared": 488934,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "current renderer geometry including flat ceiling, buttons and raised exit step",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "left-pressed",
+    "source": "poki3-fifth-door-fourth-native-r4-door-brake-16-frame-120.png",
+    "compared": 489067,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "current renderer geometry including flat ceiling, buttons and raised exit step",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "exit-step",
+    "source": "poki3-fifth-door-fourth-native-r4-door-brake-26-frame-192.png",
+    "compared": 488935,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "current renderer geometry including flat ceiling, buttons and raised exit step",
+    "timingExact": false,
+    "referenceComplete": false
+  }
+]

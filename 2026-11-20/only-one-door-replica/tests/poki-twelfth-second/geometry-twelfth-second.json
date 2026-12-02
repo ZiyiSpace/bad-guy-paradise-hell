@@ -1,0 +1,9 @@
+{
+  "source": "frozen source entry",
+  "local": "2-12-2-initial-corridor-browser-main.png",
+  "method": "Visible source and browser canvas solid pixel masks; excludes HUD, actor, door and bottom teeth.",
+  "compared_pixels": 327966,
+  "different_pixels": 0,
+  "bounding_box": null,
+  "ready_for_1_to_1": false
+}

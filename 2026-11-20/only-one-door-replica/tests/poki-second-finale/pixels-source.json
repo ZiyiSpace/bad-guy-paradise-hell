@@ -1,0 +1,210 @@
+{
+  "measurements": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/second-finale-hazard-fit.json",
+  "sha256": "7daf81e463814ab643919e4b038e1fe92bf79c0786ed9578291fc3219776b1b2",
+  "sourceFrames": [
+    {
+      "time": 1437.75,
+      "sha256": "9b707ecdcad1344066bb7abf9d1be0ad2954763b0ec90111c68ad4277f0046b8"
+    },
+    {
+      "time": 1438.25,
+      "sha256": "189fc39c9521a4206c34d04b2987d103726dd2c9c4d92cb3c2e029a4e8ab41a0"
+    },
+    {
+      "time": 1438.5,
+      "sha256": "61c4fe299b2e8ebc597fd775822c3722e2c8b9e0aca9f77edd0c72343cc74623"
+    },
+    {
+      "time": 1438.75,
+      "sha256": "6ad0ce9ab88bb92a544108adfc5424a93a1173b7cbb7c0a90b61dba1b6d11e6d"
+    },
+    {
+      "time": 1439.0,
+      "sha256": "74632d9aee8258787ccaaad102e0dfeab99e55706fc631ca51ccfd23420869a6"
+    },
+    {
+      "time": 1439.25,
+      "sha256": "069fc3d24cb3c1a48c7cc3a2877c03a5513b9d77b4967e1f37994dd5cd4f7a01"
+    },
+    {
+      "time": 1439.5,
+      "sha256": "ab30af8f91eb650382820112bed6fd0ae5f9f867b757d8f91ce4edb05529304e"
+    },
+    {
+      "time": 1439.75,
+      "sha256": "fb3baa1f193d80cc9dd9177c89916036b1f826ffffc9a4cd101d392f9a83b365"
+    },
+    {
+      "time": 1440.0,
+      "sha256": "08d1bd5e2cd038fdc74a0f86ec1e4111ed885175b677abd3975fa6ccd176d5fe"
+    },
+    {
+      "time": 1440.25,
+      "sha256": "997d11ce42db50b6c53f433b1b9e1d7a4e40ba287279cee5e8950880b20daec9"
+    },
+    {
+      "time": 1440.5,
+      "sha256": "8795624a3e1250e545dac3e984be75eecaa7aad19767776198553887ce31787f"
+    },
+    {
+      "time": 1440.75,
+      "sha256": "2307963729b807854bba333863ecebe5e960495c831badc5ea5ec465c5596b04"
+    },
+    {
+      "time": 1441.0,
+      "sha256": "aacfa9b2f76e69c25bfd26dc33793cf5455bfeb3b556bad4148b43b277187fe7"
+    },
+    {
+      "time": 1441.25,
+      "sha256": "2ae13a60b539fb84c0a543482d5c9d5adc3520cefc500594926d5f71eb959efd"
+    },
+    {
+      "time": 1441.5,
+      "sha256": "37c5b94fe0a524d6072be94fd8458c601186c1be6925972119c2f03b5e5826a6"
+    },
+    {
+      "time": 1441.75,
+      "sha256": "72f313d2cd75e9caf560d3d5844946836c02fe11055dc2efff0bcb719882d507"
+    },
+    {
+      "time": 1442.0,
+      "sha256": "031ea6bbb3c385e4bfa9493f5bd06ae9653030099c5bbed7cf5f8b8d0183dc57"
+    },
+    {
+      "time": 1442.25,
+      "sha256": "5eed5fc2bffcd9ac479faf8844c6c4ecf666b87cadc6892df27993a0ced6d522"
+    },
+    {
+      "time": 1442.5,
+      "sha256": "16841cff6d93b2160eb9dd7d62f5e2cc4317887477f27ac63cda7cd674241068"
+    },
+    {
+      "time": 1442.75,
+      "sha256": "effa2c77a997c79f754d0ebf9f57e564e1c02f46826874d24d6971d5919537da"
+    },
+    {
+      "time": 1443.0,
+      "sha256": "ec3b45bb05d23452657371761e64bce16b237a5ec454f7d17bf3cceaa22757b2"
+    },
+    {
+      "time": 1443.25,
+      "sha256": "2f6c3f2cc9e332ee9db774a02c15ea9b89784415844d47f5bfef13eb96089efd"
+    }
+  ],
+  "spriteMeasurement": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/second-finale-sprites-measured.json",
+  "spriteMeasurementSha256": "d01f7f7e8b9ce546f8a2e760454f603009602d51dc7f46e98d4eb945c825a967",
+  "spriteSources": [
+    {
+      "name": "idle",
+      "path": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/second-finale-bridge-flight/guide-1454.png",
+      "sha256": "c2824fa565b8bf63fd7c129ab78ea3e804e276b39b496b0399c80c48caa3bbbd",
+      "bounds": [
+        478,
+        367,
+        487,
+        396
+      ]
+    },
+    {
+      "name": "jetpack",
+      "path": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/second-finale-bridge-flight/guide-1462.3.png",
+      "sha256": "b745e8252037346fe83177a6266cca939a79d702e089efa69e96ab2ab0bbb41b",
+      "bounds": [
+        480,
+        75,
+        494,
+        103
+      ]
+    },
+    {
+      "name": "jetpackLeftCheck",
+      "path": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/second-finale-bridge-flight/guide-1463.5.png",
+      "sha256": "2e1b278c6ba50053dfa2a743173d066751e12440c312547a7e2b960a3d76e102",
+      "bounds": [
+        468,
+        118,
+        483,
+        147
+      ]
+    },
+    {
+      "name": "raisedSquare",
+      "path": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/second-finale-detail/guide-1442.png",
+      "sha256": "031ea6bbb3c385e4bfa9493f5bd06ae9653030099c5bbed7cf5f8b8d0183dc57",
+      "bounds": [
+        325,
+        360,
+        361,
+        396
+      ]
+    }
+  ],
+  "nativeFlightMeasurement": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/flight-render-config-r45.json",
+  "nativeFlightMeasurementSha256": "774ba378c7e8533a13c1543b70ebe4738f9b2c6d44e1161cdd5b039bb27b0dac",
+  "nativeFlightSources": [
+    {
+      "face": -1,
+      "trainingSamples": 17,
+      "medoidSource": {
+        "file": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/original-visible-r32-1795963102370-r44-source-face-left-lower-rows-clip-capture-16.png",
+        "metadata": {
+          "timestamp": 1795963103.156,
+          "captureRequestStart": 1795963103156,
+          "captureReturned": 1795963103211,
+          "captureBracketMs": 55,
+          "timestampMeaning": "Conservative request-start bound, not compositor presentation clock"
+        },
+        "visibleBounds": {
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 1031,
+            "height": 580,
+            "right": 1031,
+            "bottom": 580
+          },
+          "viewport": {
+            "width": 1031,
+            "height": 580
+          }
+        },
+        "sha256": "f0e41ebba0bb22a210d5927f0746b43a56c9b3c24cfe5ec667885332972fbfcb"
+      },
+      "meanTrainingIoU": 0.9225807745145156
+    },
+    {
+      "face": 1,
+      "trainingSamples": 19,
+      "medoidSource": {
+        "file": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/original-visible-r32-1795963102370-r44-source-face-left-lower-rows-clip-capture-13.png",
+        "metadata": {
+          "timestamp": 1795963102.878,
+          "captureRequestStart": 1795963102878,
+          "captureReturned": 1795963102949,
+          "captureBracketMs": 71,
+          "timestampMeaning": "Conservative request-start bound, not compositor presentation clock"
+        },
+        "visibleBounds": {
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 1031,
+            "height": 580,
+            "right": 1031,
+            "bottom": 580
+          },
+          "viewport": {
+            "width": 1031,
+            "height": 580
+          }
+        },
+        "sha256": "5cae9520cb1f54f6a21a627ab0700d936a3fe705047e747f2585145f4047f675"
+      },
+      "meanTrainingIoU": 0.9168767662799657
+    }
+  ],
+  "nativeFlightScope": "Two pose silhouettes selected from native PNGs, checked on separate source clips; full actor animation remains unverified.",
+  "scope": "Arch motion, sampled actor poses, raised square and paired ceiling-tooth pixels; collisions, triggers and full animation remain unverified.",
+  "ceilingToothMeasurement": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-second-finale/ceiling-teeth-source.json",
+  "ceilingToothMeasurementSha256": "5c373aa237c5cf12fa84dc5b039f4c84f3c11a0727ee94bfe2376d4219bbbde7"
+}

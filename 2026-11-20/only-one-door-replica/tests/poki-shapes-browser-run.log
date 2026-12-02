@@ -1,0 +1,16 @@
+{ id: '2-2-1', mode: 'main', end: 'won', cause: '' }
+{ id: '2-2-1', mode: 'walk-off', end: 'dead', cause: 'fall' }
+{ id: '2-2-1', mode: 'ride-falling-left', end: 'dead', cause: 'fall' }
+{ id: '2-2-2', mode: 'main', end: 'won', cause: '' }
+{ id: '2-2-2', mode: 'walk-off', end: 'dead', cause: 'fall' }
+{ id: '2-2-2', mode: 'ride-forever', end: 'dead', cause: 'fall' }
+{ id: '2-2-3', mode: 'main', end: 'won', cause: '' }
+{ id: '2-2-3', mode: 'center-wait', end: 'dead', cause: 'fall' }
+{ id: '2-2-3', mode: 'early-exit-jump', end: 'dead', cause: 'fall' }
+{ id: '2-2-4', mode: 'main', end: 'won', cause: '' }
+{ id: '2-2-4', mode: 'walk-off', end: 'dead', cause: 'fall' }
+{ id: '2-2-4', mode: 'rush-chain', end: 'dead', cause: 'fall' }
+{ id: '2-2-5', mode: 'main', end: 'won', cause: '' }
+{ id: '2-2-5', mode: 'wait-lower-stair', end: 'dead', cause: 'fall' }
+{ id: '2-2-5', mode: 'last-stair', end: 'dead', cause: 'fall' }
+

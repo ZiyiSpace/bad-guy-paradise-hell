@@ -1,0 +1,893 @@
+{
+  "before": {
+    "time": 0,
+    "status": "playing",
+    "player": {
+      "x": 81,
+      "y": 150,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "platforms": [
+      {
+        "id": "spawn-island",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "column",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "floor",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "cage-top",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-bottom",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-right",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-5",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-4",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-3",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-2",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-1",
+        "solid": true,
+        "h": 36
+      }
+    ],
+    "buttons": [
+      {
+        "id": "column-left-1",
+        "x": 447,
+        "y": 78,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-2",
+        "x": 498,
+        "y": 42,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-3",
+        "x": 447,
+        "y": 6,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-4",
+        "x": 498,
+        "y": -30,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-5",
+        "x": 447,
+        "y": -66,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-5",
+        "x": 498,
+        "y": -66,
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "events": [
+      false,
+      false
+    ]
+  },
+  "idle": {
+    "time": 0.5166666666666673,
+    "status": "playing",
+    "player": {
+      "x": 81,
+      "y": 150,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "spawn-island",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "platforms": [
+      {
+        "id": "spawn-island",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "column",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "floor",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "cage-top",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-bottom",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-right",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-5",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-4",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-3",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-2",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-1",
+        "solid": true,
+        "h": 36
+      }
+    ],
+    "buttons": [
+      {
+        "id": "column-left-1",
+        "x": 447,
+        "y": 78,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-2",
+        "x": 498,
+        "y": 42,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-3",
+        "x": 447,
+        "y": 6,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-4",
+        "x": 498,
+        "y": -30,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-5",
+        "x": 447,
+        "y": -66,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-5",
+        "x": 498,
+        "y": -66,
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "events": [
+      false,
+      false
+    ]
+  },
+  "moved": {
+    "time": 0.6500000000000001,
+    "status": "playing",
+    "player": {
+      "x": 104.25,
+      "y": 157.5,
+      "w": 12,
+      "h": 30,
+      "vx": 180,
+      "vy": 112.5,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0.13333333333333333,
+      "landT": 0,
+      "size": "normal"
+    },
+    "platforms": [
+      {
+        "id": "spawn-island",
+        "solid": false,
+        "h": 36
+      },
+      {
+        "id": "column",
+        "solid": true,
+        "h": 111.00000000000004
+      },
+      {
+        "id": "floor",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "cage-top",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-bottom",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-right",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-5",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-4",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-3",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-2",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-1",
+        "solid": true,
+        "h": 36
+      }
+    ],
+    "buttons": [
+      {
+        "id": "column-left-1",
+        "x": 447,
+        "y": 81.00000000000004,
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "column-right-2",
+        "x": 498,
+        "y": 45.00000000000004,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-3",
+        "x": 447,
+        "y": 9.000000000000043,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-4",
+        "x": 498,
+        "y": -26.999999999999957,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-5",
+        "x": 447,
+        "y": -62.99999999999996,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-5",
+        "x": 498,
+        "y": -62.99999999999996,
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "events": [
+      true,
+      false
+    ]
+  },
+  "early": {
+    "time": 1.4499999999999973,
+    "status": "playing",
+    "player": {
+      "x": 148.5,
+      "y": 39.375,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": -225,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "platforms": [
+      {
+        "id": "spawn-island",
+        "solid": false,
+        "h": 36
+      },
+      {
+        "id": "column",
+        "solid": true,
+        "h": 130.20000000000016
+      },
+      {
+        "id": "floor",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "cage-top",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-bottom",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-right",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-5",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-4",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-3",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-2",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-1",
+        "solid": true,
+        "h": 36
+      }
+    ],
+    "buttons": [
+      {
+        "id": "column-left-1",
+        "x": 447,
+        "y": 100.20000000000016,
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "column-right-2",
+        "x": 498,
+        "y": 64.20000000000016,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-3",
+        "x": 447,
+        "y": 28.20000000000016,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-4",
+        "x": 498,
+        "y": -7.799999999999841,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-5",
+        "x": 447,
+        "y": -43.79999999999984,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-5",
+        "x": 498,
+        "y": -43.79999999999984,
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "events": [
+      true,
+      false
+    ]
+  },
+  "held": {
+    "time": 2.1583333333333283,
+    "status": "playing",
+    "player": {
+      "x": 148.5,
+      "y": -120,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": -225,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "platforms": [
+      {
+        "id": "spawn-island",
+        "solid": false,
+        "h": 36
+      },
+      {
+        "id": "column",
+        "solid": true,
+        "h": 147.1999999999992
+      },
+      {
+        "id": "floor",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "cage-top",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-bottom",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-right",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-5",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-4",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-3",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-2",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-1",
+        "solid": true,
+        "h": 36
+      }
+    ],
+    "buttons": [
+      {
+        "id": "column-left-1",
+        "x": 447,
+        "y": 117.19999999999919,
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "column-right-2",
+        "x": 498,
+        "y": 81.19999999999919,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-3",
+        "x": 447,
+        "y": 45.19999999999919,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-4",
+        "x": 498,
+        "y": 9.199999999999193,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-5",
+        "x": 447,
+        "y": -26.800000000000807,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-5",
+        "x": 498,
+        "y": -26.800000000000807,
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "events": [
+      true,
+      false
+    ]
+  },
+  "released": {
+    "time": 3.0083333333333253,
+    "status": "playing",
+    "player": {
+      "x": 148.5,
+      "y": -39.375,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 225,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "platforms": [
+      {
+        "id": "spawn-island",
+        "solid": false,
+        "h": 36
+      },
+      {
+        "id": "column",
+        "solid": true,
+        "h": 167.59999999999803
+      },
+      {
+        "id": "floor",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "cage-top",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-bottom",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-right",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-5",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-4",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-3",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-2",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-1",
+        "solid": true,
+        "h": 36
+      }
+    ],
+    "buttons": [
+      {
+        "id": "column-left-1",
+        "x": 447,
+        "y": 137.59999999999803,
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "column-right-2",
+        "x": 498,
+        "y": 101.59999999999803,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-3",
+        "x": 447,
+        "y": 65.59999999999803,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-4",
+        "x": 498,
+        "y": 29.599999999998033,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-5",
+        "x": 447,
+        "y": -6.400000000001967,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-5",
+        "x": 498,
+        "y": -6.400000000001967,
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "events": [
+      true,
+      false
+    ]
+  },
+  "reset": {
+    "time": 0,
+    "status": "playing",
+    "player": {
+      "x": 81,
+      "y": 150,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "platforms": [
+      {
+        "id": "spawn-island",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "column",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "floor",
+        "solid": true,
+        "h": 108
+      },
+      {
+        "id": "cage-top",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-bottom",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "cage-right",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-5",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-4",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-3",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-2",
+        "solid": true,
+        "h": 36
+      },
+      {
+        "id": "gate-1",
+        "solid": true,
+        "h": 36
+      }
+    ],
+    "buttons": [
+      {
+        "id": "column-left-1",
+        "x": 447,
+        "y": 78,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-2",
+        "x": 498,
+        "y": 42,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-3",
+        "x": 447,
+        "y": 6,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-4",
+        "x": 498,
+        "y": -30,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-left-5",
+        "x": 447,
+        "y": -66,
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "column-right-5",
+        "x": 498,
+        "y": -66,
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "events": [
+      false,
+      false
+    ]
+  },
+  "ready_for_1_to_1": false,
+  "method": "Native direction, sustained ArrowUp, release, R; live browser animation."
+}

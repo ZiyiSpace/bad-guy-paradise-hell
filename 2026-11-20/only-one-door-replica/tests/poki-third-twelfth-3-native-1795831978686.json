@@ -1,0 +1,793 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 4.016666666666656,
+  "phase": 4,
+  "level": "3-12-3",
+  "player": {
+    "x": 809.25,
+    "y": 83.33333333333346,
+    "w": 12,
+    "h": 29,
+    "vx": 180,
+    "vy": 267.5,
+    "onGround": false,
+    "groundId": null,
+    "face": 1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 3.9499999999999886,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": []
+  },
+  "events": [
+    {
+      "fired": true,
+      "at": 0.508333333333334
+    },
+    {
+      "fired": true,
+      "at": 0.9083333333333325
+    },
+    {
+      "fired": true,
+      "at": 1.3083333333333311
+    },
+    {
+      "fired": true,
+      "at": 1.824999999999996
+    },
+    {
+      "fired": true,
+      "at": 2.2249999999999948
+    },
+    {
+      "fired": true,
+      "at": 2.6249999999999933
+    },
+    {
+      "fired": true,
+      "at": 3.1249999999999916
+    },
+    {
+      "fired": true,
+      "at": 3.52499999999999
+    },
+    {
+      "fired": true,
+      "at": 3.9249999999999887
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.06666666666666667,
+      "player": {
+        "x": 138,
+        "y": 115,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-shelf",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "row-0",
+          "x": 0,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-1",
+          "x": 72,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-2",
+          "x": 144,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-3",
+          "x": 216,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-4",
+          "x": 288,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-5",
+          "x": 360,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-6",
+          "x": 432,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-7",
+          "x": 504,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-8",
+          "x": 576,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-9",
+          "x": 648,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-10",
+          "x": 720,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-11",
+          "x": 792,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-12",
+          "x": 864,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-13",
+          "x": 936,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "time": 0.20833333333333331,
+      "player": {
+        "x": 162.75,
+        "y": 115,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-shelf",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.14166666666666666,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "row-0",
+          "x": 0,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-1",
+          "x": 72,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-2",
+          "x": 144,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-3",
+          "x": 216,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-4",
+          "x": 288,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-5",
+          "x": 360,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-6",
+          "x": 432,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-7",
+          "x": 504,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-8",
+          "x": 576,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-9",
+          "x": 648,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-10",
+          "x": 720,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-11",
+          "x": 792,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-12",
+          "x": 864,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-13",
+          "x": 936,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "time": 0.3000000000000001,
+      "player": {
+        "x": 179.25,
+        "y": 70.77083333333339,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -407.5,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.2333333333333333,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "row-0",
+          "x": 0,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-1",
+          "x": 72,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-2",
+          "x": 144,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-3",
+          "x": 216,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-4",
+          "x": 288,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-5",
+          "x": 360,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-6",
+          "x": 432,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-7",
+          "x": 504,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-8",
+          "x": 576,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-9",
+          "x": 648,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-10",
+          "x": 720,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-11",
+          "x": 792,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-12",
+          "x": 864,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-13",
+          "x": 936,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "time": 3.691666666666656,
+      "player": {
+        "x": 750.75,
+        "y": 89.02083333333334,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -317.5,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 3.62499999999999,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "row-0",
+          "x": 0,
+          "y": 620,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-1",
+          "x": 72,
+          "y": 620,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-2",
+          "x": 144,
+          "y": 609,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-3",
+          "x": 216,
+          "y": 516,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-4",
+          "x": 288,
+          "y": 444,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-5",
+          "x": 360,
+          "y": 372,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-6",
+          "x": 432,
+          "y": 282,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-7",
+          "x": 504,
+          "y": 210,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-8",
+          "x": 576,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-9",
+          "x": 648,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-10",
+          "x": 720,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-11",
+          "x": 792,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-12",
+          "x": 864,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "row-13",
+          "x": 936,
+          "y": 180,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    }
+  ],
+  "method": "Current local browser animation loop and trusted native keyboard. Ordinary level selection; no manual physics steps or world mutation during the route.",
+  "originalNativeEquivalenceVerified": false,
+  "finalImage": "poki-third-twelfth-3-native-1795831978686.png"
+}

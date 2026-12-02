@@ -1,0 +1,13 @@
+{
+  "id": "1-10-3",
+  "status": "won",
+  "checks": [
+    "door-waits-for-first-input",
+    "four-upper-dividers-without-middle-spike",
+    "bottom-direct-pursuit-dies-at-revealed-middle-spike",
+    "walking-into-exit-strip-dies",
+    "full-folded-route-and-two-jumps-win-in-air",
+    "retry-restores-door-and-hidden-spike"
+  ],
+  "ready_for_1_to_1": false
+}

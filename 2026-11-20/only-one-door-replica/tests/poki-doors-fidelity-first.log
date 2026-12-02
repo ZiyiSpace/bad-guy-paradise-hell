@@ -1,0 +1,21 @@
+{
+  "id": "1-10-1",
+  "status": "won",
+  "sourceFailures": [
+    "straight-chase",
+    "only-first-jump"
+  ],
+  "checks": [
+    "screen-measured-door-spawn-spikes",
+    "four-reversals",
+    "return-chase",
+    "reset"
+  ],
+  "limits": [
+    "第二次逃门终点只见移动中间值，678是网格推测；尚无终点停留画面。",
+    "各触发位置、移动速度、消失时长、首刺回程触发与速度需要逐帧补测。",
+    "565跳速/4000重力、12宽29高及碰撞边缘是本地调校值。",
+    "手机真机与精确1:1尚未验收。"
+  ],
+  "ready_for_1_to_1": false
+}

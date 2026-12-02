@@ -1,0 +1,303 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 13.658333333333198,
+  "phase": 2,
+  "level": "3-14-3",
+  "player": {
+    "x": 722.5,
+    "y": 136.44444444444446,
+    "w": 12,
+    "h": 29,
+    "vx": 0,
+    "vy": -90,
+    "onGround": false,
+    "groundId": null,
+    "face": 1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 0,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": [],
+    "visualAngle": 0
+  },
+  "events": [
+    {
+      "fired": true,
+      "at": 3.0083333333333253
+    },
+    {
+      "fired": true,
+      "at": 6.000000000000088
+    },
+    {
+      "fired": true,
+      "at": 8.000000000000187
+    },
+    {
+      "fired": true,
+      "at": 10.500000000000044
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 10.508333333333377,
+      "player": {
+        "x": 635.5,
+        "y": 388.9375,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": -10.83333333333333,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": [],
+        "visualAngle": 0
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "blocks": []
+    },
+    {
+      "phase": 1,
+      "time": 11.374999999999995,
+      "player": {
+        "x": 710.5,
+        "y": 341.94444444444446,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": -90,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": [],
+        "visualAngle": 0
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "blocks": []
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    }
+  ],
+  "method": "Current local browser animation loop and trusted native keyboard. Ordinary level selection; no manual physics steps or world mutation during the route.",
+  "originalNativeEquivalenceVerified": false,
+  "finalImage": "poki-third-fourteenth-3-native-1795837844739.png"
+}

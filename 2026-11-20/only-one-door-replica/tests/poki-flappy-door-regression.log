@@ -1,0 +1,14 @@
+{
+  "id": "1-10-5",
+  "status": "won",
+  "checks": [
+    "no-input-keeps-both-door-and-player-still",
+    "left-moves-door-and-release-stops-it",
+    "jump-key-lifts-door-and-held-key-does-not-repeat",
+    "door-driven-directly-left-dies-at-spike",
+    "door-driven-right-falls-off-floor",
+    "door-jumps-spike-and-returns-to-player-to-win",
+    "retry-restores-controlled-door-and-stationary-player"
+  ],
+  "ready_for_1_to_1": false
+}

@@ -1,0 +1,63 @@
+{
+  "method": "Exact teal PNG masks plus independent visible source row endpoints.",
+  "ready_for_1_to_1": false,
+  "results": [
+    {
+      "name": "initial-floor",
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "first-rain-outline",
+      "source": "poki2-sixth3-jump-rolling-4-first-low.png",
+      "local": "2-6-3-first-row-low-falling-third-browser-main.png",
+      "source_bounds": [
+        36,
+        261,
+        27,
+        36
+      ],
+      "local_bounds": [
+        36,
+        273,
+        27,
+        36
+      ],
+      "solid_mask_differences": 0,
+      "detached_local_fragment_pixels": 0,
+      "limit": "Translated outline; not native timing, wobble or collision proof."
+    },
+    {
+      "name": "rolling-outline",
+      "source": "poki2-sixth3-jump-rolling-25-roller-approach.png",
+      "local": "2-6-3-roller-clear-falling-third-browser-main.png",
+      "source_bounds": [
+        738,
+        294,
+        36,
+        24
+      ],
+      "local_bounds": [
+        516,
+        294,
+        36,
+        24
+      ],
+      "solid_mask_differences": 0,
+      "detached_local_fragment_pixels": 0,
+      "limit": "Translated outline; not native timing, wobble or collision proof."
+    }
+  ],
+  "second_row_gap": {
+    "source_teal_lefts": [
+      468,
+      540
+    ],
+    "local_teal_lefts": [
+      468,
+      540
+    ],
+    "local_frame_time": 3.9249999999999887,
+    "source_frame": 143,
+    "limit": "Horizontal endpoints and gap relocation only; speed and trigger boundary remain reconstructed."
+  }
+}

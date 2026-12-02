@@ -1,0 +1,54 @@
+{
+  "result": {
+    "id": "1-7-1",
+    "status": "won",
+    "player": {
+      "x": 817.8333333333333,
+      "y": 403,
+      "w": 12,
+      "h": 29,
+      "vx": 360,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "p6",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0.483333333333334,
+      "landT": 0,
+      "size": "normal"
+    },
+    "cause": "",
+    "wrappedStep": false,
+    "completed": true,
+    "bounces": [
+      {
+        "id": "upper-spring",
+        "count": 1
+      },
+      {
+        "id": "lower-1",
+        "count": 1
+      },
+      {
+        "id": "lower-2",
+        "count": 1
+      },
+      {
+        "id": "last-spring",
+        "count": 0
+      }
+    ]
+  },
+  "focusRecoveries": [
+    {
+      "lost": [
+        "right"
+      ],
+      "x": 345
+    }
+  ],
+  "method": "Native ArrowLeft/ArrowRight/ArrowUp through browser keyboard API; unmodified runtime and application loop; keys reissued only after observed input loss"
+}

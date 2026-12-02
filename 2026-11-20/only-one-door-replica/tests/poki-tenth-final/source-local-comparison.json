@@ -1,0 +1,67 @@
+[
+  {
+    "id": "2-10-1",
+    "source": "poki2-tenth1-single-r3-1-reset-entry.png",
+    "comparison": "2-10-1-source-local-comparison.png",
+    "solid_mask_difference_pixels": 118,
+    "solid_mask_difference_bbox": [
+      858,
+      324,
+      894,
+      360
+    ],
+    "method": "Visible terrain RGB mask, excluding top 66px; dynamic saws, doors and trigger state remain differences; not exactness approval."
+  },
+  {
+    "id": "2-10-2",
+    "source": "poki2-tenth1-single-r3-independent-successor-960.png",
+    "comparison": "2-10-2-source-local-comparison.png",
+    "solid_mask_difference_pixels": 88,
+    "solid_mask_difference_bbox": [
+      644,
+      108,
+      676,
+      144
+    ],
+    "method": "Visible terrain RGB mask, excluding top 66px; dynamic saws, doors and trigger state remain differences; not exactness approval."
+  },
+  {
+    "id": "2-10-3",
+    "source": "poki2-tenth3-visible-saw-row-3-reset-entry.png",
+    "comparison": "2-10-3-source-local-comparison.png",
+    "solid_mask_difference_pixels": 1306,
+    "solid_mask_difference_bbox": [
+      501,
+      108,
+      873,
+      270
+    ],
+    "method": "Visible terrain RGB mask, excluding top 66px; dynamic saws, doors and trigger state remain differences; not exactness approval."
+  },
+  {
+    "id": "2-10-4",
+    "source": "poki2-tenth4-hold-final-jump-31-entry.png",
+    "comparison": "2-10-4-source-local-comparison.png",
+    "solid_mask_difference_pixels": 142,
+    "solid_mask_difference_bbox": [
+      642,
+      252,
+      678,
+      288
+    ],
+    "method": "Visible terrain RGB mask, excluding top 66px; dynamic saws, doors and trigger state remain differences; not exactness approval."
+  },
+  {
+    "id": "2-10-5",
+    "source": "poki2-tenth5-wait-right-portal-20-stable-spawn.png",
+    "comparison": "2-10-5-source-local-comparison.png",
+    "solid_mask_difference_pixels": 145,
+    "solid_mask_difference_bbox": [
+      894,
+      108,
+      930,
+      144
+    ],
+    "method": "Visible terrain RGB mask, excluding top 66px; dynamic saws, doors and trigger state remain differences; not exactness approval."
+  }
+]

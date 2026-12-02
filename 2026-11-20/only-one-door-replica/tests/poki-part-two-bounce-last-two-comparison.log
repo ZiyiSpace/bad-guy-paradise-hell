@@ -1,0 +1,127 @@
+{
+  "method": "Exact blue masks from independently decoded frozen original PNGs and current browser PNGs.",
+  "results": [
+    {
+      "case": "2-8-4-initial",
+      "source": "poki2-eighth4-shifting-last-row-1-spawn.png",
+      "local": "2-8-4-initial-bounce-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "excluded_hud_and_door": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          32
+        ],
+        [
+          790,
+          0,
+          170,
+          70
+        ],
+        [
+          454,
+          390,
+          52,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-8-5-initial",
+      "source": "poki2-eighth5-earlier-third-long-cross-1-spawn.png",
+      "local": "2-8-5-initial-bounce-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "excluded_hud_and_door": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          32
+        ],
+        [
+          790,
+          0,
+          170,
+          70
+        ],
+        [
+          852,
+          390,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-8-4-shifted-row",
+      "source": "poki2-eighth4-shifting-last-row-23-seventh-low-left-exit.png",
+      "local": "2-8-4-phase-7-bounce-browser-continuous.png",
+      "region": [
+        246,
+        324,
+        714,
+        330
+      ],
+      "excluded_hud_and_door": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-8-5-shifted-ceiling",
+      "source": "poki2-eighth5-earlier-third-long-cross-15-frame-120.png",
+      "local": "2-8-5-phase-8-bounce-browser-main.png",
+      "region": [
+        30,
+        72,
+        930,
+        108
+      ],
+      "excluded_hud_and_door": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-8-5-open-central-floor",
+      "source": "poki2-eighth5-earlier-third-long-cross-18-frame-144.png",
+      "local": "2-8-5-phase-9-bounce-browser-main.png",
+      "region": [
+        30,
+        432,
+        930,
+        540
+      ],
+      "excluded_hud_and_door": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    }
+  ],
+  "exact_1_to_1": false,
+  "limits": "Geometry strips only; no timing, collision, native RGB, HUD, door or phone equivalence claim."
+}

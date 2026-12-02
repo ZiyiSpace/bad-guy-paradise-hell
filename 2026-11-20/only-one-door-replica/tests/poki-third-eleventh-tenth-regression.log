@@ -1,0 +1,6 @@
+{ id: '3-10-1', hz: 30, status: 'won' }
+{ id: '3-10-1', hz: 60, status: 'won' }
+{ id: '3-10-1', hz: 120, status: 'won' }
+{ id: '3-10-5', hz: 30, status: 'won' }
+{ id: '3-10-5', hz: 60, status: 'won' }
+{ id: '3-10-5', hz: 120, status: 'won' }

@@ -1,0 +1,161 @@
+{
+  "hz": 30,
+  "status": "dead",
+  "phase": 8,
+  "cause": "saw",
+  "player": {
+    "x": 721.484848098346,
+    "y": 127.375,
+    "w": 12,
+    "h": 29,
+    "vx": 0,
+    "vy": 450,
+    "onGround": false,
+    "groundId": null,
+    "face": 1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 0,
+    "landT": 0,
+    "size": "normal"
+  },
+  "saws": [
+    {
+      "id": "falling-ball",
+      "x": -2057.554687499925,
+      "y": 7547.061999999974
+    },
+    {
+      "id": "bottom-gear",
+      "x": 1998,
+      "y": 396
+    },
+    {
+      "id": "ring-0",
+      "x": 671.3609856484919,
+      "y": 221.78277377151386
+    },
+    {
+      "id": "ring-1",
+      "x": 733.7606252610328,
+      "y": 167.57116998869617
+    },
+    {
+      "id": "ring-2",
+      "x": 816.2172262284862,
+      "y": 173.3609856484919
+    },
+    {
+      "id": "ring-3",
+      "x": 864.6390143515081,
+      "y": 318.21722622848614
+    },
+    {
+      "id": "ring-4",
+      "x": 802.2393747389671,
+      "y": 372.42883001130383
+    },
+    {
+      "id": "ring-5",
+      "x": 719.7827737715139,
+      "y": 366.6390143515081
+    }
+  ],
+  "events": [
+    {
+      "fired": true,
+      "at": 0.3833333333333337
+    },
+    {
+      "fired": true,
+      "at": 0.8833333333333326
+    },
+    {
+      "fired": true,
+      "at": 2.3333333333333277
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.7999999999999996,
+      "x": 221.25,
+      "y": 295,
+      "ground": "entry-floor",
+      "status": "playing"
+    },
+    {
+      "phase": 1,
+      "time": 1.6833333333333298,
+      "x": 380.25,
+      "y": 279.375,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 2,
+      "time": 2.64166666666666,
+      "x": 504.4226188957813,
+      "y": 174.57738110421872,
+      "ground": "approach-slope",
+      "status": "playing"
+    },
+    {
+      "phase": 3,
+      "time": 3.083333333333325,
+      "x": 429.4226188957813,
+      "y": 167.95238110421872,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 4,
+      "time": 4.916666666666701,
+      "x": 680.234848098346,
+      "y": 43,
+      "ground": "ramp-cap",
+      "status": "playing"
+    },
+    {
+      "phase": 5,
+      "time": 4.966666666666703,
+      "x": 687.659848098346,
+      "y": 43,
+      "ground": "ramp-cap",
+      "status": "playing"
+    },
+    {
+      "phase": 6,
+      "time": 13.86666666666652,
+      "x": 694.484848098346,
+      "y": 43,
+      "ground": "ramp-cap",
+      "status": "playing"
+    },
+    {
+      "phase": 7,
+      "time": 13.941666666666515,
+      "x": 707.234848098346,
+      "y": 43,
+      "ground": "ramp-cap",
+      "status": "playing"
+    }
+  ]
+}

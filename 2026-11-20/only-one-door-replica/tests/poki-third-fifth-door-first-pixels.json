@@ -1,0 +1,46 @@
+[
+  {
+    "case": "initial",
+    "source": "poki3-fifth-door-first-native-r5-final-left-wait-0-entry.png",
+    "compared": 491448,
+    "exact": 491448,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "entire visible floor, both column positions and heights, original/expanded/restored gap",
+    "referenceComplete": false
+  },
+  {
+    "case": "raised",
+    "source": "poki3-fifth-door-first-native-r5-final-left-wait-24-frame-88.png",
+    "compared": 491155,
+    "exact": 491155,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "entire visible floor, both column positions and heights, original/expanded/restored gap",
+    "referenceComplete": false
+  },
+  {
+    "case": "expanded",
+    "source": "poki3-fifth-door-first-native-r5-final-left-wait-107-frame-280.png",
+    "compared": 491018,
+    "exact": 491018,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "entire visible floor, both column positions and heights, original/expanded/restored gap",
+    "referenceComplete": false
+  },
+  {
+    "case": "restored",
+    "source": "poki3-fifth-door-first-native-r5-final-left-wait-116-gap-restored.png",
+    "compared": 491018,
+    "exact": 491018,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "entire visible floor, both column positions and heights, original/expanded/restored gap",
+    "referenceComplete": false
+  }
+]

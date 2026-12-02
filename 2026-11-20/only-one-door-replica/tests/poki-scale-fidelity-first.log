@@ -1,0 +1,94 @@
+{
+  "results": [
+    {
+      "id": "1-9-1",
+      "status": "won",
+      "buttons": [
+        "tall-button",
+        "short-button",
+        "giant-button"
+      ],
+      "bounces": []
+    },
+    {
+      "id": "1-9-2",
+      "status": "won",
+      "buttons": [
+        "grow-left",
+        "tiny-ceiling"
+      ],
+      "bounces": []
+    },
+    {
+      "id": "1-9-3",
+      "status": "won",
+      "buttons": [
+        "narrow-top",
+        "wide-bottom",
+        "restore-top"
+      ],
+      "bounces": [
+        {
+          "id": "first-line",
+          "count": 1
+        },
+        {
+          "id": "second-line",
+          "count": 1
+        },
+        {
+          "id": "third-line",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "1-9-4",
+      "status": "won",
+      "buttons": [
+        "wide-first",
+        "wide-second"
+      ],
+      "bounces": []
+    },
+    {
+      "id": "1-9-5",
+      "status": "won",
+      "buttons": [
+        "small-entry",
+        "middle-top",
+        "left-top",
+        "right-top"
+      ],
+      "bounces": [
+        {
+          "id": "exit-line",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "sourceFailures": [
+    "1-wait-first-growth",
+    "1-wait-final-growth",
+    "3-walk-back-without-jump",
+    "3-stop-jump-on-bars",
+    "4-wait-right-step",
+    "4-return-without-jump",
+    "5-left-wall"
+  ],
+  "additionalChecks": [
+    "source-door-spawn-buttons",
+    "continuous-shape-and-feet-anchor",
+    "tiny-floor-rewrite",
+    "directional-ceiling-contact",
+    "retry-state"
+  ],
+  "limitations": [
+    "Screen bounds do not prove collision bounds",
+    "Third spring clearance and right-foot shrinking anchor require source calibration",
+    "Fourth-stage 1.8 wide running support is an implementation hypothesis",
+    "Exact size timing, hazard margins and native devices remain unverified"
+  ],
+  "ready_for_1_to_1": false
+}

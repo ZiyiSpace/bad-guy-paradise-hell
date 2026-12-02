@@ -1,0 +1,8 @@
+{ id: '2-4-1', mode: 'main', end: 'won', cause: '', time: 2.533333333333327 }
+{ id: '2-4-1', mode: 'straight', end: 'dead', cause: 'rotor', time: 4.266666666666668 }
+{ id: '2-4-1', mode: 'late-fold', end: 'dead', cause: 'rotor', time: 4.400000000000008 }
+{ id: '2-4-2', mode: 'main', end: 'won', cause: '', time: 4.308333333333337 }
+{ id: '2-4-2', mode: 'straight', end: 'dead', cause: 'fall', time: 5.350000000000056 }
+{ id: '2-4-2', mode: 'no-third-hop', end: 'dead', cause: 'fall', time: 4.683333333333356 }
+{ resets: 6, passed: true }
+

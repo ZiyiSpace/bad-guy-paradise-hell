@@ -1,0 +1,359 @@
+{
+  "method": "Native page.keyboard direction, jump and R; browser animation frames only.",
+  "before": {
+    "id": "2-11-1",
+    "time": 0.12499999999999999,
+    "status": "playing",
+    "player": {
+      "x": 222,
+      "y": 114,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "spawn-ledge",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "spikes": [
+      {
+        "id": "upper-a-0",
+        "x": 390,
+        "rise": 1
+      },
+      {
+        "id": "upper-a-1",
+        "x": 678,
+        "rise": 1
+      },
+      {
+        "id": "upper-b-0",
+        "x": 246,
+        "rise": 0
+      },
+      {
+        "id": "upper-b-1",
+        "x": 534,
+        "rise": 0
+      },
+      {
+        "id": "lower-a-0",
+        "x": 390,
+        "rise": 1
+      },
+      {
+        "id": "lower-a-1",
+        "x": 534,
+        "rise": 1
+      },
+      {
+        "id": "lower-b-0",
+        "x": 318,
+        "rise": 0
+      },
+      {
+        "id": "lower-b-1",
+        "x": 462,
+        "rise": 0
+      },
+      {
+        "id": "lower-b-2",
+        "x": 606,
+        "rise": 0
+      }
+    ],
+    "events": []
+  },
+  "moved": {
+    "id": "2-11-1",
+    "time": 0.5500000000000005,
+    "status": "playing",
+    "player": {
+      "x": 174,
+      "y": 190.875,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 450,
+      "onGround": false,
+      "groundId": null,
+      "face": -1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0.4250000000000005,
+      "landT": 0,
+      "size": "normal"
+    },
+    "spikes": [
+      {
+        "id": "upper-a-0",
+        "x": 390,
+        "rise": 1
+      },
+      {
+        "id": "upper-a-1",
+        "x": 678,
+        "rise": 1
+      },
+      {
+        "id": "upper-b-0",
+        "x": 246,
+        "rise": 0
+      },
+      {
+        "id": "upper-b-1",
+        "x": 534,
+        "rise": 0
+      },
+      {
+        "id": "lower-a-0",
+        "x": 390,
+        "rise": 1
+      },
+      {
+        "id": "lower-a-1",
+        "x": 534,
+        "rise": 1
+      },
+      {
+        "id": "lower-b-0",
+        "x": 318,
+        "rise": 0
+      },
+      {
+        "id": "lower-b-1",
+        "x": 462,
+        "rise": 0
+      },
+      {
+        "id": "lower-b-2",
+        "x": 606,
+        "rise": 0
+      }
+    ],
+    "events": []
+  },
+  "grounded": {
+    "id": "2-11-1",
+    "time": 1.416666666666664,
+    "status": "playing",
+    "player": {
+      "x": 174,
+      "y": 222,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "middle",
+      "face": -1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "spikes": [
+      {
+        "id": "upper-a-0",
+        "x": 390,
+        "rise": 0
+      },
+      {
+        "id": "upper-a-1",
+        "x": 678,
+        "rise": 0
+      },
+      {
+        "id": "upper-b-0",
+        "x": 246,
+        "rise": 1
+      },
+      {
+        "id": "upper-b-1",
+        "x": 534,
+        "rise": 1
+      },
+      {
+        "id": "lower-a-0",
+        "x": 390,
+        "rise": 0
+      },
+      {
+        "id": "lower-a-1",
+        "x": 534,
+        "rise": 0
+      },
+      {
+        "id": "lower-b-0",
+        "x": 318,
+        "rise": 1
+      },
+      {
+        "id": "lower-b-1",
+        "x": 462,
+        "rise": 1
+      },
+      {
+        "id": "lower-b-2",
+        "x": 606,
+        "rise": 1
+      }
+    ],
+    "events": []
+  },
+  "jumped": {
+    "id": "2-11-1",
+    "time": 1.6416666666666633,
+    "status": "playing",
+    "player": {
+      "x": 174,
+      "y": 174.75,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": -15,
+      "onGround": false,
+      "groundId": null,
+      "face": -1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "spikes": [
+      {
+        "id": "upper-a-0",
+        "x": 390,
+        "rise": 0
+      },
+      {
+        "id": "upper-a-1",
+        "x": 678,
+        "rise": 0
+      },
+      {
+        "id": "upper-b-0",
+        "x": 246,
+        "rise": 1
+      },
+      {
+        "id": "upper-b-1",
+        "x": 534,
+        "rise": 1
+      },
+      {
+        "id": "lower-a-0",
+        "x": 390,
+        "rise": 0
+      },
+      {
+        "id": "lower-a-1",
+        "x": 534,
+        "rise": 0
+      },
+      {
+        "id": "lower-b-0",
+        "x": 318,
+        "rise": 1
+      },
+      {
+        "id": "lower-b-1",
+        "x": 462,
+        "rise": 1
+      },
+      {
+        "id": "lower-b-2",
+        "x": 606,
+        "rise": 1
+      }
+    ],
+    "events": []
+  },
+  "reset": {
+    "id": "2-11-1",
+    "time": 0,
+    "status": "playing",
+    "player": {
+      "x": 222,
+      "y": 114,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "spikes": [
+      {
+        "id": "upper-a-0",
+        "x": 390,
+        "rise": 1
+      },
+      {
+        "id": "upper-a-1",
+        "x": 678,
+        "rise": 1
+      },
+      {
+        "id": "upper-b-0",
+        "x": 246,
+        "rise": 0
+      },
+      {
+        "id": "upper-b-1",
+        "x": 534,
+        "rise": 0
+      },
+      {
+        "id": "lower-a-0",
+        "x": 390,
+        "rise": 1
+      },
+      {
+        "id": "lower-a-1",
+        "x": 534,
+        "rise": 1
+      },
+      {
+        "id": "lower-b-0",
+        "x": 318,
+        "rise": 0
+      },
+      {
+        "id": "lower-b-1",
+        "x": 462,
+        "rise": 0
+      },
+      {
+        "id": "lower-b-2",
+        "x": 606,
+        "rise": 0
+      }
+    ],
+    "events": []
+  },
+  "ready_for_1_to_1": false
+}

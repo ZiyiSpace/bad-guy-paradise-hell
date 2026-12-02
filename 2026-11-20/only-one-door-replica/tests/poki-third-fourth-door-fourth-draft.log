@@ -1,0 +1,25 @@
+node:internal/assert/utils:146
+  throw error;
+  ^
+
+AssertionError [ERR_ASSERTION]: {"phase":6,"cause":"spike","player":{"x":417.1666666666661,"y":183.66666666666669,"w":12,"h":29,"vx":400,"vy":749.9999999999999,"onGround":false,"groundId":null,"face":1,"coyote":0,"buffer":0,"jumpCut":false,"flightGravity":0,"runT":0.19999999999999998,"landT":0,"size":"normal"},"trace":[{"phase":0,"time":0.3416666666666669,"x":214.66666666666683,"y":187,"status":"playing","pit":[390,390]},{"phase":1,"time":0.4250000000000005,"x":221.0555555555557,"y":187,"status":"playing","pit":[390,390]},{"phase":2,"time":0.6000000000000003,"x":291.0555555555556,"y":166.58333333333334,"status":"playing","pit":[390,390]},{"phase":3,"time":0.8999999999999992,"x":297.4444444444445,"y":187,"status":"playing","pit":[390,390]},{"phase":4,"time":0.9833333333333323,"x":330.77777777777766,"y":187,"status":"playing","pit":[390,390]},{"phase":5,"time":1.0666666666666653,"x":337.1666666666666,"y":187,"status":"playing","pit":[390,390]}]}
+
+'dead' !== 'won'
+
+    at Object.<anonymous> (/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-third-fourth-door-fourth-fidelity.js:28:10)
+    at Module._compile (node:internal/modules/cjs/loader:1956:14)
+    at Object..js (node:internal/modules/cjs/loader:2096:10)
+    at Module.load (node:internal/modules/cjs/loader:1678:32)
+    at Module._load (node:internal/modules/cjs/loader:1470:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'dead',
+  expected: 'won',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.10.0

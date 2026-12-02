@@ -1,0 +1,134 @@
+[
+  {
+    "name": "initial",
+    "frame": 1,
+    "source": "poki3-sixth-door-fourth-native-r4-full-exit-0-entry.png",
+    "floor": [
+      30,
+      144,
+      108,
+      36
+    ],
+    "firstY": 144,
+    "middleY": 144,
+    "gap": false
+  },
+  {
+    "name": "sinking",
+    "frame": 18,
+    "source": "poki3-sixth-door-fourth-native-r4-full-exit-2-frame-18.png",
+    "floor": [
+      30,
+      173,
+      108,
+      36
+    ],
+    "firstY": 144,
+    "middleY": 144,
+    "gap": false
+  },
+  {
+    "name": "moving",
+    "frame": 90,
+    "source": "poki3-sixth-door-fourth-native-r4-full-exit-6-frame-90.png",
+    "floor": [
+      90,
+      250,
+      108,
+      37
+    ],
+    "firstY": 144,
+    "middleY": 144,
+    "gap": false
+  },
+  {
+    "name": "first-roof-down",
+    "frame": 144,
+    "source": "poki3-sixth-door-fourth-native-r4-full-exit-9-frame-144.png",
+    "floor": [
+      138,
+      250,
+      108,
+      37
+    ],
+    "firstY": 180,
+    "middleY": 144,
+    "gap": false
+  },
+  {
+    "name": "middle-roof-down",
+    "frame": 324,
+    "source": "poki3-sixth-door-fourth-native-r4-full-exit-19-frame-324.png",
+    "floor": [
+      354,
+      250,
+      108,
+      37
+    ],
+    "firstY": 144,
+    "middleY": 180,
+    "gap": false
+  },
+  {
+    "name": "gap-open",
+    "frame": 468,
+    "source": "poki3-sixth-door-fourth-native-r4-full-exit-27-frame-468.png",
+    "floor": [
+      570,
+      250,
+      108,
+      37
+    ],
+    "firstY": 144,
+    "middleY": 144,
+    "gap": [
+      606,
+      642
+    ]
+  },
+  {
+    "name": "gap-closing",
+    "frame": 486,
+    "source": "poki3-sixth-door-fourth-native-r4-full-exit-28-frame-486.png",
+    "floor": [
+      570,
+      250,
+      108,
+      37
+    ],
+    "firstY": 144,
+    "middleY": 144,
+    "gap": [
+      606,
+      619
+    ]
+  },
+  {
+    "name": "exit-rising",
+    "frame": 576,
+    "source": "poki3-sixth-door-fourth-native-r4-full-exit-34-frame-576.png",
+    "floor": [
+      678,
+      210,
+      108,
+      36
+    ],
+    "firstY": 144,
+    "middleY": 144,
+    "gap": false
+  },
+  {
+    "name": "exit-ready",
+    "frame": 607,
+    "source": "poki3-sixth-door-fourth-native-r4-full-exit-36-exit-height.png",
+    "floor": [
+      678,
+      150,
+      108,
+      36
+    ],
+    "firstY": 144,
+    "middleY": 144,
+    "gap": false
+  }
+]

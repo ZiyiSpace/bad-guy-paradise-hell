@@ -1,0 +1,40 @@
+[
+  {
+    "case": "initial",
+    "compared": 486350,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  },
+  {
+    "case": "first-shifted",
+    "compared": 484551,
+    "different": 123,
+    "bounds": [
+      786,
+      192,
+      935,
+      251
+    ],
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  },
+  {
+    "case": "grown",
+    "compared": 484546,
+    "different": 530,
+    "bounds": [
+      245,
+      0,
+      935,
+      251
+    ],
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  }
+]
+Traceback (most recent call last):
+  File "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-third-seventh-door-fourth-pixels.py", line 29, in <module>
+    assert all(c['different']==0 for c in report),'hill world pixels differ'
+AssertionError: hill world pixels differ

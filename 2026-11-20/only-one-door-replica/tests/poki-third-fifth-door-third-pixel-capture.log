@@ -1,0 +1,5 @@
+{ case: 'initial', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-3-controlled-initial.png', method: 'current renderer at measured geometry; timing is checked separately' }
+{ case: 'first-hidden', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-3-controlled-first-hidden.png', method: 'current renderer at measured geometry; timing is checked separately' }
+{ case: 'second-hidden', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-3-controlled-second-hidden.png', method: 'current renderer at measured geometry; timing is checked separately' }
+{ case: 'door-shifted', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-3-controlled-door-shifted.png', method: 'current renderer at measured geometry; timing is checked separately' }
+

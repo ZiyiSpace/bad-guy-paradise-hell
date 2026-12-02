@@ -1,0 +1,24 @@
+[
+  {
+    "case": "initial",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-third-door/poki3-third-door-first-native-r9-column-push-0-entry.png",
+    "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-3-1-measured-native-start.png",
+    "compared": 491121,
+    "exact": 491121,
+    "different": 0,
+    "difference_bounds": null,
+    "excluded": "HUD, doorway shape, visible actor plus 12px margin",
+    "referenceComplete": false
+  },
+  {
+    "case": "final",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-third-door/poki3-third-door-first-native-r9-column-push-217-terrain-changed.png",
+    "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-3-1-measured-native-room-final.png",
+    "compared": 492628,
+    "exact": 492628,
+    "different": 0,
+    "difference_bounds": null,
+    "excluded": "HUD, doorway shape, visible actor plus 12px margin",
+    "referenceComplete": false
+  }
+]

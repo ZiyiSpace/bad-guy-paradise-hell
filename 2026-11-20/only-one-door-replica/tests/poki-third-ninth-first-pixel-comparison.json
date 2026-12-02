@@ -1,0 +1,13 @@
+{
+  "source": "../only-one-door-reverse/research/poki-live/third-ninth/poki3-ninth1-gravity-cycle-route-r2-0-entry.png",
+  "local": "tests/3-9-1-native-route-1795815662890-phase-0.png",
+  "region": [
+    35,
+    60,
+    890,
+    290
+  ],
+  "sourceSolid": 30858,
+  "localSolid": 30858,
+  "differences": 0
+}

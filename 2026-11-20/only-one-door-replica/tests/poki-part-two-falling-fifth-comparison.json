@@ -1,0 +1,266 @@
+{
+  "method": "Frozen visible PNG terrain masks versus actual current browser renders.",
+  "ready_for_1_to_1": false,
+  "results": [
+    {
+      "name": "cleared-corridor-0",
+      "source": "poki2-sixth5-four-trigger-3-first-cleared.png",
+      "local": "2-6-5-corridor-0-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cleared-corridor-1",
+      "source": "poki2-sixth5-four-trigger-10-second-cleared.png",
+      "local": "2-6-5-corridor-1-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cleared-corridor-2",
+      "source": "poki2-sixth5-four-trigger-17-third-cleared.png",
+      "local": "2-6-5-corridor-2-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cleared-corridor-3",
+      "source": "poki2-sixth5-four-trigger-25-fourth-cleared.png",
+      "local": "2-6-5-corridor-3-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cleared-corridor-4",
+      "source": "poki2-sixth5-final-right-cover-17-fifth-cleared.png",
+      "local": "2-6-5-final-cleared-falling-fifth-browser-main.png",
+      "region": [
+        0,
+        60,
+        960,
+        480
+      ],
+      "exclusions": [
+        [
+          99,
+          354,
+          120,
+          42
+        ],
+        [
+          0,
+          0,
+          138,
+          63
+        ],
+        [
+          798,
+          0,
+          162,
+          63
+        ]
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-0-426",
+      "source": "poki2-sixth5-center-cover-4-frame-75.png",
+      "local": "2-6-5-cover-0-426-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        36,
+        660,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-1-462",
+      "source": "poki2-sixth5-second-cover-9-frame-150.png",
+      "local": "2-6-5-cover-1-462-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        108,
+        684,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-2-390",
+      "source": "poki2-sixth5-four-trigger-14-third-cover.png",
+      "local": "2-6-5-cover-2-390-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        180,
+        684,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-3-318",
+      "source": "poki2-sixth5-four-trigger-23-frame-990.png",
+      "local": "2-6-5-cover-3-318-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        252,
+        684,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "cover-4-516",
+      "source": "poki2-sixth5-final-right-cover-11-frame-200.png",
+      "local": "2-6-5-cover-4-516-falling-fifth-browser-main.png",
+      "region": [
+        138,
+        324,
+        684,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "third-shifted-cover-visible-row",
+      "source": "poki2-sixth5-four-trigger.json",
+      "frame": 683,
+      "local": "2-6-5-cover-2-318-falling-fifth-browser-main.png",
+      "solid_mask_differences": 0,
+      "method": "Frozen visible-pixel row scan, rather than a full PNG at this unsaved frame.",
+      "limit": "This check establishes the horizontal span; it does not compare the full cover image."
+    }
+  ],
+  "tracking_browser": [
+    {
+      "corridor": 0,
+      "max_follow_error": 0.0,
+      "limit": "Browser behavior only; native follow rate and collision are not verified."
+    },
+    {
+      "corridor": 1,
+      "max_follow_error": 0.0,
+      "limit": "Browser behavior only; native follow rate and collision are not verified."
+    },
+    {
+      "corridor": 2,
+      "max_follow_error": 0.0,
+      "limit": "Browser behavior only; native follow rate and collision are not verified."
+    },
+    {
+      "corridor": 3,
+      "max_follow_error": 0.0,
+      "limit": "Browser behavior only; native follow rate and collision are not verified."
+    },
+    {
+      "corridor": 4,
+      "max_follow_error": 0.0,
+      "limit": "Browser behavior only; native follow rate and collision are not verified."
+    }
+  ],
+  "door_retreat_player_x": 574.333333333338,
+  "unchanged_source_files": 456,
+  "hud_difference": "585 teal-mask differences in rows60..62 belong to source HUD controls; those explicit HUD regions are excluded from terrain checks and HUD fidelity remains pending.",
+  "limit": "Selected terrain matches do not establish native timing, fragments, door/player pixels, HUD or phone fidelity."
+}

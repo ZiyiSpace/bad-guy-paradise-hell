@@ -1,0 +1,5 @@
+Error: Native portal route failed
+    at file:////[eval2]:65:54
+{ id: '1-8-4', status: 'dead', player: { x: 323.00000000000034, y: 604.1666666666666, w: 12, h: 29, vx: 0, vy: 1248.3333333333335, onGround: false, groundId: null, face: -1, coyote: 0, buffer: 0, jumpCut: false, flightGravity: 0, runT: 0, landT: 0, size: 'normal' }, cause: 'fall', wrappedStep: false, completed: true, portals: [ { id: 'repeated-entry', uses: 6, x: 570, y: 227 }, { id: 'return-entry', uses: 0, x: 354, y: 414 } ] }
+
+ego's nodejs process exited with code 1.

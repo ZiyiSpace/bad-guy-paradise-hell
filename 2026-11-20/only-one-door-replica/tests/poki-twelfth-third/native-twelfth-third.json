@@ -1,0 +1,660 @@
+{
+  "before": {
+    "time": 0,
+    "status": "playing",
+    "player": {
+      "x": 402,
+      "y": 366,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 534,
+      "y": 360,
+      "w": 36,
+      "h": 36,
+      "hidden": false,
+      "locked": false,
+      "alpha": 1,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 534,
+        "to": 534,
+        "target": 534,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "keyEvents": [],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "saws": [
+      {
+        "id": "patrol-saw",
+        "x": 570,
+        "y": 396,
+        "r": 45,
+        "alive": false
+      }
+    ]
+  },
+  "idle": {
+    "time": 0.45000000000000057,
+    "status": "playing",
+    "player": {
+      "x": 402,
+      "y": 366,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "left-ledge",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 534,
+      "y": 360,
+      "w": 36,
+      "h": 36,
+      "hidden": false,
+      "locked": false,
+      "alpha": 1,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 534,
+        "to": 534,
+        "target": 534,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "keyEvents": [],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "saws": [
+      {
+        "id": "patrol-saw",
+        "x": 570,
+        "y": 396,
+        "r": 45,
+        "alive": false
+      }
+    ]
+  },
+  "blocked": {
+    "time": 1.4749999999999972,
+    "status": "playing",
+    "player": {
+      "x": 414,
+      "y": 366,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "left-ledge",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 1.0249999999999988,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 534,
+      "y": 360,
+      "w": 36,
+      "h": 36,
+      "hidden": false,
+      "locked": false,
+      "alpha": 1,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 534,
+        "to": 534,
+        "target": 534,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "keyEvents": [
+      {
+        "type": "keydown",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 218578.10000000894
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 219602.90000000596
+      }
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "saws": [
+      {
+        "id": "patrol-saw",
+        "x": 570,
+        "y": 396,
+        "r": 45,
+        "alive": false
+      }
+    ]
+  },
+  "underside": {
+    "time": 3.1749999999999914,
+    "status": "playing",
+    "player": {
+      "x": 414,
+      "y": 324,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": true,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 534,
+      "y": 360,
+      "w": 36,
+      "h": 36,
+      "hidden": false,
+      "locked": false,
+      "alpha": 1,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 534,
+        "to": 534,
+        "target": 534,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": true
+    },
+    "keyEvents": [
+      {
+        "type": "keydown",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 218578.10000000894
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 219602.90000000596
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 219605.60000000894
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 219606.79999999702
+      }
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "saws": [
+      {
+        "id": "patrol-saw",
+        "x": 570,
+        "y": 396,
+        "r": 45,
+        "alive": false
+      }
+    ]
+  },
+  "left": {
+    "time": 4.883333333333366,
+    "status": "playing",
+    "player": {
+      "x": 107.25,
+      "y": 318.3125,
+      "w": 12,
+      "h": 30,
+      "vx": -180,
+      "vy": -97.5,
+      "onGround": false,
+      "groundId": null,
+      "face": -1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": true,
+      "flightGravity": 0,
+      "runT": 1.7083333333333297,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 534,
+      "y": 360,
+      "w": 36,
+      "h": 36,
+      "hidden": false,
+      "locked": false,
+      "alpha": 1,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 534,
+        "to": 534,
+        "target": 534,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": true
+    },
+    "keyEvents": [
+      {
+        "type": "keydown",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 218578.10000000894
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 219602.90000000596
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 219605.60000000894
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 219606.79999999702
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowLeft",
+        "trusted": true,
+        "time": 221306.40000000596
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowLeft",
+        "trusted": true,
+        "time": 223012.60000000894
+      }
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "saws": [
+      {
+        "id": "patrol-saw",
+        "x": 570,
+        "y": 396,
+        "r": 45,
+        "alive": false
+      }
+    ]
+  },
+  "released": {
+    "time": 5.391666666666724,
+    "status": "playing",
+    "player": {
+      "x": 63,
+      "y": 376.25,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 225,
+      "onGround": false,
+      "groundId": null,
+      "face": -1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": true,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 534,
+      "y": 360,
+      "w": 36,
+      "h": 36,
+      "hidden": false,
+      "locked": false,
+      "alpha": 1,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 534,
+        "to": 534,
+        "target": 534,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "keyEvents": [
+      {
+        "type": "keydown",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 218578.10000000894
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 219602.90000000596
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 219605.60000000894
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 219606.79999999702
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowLeft",
+        "trusted": true,
+        "time": 221306.40000000596
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowLeft",
+        "trusted": true,
+        "time": 223012.60000000894
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 223018.10000000894
+      }
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "saws": [
+      {
+        "id": "patrol-saw",
+        "x": 570,
+        "y": 396,
+        "r": 45,
+        "alive": false
+      }
+    ]
+  },
+  "reset": {
+    "time": 0,
+    "status": "playing",
+    "player": {
+      "x": 402,
+      "y": 366,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 534,
+      "y": 360,
+      "w": 36,
+      "h": 36,
+      "hidden": false,
+      "locked": false,
+      "alpha": 1,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 534,
+        "to": 534,
+        "target": 534,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "keyEvents": [
+      {
+        "type": "keydown",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 218578.10000000894
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowRight",
+        "trusted": true,
+        "time": 219602.90000000596
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 219605.60000000894
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 219606.79999999702
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowLeft",
+        "trusted": true,
+        "time": 221306.40000000596
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowLeft",
+        "trusted": true,
+        "time": 223012.60000000894
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowUp",
+        "trusted": true,
+        "time": 223018.10000000894
+      },
+      {
+        "type": "keydown",
+        "code": "KeyR",
+        "trusted": true,
+        "time": 223523.40000000596
+      },
+      {
+        "type": "keyup",
+        "code": "KeyR",
+        "trusted": true,
+        "time": 223523.70000000298
+      }
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "saws": [
+      {
+        "id": "patrol-saw",
+        "x": 570,
+        "y": 396,
+        "r": 45,
+        "alive": false
+      }
+    ]
+  },
+  "ready_for_1_to_1": false,
+  "method": "Native direction, sustained ArrowUp, solid underside, release, R; live browser animation."
+}

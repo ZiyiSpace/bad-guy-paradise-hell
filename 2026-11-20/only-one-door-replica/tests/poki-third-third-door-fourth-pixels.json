@@ -1,0 +1,20 @@
+[
+  {
+    "case": "initial",
+    "compared": 491538,
+    "exact": 491538,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway shape, visible actor plus 12px margin",
+    "referenceComplete": false
+  },
+  {
+    "case": "buttons-and-ladder",
+    "compared": 490276,
+    "exact": 490276,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway shape, visible actor plus 12px margin",
+    "referenceComplete": false
+  }
+]

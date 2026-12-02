@@ -1,0 +1,290 @@
+{
+  "method": "Current three frame rates, unsafe controls, data isolation and reset, opt-in orbit pause, source-tile dimensions and previous room routes.",
+  "routes": [
+    {
+      "id": "3-14-1",
+      "fps": 30,
+      "status": "won",
+      "time": 21.508333333332754,
+      "phase": 1,
+      "cause": ""
+    },
+    {
+      "id": "3-14-1",
+      "fps": 60,
+      "status": "won",
+      "time": 21.508333333332754,
+      "phase": 1,
+      "cause": ""
+    },
+    {
+      "id": "3-14-1",
+      "fps": 120,
+      "status": "won",
+      "time": 21.508333333332754,
+      "phase": 1,
+      "cause": ""
+    },
+    {
+      "id": "3-14-2",
+      "fps": 30,
+      "status": "won",
+      "time": 13.549999999999871,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-14-2",
+      "fps": 60,
+      "status": "won",
+      "time": 13.549999999999871,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-14-2",
+      "fps": 120,
+      "status": "won",
+      "time": 13.549999999999871,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-14-3",
+      "fps": 30,
+      "status": "won",
+      "time": 13.708333333333195,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-14-3",
+      "fps": 60,
+      "status": "won",
+      "time": 13.774999999999858,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-14-3",
+      "fps": 120,
+      "status": "won",
+      "time": 13.833333333333188,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-14-4",
+      "fps": 30,
+      "status": "won",
+      "time": 12.974999999999904,
+      "phase": 7,
+      "cause": ""
+    },
+    {
+      "id": "3-14-4",
+      "fps": 60,
+      "status": "won",
+      "time": 12.891666666666575,
+      "phase": 7,
+      "cause": ""
+    },
+    {
+      "id": "3-14-4",
+      "fps": 120,
+      "status": "won",
+      "time": 12.824999999999912,
+      "phase": 7,
+      "cause": ""
+    },
+    {
+      "id": "3-14-5",
+      "fps": 30,
+      "status": "won",
+      "time": 13.441666666666544,
+      "phase": 1,
+      "cause": ""
+    },
+    {
+      "id": "3-14-5",
+      "fps": 60,
+      "status": "won",
+      "time": 13.45833333333321,
+      "phase": 1,
+      "cause": ""
+    },
+    {
+      "id": "3-14-5",
+      "fps": 120,
+      "status": "won",
+      "time": 13.433333333333211,
+      "phase": 1,
+      "cause": ""
+    }
+  ],
+  "negative": [
+    {
+      "id": "3-14-1",
+      "status": "dead",
+      "cause": "spike",
+      "time": 2.6249999999999933
+    },
+    {
+      "id": "3-14-2",
+      "status": "dead",
+      "cause": "saw",
+      "time": 11.150000000000007
+    },
+    {
+      "id": "3-14-3",
+      "status": "dead",
+      "cause": "saw",
+      "time": 4.575000000000017
+    },
+    {
+      "id": "3-14-4",
+      "status": "dead",
+      "cause": "spike",
+      "time": 0.6083333333333336
+    },
+    {
+      "id": "3-14-5",
+      "status": "dead",
+      "cause": "spike",
+      "time": 0.3416666666666669
+    }
+  ],
+  "regressions": [
+    {
+      "id": "3-10-1",
+      "status": "won",
+      "cause": "",
+      "time": 9.683333333333394
+    },
+    {
+      "id": "3-10-2",
+      "status": "won",
+      "cause": "",
+      "time": 10.516666666666769
+    },
+    {
+      "id": "3-10-3",
+      "status": "won",
+      "cause": "",
+      "time": 9.883333333333404
+    },
+    {
+      "id": "3-10-4",
+      "status": "won",
+      "cause": "",
+      "time": 12.216666666666853
+    },
+    {
+      "id": "3-10-5",
+      "status": "won",
+      "cause": "",
+      "time": 7.349999999999979
+    },
+    {
+      "id": "3-11-1",
+      "status": "won",
+      "cause": "",
+      "time": 17.41666666666696
+    },
+    {
+      "id": "3-11-2",
+      "status": "won",
+      "cause": "",
+      "time": 17.900000000000265
+    },
+    {
+      "id": "3-11-3",
+      "status": "won",
+      "cause": "",
+      "time": 11.850000000000168
+    },
+    {
+      "id": "3-11-4",
+      "status": "won",
+      "cause": "",
+      "time": 16.300000000000356
+    },
+    {
+      "id": "3-11-5",
+      "status": "won",
+      "cause": "",
+      "time": 25.266666666666513
+    },
+    {
+      "id": "3-12-1",
+      "status": "won",
+      "cause": "",
+      "time": 11.533333333333319
+    },
+    {
+      "id": "3-12-2",
+      "status": "won",
+      "cause": "",
+      "time": 9.733333333333421
+    },
+    {
+      "id": "3-12-3",
+      "status": "won",
+      "cause": "",
+      "time": 3.9166666666666554
+    },
+    {
+      "id": "3-12-4",
+      "status": "won",
+      "cause": "",
+      "time": 30.216666666665592
+    },
+    {
+      "id": "3-12-5",
+      "status": "won",
+      "cause": "",
+      "time": 35.93333333333194
+    },
+    {
+      "id": "3-13-1",
+      "status": "won",
+      "cause": "",
+      "time": 19.63333333333286
+    },
+    {
+      "id": "3-13-2",
+      "status": "won",
+      "cause": "",
+      "time": 14.716666666666471
+    },
+    {
+      "id": "3-13-3",
+      "status": "won",
+      "cause": "",
+      "time": 18.041666666666284
+    },
+    {
+      "id": "3-13-4",
+      "status": "won",
+      "cause": "",
+      "time": 11.783333333333305
+    },
+    {
+      "id": "3-13-5",
+      "status": "won",
+      "cause": "",
+      "time": 19.799999999999518
+    }
+  ],
+  "orbitPause": {
+    "newRoomPauses": true,
+    "previousOrbitUnaffected": true
+  },
+  "files": {
+    "core.js": "22458a930dbca58c9cc37eb3b756454247b85647abdb30c1cdf5ca680dbeb639",
+    "render.js": "2692629d1a7e84f09446f46d408c623e8d26a610d116da9af2261fd09835d27a",
+    "levels.js": "6cb216689d3a46808e54a9137faa9bbab5fa4506106d02a02110e808bb35b729",
+    "part-three-fourteenth.js": "098e40e5de043a9ab892ef08ff4f0ffd97a36aee2f3756f2754bf980d90a8111",
+    "part-three-fourteenth-geometry.js": "5f73e52c60019ff85bf16181994992c2d1615be6584cc8b421e4530b710b8816"
+  }
+}

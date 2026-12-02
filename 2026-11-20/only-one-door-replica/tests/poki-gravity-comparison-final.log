@@ -1,0 +1,178 @@
+{
+  "source": "poki-live/thirteenth-door-raw/poki13-1-controlled-landing-route.json",
+  "samples": [
+    {
+      "x": 292.5,
+      "y": 330,
+      "frame": 56
+    },
+    {
+      "x": 299,
+      "y": 326,
+      "frame": 57
+    },
+    {
+      "x": 305,
+      "y": 321,
+      "frame": 58
+    },
+    {
+      "x": 311,
+      "y": 313,
+      "frame": 59
+    },
+    {
+      "x": 317,
+      "y": 302,
+      "frame": 60
+    },
+    {
+      "x": 323,
+      "y": 289,
+      "frame": 61
+    },
+    {
+      "x": 329,
+      "y": 273,
+      "frame": 62
+    },
+    {
+      "x": 338,
+      "y": 246,
+      "frame": 63
+    },
+    {
+      "x": 344,
+      "y": 227,
+      "frame": 64
+    },
+    {
+      "x": 347,
+      "y": 218,
+      "frame": 65
+    },
+    {
+      "x": 353.5,
+      "y": 199,
+      "frame": 66
+    },
+    {
+      "x": 359.5,
+      "y": 180,
+      "frame": 67
+    },
+    {
+      "x": 366,
+      "y": 162,
+      "frame": 68
+    },
+    {
+      "x": 372,
+      "y": 143,
+      "frame": 69
+    },
+    {
+      "x": 378,
+      "y": 124,
+      "frame": 70
+    }
+  ],
+  "candidates": [
+    {
+      "gravity": 4000,
+      "rmse_visible_y": 50.35044148293842
+    },
+    {
+      "gravity": 8000,
+      "rmse_visible_y": 4.561302095607972
+    },
+    {
+      "gravity": 12000,
+      "rmse_visible_y": 16.620631209480397
+    }
+  ],
+  "selected": {
+    "gravity": 8000,
+    "rmse_visible_y": 4.561302095607972
+  },
+  "method": "120Hz ordinary flip/right input; visible top y interpolated at identical body-center x.",
+  "caveat": "One flight segment; run speed, animation offsets, activation latency and colliders remain provisional.",
+  "edge": {
+    "source": "poki-live/thirteenth-door-raw/poki13-2-full-speed-last-drop.json",
+    "samples": [
+      {
+        "x": 790,
+        "y": 81,
+        "frame": 31
+      },
+      {
+        "x": 796,
+        "y": 95,
+        "frame": 32
+      },
+      {
+        "x": 805,
+        "y": 120,
+        "frame": 33
+      },
+      {
+        "x": 814,
+        "y": 149,
+        "frame": 34
+      },
+      {
+        "x": 824,
+        "y": 177,
+        "frame": 35
+      },
+      {
+        "x": 830,
+        "y": 195,
+        "frame": 36
+      },
+      {
+        "x": 839,
+        "y": 224,
+        "frame": 37
+      },
+      {
+        "x": 848,
+        "y": 252,
+        "frame": 38
+      }
+    ],
+    "candidates": [
+      {
+        "jumpImpulse": false,
+        "jumpSpeed": 0,
+        "rmse_visible_y": 142.7830083828365
+      },
+      {
+        "jumpImpulse": true,
+        "jumpSpeed": 565,
+        "rmse_visible_y": 46.211342888853686
+      },
+      {
+        "jumpImpulse": true,
+        "jumpSpeed": 800,
+        "rmse_visible_y": 5.025912127616953
+      },
+      {
+        "jumpImpulse": true,
+        "jumpSpeed": 880,
+        "rmse_visible_y": 23.289987254725265
+      },
+      {
+        "jumpImpulse": true,
+        "jumpSpeed": 1120,
+        "rmse_visible_y": 81.88970271691932
+      }
+    ],
+    "selected": {
+      "jumpImpulse": true,
+      "jumpSpeed": 800,
+      "rmse_visible_y": 5.025912127616953
+    },
+    "caveat": "Unoccluded descent samples only; exact input grace and head/feet collider mapping remain unverified."
+  }
+}

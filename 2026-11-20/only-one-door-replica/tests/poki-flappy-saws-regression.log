@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "idle-saw-oscillates-without-growth-or-player-input",
+    "ground-walk-into-first-saw-dies",
+    "jump-freezes-saw-before-delayed-growth-and-rear-chase-and-retry-restores-it",
+    "second-jump-dodges-fast-rear-charge-while-one-jump-dies",
+    "approach-shrinks-center-saw-but-waiting-allows-giant-growth-and-left-charge",
+    "maze-requires-shaft-side-switching-ladder-escape-and-final-saw-jump",
+    "wheel-room-idle-does-not-launch-cycle-left-edge-blocks-and-direct-run-falls",
+    "upper-wheel-carries-and-reverses-then-transfer-lands-on-lower-wheel-continuous-riding-does-not-win"
+  ],
+  "stages": 5,
+  "ready_for_1_to_1": false,
+  "limitations": [
+    "Wheel side-contact semantics and exact trigger boundaries remain source measurement gaps."
+  ]
+}

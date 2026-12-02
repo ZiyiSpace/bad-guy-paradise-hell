@@ -1,0 +1,12 @@
+{
+  "outputs/js/part-two-teeth.js": "ae4873849431d592f50f8d36f6fd24a6dad18e3fb7461fba1438e905e58c5aa7",
+  "outputs/js/core.js": "c31d0dfb92ccca75b8a704f93b5ff1c64da06392a6f59c61c83183bda5d9098a",
+  "outputs/js/levels.js": "b0d7966af48e8ca7f07441695fcc1250c4a8b3d397f1e25804d64784e89c7fa6",
+  "outputs/index.html": "183fa543d489a5d0756f623b108a4f4335433f65c8ea9b99ed362ba79b14b5bf",
+  "tests/poki-thirteenth/browser-runner.mjs": "97d13ae67ffc4eb40369732f373c36e1b689241c9d185518070b2bafbb827f34",
+  "tests/poki-thirteenth/native-runner.mjs": "02c32164d26cf3ffe8614d4c47d625c943ed2b7c654273f1a97557e3afd3bf2c",
+  "outputs/js/render.js": "4e5f96039a98be6427af817f76648d0a9384cff5341a322b13f37816db1d2e7e",
+  "tests/poki-thirteenth/third-comparison.py": "c85b646030df24e32b4a4c15f35317871ac5b11751311e90c9a55c422f982f3c",
+  "tests/poki-thirteenth/fourth-comparison.py": "066bd0b92d67d02e376c06abb4e49fb956ecda6b1b6a9ba62ba86750ff1f9eb7",
+  "tests/poki-thirteenth/fifth-comparison.py": "6196bd345da6f817684b54e1bedcf2881cd90cf58d1d132d3a890238e17b1431"
+}

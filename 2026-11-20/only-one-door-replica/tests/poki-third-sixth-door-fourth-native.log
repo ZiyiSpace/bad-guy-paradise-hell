@@ -1,0 +1,3 @@
+{ id: '3-6-4', end: 'won', cause: '', completed: true, trusted: 15, total: 15 }
+{ cases: 9, method: 'current renderer aligned to measured visible rectangle bounds; timing not asserted' }
+

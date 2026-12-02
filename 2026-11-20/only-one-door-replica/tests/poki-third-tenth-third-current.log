@@ -1,0 +1,28 @@
+{
+  scope: 'Guide-derived mirrored maze candidate; original native fidelity remains pending.',
+  routes: [
+    {
+      hz: 30,
+      won: true,
+      time: 9.666666666666643,
+      reset: true,
+      trace: [Array]
+    },
+    {
+      hz: 60,
+      won: true,
+      time: 9.616666666666724,
+      reset: true,
+      trace: [Array]
+    },
+    {
+      hz: 120,
+      won: true,
+      time: 9.683333333333424,
+      reset: true,
+      trace: [Array]
+    }
+  ],
+  comparison: { noMirroredJumpDies: true, noFinalJumpCannotWin: true },
+  pending: 'Initial444/504 spawn, concealed right body leaving upper column, input mirroring, wheel controls and trap trigger thresholds are guide candidate assumptions. No native source evidence while preparing advertisement covers the game. Full silhouette/animation, goal behavior and physical phone pending.'
+}

@@ -1,0 +1,4 @@
+{ id: '2-13-1', variant: 'straight', end: 'dead', cause: 'spike', phase: 0, x: 177.75, y: 258, time: 0.9083333333333325, successor: undefined }
+{ id: '2-13-1', variant: 'continuous', end: 'won', cause: '', phase: 19, x: 888.75, y: 258, time: 6.98333333333347, successor: '2-13-2' }
+{ passed: true, cases: 2 }
+

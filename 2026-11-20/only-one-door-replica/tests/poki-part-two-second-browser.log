@@ -1,0 +1,4 @@
+{ mode: 'main', end: 'won', cause: '', mounted: true, returnObserved: true }
+{ mode: 'walk', end: 'dead', cause: 'fall', mounted: false, returnObserved: true }
+{ mode: 'bypass', end: 'dead', cause: 'fall', mounted: true, returnObserved: false }
+

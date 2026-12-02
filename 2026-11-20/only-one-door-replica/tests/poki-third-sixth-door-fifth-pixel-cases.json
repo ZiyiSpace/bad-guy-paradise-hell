@@ -1,0 +1,192 @@
+[
+  {
+    "name": "initial",
+    "frame": 1,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-0-entry.png",
+    "floor": [
+      138,
+      360,
+      180,
+      36
+    ],
+    "columns": [
+      0,
+      0,
+      0
+    ],
+    "rightPressed": false,
+    "leftVisible": false,
+    "leftPressed": false
+  },
+  {
+    "name": "middle-low",
+    "frame": 72,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-10-jump-land-1.png",
+    "floor": [
+      367,
+      360,
+      180,
+      36
+    ],
+    "columns": [
+      0,
+      72,
+      0
+    ],
+    "rightPressed": false,
+    "leftVisible": false,
+    "leftPressed": false
+  },
+  {
+    "name": "right-before-shrink",
+    "frame": 169,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-20-right-button-pressed.png",
+    "floor": [
+      642,
+      360,
+      180,
+      36
+    ],
+    "columns": [
+      0,
+      72,
+      0
+    ],
+    "rightPressed": true,
+    "leftVisible": false,
+    "leftPressed": false
+  },
+  {
+    "name": "right-shrunk",
+    "frame": 180,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-22-frame-180.png",
+    "floor": [
+      648,
+      360,
+      167,
+      36
+    ],
+    "columns": [
+      99,
+      146,
+      99
+    ],
+    "rightPressed": true,
+    "leftVisible": false,
+    "leftPressed": false
+  },
+  {
+    "name": "return-high",
+    "frame": 207,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-24-right-lift.png",
+    "floor": [
+      660,
+      252,
+      144,
+      36
+    ],
+    "columns": [
+      180,
+      180,
+      180
+    ],
+    "rightPressed": true,
+    "leftVisible": false,
+    "leftPressed": false
+  },
+  {
+    "name": "return-left",
+    "frame": 387,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-45-left-button-pressed.png",
+    "floor": [
+      138,
+      252,
+      144,
+      36
+    ],
+    "columns": [
+      180,
+      180,
+      180
+    ],
+    "rightPressed": true,
+    "leftVisible": true,
+    "leftPressed": true
+  },
+  {
+    "name": "left-lifting",
+    "frame": 432,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-49-frame-432.png",
+    "floor": [
+      156,
+      206,
+      108,
+      36
+    ],
+    "columns": [
+      180,
+      180,
+      180
+    ],
+    "rightPressed": true,
+    "leftVisible": true,
+    "leftPressed": true
+  },
+  {
+    "name": "top-first",
+    "frame": 490,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-53-top-height.png",
+    "floor": [
+      156,
+      112,
+      108,
+      36
+    ],
+    "columns": [
+      180,
+      180,
+      180
+    ],
+    "rightPressed": true,
+    "leftVisible": true,
+    "leftPressed": true
+  },
+  {
+    "name": "top-second-shrink",
+    "frame": 576,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-58-frame-576.png",
+    "floor": [
+      426,
+      109,
+      108,
+      36
+    ],
+    "columns": [
+      180,
+      180,
+      180
+    ],
+    "rightPressed": true,
+    "leftVisible": true,
+    "leftPressed": true
+  },
+  {
+    "name": "top-small",
+    "frame": 702,
+    "source": "poki3-sixth-door-fifth-native-r7-full-top-65-frame-702.png",
+    "floor": [
+      735,
+      109,
+      36,
+      36
+    ],
+    "columns": [
+      180,
+      180,
+      180
+    ],
+    "rightPressed": true,
+    "leftVisible": true,
+    "leftPressed": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "result": [
+    {
+      "hz": 30,
+      "status": "won",
+      "phase": 14,
+      "jumps": 4,
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "phase": 14,
+      "jumps": 4,
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "phase": 14,
+      "jumps": 4,
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "initial shaft",
+    "sinking floor without jump"
+  ],
+  "referenceComplete": false
+}

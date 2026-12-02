@@ -1,0 +1,7 @@
+{ id: '2-6-1', variant: 'straight', end: 'dead', cause: 'falling-body', time: 3.6416666666666564, phase: 0, x: 805.083333333329, y: 330 }
+{ id: '2-6-1', variant: 'idle', end: 'playing', cause: '', time: 8.000000000000187, phase: 2, x: 277.99999999999966, y: 330 }
+{ id: '2-6-2', variant: 'direct-stair', end: 'playing', cause: '', time: 1.7083333333333297, phase: 3, x: 750, y: 330 }
+{ id: '2-6-2', variant: 'early-pit', end: 'dead', cause: 'spike', time: 5.050000000000041, phase: 10, x: 543.3333333333377, y: 329 }
+{ id: '2-6-2', variant: 'last-no-retreat', end: 'dead', cause: 'falling-body', time: 12.38333333333327, phase: 23, x: 184.66666666666637, y: 186 }
+{ passed: true, mode: 'negative', cases: 5, resets: 5 }
+

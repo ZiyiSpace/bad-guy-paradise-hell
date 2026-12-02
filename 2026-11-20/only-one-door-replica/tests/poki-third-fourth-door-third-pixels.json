@@ -1,0 +1,22 @@
+[
+  {
+    "case": "initial",
+    "compared": 491431,
+    "exact": 491431,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin; moving spike strip in final case",
+    "scope": "fixed floor paint, seven initial ceiling blocks, initial tooth silhouette, final closing roof",
+    "referenceComplete": false
+  },
+  {
+    "case": "roof-closed",
+    "compared": 474086,
+    "exact": 474086,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin; moving spike strip in final case",
+    "scope": "fixed floor paint, seven initial ceiling blocks, initial tooth silhouette, final closing roof",
+    "referenceComplete": false
+  }
+]

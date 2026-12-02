@@ -1,0 +1,40 @@
+{
+  "native": "poki-third-ninth-third-native-route-1795818228604.json",
+  "region": [
+    0,
+    100,
+    960,
+    440
+  ],
+  "cases": [
+    {
+      "name": "closed",
+      "source": "source-current-1795816239623.png",
+      "local": "3-9-3-native-route-1795818228604-phase-0.png",
+      "sourceSolid": 239660,
+      "localSolid": 239660,
+      "differences": 0,
+      "differenceBounds": null
+    },
+    {
+      "name": "three-buttons",
+      "source": "poki3-ninth3-four-buttons-route-r5-50-phase-end-6.png",
+      "local": "3-9-3-native-route-1795818228604-phase-8.png",
+      "sourceSolid": 239718,
+      "localSolid": 239718,
+      "differences": 0,
+      "differenceBounds": null
+    },
+    {
+      "name": "four-buttons",
+      "source": "poki3-ninth3-last-button-continuation-r1-11-target-1.png",
+      "local": "3-9-3-native-route-1795818228604-phase-10.png",
+      "sourceSolid": 239440,
+      "localSolid": 239440,
+      "differences": 0,
+      "differenceBounds": null
+    }
+  ],
+  "scope": "Actual solid pixels below roof, including four buttons, hatch and door.",
+  "pending": "Moving roof edges, timing, full actor animation and phone."
+}

@@ -1,0 +1,58 @@
+{
+  "method": "Independent RGB terrain masks from frozen original and current browser PNGs; red=missing, blue=extra.",
+  "excluded": "HUD and door outlines; black sprite not terrain.",
+  "results": [
+    {
+      "id": "1-15-1",
+      "source": "poki15-1-initial-settled.png",
+      "local": "1-15-1-loop-start.png",
+      "terrain_iou": 0.996764651506748,
+      "different_pixels": 70,
+      "original_terrain_pixels": 21566,
+      "local_terrain_pixels": 21636,
+      "difference_image": "poki-loop-terrain-1-difference.png"
+    },
+    {
+      "id": "1-15-2",
+      "source": "poki15-2-left-door-probe-0-initial.png",
+      "local": "1-15-2-loop-start.png",
+      "terrain_iou": 0.9958333333333333,
+      "different_pixels": 126,
+      "original_terrain_pixels": 30114,
+      "local_terrain_pixels": 30240,
+      "difference_image": "poki-loop-terrain-2-difference.png"
+    },
+    {
+      "id": "1-15-3",
+      "source": "poki15-3-blocked-right-probe-0-initial.png",
+      "local": "1-15-3-loop-start.png",
+      "terrain_iou": 0.9875004968006041,
+      "different_pixels": 629,
+      "original_terrain_pixels": 49693,
+      "local_terrain_pixels": 50322,
+      "difference_image": "poki-loop-terrain-3-difference.png"
+    },
+    {
+      "id": "1-15-4",
+      "source": "poki15-4-first-column-gap-probe-0-initial.png",
+      "local": "1-15-4-loop-start.png",
+      "terrain_iou": 0.9902358618589595,
+      "different_pixels": 1475,
+      "original_terrain_pixels": 149673,
+      "local_terrain_pixels": 150978,
+      "difference_image": "poki-loop-terrain-4-difference.png"
+    },
+    {
+      "id": "1-15-5",
+      "source": "poki15-5-observed-original-initial-0-initial.png",
+      "local": "1-15-5-loop-start.png",
+      "terrain_iou": 1.0,
+      "different_pixels": 0,
+      "original_terrain_pixels": 163728,
+      "local_terrain_pixels": 163728,
+      "difference_image": "poki-loop-terrain-5-difference.png"
+    }
+  ],
+  "ready_for_1_to_1": false,
+  "limitation": "Initial static terrain only. Does not validate moving hazards, collision boxes, triggers or branch fidelity."
+}

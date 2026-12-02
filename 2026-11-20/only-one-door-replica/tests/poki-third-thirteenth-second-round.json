@@ -1,0 +1,241 @@
+{
+  "method": "Current routes at 30/60/120 Hz; straight-input counterexamples; reset/data isolation; signed scroll and upper world bound; previous rooms.",
+  "routes": [
+    {
+      "id": "3-13-1",
+      "fps": 30,
+      "status": "won",
+      "time": 19.683333333332858,
+      "phase": 15,
+      "cause": ""
+    },
+    {
+      "id": "3-13-1",
+      "fps": 60,
+      "status": "won",
+      "time": 19.63333333333286,
+      "phase": 15,
+      "cause": ""
+    },
+    {
+      "id": "3-13-1",
+      "fps": 120,
+      "status": "won",
+      "time": 19.624999999999527,
+      "phase": 15,
+      "cause": ""
+    },
+    {
+      "id": "3-13-2",
+      "fps": 30,
+      "status": "won",
+      "time": 14.716666666666471,
+      "phase": 10,
+      "cause": ""
+    },
+    {
+      "id": "3-13-2",
+      "fps": 60,
+      "status": "won",
+      "time": 14.716666666666471,
+      "phase": 10,
+      "cause": ""
+    },
+    {
+      "id": "3-13-2",
+      "fps": 120,
+      "status": "won",
+      "time": 14.708333333333139,
+      "phase": 10,
+      "cause": ""
+    },
+    {
+      "id": "3-13-3",
+      "fps": 30,
+      "status": "won",
+      "time": 18.041666666666284,
+      "phase": 5,
+      "cause": ""
+    },
+    {
+      "id": "3-13-3",
+      "fps": 60,
+      "status": "won",
+      "time": 18.041666666666284,
+      "phase": 5,
+      "cause": ""
+    },
+    {
+      "id": "3-13-3",
+      "fps": 120,
+      "status": "won",
+      "time": 18.03333333333295,
+      "phase": 5,
+      "cause": ""
+    },
+    {
+      "id": "3-13-4",
+      "fps": 30,
+      "status": "won",
+      "time": 11.774999999999972,
+      "phase": 1,
+      "cause": ""
+    },
+    {
+      "id": "3-13-4",
+      "fps": 60,
+      "status": "won",
+      "time": 11.783333333333305,
+      "phase": 1,
+      "cause": ""
+    },
+    {
+      "id": "3-13-4",
+      "fps": 120,
+      "status": "won",
+      "time": 11.774999999999972,
+      "phase": 1,
+      "cause": ""
+    },
+    {
+      "id": "3-13-5",
+      "fps": 30,
+      "status": "won",
+      "time": 19.799999999999518,
+      "phase": 3,
+      "cause": ""
+    },
+    {
+      "id": "3-13-5",
+      "fps": 60,
+      "status": "won",
+      "time": 19.799999999999518,
+      "phase": 3,
+      "cause": ""
+    },
+    {
+      "id": "3-13-5",
+      "fps": 120,
+      "status": "won",
+      "time": 20.024999999999505,
+      "phase": 3,
+      "cause": ""
+    }
+  ],
+  "negative": [
+    {
+      "id": "3-13-1",
+      "status": "playing",
+      "cause": "",
+      "time": 16.0166666666664
+    },
+    {
+      "id": "3-13-2",
+      "status": "dead",
+      "cause": "saw",
+      "time": 2.916666666666659
+    },
+    {
+      "id": "3-13-3",
+      "status": "dead",
+      "cause": "saw",
+      "time": 7.008333333333471
+    },
+    {
+      "id": "3-13-4",
+      "status": "playing",
+      "cause": "",
+      "time": 16.0166666666664
+    },
+    {
+      "id": "3-13-5",
+      "status": "playing",
+      "cause": "",
+      "time": 75.00000000000576
+    }
+  ],
+  "regressions": [
+    {
+      "id": "3-10-1",
+      "status": "won",
+      "cause": "",
+      "time": 9.683333333333394
+    },
+    {
+      "id": "3-10-5",
+      "status": "won",
+      "cause": "",
+      "time": 7.349999999999979
+    },
+    {
+      "id": "3-11-1",
+      "status": "won",
+      "cause": "",
+      "time": 17.41666666666696
+    },
+    {
+      "id": "3-11-2",
+      "status": "won",
+      "cause": "",
+      "time": 17.900000000000265
+    },
+    {
+      "id": "3-11-3",
+      "status": "won",
+      "cause": "",
+      "time": 11.850000000000168
+    },
+    {
+      "id": "3-11-4",
+      "status": "won",
+      "cause": "",
+      "time": 16.300000000000356
+    },
+    {
+      "id": "3-11-5",
+      "status": "won",
+      "cause": "",
+      "time": 25.266666666666513
+    },
+    {
+      "id": "3-12-1",
+      "status": "won",
+      "cause": "",
+      "time": 11.533333333333319
+    },
+    {
+      "id": "3-12-2",
+      "status": "won",
+      "cause": "",
+      "time": 9.733333333333421
+    },
+    {
+      "id": "3-12-3",
+      "status": "won",
+      "cause": "",
+      "time": 3.9166666666666554
+    },
+    {
+      "id": "3-12-4",
+      "status": "won",
+      "cause": "",
+      "time": 30.216666666665592
+    },
+    {
+      "id": "3-12-5",
+      "status": "won",
+      "cause": "",
+      "time": 35.93333333333194
+    }
+  ],
+  "scroll": {
+    "downwardOffset": -61.56707442012445,
+    "upwardWorldTop": -3276,
+    "boundCause": "fall"
+  },
+  "files": {
+    "core.js": "1dd14506c931892f0ec96e0972fd492a00508d3de0223d0f7cf7d9d7fe6d854e",
+    "part-three-thirteenth.js": "552487d3dbb2d0e377cd583a96af73c20b9fd55bef082ed3e6a9c264f49bfabe",
+    "part-three-thirteenth-geometry.js": "4a964af86559ef8b053962ea1c35bf27c672f2e43305d681c3e64d0f65fcf1b9"
+  }
+}

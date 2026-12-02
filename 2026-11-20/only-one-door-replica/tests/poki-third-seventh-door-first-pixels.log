@@ -1,0 +1,106 @@
+[
+  {
+    "case": "initial",
+    "compared": 486343,
+    "different": 0,
+    "worldDifferent": 0,
+    "bounds": null,
+    "excluded": "HUD, door and actor; balls retained in main count",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "frame-60",
+    "compared": 484504,
+    "different": 156,
+    "worldDifferent": 0,
+    "bounds": [
+      690,
+      41,
+      757,
+      108
+    ],
+    "excluded": "HUD, door and actor; balls retained in main count",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "frame-102",
+    "compared": 484504,
+    "different": 424,
+    "worldDifferent": 0,
+    "bounds": [
+      442,
+      79,
+      803,
+      208
+    ],
+    "excluded": "HUD, door and actor; balls retained in main count",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "frame-144",
+    "compared": 484359,
+    "different": 265,
+    "worldDifferent": 0,
+    "bounds": [
+      40,
+      139,
+      586,
+      338
+    ],
+    "excluded": "HUD, door and actor; balls retained in main count",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "frame-162",
+    "compared": 484410,
+    "different": 632,
+    "worldDifferent": 0,
+    "bounds": [
+      180,
+      72,
+      819,
+      328
+    ],
+    "excluded": "HUD, door and actor; balls retained in main count",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "frame-180",
+    "compared": 484504,
+    "different": 445,
+    "worldDifferent": 0,
+    "bounds": [
+      205,
+      74,
+      478,
+      298
+    ],
+    "excluded": "HUD, door and actor; balls retained in main count",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "frame-216",
+    "compared": 484382,
+    "different": 253,
+    "worldDifferent": 0,
+    "bounds": [
+      191,
+      152,
+      601,
+      325
+    ],
+    "excluded": "HUD, door and actor; balls retained in main count",
+    "timingExact": false,
+    "referenceComplete": false
+  }
+]
+Traceback (most recent call last):
+  File "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-third-seventh-door-first-pixels.py", line 36, in <module>
+    assert all(c['different']==0 for c in report), 'ball raster remains different'
+AssertionError: ball raster remains different

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "defaultActionId": "only-one-door",
+  "actions": [
+    {
+      "id": "only-one-door",
+      "name": "只有一道门",
+      "command": "node .trae/environments/scripts/run-only-one-door.mjs",
+      "cwd": ".",
+      "background": true,
+      "source": "agent",
+      "open": {
+        "type": "preview",
+        "url": "http://127.0.0.1:8775/"
+      }
+    },
+    {
+      "id": "only-one-door-phone",
+      "name": "只有一道门 · 手机局域网",
+      "command": "OOD_HOST=0.0.0.0 OOD_PORT=8776 node .trae/environments/scripts/run-only-one-door.mjs",
+      "cwd": ".",
+      "background": true,
+      "source": "agent",
+      "open": {
+        "type": "preview",
+        "url": "http://127.0.0.1:8776/"
+      }
+    }
+  ]
+}

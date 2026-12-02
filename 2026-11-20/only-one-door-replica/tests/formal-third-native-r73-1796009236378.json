@@ -1,0 +1,1869 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 9.600000000000096,
+  "phase": 20,
+  "player": {
+    "x": 473.25,
+    "y": 331,
+    "w": 12,
+    "h": 29,
+    "vx": 180,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "door-pedestal",
+    "face": 1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 2.4416666666666607,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": -1,
+    "physics": {},
+    "entryPassThrough": []
+  },
+  "level": "3-10-3",
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.06666666666666667,
+      "player": {
+        "x": 444,
+        "y": 79,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-bracket",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 444,
+          "y": 79,
+          "w": 12,
+          "h": 29,
+          "vx": 0,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "left-bracket",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 504,
+          "y": 79,
+          "w": 12,
+          "h": 29,
+          "vx": 0,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "entry-floor",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 421.8000000000002,
+          "active": true
+        },
+        {
+          "x": 502.1999999999998,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "time": 0.4416666666666672,
+      "player": {
+        "x": 377.25,
+        "y": 79,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-bracket",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.37500000000000033,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 377.25,
+          "y": 79,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "left-bracket",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.37500000000000033,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 570.75,
+          "y": 79,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "right-bracket",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.37500000000000033,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 398.1750000000012,
+          "active": true
+        },
+        {
+          "x": 525.8249999999988,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "time": 0.8916666666666659,
+      "player": {
+        "x": 296.25,
+        "y": 43,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-left",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.8249999999999995,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 296.25,
+          "y": 43,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "upper-left",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.8249999999999995,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 651.75,
+          "y": 43,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "upper-right",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.8249999999999995,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 369.82500000000243,
+          "active": true
+        },
+        {
+          "x": 554.1749999999976,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "time": 0.9583333333333324,
+      "player": {
+        "x": 286.95,
+        "y": 43,
+        "w": 12,
+        "h": 29,
+        "vx": -108,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-left",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 286.95,
+          "y": 43,
+          "w": 12,
+          "h": 29,
+          "vx": -108,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "upper-left",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 661.05,
+          "y": 43,
+          "w": 12,
+          "h": 29,
+          "vx": 108,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "upper-right",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 365.6250000000026,
+          "active": true
+        },
+        {
+          "x": 558.3749999999974,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "time": 1.466666666666664,
+      "player": {
+        "x": 195.45,
+        "y": 43,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-left",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.508333333333334,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 195.45,
+          "y": 43,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "upper-left",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.508333333333334,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 752.55,
+          "y": 43,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "upper-right",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.508333333333334,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 333.600000000004,
+          "active": true
+        },
+        {
+          "x": 590.399999999996,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 5,
+      "time": 1.9416666666666622,
+      "player": {
+        "x": 109.94999999999999,
+        "y": 50.125,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 435,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.9833333333333323,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 109.94999999999999,
+          "y": 50.125,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 435,
+          "onGround": false,
+          "groundId": null,
+          "face": -1,
+          "coyote": 0,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.9833333333333323,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 838.05,
+          "y": 50.125,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 435,
+          "onGround": false,
+          "groundId": null,
+          "face": 1,
+          "coyote": 0,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.9833333333333323,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 303.6750000000053,
+          "active": true
+        },
+        {
+          "x": 620.3249999999947,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 6,
+      "time": 2.1416666666666617,
+      "player": {
+        "x": 73.94999999999999,
+        "y": 140.125,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 450,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.1833333333333316,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 73.94999999999999,
+          "y": 140.125,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 450,
+          "onGround": false,
+          "groundId": null,
+          "face": -1,
+          "coyote": 0,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.1833333333333316,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 874.05,
+          "y": 140.125,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 450,
+          "onGround": false,
+          "groundId": null,
+          "face": 1,
+          "coyote": 0,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.1833333333333316,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 291.07500000000584,
+          "active": true
+        },
+        {
+          "x": 632.9249999999942,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 7,
+      "time": 2.1833333333333282,
+      "player": {
+        "x": 67.57499999999999,
+        "y": 151,
+        "w": 12,
+        "h": 29,
+        "vx": -135,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "second-left",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 67.57499999999999,
+          "y": 151,
+          "w": 12,
+          "h": 29,
+          "vx": -135,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "second-left",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 880.425,
+          "y": 151,
+          "w": 12,
+          "h": 29,
+          "vx": 135,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "second-right",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 288.45000000000596,
+          "active": true
+        },
+        {
+          "x": 635.549999999994,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 8,
+      "time": 3.108333333333325,
+      "player": {
+        "x": 230.7,
+        "y": 151,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "second-left",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.9249999999999992,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 230.7,
+          "y": 151,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "second-left",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.9249999999999992,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 717.3,
+          "y": 151,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "second-right",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.9249999999999992,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 230.17500000000706,
+          "active": true
+        },
+        {
+          "x": 693.8249999999915,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 9,
+      "time": 3.5916666666666566,
+      "player": {
+        "x": 317.7,
+        "y": 151,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "second-left",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.4083333333333308,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 317.7,
+          "y": 151,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "second-left",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.4083333333333308,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 630.3,
+          "y": 151,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "second-right",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.4083333333333308,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 199.72500000000673,
+          "active": true
+        },
+        {
+          "x": 724.2749999999902,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 10,
+      "time": 3.9999999999999885,
+      "player": {
+        "x": 391.2,
+        "y": 191.625,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 375,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.8166666666666627,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 391.2,
+          "y": 191.625,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 375,
+          "onGround": false,
+          "groundId": null,
+          "face": 1,
+          "coyote": 0,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.8166666666666627,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 556.8,
+          "y": 191.625,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 375,
+          "onGround": false,
+          "groundId": null,
+          "face": -1,
+          "coyote": 0,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.8166666666666627,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 174.00000000000645,
+          "active": true
+        },
+        {
+          "x": 749.9999999999891,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 11,
+      "time": 4.099999999999993,
+      "player": {
+        "x": 403.35,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 72,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "third-floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 403.35,
+          "y": 223,
+          "w": 12,
+          "h": 29,
+          "vx": 72,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "third-floor",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 544.65,
+          "y": 223,
+          "w": 12,
+          "h": 29,
+          "vx": -72,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "third-floor",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 167.70000000000638,
+          "active": true
+        },
+        {
+          "x": 756.2999999999888,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 12,
+      "time": 4.7583333333333595,
+      "player": {
+        "x": 286.80000000000007,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "third-floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.6583333333333334,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 286.80000000000007,
+          "y": 223,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "third-floor",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.6583333333333334,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 661.1999999999999,
+          "y": 223,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "third-floor",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0.6583333333333334,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 126.22500000000593,
+          "active": true
+        },
+        {
+          "x": 797.774999999987,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 13,
+      "time": 5.191666666666714,
+      "player": {
+        "x": 360.30000000000007,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "third-floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.0916666666666652,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 360.30000000000007,
+          "y": 223,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "third-floor",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.0916666666666652,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 587.6999999999999,
+          "y": 223,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "third-floor",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.0916666666666652,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 98.92500000000564,
+          "active": true
+        },
+        {
+          "x": 825.0749999999858,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 14,
+      "time": 5.300000000000053,
+      "player": {
+        "x": 372.9750000000001,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 63,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "third-floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 372.9750000000001,
+          "y": 223,
+          "w": 12,
+          "h": 29,
+          "vx": 63,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "third-floor",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 575.025,
+          "y": 223,
+          "w": 12,
+          "h": 29,
+          "vx": -63,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "third-floor",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 92.10000000000556,
+          "active": true
+        },
+        {
+          "x": 831.8999999999855,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 15,
+      "time": 6.950000000000135,
+      "player": {
+        "x": 77.77500000000003,
+        "y": 228.625,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 135,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0.020000000000000018,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.6499999999999966,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 77.77500000000003,
+          "y": 228.625,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 135,
+          "onGround": false,
+          "groundId": null,
+          "face": -1,
+          "coyote": 0.020000000000000018,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.6499999999999966,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 870.225,
+          "y": 228.625,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 135,
+          "onGround": false,
+          "groundId": null,
+          "face": 1,
+          "coyote": 0.020000000000000018,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.6499999999999966,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 179.55000000000103,
+          "active": true
+        },
+        {
+          "x": 744.4500000000041,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 16,
+      "time": 7.158333333333479,
+      "player": {
+        "x": 66,
+        "y": 295,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "fourth-left",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 66,
+          "y": 295,
+          "w": 12,
+          "h": 29,
+          "vx": 0,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "fourth-left",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 882,
+          "y": 295,
+          "w": 12,
+          "h": 29,
+          "vx": 0,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "fourth-right",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 0,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 192.67500000000118,
+          "active": true
+        },
+        {
+          "x": 731.3250000000047,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 17,
+      "time": 8.900000000000135,
+      "player": {
+        "x": 378,
+        "y": 314.125,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 255,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.741666666666663,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 378,
+          "y": 314.125,
+          "w": 12,
+          "h": 29,
+          "vx": 0,
+          "vy": 255,
+          "onGround": false,
+          "groundId": null,
+          "face": 1,
+          "coyote": 0,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.741666666666663,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 570,
+          "y": 314.125,
+          "w": 12,
+          "h": 29,
+          "vx": 0,
+          "vy": 255,
+          "onGround": false,
+          "groundId": null,
+          "face": -1,
+          "coyote": 0,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.741666666666663,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 302.39999999999986,
+          "active": true
+        },
+        {
+          "x": 621.6000000000095,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 18,
+      "time": 9.041666666666794,
+      "player": {
+        "x": 380.25,
+        "y": 367,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "bottom-floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.883333333333329,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 380.25,
+          "y": 367,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "bottom-floor",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.883333333333329,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 567.75,
+          "y": 367,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "bottom-floor",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 1.883333333333329,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 311.3249999999995,
+          "active": true
+        },
+        {
+          "x": 612.6750000000098,
+          "active": true
+        }
+      ]
+    },
+    {
+      "phase": 19,
+      "time": 9.341666666666777,
+      "player": {
+        "x": 434.25,
+        "y": 367,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "bottom-floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 2.1833333333333282,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": -1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "actors": [
+        {
+          "x": 434.25,
+          "y": 367,
+          "w": 12,
+          "h": 29,
+          "vx": 180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "bottom-floor",
+          "face": 1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 2.1833333333333282,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": -1,
+          "physics": {},
+          "entryPassThrough": []
+        },
+        {
+          "x": 513.75,
+          "y": 367,
+          "w": 12,
+          "h": 29,
+          "vx": -180,
+          "vy": 0,
+          "onGround": true,
+          "groundId": "bottom-floor",
+          "face": -1,
+          "coyote": 0.095,
+          "buffer": 0,
+          "jumpCut": false,
+          "flightGravity": 0,
+          "surfaceTransit": null,
+          "runT": 2.1833333333333282,
+          "landT": 0,
+          "size": "normal",
+          "inputDirection": 1,
+          "physics": {},
+          "entryPassThrough": []
+        }
+      ],
+      "squares": [
+        {
+          "x": 330.22499999999866,
+          "active": true
+        },
+        {
+          "x": 593.7750000000107,
+          "active": true
+        }
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    }
+  ],
+  "images": [
+    {
+      "phase": 0,
+      "file": "3-10-3-native-route-1796009236378-phase-0.png"
+    },
+    {
+      "phase": 1,
+      "file": "3-10-3-native-route-1796009236378-phase-1.png"
+    },
+    {
+      "phase": 2,
+      "file": "3-10-3-native-route-1796009236378-phase-2.png"
+    },
+    {
+      "phase": 3,
+      "file": "3-10-3-native-route-1796009236378-phase-3.png"
+    },
+    {
+      "phase": 4,
+      "file": "3-10-3-native-route-1796009236378-phase-4.png"
+    },
+    {
+      "phase": 5,
+      "file": "3-10-3-native-route-1796009236378-phase-5.png"
+    },
+    {
+      "phase": 6,
+      "file": "3-10-3-native-route-1796009236378-phase-6.png"
+    },
+    {
+      "phase": 7,
+      "file": "3-10-3-native-route-1796009236378-phase-7.png"
+    },
+    {
+      "phase": 8,
+      "file": "3-10-3-native-route-1796009236378-phase-8.png"
+    },
+    {
+      "phase": 9,
+      "file": "3-10-3-native-route-1796009236378-phase-9.png"
+    },
+    {
+      "phase": 10,
+      "file": "3-10-3-native-route-1796009236378-phase-10.png"
+    },
+    {
+      "phase": 11,
+      "file": "3-10-3-native-route-1796009236378-phase-11.png"
+    },
+    {
+      "phase": 12,
+      "file": "3-10-3-native-route-1796009236378-phase-12.png"
+    },
+    {
+      "phase": 13,
+      "file": "3-10-3-native-route-1796009236378-phase-13.png"
+    },
+    {
+      "phase": 14,
+      "file": "3-10-3-native-route-1796009236378-phase-14.png"
+    },
+    {
+      "phase": 15,
+      "file": "3-10-3-native-route-1796009236378-phase-15.png"
+    },
+    {
+      "phase": 16,
+      "file": "3-10-3-native-route-1796009236378-phase-16.png"
+    },
+    {
+      "phase": 17,
+      "file": "3-10-3-native-route-1796009236378-phase-17.png"
+    },
+    {
+      "phase": 18,
+      "file": "3-10-3-native-route-1796009236378-phase-18.png"
+    },
+    {
+      "phase": 19,
+      "file": "3-10-3-native-route-1796009236378-phase-19.png"
+    }
+  ],
+  "method": "Current r73 formal local animation loop and trusted ordinary keyboard; input controller shortens only the middle no-input observation from0.65 to0.1 seconds, as in r71. The actual formal route remains0.65 seconds. No manual Runtime step or entity/physics mutation after normal level selection.",
+  "finalImage": "3-10-3-native-route-1796009236378-end.png",
+  "keysReleased": true,
+  "executedControllerSha256": "4537a3336d5a52a2a5316d26b5a203253cb1806a0661fa6899e6ffee9dd7f6e1"
+}

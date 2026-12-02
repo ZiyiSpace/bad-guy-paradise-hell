@@ -1,0 +1,69 @@
+[
+  {
+    "name": "initial",
+    "source": "poki3-seventh-door-second-source-entry-0-entry.png",
+    "shifts": [
+      0,
+      0
+    ],
+    "sink": 0,
+    "fanX": 588,
+    "fanSpin": 0
+  },
+  {
+    "name": "frame-84",
+    "source": "poki3-seventh-door-second-native-r2-valley-jump-14-frame-84.png",
+    "shifts": [
+      -18,
+      18
+    ],
+    "sink": 0,
+    "measuredTops": [
+      156,
+      156
+    ],
+    "fanX": 588,
+    "fanSpin": -3.5
+  },
+  {
+    "name": "frame-120",
+    "source": "poki3-seventh-door-second-native-r2-valley-jump-20-frame-120.png",
+    "shifts": [
+      -108,
+      108
+    ],
+    "sink": 0,
+    "measuredTops": [
+      157,
+      156
+    ],
+    "fanX": 588,
+    "fanSpin": -5.0
+  },
+  {
+    "name": "frame-156",
+    "source": "poki3-seventh-door-second-native-r2-valley-jump-28-frame-156.png",
+    "shifts": [
+      -201,
+      204
+    ],
+    "sink": 0,
+    "measuredTops": [
+      157,
+      156
+    ],
+    "fanX": 588,
+    "fanSpin": -6.5
+  },
+  {
+    "name": "sunk",
+    "source": "poki3-seventh-door-second-native-r2-valley-jump-37-frame-210.png",
+    "shifts": [
+      -216,
+      216
+    ],
+    "sink": 216,
+    "fanX": 192,
+    "fanSpin": 0
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "native": "poki-third-ninth-second-native-route-1795816798296.json",
+  "region": [
+    0,
+    75,
+    960,
+    465
+  ],
+  "cases": [
+    {
+      "name": "shelf-intact",
+      "source": "poki3-ninth2-lower-shelter-route-r2-0-entry.png",
+      "local": "3-9-2-native-route-1795816798296-phase-0.png",
+      "sourceSolid": 207088,
+      "localSolid": 207088,
+      "differences": 0
+    },
+    {
+      "name": "shelf-retracted",
+      "source": "poki3-ninth2-lower-shelter-route-r2-52-target-10.png",
+      "local": "3-9-2-native-route-1795816798296-phase-10.png",
+      "sourceSolid": 199312,
+      "localSolid": 199312,
+      "differences": 0
+    }
+  ],
+  "scope": "Solid pixels below the roof, including the shelf, remnant and door.",
+  "pending": "Moving roof masks, timing, complete actor animation and phone."
+}

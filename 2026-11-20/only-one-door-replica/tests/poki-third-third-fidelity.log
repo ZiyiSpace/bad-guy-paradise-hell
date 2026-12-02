@@ -1,0 +1,42 @@
+{
+  "results": [
+    {
+      "dt": 0.03333333333333333,
+      "status": "won",
+      "cause": "",
+      "time": 4.283333333333336,
+      "x": 836.666666666669,
+      "y": 223,
+      "phase": 4,
+      "doorMoved": true,
+      "waited": true,
+      "jumps": 2
+    },
+    {
+      "dt": 0.016666666666666666,
+      "status": "won",
+      "cause": "",
+      "time": 4.283333333333336,
+      "x": 836.666666666669,
+      "y": 223,
+      "phase": 4,
+      "doorMoved": true,
+      "waited": true,
+      "jumps": 2
+    },
+    {
+      "dt": 0.008333333333333333,
+      "status": "won",
+      "cause": "",
+      "time": 4.283333333333336,
+      "x": 836.666666666669,
+      "y": 223,
+      "phase": 4,
+      "doorMoved": true,
+      "waited": true,
+      "jumps": 2
+    }
+  ],
+  "referenceComplete": false
+}
+{"negative":"saw","reset":"passed"}

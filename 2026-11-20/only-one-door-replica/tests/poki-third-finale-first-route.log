@@ -1,0 +1,100 @@
+{
+  "hz": 30,
+  "status": "dead",
+  "phase": 1,
+  "cause": "spike",
+  "player": {
+    "x": 301.5,
+    "y": 291.625,
+    "w": 12,
+    "h": 29,
+    "vx": 180,
+    "vy": 390,
+    "onGround": false,
+    "groundId": null,
+    "face": 1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 1.274999999999998,
+    "landT": 0,
+    "size": "normal"
+  },
+  "saws": [
+    {
+      "id": "falling-ball",
+      "x": 564,
+      "y": -36
+    },
+    {
+      "id": "bottom-gear",
+      "x": 1998,
+      "y": 396
+    },
+    {
+      "id": "ring-0",
+      "x": 660.0743786700576,
+      "y": 265.9924745108885
+    },
+    {
+      "id": "ring-1",
+      "x": 694.5188097429549,
+      "y": 190.85131284469756
+    },
+    {
+      "id": "ring-2",
+      "x": 772.0075254891115,
+      "y": 162.07437867005757
+    },
+    {
+      "id": "ring-3",
+      "x": 875.9256213299424,
+      "y": 274.0075254891115
+    },
+    {
+      "id": "ring-4",
+      "x": 841.4811902570451,
+      "y": 349.14868715530247
+    },
+    {
+      "id": "ring-5",
+      "x": 763.9924745108885,
+      "y": 377.92562132994243
+    }
+  ],
+  "events": [
+    {
+      "fired": true,
+      "at": 0.8583333333333327
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.8249999999999995,
+      "x": 220.5,
+      "y": 295,
+      "ground": "entry-floor",
+      "status": "playing"
+    }
+  ]
+}

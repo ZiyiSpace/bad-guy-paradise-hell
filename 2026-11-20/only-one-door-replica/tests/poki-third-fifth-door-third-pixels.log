@@ -1,0 +1,50 @@
+[
+  {
+    "case": "initial",
+    "source": "poki3-fifth-door-third-native-r13-fast-door-turn-0-entry.png",
+    "compared": 488066,
+    "exact": 488066,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, both door positions, actor plus12px margin",
+    "scope": "current renderer geometry, including the visual base and emerging bump",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "first-hidden",
+    "source": "poki3-fifth-door-third-native-r13-fast-door-turn-50-frame-144.png",
+    "compared": 486111,
+    "exact": 486111,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, both door positions, actor plus12px margin",
+    "scope": "current renderer geometry, including the visual base and emerging bump",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "second-hidden",
+    "source": "poki3-fifth-door-third-native-r13-fast-door-turn-89-frame-264.png",
+    "compared": 486268,
+    "exact": 486268,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, both door positions, actor plus12px margin",
+    "scope": "current renderer geometry, including the visual base and emerging bump",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "door-shifted",
+    "source": "poki3-fifth-door-third-native-r13-fast-door-turn-122-frame-360.png",
+    "compared": 486992,
+    "exact": 486992,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, both door positions, actor plus12px margin",
+    "scope": "current renderer geometry, including the visual base and emerging bump",
+    "timingExact": false,
+    "referenceComplete": false
+  }
+]

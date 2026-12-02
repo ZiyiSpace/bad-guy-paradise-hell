@@ -1,0 +1,143 @@
+{
+  "results": [
+    {
+      "id": "1-7-1",
+      "status": "won",
+      "bounces": [
+        {
+          "id": "upper-spring",
+          "count": 1,
+          "x": 138,
+          "baseX": 138
+        },
+        {
+          "id": "lower-1",
+          "count": 1,
+          "x": 246,
+          "baseX": 246
+        },
+        {
+          "id": "lower-2",
+          "count": 1,
+          "x": 462,
+          "baseX": 462
+        },
+        {
+          "id": "last-spring",
+          "count": 0,
+          "x": 678,
+          "baseX": 678
+        }
+      ]
+    },
+    {
+      "id": "1-7-2",
+      "status": "won",
+      "bounces": [
+        {
+          "id": "pit-first",
+          "count": 1,
+          "x": 246,
+          "baseX": 246
+        },
+        {
+          "id": "pit-third",
+          "count": 1,
+          "x": 606,
+          "baseX": 606
+        },
+        {
+          "id": "raised-spring",
+          "count": 1,
+          "x": 570,
+          "baseX": 570
+        }
+      ]
+    },
+    {
+      "id": "1-7-3",
+      "status": "won",
+      "bounces": [
+        {
+          "id": "ferry-spring",
+          "count": 11,
+          "x": 714,
+          "baseX": 194
+        }
+      ]
+    },
+    {
+      "id": "1-7-4",
+      "status": "won",
+      "bounces": [
+        {
+          "id": "retreat-spring",
+          "count": 1,
+          "x": 66,
+          "baseX": 66
+        },
+        {
+          "id": "middle-spring",
+          "count": 1,
+          "x": 318,
+          "baseX": 318
+        },
+        {
+          "id": "high-spring",
+          "count": 1,
+          "x": 534,
+          "baseX": 534
+        },
+        {
+          "id": "exit-spring",
+          "count": 0,
+          "x": 750,
+          "baseX": 750
+        }
+      ]
+    },
+    {
+      "id": "1-7-5",
+      "status": "won",
+      "bounces": [
+        {
+          "id": "group-0",
+          "count": 2,
+          "x": 354,
+          "baseX": 354
+        },
+        {
+          "id": "group-1",
+          "count": 2,
+          "x": 462,
+          "baseX": 462
+        },
+        {
+          "id": "group-2",
+          "count": 2,
+          "x": 570,
+          "baseX": 570
+        },
+        {
+          "id": "group-3",
+          "count": 2,
+          "x": 678,
+          "baseX": 678
+        }
+      ]
+    }
+  ],
+  "failures": [
+    "1-final-ceiling",
+    "2-empty-slot",
+    "2-direct-third",
+    "3-blind-run",
+    "3-chase-base",
+    "4-miss-retreat",
+    "4-final-ceiling",
+    "5-blind-run",
+    "5-rush-group"
+  ],
+  "method": "Runtime checks against frozen source geometry, observed solution and observed wrong routes",
+  "parity": "Mechanic checks only; exact spring law and timing remain uncalibrated"
+}

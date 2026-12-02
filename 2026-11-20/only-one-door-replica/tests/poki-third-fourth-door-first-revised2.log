@@ -1,0 +1,25 @@
+node:internal/assert/utils:146
+  throw error;
+  ^
+
+AssertionError [ERR_ASSERTION]: {"phase":20,"cause":"spike","player":{"x":812.3888888888905,"y":259,"w":12,"h":29,"vx":400,"vy":0,"onGround":true,"groundId":"room-floor","face":1,"coyote":0.095,"buffer":0,"jumpCut":false,"flightGravity":0,"runT":0.3250000000000002,"landT":0,"size":"normal"},"trace":[{"phase":0,"time":0.15,"x":137.99999999999994,"y":259,"ground":"room-floor","status":"playing"},{"phase":1,"time":0.5000000000000007,"x":144.38888888888883,"y":259,"ground":"room-floor","status":"playing"},{"phase":2,"time":0.6583333333333334,"x":207.72222222222234,"y":229.97222222222223,"ground":null,"status":"playing"},{"phase":3,"time":1.0083333333333322,"x":214.11111111111123,"y":259,"ground":"room-floor","status":"playing"},{"phase":4,"time":1.166666666666665,"x":277.44444444444457,"y":229.97222222222223,"ground":null,"status":"playing"},{"phase":5,"time":1.5166666666666637,"x":283.8333333333335,"y":259,"ground":"room-floor","status":"playing"},{"phase":6,"time":1.7083333333333297,"x":360.4999999999997,"y":249.41666666666669,"ground":null,"status":"playing"},{"phase":7,"time":2.0583333333333287,"x":366.88888888888863,"y":259,"ground":"room-floor","status":"playing"},{"phase":8,"time":2.1416666666666617,"x":400.2222222222218,"y":259,"ground":"room-floor","status":"playing"},{"phase":9,"time":2.4916666666666605,"x":406.6111111111107,"y":259,"ground":"room-floor","status":"playing"},{"phase":10,"time":2.61666666666666,"x":456.6111111111104,"y":219.41666666666669,"ground":null,"status":"playing"},{"phase":11,"time":2.966666666666659,"x":462.9999999999993,"y":223,"ground":"moving-bump","status":"playing"},{"phase":12,"time":3.1499999999999915,"x":536.3333333333327,"y":259,"ground":"room-floor","status":"playing"},{"phase":13,"time":3.4999999999999902,"x":542.7222222222216,"y":259,"ground":"room-floor","status":"playing"},{"phase":14,"time":3.6416666666666564,"x":599.3888888888889,"y":223,"ground":"first-stair","status":"playing"},{"phase":15,"time":3.991666666666655,"x":605.7777777777778,"y":223,"ground":"first-stair","status":"playing"},{"phase":16,"time":4.083333333333326,"x":640.0000000000001,"y":181.75,"ground":null,"status":"playing"},{"phase":17,"time":4.433333333333343,"x":646.388888888889,"y":187,"ground":"second-stair","status":"playing"},{"phase":18,"time":4.525000000000015,"x":676.0000000000001,"y":145.75,"ground":null,"status":"playing"},{"phase":19,"time":4.875000000000032,"x":682.388888888889,"y":151,"ground":"third-stair","status":"playing"}]}
+
+'dead' !== 'won'
+
+    at Object.<anonymous> (/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-third-fourth-door-first-fidelity.js:28:10)
+    at Module._compile (node:internal/modules/cjs/loader:1956:14)
+    at Object..js (node:internal/modules/cjs/loader:2096:10)
+    at Module.load (node:internal/modules/cjs/loader:1678:32)
+    at Module._load (node:internal/modules/cjs/loader:1470:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'dead',
+  expected: 'won',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.10.0

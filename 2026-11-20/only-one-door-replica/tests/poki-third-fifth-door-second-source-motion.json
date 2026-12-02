@@ -1,0 +1,882 @@
+[
+  {
+    "frame": 1,
+    "state": "entry",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-0-entry.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 1,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-1-terrain-changed.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 10,
+    "state": "jump-10",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-2-jump-10.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 12,
+    "state": "frame-12",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-3-frame-12.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 24,
+    "state": "frame-24",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-4-frame-24.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 31,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-5-terrain-changed.png",
+    "bump": [
+      318,
+      273,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 33,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-6-terrain-changed.png",
+    "bump": [
+      318,
+      258,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 34,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-7-terrain-changed.png",
+    "bump": [
+      318,
+      252,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 35,
+    "state": "jump-35",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-8-jump-35.png",
+    "bump": [
+      318,
+      252,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 36,
+    "state": "frame-36",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-9-frame-36.png",
+    "bump": [
+      318,
+      252,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 47,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-10-terrain-changed.png",
+    "bump": [
+      303,
+      252,
+      339
+    ],
+    "exit": null
+  },
+  {
+    "frame": 48,
+    "state": "frame-48",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-11-frame-48.png",
+    "bump": [
+      288,
+      252,
+      324
+    ],
+    "exit": null
+  },
+  {
+    "frame": 48,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-12-terrain-changed.png",
+    "bump": [
+      288,
+      252,
+      324
+    ],
+    "exit": null
+  },
+  {
+    "frame": 49,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-13-terrain-changed.png",
+    "bump": [
+      273,
+      252,
+      309
+    ],
+    "exit": null
+  },
+  {
+    "frame": 50,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-14-terrain-changed.png",
+    "bump": [
+      258,
+      252,
+      294
+    ],
+    "exit": null
+  },
+  {
+    "frame": 51,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-15-terrain-changed.png",
+    "bump": [
+      240,
+      252,
+      276
+    ],
+    "exit": null
+  },
+  {
+    "frame": 52,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-16-terrain-changed.png",
+    "bump": [
+      224,
+      252,
+      260
+    ],
+    "exit": null
+  },
+  {
+    "frame": 53,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-17-terrain-changed.png",
+    "bump": [
+      210,
+      252,
+      246
+    ],
+    "exit": null
+  },
+  {
+    "frame": 54,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-18-terrain-changed.png",
+    "bump": [
+      195,
+      252,
+      230
+    ],
+    "exit": null
+  },
+  {
+    "frame": 55,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-19-terrain-changed.png",
+    "bump": [
+      179,
+      252,
+      215
+    ],
+    "exit": null
+  },
+  {
+    "frame": 55,
+    "state": "jump-55",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-20-jump-55.png",
+    "bump": [
+      179,
+      252,
+      215
+    ],
+    "exit": null
+  },
+  {
+    "frame": 56,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-21-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 60,
+    "state": "frame-60",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-22-frame-60.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 63,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-23-terrain-changed.png",
+    "bump": [
+      174,
+      260,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 64,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-24-terrain-changed.png",
+    "bump": [
+      174,
+      267,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 66,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-25-terrain-changed.png",
+    "bump": [
+      174,
+      282,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 72,
+    "state": "frame-72",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-26-frame-72.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 84,
+    "state": "frame-84",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-27-frame-84.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 88,
+    "state": "jump-88",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-28-jump-88.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 96,
+    "state": "frame-96",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-29-frame-96.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 98,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-30-terrain-changed.png",
+    "bump": [
+      174,
+      273,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 100,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-31-terrain-changed.png",
+    "bump": [
+      174,
+      256,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 101,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-32-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 102,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-33-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 108,
+    "state": "frame-108",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-34-frame-108.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 114,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-35-terrain-changed.png",
+    "bump": [
+      188,
+      252,
+      224
+    ],
+    "exit": null
+  },
+  {
+    "frame": 115,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-36-terrain-changed.png",
+    "bump": [
+      208,
+      252,
+      244
+    ],
+    "exit": null
+  },
+  {
+    "frame": 116,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-37-terrain-changed.png",
+    "bump": [
+      223,
+      252,
+      259
+    ],
+    "exit": null
+  },
+  {
+    "frame": 117,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-38-terrain-changed.png",
+    "bump": [
+      238,
+      252,
+      274
+    ],
+    "exit": null
+  },
+  {
+    "frame": 118,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-39-terrain-changed.png",
+    "bump": [
+      253,
+      252,
+      289
+    ],
+    "exit": null
+  },
+  {
+    "frame": 118,
+    "state": "jump-118",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-40-jump-118.png",
+    "bump": [
+      253,
+      252,
+      289
+    ],
+    "exit": null
+  },
+  {
+    "frame": 119,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-41-terrain-changed.png",
+    "bump": [
+      268,
+      252,
+      304
+    ],
+    "exit": null
+  },
+  {
+    "frame": 120,
+    "state": "frame-120",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-42-frame-120.png",
+    "bump": [
+      283,
+      252,
+      319
+    ],
+    "exit": null
+  },
+  {
+    "frame": 120,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-43-terrain-changed.png",
+    "bump": [
+      283,
+      252,
+      319
+    ],
+    "exit": null
+  },
+  {
+    "frame": 121,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-44-terrain-changed.png",
+    "bump": [
+      298,
+      252,
+      334
+    ],
+    "exit": null
+  },
+  {
+    "frame": 122,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-45-terrain-changed.png",
+    "bump": [
+      313,
+      252,
+      349
+    ],
+    "exit": null
+  },
+  {
+    "frame": 123,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-46-terrain-changed.png",
+    "bump": [
+      318,
+      252,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 132,
+    "state": "frame-132",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-47-frame-132.png",
+    "bump": [
+      318,
+      260,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 132,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-48-terrain-changed.png",
+    "bump": [
+      318,
+      260,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 133,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-49-terrain-changed.png",
+    "bump": [
+      318,
+      267,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 135,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-50-terrain-changed.png",
+    "bump": [
+      318,
+      284,
+      354
+    ],
+    "exit": null
+  },
+  {
+    "frame": 139,
+    "state": "jump-139",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-51-jump-139.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 144,
+    "state": "frame-144",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-52-frame-144.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 146,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-53-terrain-changed.png",
+    "bump": null,
+    "exit": null
+  },
+  {
+    "frame": 148,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-54-terrain-changed.png",
+    "bump": null,
+    "exit": [
+      893,
+      240,
+      930
+    ]
+  },
+  {
+    "frame": 156,
+    "state": "frame-156",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-55-frame-156.png",
+    "bump": [
+      174,
+      273,
+      210
+    ],
+    "exit": [
+      893,
+      234,
+      930
+    ]
+  },
+  {
+    "frame": 156,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-56-terrain-changed.png",
+    "bump": [
+      174,
+      273,
+      210
+    ],
+    "exit": [
+      893,
+      234,
+      930
+    ]
+  },
+  {
+    "frame": 157,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-57-terrain-changed.png",
+    "bump": [
+      174,
+      265,
+      210
+    ],
+    "exit": [
+      882,
+      234,
+      918
+    ]
+  },
+  {
+    "frame": 158,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-58-terrain-changed.png",
+    "bump": [
+      174,
+      258,
+      210
+    ],
+    "exit": [
+      870,
+      234,
+      907
+    ]
+  },
+  {
+    "frame": 159,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-59-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": [
+      859,
+      234,
+      895
+    ]
+  },
+  {
+    "frame": 160,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-60-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": [
+      845,
+      234,
+      881
+    ]
+  },
+  {
+    "frame": 160,
+    "state": "jump-160",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-61-jump-160.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": [
+      845,
+      234,
+      881
+    ]
+  },
+  {
+    "frame": 161,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-62-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": [
+      822,
+      234,
+      858
+    ]
+  },
+  {
+    "frame": 162,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-63-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": [
+      822,
+      234,
+      858
+    ]
+  },
+  {
+    "frame": 163,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-64-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": [
+      822,
+      234,
+      858
+    ]
+  },
+  {
+    "frame": 164,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-65-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": [
+      822,
+      234,
+      858
+    ]
+  },
+  {
+    "frame": 166,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-66-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": [
+      822,
+      245,
+      858
+    ]
+  },
+  {
+    "frame": 167,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-67-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 168,
+    "state": "frame-168",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-68-frame-168.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 168,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-69-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 170,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-70-terrain-changed.png",
+    "bump": [
+      174,
+      252,
+      210
+    ],
+    "exit": null
+  },
+  {
+    "frame": 171,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-71-terrain-changed.png",
+    "bump": [
+      189,
+      252,
+      224
+    ],
+    "exit": null
+  },
+  {
+    "frame": 172,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-72-terrain-changed.png",
+    "bump": [
+      204,
+      252,
+      241
+    ],
+    "exit": null
+  },
+  {
+    "frame": 173,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-73-terrain-changed.png",
+    "bump": [
+      219,
+      252,
+      255
+    ],
+    "exit": null
+  },
+  {
+    "frame": 174,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-74-terrain-changed.png",
+    "bump": [
+      238,
+      252,
+      274
+    ],
+    "exit": null
+  },
+  {
+    "frame": 175,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-75-terrain-changed.png",
+    "bump": [
+      253,
+      252,
+      288
+    ],
+    "exit": null
+  },
+  {
+    "frame": 176,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-76-terrain-changed.png",
+    "bump": [
+      268,
+      252,
+      304
+    ],
+    "exit": null
+  },
+  {
+    "frame": 177,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-77-terrain-changed.png",
+    "bump": [
+      282,
+      252,
+      318
+    ],
+    "exit": null
+  },
+  {
+    "frame": 178,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-78-terrain-changed.png",
+    "bump": [
+      297,
+      252,
+      334
+    ],
+    "exit": null
+  },
+  {
+    "frame": 179,
+    "state": "terrain-changed",
+    "file": "poki3-fifth-door-second-native-r2-braked-hops-79-terrain-changed.png",
+    "bump": [
+      313,
+      252,
+      349
+    ],
+    "exit": null
+  }
+]

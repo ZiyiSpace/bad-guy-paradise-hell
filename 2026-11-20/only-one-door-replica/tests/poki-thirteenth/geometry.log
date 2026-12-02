@@ -1,0 +1,64 @@
+{
+  "method": "Compare current browser pixels with original visible pixel recordings.",
+  "floor_compared_pixels": 241920,
+  "floor_different_pixels": 0,
+  "mountain_columns": [
+    {
+      "x": 336,
+      "source": 272,
+      "local": 270
+    },
+    {
+      "x": 372,
+      "source": 236,
+      "local": 234
+    },
+    {
+      "x": 408,
+      "source": 200,
+      "local": 198
+    },
+    {
+      "x": 444,
+      "source": 164,
+      "local": 162
+    },
+    {
+      "x": 480,
+      "source": 128,
+      "local": 126
+    },
+    {
+      "x": 516,
+      "source": 164,
+      "local": 162
+    },
+    {
+      "x": 552,
+      "source": 200,
+      "local": 198
+    },
+    {
+      "x": 588,
+      "source": 236,
+      "local": 234
+    },
+    {
+      "x": 624,
+      "source": 272,
+      "local": 270
+    }
+  ],
+  "source_sampling_limit": "The full source canvas is resampled; mountain edges may differ by one pixel.",
+  "not_verified": [
+    "Exact rise motion",
+    "Floating tooth phase and return",
+    "Actor/door/HUD",
+    "Phone"
+  ],
+  "ready_for_1_to_1": false
+}
+Traceback (most recent call last):
+  File "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-thirteenth/geometry.py", line 39, in <module>
+    assert all(abs(q["source"] - q["local"]) <= 1 for q in columns)
+AssertionError

@@ -1,0 +1,107 @@
+{
+  "method": "Compare source visible floor masks with the current browser render; exclude the spawn actor from the right bottom dashed row.",
+  "checks": [
+    {
+      "region": [
+        0,
+        108,
+        102,
+        144
+      ],
+      "pixels": 3672,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        0,
+        432,
+        102,
+        540
+      ],
+      "pixels": 11016,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        858,
+        432,
+        960,
+        540
+      ],
+      "pixels": 11016,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        102,
+        108,
+        354,
+        113
+      ],
+      "pixels": 1260,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        66,
+        252,
+        318,
+        257
+      ],
+      "pixels": 1260,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        570,
+        324,
+        786,
+        329
+      ],
+      "pixels": 1080,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        102,
+        432,
+        318,
+        437
+      ],
+      "pixels": 1080,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        684,
+        432,
+        858,
+        437
+      ],
+      "pixels": 870,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        750,
+        108,
+        786,
+        113
+      ],
+      "pixels": 180,
+      "different_pixels": 0
+    }
+  ],
+  "source_passage": "poki2-thirteenth5-full-route-r69.json",
+  "source_map_return": "poki2-thirteenth5-full-route-r69-native-postcondition.png",
+  "remaining": [
+    "Portal hitboxes/transit animation",
+    "Wall and retreat triggers/timing",
+    "Gap trigger",
+    "Physics/collision",
+    "Actor/door/HUD",
+    "Native full route",
+    "Phone"
+  ],
+  "ready_for_1_to_1": false
+}

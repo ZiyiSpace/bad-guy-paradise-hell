@@ -1,0 +1,7 @@
+{ id: '2-8-4', variant: 'shaft-idle', end: 'dead', cause: 'crusher', time: 7.441666666666826, phase: 0, x: 474, y: 58, successor: undefined }
+{ id: '2-8-4', variant: 'shaft-no-shift', end: 'dead', cause: 'crusher', time: 19.08333333333289, phase: 7, x: 256.79999999999995, y: 267, successor: undefined }
+{ id: '2-8-5', variant: 'straight', end: 'dead', cause: 'fall', time: 1.1749999999999983, phase: 0, x: 172.2, y: 602.625, successor: undefined }
+{ id: '2-8-5', variant: 'late-third', end: 'won', cause: '', time: 8.383333333333498, phase: 18, x: 860.8499999999998, y: 402, successor: undefined }
+{ id: '2-8-5', variant: 'stop-central', end: 'won', cause: '', time: 8.466666666666827, phase: 18, x: 860.9249999999998, y: 402, successor: undefined }
+{ passed: true, mode: 'last-two-negative', cases: 5 }
+

@@ -1,0 +1,68 @@
+[
+  {
+    "case": "initial",
+    "source": "source-entry-3-5-5-after-fourth-0-entry.png",
+    "compared": 490977,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "floor, ceiling, all bumps and columns, measured low spikes",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "backtrack",
+    "source": "poki3-fifth-door-fifth-native-r5-backtrack-bump-24-frame-90.png",
+    "compared": 489007,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "floor, ceiling, all bumps and columns, measured low spikes",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "column",
+    "source": "poki3-fifth-door-fifth-native-r6-middle-exit-resume-10-frame-36.png",
+    "compared": 489222,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "floor, ceiling, all bumps and columns, measured low spikes",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "late-raised",
+    "source": "poki3-fifth-door-fifth-native-r6-middle-exit-resume-17-frame-60.png",
+    "compared": 488990,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "floor, ceiling, all bumps and columns, measured low spikes",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "exit-raised",
+    "source": "poki3-fifth-door-fifth-native-r6-middle-exit-resume-24-frame-78.png",
+    "compared": 489021,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "floor, ceiling, all bumps and columns, measured low spikes",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "final",
+    "source": "poki3-fifth-door-fifth-native-r6-middle-exit-resume-31-frame-96.png",
+    "compared": 489605,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "floor, ceiling, all bumps and columns, measured low spikes",
+    "timingExact": false,
+    "referenceComplete": false
+  }
+]

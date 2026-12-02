@@ -1,0 +1,6 @@
+{ id: '2-5-1', mode: 'main', end: 'won', cause: '', time: 6.941666666666801, phase: 7, x: 275.53846153846155, y: 78 }
+{ id: '2-5-2', mode: 'main', end: 'won', cause: '', time: 7.5333333333334975, phase: 12, x: 492.46153846153845, y: 78 }
+{ id: '2-5-3', mode: 'main', end: 'won', cause: '', time: 7.7666666666668425, phase: 6, x: 456.46153846153845, y: 42 }
+{ id: '2-5-4', mode: 'main', end: 'won', cause: '', time: 10.725000000000032, phase: 19, x: 638.7692307692307, y: 186 }
+{ passed: true, cases: 4, resets: 4 }
+

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "initial",
+    "source": "source-entry-3-5-5-after-fourth-0-entry.png"
+  },
+  {
+    "name": "backtrack",
+    "route": "r5-backtrack-bump",
+    "frame": 90,
+    "first": 174,
+    "stub": 36,
+    "source": "poki3-fifth-door-fifth-native-r5-backtrack-bump-24-frame-90.png"
+  },
+  {
+    "name": "column",
+    "route": "r6-middle-exit-resume",
+    "frame": 36,
+    "first": 174,
+    "column": 426,
+    "source": "poki3-fifth-door-fifth-native-r6-middle-exit-resume-10-frame-36.png"
+  },
+  {
+    "name": "late-raised",
+    "route": "r6-middle-exit-resume",
+    "frame": 60,
+    "first": 174,
+    "column": 426,
+    "late": 714,
+    "lateY": 335,
+    "source": "poki3-fifth-door-fifth-native-r6-middle-exit-resume-17-frame-60.png"
+  },
+  {
+    "name": "exit-raised",
+    "route": "r6-middle-exit-resume",
+    "frame": 78,
+    "first": 174,
+    "column": 426,
+    "late": 642,
+    "lateY": 324,
+    "step": 324,
+    "teeth": 678,
+    "source": "poki3-fifth-door-fifth-native-r6-middle-exit-resume-24-frame-78.png"
+  },
+  {
+    "name": "final",
+    "route": "r6-middle-exit-resume",
+    "frame": 96,
+    "first": 174,
+    "column": 426,
+    "late": 491,
+    "lateW": 37,
+    "lateY": 324,
+    "step": 324,
+    "teeth": 786,
+    "source": "poki3-fifth-door-fifth-native-r6-middle-exit-resume-31-frame-96.png"
+  }
+]

@@ -1,0 +1,1741 @@
+{
+  "id": "3-3-1",
+  "phase": 6,
+  "elapsed": 0.1250000000000009,
+  "lastTime": 4.02499999999999,
+  "frames": [
+    {
+      "time": 0.016666666666666666,
+      "phase": 0,
+      "status": "playing",
+      "x": 150,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.03333333333333333,
+      "phase": 0,
+      "status": "playing",
+      "x": 156.66666666666669,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.06666666666666667,
+      "phase": 0,
+      "status": "playing",
+      "x": 170.00000000000006,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.09166666666666666,
+      "phase": 0,
+      "status": "playing",
+      "x": 180.00000000000009,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.12499999999999999,
+      "phase": 0,
+      "status": "playing",
+      "x": 193.33333333333346,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.15833333333333333,
+      "phase": 0,
+      "status": "playing",
+      "x": 206.66666666666683,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.19166666666666665,
+      "phase": 0,
+      "status": "playing",
+      "x": 220.0000000000002,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.22499999999999998,
+      "phase": 0,
+      "status": "playing",
+      "x": 233.33333333333357,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.2583333333333333,
+      "phase": 0,
+      "status": "playing",
+      "x": 246.66666666666694,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.30833333333333346,
+      "phase": 0,
+      "status": "playing",
+      "x": 266.6666666666669,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.3250000000000002,
+      "phase": 0,
+      "status": "playing",
+      "x": 273.33333333333354,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.3583333333333336,
+      "phase": 0,
+      "status": "playing",
+      "x": 286.6666666666668,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.40833333333333377,
+      "phase": 0,
+      "status": "playing",
+      "x": 306.6666666666667,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.43333333333333385,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.4666666666666673,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.5000000000000007,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.5416666666666672,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.5750000000000004,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.6083333333333336,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.6416666666666668,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.675,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.7083333333333333,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.7499999999999998,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.7749999999999997,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.8166666666666662,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.8499999999999994,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.8749999999999993,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.9083333333333325,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.9416666666666658,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 0.9833333333333323,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.0166666666666655,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.0499999999999987,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.083333333333332,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.1249999999999984,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.1499999999999984,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.1999999999999982,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.2333333333333314,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.2666666666666646,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.2916666666666645,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.3249999999999977,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.358333333333331,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.3916666666666642,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.4249999999999974,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.4749999999999972,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.4916666666666638,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.5333333333333303,
+      "phase": 1,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.5666666666666635,
+      "phase": 2,
+      "status": "playing",
+      "x": 316.66666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.5999999999999968,
+      "phase": 2,
+      "status": "playing",
+      "x": 329.9999999999999,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.63333333333333,
+      "phase": 2,
+      "status": "playing",
+      "x": 343.33333333333314,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.6666666666666632,
+      "phase": 2,
+      "status": "playing",
+      "x": 356.6666666666664,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.6999999999999964,
+      "phase": 2,
+      "status": "playing",
+      "x": 369.99999999999966,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.7333333333333296,
+      "phase": 2,
+      "status": "playing",
+      "x": 383.3333333333329,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.7666666666666628,
+      "phase": 2,
+      "status": "playing",
+      "x": 396.6666666666662,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.8083333333333294,
+      "phase": 2,
+      "status": "playing",
+      "x": 413.33333333333275,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.8416666666666626,
+      "phase": 2,
+      "status": "playing",
+      "x": 426.666666666666,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.8749999999999958,
+      "phase": 2,
+      "status": "playing",
+      "x": 439.99999999999926,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.908333333333329,
+      "phase": 2,
+      "status": "playing",
+      "x": 453.3333333333325,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.9416666666666622,
+      "phase": 2,
+      "status": "playing",
+      "x": 466.6666666666658,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 1.9749999999999954,
+      "phase": 2,
+      "status": "playing",
+      "x": 479.99999999999903,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.008333333333329,
+      "phase": 2,
+      "status": "playing",
+      "x": 493.3333333333323,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.041666666666662,
+      "phase": 2,
+      "status": "playing",
+      "x": 506.66666666666555,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.0833333333333286,
+      "phase": 2,
+      "status": "playing",
+      "x": 523.3333333333323,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.1083333333333285,
+      "phase": 2,
+      "status": "playing",
+      "x": 533.3333333333325,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.149999999999995,
+      "phase": 2,
+      "status": "playing",
+      "x": 549.9999999999993,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.1833333333333282,
+      "phase": 2,
+      "status": "playing",
+      "x": 563.3333333333328,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.2166666666666615,
+      "phase": 2,
+      "status": "playing",
+      "x": 576.6666666666663,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.258333333333328,
+      "phase": 2,
+      "status": "playing",
+      "x": 593.3333333333331,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.283333333333328,
+      "phase": 2,
+      "status": "playing",
+      "x": 603.3333333333333,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.3249999999999944,
+      "phase": 3,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.3583333333333276,
+      "phase": 3,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.391666666666661,
+      "phase": 3,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.424999999999994,
+      "phase": 3,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 223.55555555555554,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.449999999999994,
+      "phase": 3,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 228.55555555555554,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.499999999999994,
+      "phase": 3,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 253.55555555555554,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.5249999999999937,
+      "phase": 3,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 273.55555555555554,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.558333333333327,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 303.55555555555554,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.5999999999999934,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.6249999999999933,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.674999999999993,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.699999999999993,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.7333333333333263,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.758333333333326,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.7916666666666594,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.833333333333326,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.866666666666659,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.8999999999999924,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.941666666666659,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 2.974999999999992,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.0083333333333253,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.033333333333325,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.0749999999999917,
+      "phase": 4,
+      "status": "playing",
+      "x": 620.0000000000001,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.0999999999999917,
+      "phase": 4,
+      "status": "playing",
+      "x": 609,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.141666666666658,
+      "phase": 4,
+      "status": "playing",
+      "x": 589,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.1749999999999914,
+      "phase": 4,
+      "status": "playing",
+      "x": 573,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.216666666666658,
+      "phase": 4,
+      "status": "playing",
+      "x": 553,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.241666666666658,
+      "phase": 4,
+      "status": "playing",
+      "x": 541,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.274999999999991,
+      "phase": 4,
+      "status": "playing",
+      "x": 525,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.3083333333333242,
+      "phase": 4,
+      "status": "playing",
+      "x": 509,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.358333333333324,
+      "phase": 4,
+      "status": "playing",
+      "x": 485,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.383333333333324,
+      "phase": 4,
+      "status": "playing",
+      "x": 473,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.416666666666657,
+      "phase": 4,
+      "status": "playing",
+      "x": 457,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.4583333333333237,
+      "phase": 4,
+      "status": "playing",
+      "x": 437,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.4749999999999903,
+      "phase": 4,
+      "status": "playing",
+      "x": 429,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.4833333333333236,
+      "phase": 4,
+      "status": "playing",
+      "x": 425,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.516666666666657,
+      "phase": 5,
+      "status": "playing",
+      "x": 409,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.5583333333333234,
+      "phase": 5,
+      "status": "playing",
+      "x": 389,
+      "y": 303.9166666666667,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.5916666666666566,
+      "phase": 5,
+      "status": "playing",
+      "x": 373,
+      "y": 292.25,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.62499999999999,
+      "phase": 5,
+      "status": "playing",
+      "x": 357,
+      "y": 289.47222222222223,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.658333333333323,
+      "phase": 5,
+      "status": "playing",
+      "x": 341,
+      "y": 295.5833333333333,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.691666666666656,
+      "phase": 5,
+      "status": "playing",
+      "x": 325,
+      "y": 310.5833333333333,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.7249999999999894,
+      "phase": 5,
+      "status": "playing",
+      "x": 309,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.7583333333333226,
+      "phase": 5,
+      "status": "playing",
+      "x": 293,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.791666666666656,
+      "phase": 5,
+      "status": "playing",
+      "x": 277,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.824999999999989,
+      "phase": 5,
+      "status": "playing",
+      "x": 261,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.8583333333333223,
+      "phase": 5,
+      "status": "playing",
+      "x": 245,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.899999999999989,
+      "phase": 6,
+      "status": "playing",
+      "x": 225,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.9416666666666553,
+      "phase": 6,
+      "status": "playing",
+      "x": 205,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.9666666666666552,
+      "phase": 6,
+      "status": "playing",
+      "x": 193,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 3.9999999999999885,
+      "phase": 6,
+      "status": "playing",
+      "x": 177,
+      "y": 331,
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "orbit": null,
+      "dropped": false
+    },
+    {
+      "time": 4.02499999999999,
+      "phase": 6,
+      "status": "won",
+      "x": 165,
+      "y": 331,
+      "input": {},
+      "orbit": null,
+      "dropped": false
+    }
+  ],
+  "images": {
+    "start": "3-3-1-measured-native-start.png",
+    "room-final": "3-3-1-measured-native-room-final.png",
+    "end": "3-3-1-measured-native-end.png"
+  },
+  "inputAudit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    }
+  ],
+  "end": "won",
+  "cause": "",
+  "completed": true,
+  "method": "Native trusted keyboard in production browser loop; no DOM key route or manual stepping.",
+  "referenceComplete": false
+}

@@ -1,0 +1,189 @@
+{
+  "method": "Full visible solid-mask comparison below UI, with explicit player/door/moving-object exclusions.",
+  "scope": "Initial static rooms only; does not certify timing, collision, HUD, phone or exact 1:1.",
+  "results": [
+    {
+      "id": "2-5-1",
+      "pixels_compared": 419886,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          500,
+          396,
+          200,
+          108
+        ],
+        [
+          246,
+          72,
+          36,
+          36
+        ],
+        [
+          318,
+          396,
+          36,
+          36
+        ],
+        [
+          600,
+          105,
+          42,
+          30
+        ],
+        [
+          522,
+          210,
+          48,
+          48
+        ],
+        [
+          600,
+          321,
+          42,
+          39
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth1-door-height-route-1-initial.png",
+      "browser": "2-5-1-grid-browser-main-start.png"
+    },
+    {
+      "id": "2-5-2",
+      "pixels_compared": 446688,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          498,
+          72,
+          36,
+          36
+        ],
+        [
+          498,
+          432,
+          36,
+          36
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth2-drop-dodge-route-1-initial.png",
+      "browser": "2-5-2-grid-browser-main-start.png"
+    },
+    {
+      "id": "2-5-3",
+      "pixels_compared": 447984,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          462,
+          36,
+          36,
+          36
+        ],
+        [
+          462,
+          432,
+          36,
+          36
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth3-left-door-route-1-initial.png",
+      "browser": "2-5-3-grid-browser-main-start.png"
+    },
+    {
+      "id": "2-5-4",
+      "pixels_compared": 435024,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          498,
+          180,
+          36,
+          36
+        ],
+        [
+          426,
+          180,
+          36,
+          36
+        ],
+        [
+          786,
+          174,
+          108,
+          24
+        ],
+        [
+          210,
+          180,
+          36,
+          36
+        ],
+        [
+          642,
+          108,
+          36,
+          36
+        ],
+        [
+          102,
+          288,
+          36,
+          36
+        ],
+        [
+          390,
+          252,
+          36,
+          36
+        ],
+        [
+          714,
+          252,
+          36,
+          36
+        ],
+        [
+          426,
+          324,
+          36,
+          36
+        ],
+        [
+          786,
+          252,
+          36,
+          36
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth4-continuous-door-route-1-initial.png",
+      "browser": "2-5-4-grid-browser-main-start.png"
+    },
+    {
+      "id": "2-5-5",
+      "pixels_compared": 445032,
+      "solid_mask_differences": 0,
+      "excluded": [
+        [
+          438,
+          294,
+          12,
+          30
+        ],
+        [
+          426,
+          324,
+          36,
+          36
+        ],
+        [
+          606,
+          360,
+          36,
+          72
+        ]
+      ],
+      "source": "poki-live/part-two-fifth-door-raw/poki2-fifth5-top-pusher-1-initial.png",
+      "browser": "2-5-5-grid-browser-main-start.png"
+    }
+  ]
+}

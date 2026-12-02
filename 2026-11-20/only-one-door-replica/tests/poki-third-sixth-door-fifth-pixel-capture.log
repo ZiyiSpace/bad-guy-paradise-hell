@@ -1,0 +1,2 @@
+{ cases: 10, method: 'current renderer aligned to measured visible rectangle bounds; timing not asserted' }
+

@@ -1,0 +1,9 @@
+{
+  "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/twelfth-fifth/poki2-twelfth5-native-maze-switch-r26-0-fifth-entry.png",
+  "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-twelfth-fifth/evidence/current-initial-native-canvas.png",
+  "method": "Current browser versus frozen original initial solid masks; HUD extends through62, so rows below66 and actor exclusion are used.",
+  "compared_pixels": 450720,
+  "different_pixels": 0,
+  "limit": "Initial wall, ledge and middle-platform mask only; dynamics, saws and HUD not compared.",
+  "ready_for_1_to_1": false
+}

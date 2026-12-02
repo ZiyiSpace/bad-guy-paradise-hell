@@ -1,0 +1,77 @@
+{
+  "method": "Exact dark-terrain RGB mask; current browser initial images versus frozen source, excluding HUD/door.",
+  "results": [
+    {
+      "id": "1-14-1",
+      "source": "poki-live/fourteenth-door-raw/poki14-1-initial-entry-final.png",
+      "local": "../../only-one-door-replica/tests/1-14-1-changing-start.png",
+      "compared_pixels": 489954,
+      "solid_mismatch_pixels": 637,
+      "solid_intersection_over_union": 0.9954980423198156,
+      "mismatch_bbox": [
+        130,
+        0,
+        929,
+        359
+      ]
+    },
+    {
+      "id": "1-14-2",
+      "source": "poki-live/fourteenth-door-raw/poki14-2-successor-check-final.png",
+      "local": "../../only-one-door-replica/tests/1-14-2-changing-start.png",
+      "compared_pixels": 489954,
+      "solid_mismatch_pixels": 525,
+      "solid_intersection_over_union": 0.9909789164389917,
+      "mismatch_bbox": [
+        130,
+        0,
+        799,
+        0
+      ]
+    },
+    {
+      "id": "1-14-3",
+      "source": "poki-live/fourteenth-door-raw/poki14-3-successor-check-final.png",
+      "local": "../../only-one-door-replica/tests/1-14-3-changing-start.png",
+      "compared_pixels": 489954,
+      "solid_mismatch_pixels": 45958,
+      "solid_intersection_over_union": 0.7604207936276247,
+      "mismatch_bbox": [
+        30,
+        0,
+        929,
+        538
+      ]
+    },
+    {
+      "id": "1-14-4",
+      "source": "poki-live/fourteenth-door-raw/poki14-4-successor-check-final.png",
+      "local": "../../only-one-door-replica/tests/1-14-4-changing-start.png",
+      "compared_pixels": 489954,
+      "solid_mismatch_pixels": 20921,
+      "solid_intersection_over_union": 0.7778450298917949,
+      "mismatch_bbox": [
+        130,
+        1,
+        929,
+        538
+      ]
+    },
+    {
+      "id": "1-14-5",
+      "source": "poki-live/fourteenth-door-raw/poki14-5-successor-check-final.png",
+      "local": "../../only-one-door-replica/tests/1-14-5-changing-start.png",
+      "compared_pixels": 489954,
+      "solid_mismatch_pixels": 839,
+      "solid_intersection_over_union": 0.9926231381996589,
+      "mismatch_bbox": [
+        246,
+        0,
+        799,
+        538
+      ]
+    }
+  ],
+  "caveat": "Initial shape comparison only. Buttons, saw silhouette, sprite and pixel edges remain different; no proof of trigger/physics parity.",
+  "ready_for_1_to_1": false
+}

@@ -1,0 +1,5584 @@
+{
+  "id": "3-1-5",
+  "phase": 0,
+  "elapsed": 7.825000000000179,
+  "lastTime": 7.825000000000179,
+  "frames": [
+    {
+      "time": 0.008333333333333333,
+      "phase": 0,
+      "status": "playing",
+      "x": 78,
+      "y": 223,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.025,
+      "phase": 0,
+      "status": "playing",
+      "x": 79.67041664496534,
+      "y": 221.1000104166305,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.05833333333333333,
+      "phase": 0,
+      "status": "playing",
+      "x": 83.18369790087503,
+      "y": 215.70357230882388,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.09999999999999999,
+      "phase": 0,
+      "status": "playing",
+      "x": 88.97658867829905,
+      "y": 202.31073041414737,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.12499999999999999,
+      "phase": 0,
+      "status": "playing",
+      "x": 93.97274381107866,
+      "y": 191.80777645122282,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.15833333333333333,
+      "phase": 0,
+      "status": "playing",
+      "x": 102.24014880786643,
+      "y": 178.2908271353987,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.19166666666666665,
+      "phase": 0,
+      "status": "playing",
+      "x": 112.2606849509068,
+      "y": 165.549779275489,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.2333333333333333,
+      "phase": 0,
+      "status": "playing",
+      "x": 127.06805429348304,
+      "y": 151.05750061880516,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.26666666666666666,
+      "phase": 0,
+      "status": "playing",
+      "x": 140.5551535777553,
+      "y": 140.86171624484862,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.3000000000000001,
+      "phase": 0,
+      "status": "playing",
+      "x": 155.30754432884632,
+      "y": 132.10625453934063,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.33333333333333354,
+      "phase": 0,
+      "status": "playing",
+      "x": 171.12252165222387,
+      "y": 124.9465376949077,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.366666666666667,
+      "phase": 0,
+      "status": "playing",
+      "x": 187.77851819464425,
+      "y": 119.50966110959683,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.4000000000000004,
+      "phase": 0,
+      "status": "playing",
+      "x": 205.03903728725928,
+      "y": 115.89213725851793,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.43333333333333385,
+      "phase": 0,
+      "status": "playing",
+      "x": 222.65685110581126,
+      "y": 114.15818245689506,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.4666666666666673,
+      "phase": 0,
+      "status": "playing",
+      "x": 240.37838932446047,
+      "y": 114.33857692697671,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.49166666666666736,
+      "phase": 0,
+      "status": "playing",
+      "x": 253.58390734347836,
+      "y": 115.72951773761469,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.5333333333333339,
+      "phase": 0,
+      "status": "playing",
+      "x": 275.11368529059956,
+      "y": 120.39567898243217,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.5666666666666671,
+      "phase": 0,
+      "status": "playing",
+      "x": 291.62918400201823,
+      "y": 126.16486418759507,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.6000000000000003,
+      "phase": 0,
+      "status": "playing",
+      "x": 307.26073386471325,
+      "y": 133.63526258283474,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.6333333333333335,
+      "phase": 0,
+      "status": "playing",
+      "x": 321.7900236299257,
+      "y": 142.6742637202463,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.675,
+      "phase": 0,
+      "status": "playing",
+      "x": 338.10096028227355,
+      "y": 155.93199356418882,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.7,
+      "phase": 0,
+      "status": "playing",
+      "x": 346.76993948531293,
+      "y": 164.7912558352067,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.7416666666666665,
+      "phase": 0,
+      "status": "playing",
+      "x": 359.1579902256395,
+      "y": 180.78061285834718,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.7749999999999997,
+      "phase": 0,
+      "status": "playing",
+      "x": 367.08495561206246,
+      "y": 194.4170173165425,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.8083333333333329,
+      "phase": 0,
+      "status": "playing",
+      "x": 373.15834434381395,
+      "y": 208.54305987630642,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.8416666666666661,
+      "phase": 0,
+      "status": "playing",
+      "x": 377.32951644823856,
+      "y": 222.90798271565083,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.8749999999999993,
+      "phase": 0,
+      "status": "playing",
+      "x": 379.58359906731346,
+      "y": 237.2567875398317,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.9083333333333325,
+      "phase": 0,
+      "status": "playing",
+      "x": 379.93975047253207,
+      "y": 251.3347621723408,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.9416666666666658,
+      "phase": 0,
+      "status": "playing",
+      "x": 378.4508199776917,
+      "y": 264.8920020668824,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 0.974999999999999,
+      "phase": 0,
+      "status": "playing",
+      "x": 375.202409786629,
+      "y": 277.68784647691393,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.0083333333333322,
+      "phase": 0,
+      "status": "playing",
+      "x": 370.3113554294706,
+      "y": 289.4951505342825,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.0416666666666654,
+      "phase": 0,
+      "status": "playing",
+      "x": 363.9236517618691,
+      "y": 300.10431740134226,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.0749999999999986,
+      "phase": 0,
+      "status": "playing",
+      "x": 356.21186134375625,
+      "y": 309.3270189199812,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.1083333333333318,
+      "phase": 0,
+      "status": "playing",
+      "x": 347.37205120266555,
+      "y": 316.9995387106204,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.141666666666665,
+      "phase": 0,
+      "status": "playing",
+      "x": 337.6203123585327,
+      "y": 322.9856783763119,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.1749999999999983,
+      "phase": 0,
+      "status": "playing",
+      "x": 327.1889238934783,
+      "y": 327.1791752225794,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.2083333333333315,
+      "phase": 0,
+      "status": "playing",
+      "x": 316.32222965991787,
+      "y": 329.5055885749569,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.249999999999998,
+      "phase": 0,
+      "status": "playing",
+      "x": 302.511102192918,
+      "y": 329.728326509736,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.274999999999998,
+      "phase": 0,
+      "status": "playing",
+      "x": 294.2944612226201,
+      "y": 328.4258524378441,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.3166666666666644,
+      "phase": 0,
+      "status": "playing",
+      "x": 281.0600699477649,
+      "y": 323.9032562126785,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.3416666666666643,
+      "phase": 0,
+      "status": "playing",
+      "x": 273.56543702395595,
+      "y": 319.8227972786209,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.3833333333333309,
+      "phase": 0,
+      "status": "playing",
+      "x": 262.13787507385854,
+      "y": 310.8745724296254,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.416666666666664,
+      "phase": 0,
+      "status": "playing",
+      "x": 254.20097869049948,
+      "y": 301.928349532802,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.4499999999999973,
+      "phase": 0,
+      "status": "playing",
+      "x": 247.55341234979397,
+      "y": 291.5632820615582,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.4833333333333305,
+      "phase": 0,
+      "status": "playing",
+      "x": 242.3723515524639,
+      "y": 279.96336505433834,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.524999999999997,
+      "phase": 0,
+      "status": "playing",
+      "x": 238.1858548414718,
+      "y": 264.04245566805565,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.549999999999997,
+      "phase": 0,
+      "status": "playing",
+      "x": 236.98560254179344,
+      "y": 253.90090917292292,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.5833333333333302,
+      "phase": 0,
+      "status": "playing",
+      "x": 236.99388000567504,
+      "y": 239.9010168357766,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.6249999999999967,
+      "phase": 0,
+      "status": "playing",
+      "x": 239.66666784989923,
+      "y": 221.98401317545606,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.6583333333333299,
+      "phase": 0,
+      "status": "playing",
+      "x": 243.96070505947404,
+      "y": 207.62678398424939,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.691666666666663,
+      "phase": 0,
+      "status": "playing",
+      "x": 250.15484559613947,
+      "y": 193.52470030374226,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.7333333333333296,
+      "phase": 0,
+      "status": "playing",
+      "x": 260.4890315404001,
+      "y": 176.63646771236114,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.7666666666666628,
+      "phase": 0,
+      "status": "playing",
+      "x": 270.7228490670489,
+      "y": 164.00965893561693,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.799999999999996,
+      "phase": 0,
+      "status": "playing",
+      "x": 282.57401034006114,
+      "y": 152.41226314273797,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.8333333333333293,
+      "phase": 0,
+      "status": "playing",
+      "x": 295.8913115121323,
+      "y": 142.05015099406333,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.8666666666666625,
+      "phase": 0,
+      "status": "playing",
+      "x": 310.49752261815,
+      "y": 133.10726506675894,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.8916666666666624,
+      "phase": 0,
+      "status": "playing",
+      "x": 322.1784116344876,
+      "y": 127.42799493197003,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.9249999999999956,
+      "phase": 0,
+      "status": "playing",
+      "x": 338.5469299572728,
+      "y": 121.33398686851717,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.9666666666666621,
+      "phase": 0,
+      "status": "playing",
+      "x": 359.95577202901825,
+      "y": 116.23907946989098,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 1.9999999999999953,
+      "phase": 0,
+      "status": "playing",
+      "x": 377.54299574758477,
+      "y": 114.26941176380042,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.0333333333333288,
+      "phase": 0,
+      "status": "playing",
+      "x": 395.2655507245087,
+      "y": 114.21211884727454,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.0749999999999953,
+      "phase": 0,
+      "status": "playing",
+      "x": 417.220061355891,
+      "y": 116.82808925746835,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.1083333333333285,
+      "phase": 0,
+      "status": "playing",
+      "x": 434.3168743899943,
+      "y": 121.02566099755245,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.1416666666666617,
+      "phase": 0,
+      "status": "playing",
+      "x": 450.73350711692535,
+      "y": 127.01567426666514,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.174999999999995,
+      "phase": 0,
+      "status": "playing",
+      "x": 466.23771192405826,
+      "y": 134.69179760822973,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.2166666666666615,
+      "phase": 0,
+      "status": "playing",
+      "x": 484.0075824664989,
+      "y": 146.44779771090953,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.2416666666666614,
+      "phase": 0,
+      "status": "playing",
+      "x": 493.66466716274925,
+      "y": 154.52981299454467,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.2749999999999946,
+      "phase": 0,
+      "status": "playing",
+      "x": 505.218892246593,
+      "y": 166.3395513833936,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.308333333333328,
+      "phase": 0,
+      "status": "playing",
+      "x": 515.1301805766792,
+      "y": 179.1373437729956,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.341666666666661,
+      "phase": 0,
+      "status": "playing",
+      "x": 523.2817638747629,
+      "y": 192.69601071572433,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.3749999999999942,
+      "phase": 0,
+      "status": "playing",
+      "x": 529.5881111889271,
+      "y": 206.77486613285419,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.4166666666666607,
+      "phase": 0,
+      "status": "playing",
+      "x": 534.79898298619,
+      "y": 224.72369143551168,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.4416666666666607,
+      "phase": 0,
+      "status": "playing",
+      "x": 536.4876890229749,
+      "y": 235.4886640086056,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.474999999999994,
+      "phase": 0,
+      "status": "playing",
+      "x": 537.0767850305349,
+      "y": 249.61389474960578,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.508333333333327,
+      "phase": 0,
+      "status": "playing",
+      "x": 535.8124494231412,
+      "y": 263.2489386548573,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.5499999999999936,
+      "phase": 0,
+      "status": "playing",
+      "x": 531.7529986904652,
+      "y": 279.23586101759855,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.583333333333327,
+      "phase": 0,
+      "status": "playing",
+      "x": 526.6645801270862,
+      "y": 290.903211915591,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.61666666666666,
+      "phase": 0,
+      "status": "playing",
+      "x": 520.0998691845077,
+      "y": 301.3474304837153,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.6499999999999932,
+      "phase": 0,
+      "status": "playing",
+      "x": 512.2345705595029,
+      "y": 310.38311663631896,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.674999999999993,
+      "phase": 0,
+      "status": "playing",
+      "x": 505.6009010624161,
+      "y": 316.1380201031201,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.7166666666666597,
+      "phase": 0,
+      "status": "playing",
+      "x": 493.4169368261443,
+      "y": 323.6151561307687,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.749999999999993,
+      "phase": 0,
+      "status": "playing",
+      "x": 482.91698515329017,
+      "y": 327.5766215066433,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.7916666666666594,
+      "phase": 0,
+      "status": "playing",
+      "x": 469.2536527140294,
+      "y": 329.88786056453205,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.8166666666666593,
+      "phase": 0,
+      "status": "playing",
+      "x": 460.9582578767502,
+      "y": 329.84008293941315,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.858333333333326,
+      "phase": 0,
+      "status": "playing",
+      "x": 447.31608139458325,
+      "y": 327.37111558435834,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.8999999999999924,
+      "phase": 0,
+      "status": "playing",
+      "x": 434.3302700640117,
+      "y": 321.9819419320861,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.9249999999999923,
+      "phase": 0,
+      "status": "playing",
+      "x": 427.05274308601463,
+      "y": 317.4056116786238,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.9583333333333255,
+      "phase": 0,
+      "status": "playing",
+      "x": 418.15222122933693,
+      "y": 309.83027213662933,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 2.9833333333333254,
+      "phase": 0,
+      "status": "playing",
+      "x": 412.1978021922979,
+      "y": 303.1171781301099,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.024999999999992,
+      "phase": 0,
+      "status": "playing",
+      "x": 403.8954607562522,
+      "y": 290.16439730765416,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.058333333333325,
+      "phase": 0,
+      "status": "playing",
+      "x": 398.9106434346553,
+      "y": 278.4229599310572,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.0916666666666583,
+      "phase": 0,
+      "status": "playing",
+      "x": 395.56054626790126,
+      "y": 265.67993286771133,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.1249999999999916,
+      "phase": 0,
+      "status": "playing",
+      "x": 393.9638098779845,
+      "y": 252.16152340096727,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.1583333333333248,
+      "phase": 0,
+      "status": "playing",
+      "x": 394.2079501803372,
+      "y": 238.10770298073976,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.191666666666658,
+      "phase": 0,
+      "status": "playing",
+      "x": 396.34780484891326,
+      "y": 223.76794738088967,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.224999999999991,
+      "phase": 0,
+      "status": "playing",
+      "x": 400.40455986763544,
+      "y": 209.39680814101828,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.2583333333333244,
+      "phase": 0,
+      "status": "playing",
+      "x": 406.3653734483357,
+      "y": 195.2493939060296,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.299999999999991,
+      "phase": 0,
+      "status": "playing",
+      "x": 416.41976000382357,
+      "y": 178.26159096948447,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.333333333333324,
+      "phase": 0,
+      "status": "playing",
+      "x": 426.4440678703712,
+      "y": 165.52252342972457,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.3666666666666574,
+      "phase": 0,
+      "status": "playing",
+      "x": 438.10250255936415,
+      "y": 153.78601332643234,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.3999999999999906,
+      "phase": 0,
+      "status": "playing",
+      "x": 451.247281400961,
+      "y": 143.26040080149758,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.433333333333324,
+      "phase": 0,
+      "status": "playing",
+      "x": 465.7042369525961,
+      "y": 134.13253080181028,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.4749999999999903,
+      "phase": 0,
+      "status": "playing",
+      "x": 485.31792329617844,
+      "y": 124.93251573654533,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.5083333333333235,
+      "phase": 0,
+      "status": "playing",
+      "x": 501.9755288545893,
+      "y": 119.49958359462451,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.5416666666666567,
+      "phase": 0,
+      "status": "playing",
+      "x": 519.2371183131353,
+      "y": 115.88618307749876,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.57499999999999,
+      "phase": 0,
+      "status": "playing",
+      "x": 536.8554448470051,
+      "y": 114.15645730521122,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.608333333333323,
+      "phase": 0,
+      "status": "playing",
+      "x": 554.5769290289155,
+      "y": 114.3411114285825,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.6416666666666564,
+      "phase": 0,
+      "status": "playing",
+      "x": 572.1461602331403,
+      "y": 116.43686756807898,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.6749999999999896,
+      "phase": 0,
+      "status": "playing",
+      "x": 589.3104305459769,
+      "y": 120.40652300094689,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.716666666666656,
+      "phase": 0,
+      "status": "playing",
+      "x": 609.8232980029264,
+      "y": 127.8933390013492,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.741666666666656,
+      "phase": 0,
+      "status": "playing",
+      "x": 621.4535583942345,
+      "y": 133.65364954689613,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.7749999999999893,
+      "phase": 0,
+      "status": "playing",
+      "x": 635.9801716516963,
+      "y": 142.69596487687613,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.8083333333333225,
+      "phase": 0,
+      "status": "playing",
+      "x": 649.2053634562219,
+      "y": 153.14604229154574,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.8416666666666557,
+      "phase": 0,
+      "status": "playing",
+      "x": 660.953538918078,
+      "y": 164.8183777021962,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.874999999999989,
+      "phase": 0,
+      "status": "playing",
+      "x": 671.0753223380485,
+      "y": 177.50577016116597,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.9166666666666554,
+      "phase": 0,
+      "status": "playing",
+      "x": 681.259783708308,
+      "y": 194.44793180027006,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.9499999999999886,
+      "phase": 0,
+      "status": "playing",
+      "x": 687.3289902725451,
+      "y": 208.57478494069412,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 3.983333333333322,
+      "phase": 0,
+      "status": "playing",
+      "x": 691.4959095717601,
+      "y": 222.9399551946163,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.016666666666656,
+      "phase": 0,
+      "status": "playing",
+      "x": 693.7457442414141,
+      "y": 237.2884398753235,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.049999999999991,
+      "phase": 0,
+      "status": "playing",
+      "x": 694.0977279602877,
+      "y": 251.36553248932034,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.083333333333326,
+      "phase": 0,
+      "status": "playing",
+      "x": 692.6047840246786,
+      "y": 264.9213441474237,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.124999999999995,
+      "phase": 0,
+      "status": "playing",
+      "x": 688.2776936440479,
+      "y": 280.76769342167614,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.149999999999996,
+      "phase": 0,
+      "status": "playing",
+      "x": 684.4580363065411,
+      "y": 289.5201081473802,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.183333333333331,
+      "phase": 0,
+      "status": "playing",
+      "x": 678.0671921966616,
+      "y": 300.1263966141151,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.216666666666666,
+      "phase": 0,
+      "status": "playing",
+      "x": 670.3526718605568,
+      "y": 309.3458277942565,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.250000000000001,
+      "phase": 0,
+      "status": "playing",
+      "x": 661.5105907857788,
+      "y": 317.0147433614953,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.29166666666667,
+      "phase": 0,
+      "status": "playing",
+      "x": 649.2032181127462,
+      "y": 324.2159045132921,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.333333333333338,
+      "phase": 0,
+      "status": "playing",
+      "x": 635.9294776020819,
+      "y": 328.584301426235,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.366666666666673,
+      "phase": 0,
+      "status": "playing",
+      "x": 624.9389414088669,
+      "y": 329.955338906796,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.391666666666675,
+      "phase": 0,
+      "status": "playing",
+      "x": 616.6458759758782,
+      "y": 329.72605534120936,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.42500000000001,
+      "phase": 0,
+      "status": "playing",
+      "x": 605.726487671869,
+      "y": 327.74794818660183,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.458333333333345,
+      "phase": 0,
+      "status": "playing",
+      "x": 595.1965694884184,
+      "y": 323.8926609898981,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.49166666666668,
+      "phase": 0,
+      "status": "playing",
+      "x": 585.3022143238958,
+      "y": 318.2286307118744,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.525000000000015,
+      "phase": 0,
+      "status": "playing",
+      "x": 576.2782329077484,
+      "y": 310.85640213640653,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.55833333333335,
+      "phase": 0,
+      "status": "playing",
+      "x": 568.343985568185,
+      "y": 301.9068430541698,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.600000000000018,
+      "phase": 0,
+      "status": "playing",
+      "x": 560.2611935639673,
+      "y": 288.74624062227457,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.641666666666687,
+      "phase": 0,
+      "status": "playing",
+      "x": 554.5314325193985,
+      "y": 273.73586378968287,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.675000000000022,
+      "phase": 0,
+      "status": "playing",
+      "x": 551.8285072626229,
+      "y": 260.67383622042627,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.708333333333357,
+      "phase": 0,
+      "status": "playing",
+      "x": 550.9156061487362,
+      "y": 246.92529175179527,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.741666666666692,
+      "phase": 0,
+      "status": "playing",
+      "x": 551.8681060214036,
+      "y": 232.7342870650489,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.775000000000027,
+      "phase": 0,
+      "status": "playing",
+      "x": 554.7282701408828,
+      "y": 218.3527331545097,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.808333333333362,
+      "phase": 0,
+      "status": "playing",
+      "x": 559.5044979496216,
+      "y": 204.03592354064918,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.841666666666697,
+      "phase": 0,
+      "status": "playing",
+      "x": 566.171175969926,
+      "y": 190.03800243840948,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.875000000000032,
+      "phase": 0,
+      "status": "playing",
+      "x": 574.6691324804802,
+      "y": 176.60745332737164,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.908333333333367,
+      "phase": 0,
+      "status": "playing",
+      "x": 584.9066879005503,
+      "y": 163.98268800821802,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.941666666666702,
+      "phase": 0,
+      "status": "playing",
+      "x": 596.7612822360211,
+      "y": 152.3878144461589,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 4.975000000000037,
+      "phase": 0,
+      "status": "playing",
+      "x": 610.0816506977313,
+      "y": 142.02865852826415,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.016666666666706,
+      "phase": 0,
+      "status": "playing",
+      "x": 628.5210473991474,
+      "y": 131.09522944790314,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.050000000000041,
+      "phase": 0,
+      "status": "playing",
+      "x": 644.4566997064918,
+      "y": 124.15012048806898,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.083333333333376,
+      "phase": 0,
+      "status": "playing",
+      "x": 661.2037704779666,
+      "y": 118.94198935230739,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.116666666666711,
+      "phase": 0,
+      "status": "playing",
+      "x": 678.5241463445602,
+      "y": 115.56328795096117,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.150000000000046,
+      "phase": 0,
+      "status": "playing",
+      "x": 696.1695369371292,
+      "y": 114.07399315306242,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.183333333333381,
+      "phase": 0,
+      "status": "playing",
+      "x": 713.8858824019452,
+      "y": 114.50054210958528,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.225000000000049,
+      "phase": 0,
+      "status": "playing",
+      "x": 735.7423786318129,
+      "y": 117.71311492977475,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.258333333333384,
+      "phase": 0,
+      "status": "playing",
+      "x": 752.6902744421051,
+      "y": 122.371083429848,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.300000000000053,
+      "phase": 0,
+      "status": "playing",
+      "x": 772.8073005931735,
+      "y": 130.6678735572694,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.325000000000054,
+      "phase": 0,
+      "status": "playing",
+      "x": 784.1373357452053,
+      "y": 136.87861518835587,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.358333333333389,
+      "phase": 0,
+      "status": "playing",
+      "x": 798.1966131546561,
+      "y": 146.47064863610242,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.391666666666724,
+      "phase": 0,
+      "status": "playing",
+      "x": 810.88553828762,
+      "y": 157.4034380361308,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.425000000000059,
+      "phase": 0,
+      "status": "playing",
+      "x": 822.0380357685514,
+      "y": 169.4829104591965,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.458333333333394,
+      "phase": 0,
+      "status": "playing",
+      "x": 831.515304049662,
+      "y": 182.49463768290389,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.491666666666729,
+      "phase": 0,
+      "status": "playing",
+      "x": 839.2082793404793,
+      "y": 196.2076426048468,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.525000000000064,
+      "phase": 0,
+      "status": "playing",
+      "x": 845.0395716489176,
+      "y": 210.37849942246294,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.566666666666733,
+      "phase": 0,
+      "status": "playing",
+      "x": 849.646358836737,
+      "y": 228.35228555747014,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.591666666666734,
+      "phase": 0,
+      "status": "playing",
+      "x": 850.9735724097275,
+      "y": 239.0838932837546,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.633333333333403,
+      "phase": 0,
+      "status": "playing",
+      "x": 850.8283981503164,
+      "y": 256.5383689827928,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.666666666666738,
+      "phase": 0,
+      "status": "playing",
+      "x": 848.6620092582955,
+      "y": 269.83521212056905,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.700000000000073,
+      "phase": 0,
+      "status": "playing",
+      "x": 844.7767703926734,
+      "y": 282.28291059840626,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.733333333333408,
+      "phase": 0,
+      "status": "playing",
+      "x": 839.3008217197291,
+      "y": 293.66049964532465,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.766666666666743,
+      "phase": 0,
+      "status": "playing",
+      "x": 832.3905408207868,
+      "y": 303.7660104907495,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.800000000000078,
+      "phase": 0,
+      "status": "playing",
+      "x": 824.2277667624712,
+      "y": 312.4200556042416,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.841666666666747,
+      "phase": 0,
+      "status": "playing",
+      "x": 812.5756998988037,
+      "y": 320.9651339301781,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.875000000000082,
+      "phase": 0,
+      "status": "playing",
+      "x": 802.3689371575924,
+      "y": 325.8353269734549,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.908333333333417,
+      "phase": 0,
+      "status": "playing",
+      "x": 791.6349158706918,
+      "y": 328.86229178581476,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.941666666666752,
+      "phase": 0,
+      "status": "playing",
+      "x": 780.6233520637179,
+      "y": 329.99229533478433,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 5.975000000000087,
+      "phase": 0,
+      "status": "playing",
+      "x": 769.5888885461006,
+      "y": 329.2052784121614,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.008333333333422,
+      "phase": 0,
+      "status": "playing",
+      "x": 758.7865746304745,
+      "y": 326.51521171416556,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.041666666666757,
+      "phase": 0,
+      "status": "playing",
+      "x": 748.4673386360448,
+      "y": 321.96984784123936,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.075000000000092,
+      "phase": 0,
+      "status": "playing",
+      "x": 738.8735335455868,
+      "y": 315.6498736198663,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.108333333333427,
+      "phase": 0,
+      "status": "playing",
+      "x": 730.2346348871529,
+      "y": 307.66747779392625,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.141666666666762,
+      "phase": 0,
+      "status": "playing",
+      "x": 722.7631672093482,
+      "y": 298.1643595111523,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.175000000000097,
+      "phase": 0,
+      "status": "playing",
+      "x": 716.6509314611721,
+      "y": 287.30921295695435,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.208333333333432,
+      "phase": 0,
+      "status": "playing",
+      "x": 712.0656002459245,
+      "y": 275.29473278702073,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.241666666666767,
+      "phase": 0,
+      "status": "playing",
+      "x": 709.1477413883769,
+      "y": 262.33419351662957,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.283333333333435,
+      "phase": 0,
+      "status": "playing",
+      "x": 708.0113698836395,
+      "y": 245.15488968170234,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.31666666666677,
+      "phase": 0,
+      "status": "playing",
+      "x": 709.2028124601158,
+      "y": 230.92585998982332,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.350000000000105,
+      "phase": 0,
+      "status": "playing",
+      "x": 712.3048534847728,
+      "y": 216.53838328768296,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.38333333333344,
+      "phase": 0,
+      "status": "playing",
+      "x": 717.3215987328357,
+      "y": 202.24785823392682,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.416666666666775,
+      "phase": 0,
+      "status": "playing",
+      "x": 724.223165191885,
+      "y": 188.3079624542867,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.45000000000011,
+      "phase": 0,
+      "status": "playing",
+      "x": 732.9462115288359,
+      "y": 174.96614939438658,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.483333333333445,
+      "phase": 0,
+      "status": "playing",
+      "x": 743.3950624908205,
+      "y": 162.45925566080746,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.51666666666678,
+      "phase": 0,
+      "status": "playing",
+      "x": 755.4434072802228,
+      "y": 151.00929682650275,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.550000000000115,
+      "phase": 0,
+      "status": "playing",
+      "x": 768.9365417552369,
+      "y": 140.81952633113875,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.591666666666784,
+      "phase": 0,
+      "status": "playing",
+      "x": 787.55775440043,
+      "y": 130.127623102303,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.633333333333453,
+      "phase": 0,
+      "status": "playing",
+      "x": 807.7524191459316,
+      "y": 121.98182837833761,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.658333333333454,
+      "phase": 0,
+      "status": "playing",
+      "x": 820.4411431249589,
+      "y": 118.41353241619777,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.700000000000123,
+      "phase": 0,
+      "status": "playing",
+      "x": 842.2158511665706,
+      "y": 114.77930993561834,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.733333333333458,
+      "phase": 0,
+      "status": "playing",
+      "x": 859.9179032689922,
+      "y": 114.00930803851745,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.766666666666793,
+      "phase": 0,
+      "status": "playing",
+      "x": 877.5947855240191,
+      "y": 115.15629815079845,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.800000000000128,
+      "phase": 0,
+      "status": "playing",
+      "x": 894.9918790550646,
+      "y": 118.19991952802917,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.833333333333463,
+      "phase": 0,
+      "status": "playing",
+      "x": 911.8595316427459,
+      "y": 123.0861434594591,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.866666666666798,
+      "phase": 0,
+      "status": "playing",
+      "x": 927.9574894152543,
+      "y": 129.72823235629727,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.900000000000133,
+      "phase": 0,
+      "status": "playing",
+      "x": 943.0591617043741,
+      "y": 138.00827947019744,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.933333333333468,
+      "phase": 0,
+      "status": "playing",
+      "x": 956.9556433597429,
+      "y": 147.77930190970528,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 6.966666666666803,
+      "phase": 0,
+      "status": "playing",
+      "x": 969.4594231194228,
+      "y": 158.8678498005788,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.000000000000138,
+      "phase": 0,
+      "status": "playing",
+      "x": 980.407712207803,
+      "y": 171.0770852735872,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.033333333333473,
+      "phase": 0,
+      "status": "playing",
+      "x": 989.6653340733762,
+      "y": 184.19027662327233,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.066666666666808,
+      "phase": 0,
+      "status": "playing",
+      "x": 997.1271239693363,
+      "y": 197.97464561126702,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.100000000000143,
+      "phase": 0,
+      "status": "playing",
+      "x": 1002.7197957809458,
+      "y": 212.18549961893547,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.133333333333478,
+      "phase": 0,
+      "status": "playing",
+      "x": 1006.4032429607731,
+      "y": 226.57057529760945,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.175000000000146,
+      "phase": 0,
+      "status": "playing",
+      "x": 1008.3164786100656,
+      "y": 244.40797260635526,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.208333333333481,
+      "phase": 0,
+      "status": "playing",
+      "x": 1007.7332079389018,
+      "y": 258.2540260172966,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.241666666666816,
+      "phase": 0,
+      "status": "playing",
+      "x": 1005.3440247102262,
+      "y": 271.45651768304725,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.275000000000151,
+      "phase": 0,
+      "status": "playing",
+      "x": 1001.2505119246075,
+      "y": 283.78108415461446,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.308333333333486,
+      "phase": 0,
+      "status": "playing",
+      "x": 995.5845069136382,
+      "y": 295.00894643340115,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.341666666666821,
+      "phase": 0,
+      "status": "playing",
+      "x": 988.5057610353504,
+      "y": 304.94079361695987,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.375000000000156,
+      "phase": 0,
+      "status": "playing",
+      "x": 980.1991038550259,
+      "y": 313.4003209576919,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.408333333333491,
+      "phase": 0,
+      "status": "playing",
+      "x": 970.8711621513127,
+      "y": 320.2373595288059,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.441666666666826,
+      "phase": 0,
+      "status": "playing",
+      "x": 960.7466919900693,
+      "y": 325.33054194140357,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.475000000000161,
+      "phase": 0,
+      "status": "playing",
+      "x": 950.0645889769663,
+      "y": 328.589456792336,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.508333333333496,
+      "phase": 0,
+      "status": "playing",
+      "x": 939.0736475126702,
+      "y": 329.95625359824203,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.541666666666831,
+      "phase": 0,
+      "status": "playing",
+      "x": 928.0281443300038,
+      "y": 329.40666972585393,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.575000000000166,
+      "phase": 0,
+      "status": "playing",
+      "x": 917.1833247117291,
+      "y": 326.9504610890632,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.616666666666835,
+      "phase": 0,
+      "status": "playing",
+      "x": 904.2922325278032,
+      "y": 321.26859897395775,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.65000000000017,
+      "phase": 0,
+      "status": "playing",
+      "x": 894.8065182820092,
+      "y": 314.73216254799104,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.683333333333505,
+      "phase": 0,
+      "status": "playing",
+      "x": 886.3035272706346,
+      "y": 306.549595225108,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.725000000000174,
+      "phase": 0,
+      "status": "playing",
+      "x": 877.3748690310624,
+      "y": 294.23037610618326,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.758333333333509,
+      "phase": 0,
+      "status": "playing",
+      "x": 871.818643807049,
+      "y": 282.9153979514477,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.78333333333351,
+      "phase": 0,
+      "status": "playing",
+      "x": 868.6827868189769,
+      "y": 273.7077952013179,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.816666666666845,
+      "phase": 0,
+      "status": "playing",
+      "x": 865.9837288700828,
+      "y": 260.6439811562258,
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    },
+    {
+      "time": 7.825000000000179,
+      "phase": 0,
+      "status": "won",
+      "x": 865.5851903985407,
+      "y": 257.2614832773211,
+      "input": {},
+      "orbit": {
+        "active": true,
+        "angle": 34.22492598692375,
+        "speed": 4,
+        "x": 973.6666666666825,
+        "y": 234,
+        "radius": 108,
+        "moveSpeed": 100,
+        "angularSpeed": 4,
+        "acceleration": 40
+      },
+      "dropped": false
+    }
+  ],
+  "images": {
+    "start": "3-1-5-measured-native-start.png",
+    "end": "3-1-5-measured-native-end.png"
+  },
+  "inputAudit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    }
+  ],
+  "end": "won",
+  "cause": "",
+  "completed": true,
+  "method": "Native trusted keyboard in production browser loop; no DOM key route or manual stepping.",
+  "referenceComplete": false
+}

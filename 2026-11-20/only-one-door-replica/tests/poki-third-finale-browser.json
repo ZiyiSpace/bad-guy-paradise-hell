@@ -1,0 +1,62 @@
+{
+  "images": [
+    {
+      "id": "3-8-final",
+      "status": "playing",
+      "player": {
+        "x": 78,
+        "y": 295
+      }
+    },
+    {
+      "id": "3-8-final",
+      "status": "playing",
+      "player": {
+        "x": 153,
+        "y": 253.375
+      }
+    },
+    {
+      "id": "3-8-final",
+      "status": "playing",
+      "player": {
+        "x": 78,
+        "y": 295
+      }
+    }
+  ],
+  "audit": [
+    {
+      "code": "ArrowRight",
+      "type": "keydown",
+      "trusted": true
+    },
+    {
+      "code": "ArrowRight",
+      "type": "keyup",
+      "trusted": true
+    },
+    {
+      "code": "Space",
+      "type": "keydown",
+      "trusted": true
+    },
+    {
+      "code": "Space",
+      "type": "keyup",
+      "trusted": true
+    },
+    {
+      "code": "KeyR",
+      "type": "keydown",
+      "trusted": true
+    },
+    {
+      "code": "KeyR",
+      "type": "keyup",
+      "trusted": true
+    }
+  ],
+  "method": "Actual local browser runtime, native direction/jump/R inputs.",
+  "fullRouteVerified": false
+}

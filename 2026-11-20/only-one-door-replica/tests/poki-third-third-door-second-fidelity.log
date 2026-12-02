@@ -1,0 +1,107 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "phase": 4,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.4250000000000005,
+          "x": 268.00000000000097,
+          "y": 223
+        },
+        {
+          "phase": 1,
+          "time": 1.5999999999999968,
+          "x": 498,
+          "y": 223
+        },
+        {
+          "phase": 2,
+          "time": 1.9499999999999955,
+          "x": 642,
+          "y": 331
+        },
+        {
+          "phase": 3,
+          "time": 1.9999999999999953,
+          "x": 642,
+          "y": 331
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "phase": 4,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.4250000000000005,
+          "x": 268.00000000000097,
+          "y": 223
+        },
+        {
+          "phase": 1,
+          "time": 1.5999999999999968,
+          "x": 498,
+          "y": 223
+        },
+        {
+          "phase": 2,
+          "time": 1.9499999999999955,
+          "x": 642,
+          "y": 331
+        },
+        {
+          "phase": 3,
+          "time": 1.9999999999999953,
+          "x": 642,
+          "y": 331
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "phase": 4,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.4250000000000005,
+          "x": 268.00000000000097,
+          "y": 223
+        },
+        {
+          "phase": 1,
+          "time": 1.5999999999999968,
+          "x": 498,
+          "y": 223
+        },
+        {
+          "phase": 2,
+          "time": 1.9499999999999955,
+          "x": 642,
+          "y": 331
+        },
+        {
+          "phase": 3,
+          "time": 1.9999999999999953,
+          "x": 642,
+          "y": 331
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "right input",
+    "walk into column barbs",
+    "pushed upper spike without jump",
+    "neutral does not trigger column"
+  ],
+  "referenceComplete": false
+}

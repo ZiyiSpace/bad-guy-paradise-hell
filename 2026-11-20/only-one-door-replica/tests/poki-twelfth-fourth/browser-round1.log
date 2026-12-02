@@ -1,0 +1,5 @@
+{ id: '2-12-4', variant: 'main', end: 'won', cause: '', phase: 13, x: 52.275000000000006, y: 155.25, time: 14.283333333333163, successor: undefined }
+{ id: '2-12-4', variant: 'high-return', end: 'dead', cause: 'projectile', phase: 10, x: 112.24999999999991, y: 88.9375, time: 15.924999999999736, successor: undefined }
+{ id: '2-12-4', variant: 'decoy', end: 'playing', cause: '', phase: 6, x: 513, y: 106.890625, time: 5.641666666666737, successor: undefined }
+{ passed: true, cases: 3 }
+

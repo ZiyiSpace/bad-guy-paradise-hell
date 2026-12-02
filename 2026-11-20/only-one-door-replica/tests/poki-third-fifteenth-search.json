@@ -1,0 +1,479 @@
+[
+  {
+    "id": "3-15-2",
+    "variant": {
+      "parkingY": 150
+    },
+    "status": "won",
+    "cause": "",
+    "time": 11.541666666666652,
+    "route": [
+      {
+        "brakeX": 440,
+        "jetBrakeY": 150,
+        "for": 9.5
+      },
+      {
+        "brakeX": 248,
+        "jetBrakeY": 190,
+        "untilStopX": 248
+      },
+      {
+        "holdX": 248,
+        "jetBrakeY": 259,
+        "for": 4
+      }
+    ]
+  },
+  {
+    "id": "3-15-2",
+    "variant": {
+      "parkingY": 155
+    },
+    "status": "won",
+    "cause": "",
+    "time": 11.541666666666652,
+    "route": [
+      {
+        "brakeX": 440,
+        "jetBrakeY": 155,
+        "for": 9.5
+      },
+      {
+        "brakeX": 248,
+        "jetBrakeY": 190,
+        "untilStopX": 248
+      },
+      {
+        "holdX": 248,
+        "jetBrakeY": 259,
+        "for": 4
+      }
+    ]
+  },
+  {
+    "id": "3-15-2",
+    "variant": {
+      "parkingY": 165
+    },
+    "status": "won",
+    "cause": "",
+    "time": 11.541666666666652,
+    "route": [
+      {
+        "brakeX": 440,
+        "jetBrakeY": 165,
+        "for": 9.5
+      },
+      {
+        "brakeX": 248,
+        "jetBrakeY": 190,
+        "untilStopX": 248
+      },
+      {
+        "holdX": 248,
+        "jetBrakeY": 259,
+        "for": 4
+      }
+    ]
+  },
+  {
+    "id": "3-15-2",
+    "variant": {
+      "parkingY": 180
+    },
+    "status": "dead",
+    "cause": "spike",
+    "time": 5.150000000000046,
+    "route": [
+      {
+        "brakeX": 440,
+        "jetBrakeY": 180,
+        "for": 9.5
+      },
+      {
+        "brakeX": 248,
+        "jetBrakeY": 190,
+        "untilStopX": 248
+      },
+      {
+        "holdX": 248,
+        "jetBrakeY": 259,
+        "for": 4
+      }
+    ]
+  },
+  {
+    "id": "3-15-5",
+    "variant": {
+      "leftWait": 5
+    },
+    "status": "dead",
+    "cause": "fall",
+    "time": 19.999999999999506,
+    "route": [
+      {
+        "brakeX": 36,
+        "untilStopX": 36
+      },
+      {
+        "holdX": 36,
+        "for": 5
+      },
+      {
+        "brakeX": 142,
+        "untilStopX": 142
+      },
+      {
+        "holdX": 142,
+        "for": 5
+      }
+    ]
+  },
+  {
+    "id": "3-15-5",
+    "variant": {
+      "leftWait": 5.5
+    },
+    "status": "dead",
+    "cause": "fall",
+    "time": 19.999999999999506,
+    "route": [
+      {
+        "brakeX": 36,
+        "untilStopX": 36
+      },
+      {
+        "holdX": 36,
+        "for": 5.5
+      },
+      {
+        "brakeX": 142,
+        "untilStopX": 142
+      },
+      {
+        "holdX": 142,
+        "for": 5
+      }
+    ]
+  },
+  {
+    "id": "3-15-5",
+    "variant": {
+      "leftWait": 6
+    },
+    "status": "dead",
+    "cause": "fall",
+    "time": 19.999999999999506,
+    "route": [
+      {
+        "brakeX": 36,
+        "untilStopX": 36
+      },
+      {
+        "holdX": 36,
+        "for": 6
+      },
+      {
+        "brakeX": 142,
+        "untilStopX": 142
+      },
+      {
+        "holdX": 142,
+        "for": 5
+      }
+    ]
+  },
+  {
+    "id": "3-15-5",
+    "variant": {
+      "leftWait": 7
+    },
+    "status": "dead",
+    "cause": "fall",
+    "time": 19.999999999999506,
+    "route": [
+      {
+        "brakeX": 36,
+        "untilStopX": 36
+      },
+      {
+        "holdX": 36,
+        "for": 7
+      },
+      {
+        "brakeX": 142,
+        "untilStopX": 142
+      },
+      {
+        "holdX": 142,
+        "for": 5
+      }
+    ]
+  },
+  {
+    "id": "3-15-4",
+    "variant": {
+      "strategy": "upper-stair"
+    },
+    "status": "playing",
+    "cause": "",
+    "time": 68.5666666666673,
+    "phase": 6,
+    "player": {
+      "x": 678,
+      "y": 218.59999999999735
+    },
+    "route": [
+      {
+        "brakeX": 296,
+        "jetBrakeY": 259,
+        "for": 4.3
+      },
+      {
+        "brakeX": 320,
+        "jetBrakeY": 200,
+        "for": 4.8
+      },
+      {
+        "brakeX": 328,
+        "jetBrakeY": 259,
+        "for": 9.3
+      },
+      {
+        "brakeX": 328,
+        "jetBrakeY": 160,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 3.6
+      },
+      {
+        "brakeX": 676,
+        "jetBrakeY": 160,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 676,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 676,
+        "jetBrakeY": 219,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 1.9
+      },
+      {
+        "brakeX": 716,
+        "jetBrakeY": 219,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 716,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 716,
+        "jetBrakeY": 272,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 1.9
+      },
+      {
+        "brakeX": 732,
+        "jetBrakeY": 272,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 732,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 732,
+        "jetBrakeY": 282,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 3
+      }
+    ]
+  },
+  {
+    "id": "3-15-4",
+    "variant": {
+      "strategy": "upper-right"
+    },
+    "status": "playing",
+    "cause": "",
+    "time": 75.35000000000603,
+    "phase": 8,
+    "player": {
+      "x": 719,
+      "y": 272.6000000000022
+    },
+    "route": [
+      {
+        "brakeX": 296,
+        "jetBrakeY": 259,
+        "for": 4.3
+      },
+      {
+        "brakeX": 320,
+        "jetBrakeY": 200,
+        "for": 4.8
+      },
+      {
+        "brakeX": 328,
+        "jetBrakeY": 259,
+        "for": 9.3
+      },
+      {
+        "brakeX": 328,
+        "jetBrakeY": 160,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 3.6
+      },
+      {
+        "brakeX": 784,
+        "jetBrakeY": 160,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 784,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 784,
+        "jetBrakeY": 219,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 1.9
+      },
+      {
+        "brakeX": 716,
+        "jetBrakeY": 219,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 716,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 716,
+        "jetBrakeY": 272,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 1.9
+      },
+      {
+        "brakeX": 732,
+        "jetBrakeY": 272,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 732,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 732,
+        "jetBrakeY": 282,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 3
+      }
+    ]
+  },
+  {
+    "id": "3-15-4",
+    "variant": {
+      "strategy": "lower-stair"
+    },
+    "status": "dead",
+    "cause": "saw",
+    "time": 23.033333333332667,
+    "phase": 3,
+    "player": {
+      "x": 500.3000000000063,
+      "y": 281.47499999999985
+    },
+    "route": [
+      {
+        "brakeX": 296,
+        "jetBrakeY": 259,
+        "for": 4.3
+      },
+      {
+        "brakeX": 320,
+        "jetBrakeY": 200,
+        "for": 4.8
+      },
+      {
+        "brakeX": 328,
+        "jetBrakeY": 259,
+        "for": 9.3
+      },
+      {
+        "brakeX": 560,
+        "jetBrakeY": 281,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 560,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 604,
+        "jetBrakeY": 281,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 604,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 604,
+        "jetBrakeY": 250,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 1.3
+      },
+      {
+        "brakeX": 676,
+        "jetBrakeY": 250,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 676,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 676,
+        "jetBrakeY": 219,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 1.3
+      },
+      {
+        "brakeX": 716,
+        "jetBrakeY": 219,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 716,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 716,
+        "jetBrakeY": 272,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 1.9
+      },
+      {
+        "brakeX": 732,
+        "jetBrakeY": 272,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "untilStopX": 732,
+        "stopTolerance": 0.5
+      },
+      {
+        "brakeX": 732,
+        "jetBrakeY": 282,
+        "brakeTolerance": 0.3,
+        "jetTolerance": 0.2,
+        "for": 3
+      }
+    ]
+  }
+]

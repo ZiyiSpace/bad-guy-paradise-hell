@@ -1,0 +1,231 @@
+{
+  "before": {
+    "status": "playing",
+    "time": 0.025,
+    "player": {
+      "x": 222,
+      "y": 366,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "entry-beam",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "audit": []
+  },
+  "moved": {
+    "status": "playing",
+    "time": 0.275,
+    "player": {
+      "x": 177.75,
+      "y": 366,
+      "w": 12,
+      "h": 30,
+      "vx": -180,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "entry-beam",
+      "face": -1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0.24999999999999997,
+      "landT": 0,
+      "size": "normal"
+    },
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "audit": [
+      {
+        "type": "keydown",
+        "code": "ArrowLeft",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowLeft",
+        "trusted": true
+      }
+    ]
+  },
+  "jumped": {
+    "status": "playing",
+    "time": 0.45000000000000057,
+    "player": {
+      "x": 177,
+      "y": 321.375,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": -105,
+      "onGround": false,
+      "groundId": null,
+      "face": -1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "audit": [
+      {
+        "type": "keydown",
+        "code": "ArrowLeft",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowLeft",
+        "trusted": true
+      },
+      {
+        "type": "keydown",
+        "code": "Space",
+        "trusted": true
+      }
+    ]
+  },
+  "landed": {
+    "status": "playing",
+    "time": 1.4499999999999973,
+    "player": {
+      "x": 177,
+      "y": 366,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "entry-beam",
+      "face": -1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "audit": [
+      {
+        "type": "keydown",
+        "code": "ArrowLeft",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowLeft",
+        "trusted": true
+      },
+      {
+        "type": "keydown",
+        "code": "Space",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "Space",
+        "trusted": true
+      }
+    ]
+  },
+  "reset": {
+    "status": "playing",
+    "time": 0,
+    "player": {
+      "x": 222,
+      "y": 366,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "audit": [
+      {
+        "type": "keydown",
+        "code": "ArrowLeft",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowLeft",
+        "trusted": true
+      },
+      {
+        "type": "keydown",
+        "code": "Space",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "Space",
+        "trusted": true
+      },
+      {
+        "type": "keydown",
+        "code": "KeyR",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "KeyR",
+        "trusted": true
+      }
+    ]
+  }
+}

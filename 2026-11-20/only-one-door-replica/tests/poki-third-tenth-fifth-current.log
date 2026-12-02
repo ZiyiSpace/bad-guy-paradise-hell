@@ -1,0 +1,12 @@
+{
+  results: [
+    { hz: 30, time: 7.266666666666651 },
+    { hz: 60, time: 7.316666666666646 },
+    { hz: 120, time: 7.341666666666821 }
+  ],
+  comparison: {
+    noJumpCannotPass: true,
+    stayRightDies: true,
+    jumpNotReset: 'Guide801.6..801.9 continuous ascent; lower traps persist.'
+  }
+}

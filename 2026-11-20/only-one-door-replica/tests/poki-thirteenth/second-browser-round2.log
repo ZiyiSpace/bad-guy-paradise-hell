@@ -1,0 +1,5 @@
+{ id: '2-13-2', variant: 'left-straight', end: 'dead', cause: 'spike', phase: 0, x: 515.25, y: 258, time: 2.3249999999999944, successor: undefined }
+{ id: '2-13-2', variant: 'no-toe-jump', end: 'won', cause: '', phase: 10, x: 95.25, y: 258, time: 6.758333333333459, successor: undefined }
+{ id: '2-13-1', variant: 'continuous', end: 'won', cause: '', phase: 11, x: 95.25, y: 258, time: 6.758333333333459, successor: '2-13-3' }
+{ passed: true, cases: 3 }
+

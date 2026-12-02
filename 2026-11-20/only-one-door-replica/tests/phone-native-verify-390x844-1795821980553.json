@@ -1,0 +1,441 @@
+{
+  "results": [
+    {
+      "reached": true,
+      "label": "ready",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 0.025,
+      "player": {
+        "x": 150,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "reached": true,
+      "label": "direct walk dies",
+      "id": "1-1-1",
+      "status": "dead",
+      "statusT": 0,
+      "player": {
+        "x": 679.6111111111113,
+        "y": 603.2222222222223,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "reached": true,
+      "label": "retry delay",
+      "id": "1-1-1",
+      "status": "dead",
+      "statusT": 0.7083333333333333,
+      "player": {
+        "x": 679.6111111111113,
+        "y": 603.2222222222223,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "label": "touch retry",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 0.275,
+      "player": {
+        "x": 150,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "reached": true,
+      "label": "ready after retry",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 0.3416666666666669,
+      "player": {
+        "x": 150,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "reached": true,
+      "label": "approach pit",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 1.549999999999997,
+      "player": {
+        "x": 616.9444444444445,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "reached": true,
+      "label": "cross pit with two fingers",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 1.6833333333333298,
+      "player": {
+        "x": 670.2777777777784,
+        "y": 288.41666666666663,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": true
+      },
+      "active": [
+        "right",
+        "jump"
+      ]
+    },
+    {
+      "label": "two fingers held",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 1.6833333333333298,
+      "player": {
+        "x": 670.2777777777784,
+        "y": 288.41666666666663,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": true
+      },
+      "active": [
+        "right",
+        "jump"
+      ]
+    },
+    {
+      "label": "jump finger released",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 1.716666666666663,
+      "player": {
+        "x": 683.6111111111119,
+        "y": 284.25,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "reached": true,
+      "label": "stop at the door",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 1.8083333333333294,
+      "player": {
+        "x": 720.277777777779,
+        "y": 294.865,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "reached": true,
+      "label": "native touch wins first room",
+      "id": "1-1-1",
+      "status": "won",
+      "statusT": 0.008333333333333333,
+      "player": {
+        "x": 743.3333333333347,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "reached": true,
+      "label": "ordinary next-room transition",
+      "id": "1-1-2",
+      "status": "playing",
+      "statusT": 0,
+      "player": {
+        "x": 223,
+        "y": 331,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "label": "all fingers released",
+      "id": "1-1-2",
+      "status": "playing",
+      "statusT": 0,
+      "player": {
+        "x": 223,
+        "y": 331,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "label": "one of two direction fingers released",
+      "id": "1-1-2",
+      "status": "playing",
+      "statusT": 0.09999999999999999,
+      "player": {
+        "x": 249.9444444444445,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "label": "keyboard released while touch held",
+      "id": "1-1-2",
+      "status": "playing",
+      "statusT": 0.09999999999999999,
+      "player": {
+        "x": 249.9444444444445,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "label": "touch cancelled",
+      "id": "1-1-2",
+      "status": "playing",
+      "statusT": 0.13333333333333333,
+      "player": {
+        "x": 263.2777777777778,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "layout": {
+        "viewport": [
+          390,
+          844
+        ],
+        "canvas": {
+          "x": 11,
+          "y": 78,
+          "width": 368,
+          "height": 207,
+          "top": 78,
+          "right": 379,
+          "bottom": 285,
+          "left": 11
+        },
+        "stage": {
+          "x": 10,
+          "y": 77,
+          "width": 370,
+          "height": 209,
+          "top": 77,
+          "right": 380,
+          "bottom": 286,
+          "left": 10
+        },
+        "buttons": [
+          {
+            "key": "left",
+            "x": 20,
+            "y": 314,
+            "width": 64,
+            "height": 64,
+            "top": 314,
+            "right": 84,
+            "bottom": 378,
+            "left": 20
+          },
+          {
+            "key": "right",
+            "x": 99.27999877929688,
+            "y": 315.2799987792969,
+            "width": 61.44000244140625,
+            "height": 61.44000244140625,
+            "top": 315.2799987792969,
+            "right": 160.72000122070312,
+            "bottom": 376.7200012207031,
+            "left": 99.27999877929688
+          },
+          {
+            "key": "jump",
+            "x": 294,
+            "y": 302,
+            "width": 76,
+            "height": 76,
+            "top": 302,
+            "right": 370,
+            "bottom": 378,
+            "left": 294
+          }
+        ],
+        "overflow": 0
+      }
+    }
+  ],
+  "audit": [
+    {
+      "type": "pointerdown",
+      "pointerId": 14,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 14,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerdown",
+      "pointerId": 15,
+      "trusted": true,
+      "target": "jump"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 15,
+      "trusted": true,
+      "target": "jump"
+    },
+    {
+      "type": "pointerdown",
+      "pointerId": 16,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerdown",
+      "pointerId": 17,
+      "trusted": true,
+      "target": "jump"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 17,
+      "trusted": true,
+      "target": "jump"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 16,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerdown",
+      "pointerId": 18,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerdown",
+      "pointerId": 19,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 19,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointercancel",
+      "pointerId": 18,
+      "trusted": true,
+      "target": "right"
+    }
+  ]
+}

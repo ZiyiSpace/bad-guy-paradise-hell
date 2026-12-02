@@ -1,0 +1,313 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "time": 17.291666666666327,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.2833333333333334,
+          "x": 474,
+          "y": 367,
+          "ground": "bar-4",
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 1.8999999999999957,
+          "x": 764.25,
+          "y": 367,
+          "ground": "right-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 3.1583333333333248,
+          "x": 774,
+          "y": 245.37500000000003,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 6.491666666666779,
+          "x": 174.75,
+          "y": 344.125,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 7.150000000000145,
+          "x": 174,
+          "y": 245.37500000000003,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 10.025000000000071,
+          "x": 690.75,
+          "y": 366.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 11.191666666666672,
+          "x": 485.25,
+          "y": 236.50000000000003,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 11.824999999999969,
+          "x": 594.75,
+          "y": 76,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 12.124999999999952,
+          "x": 609,
+          "y": 91,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 14.083333333333174,
+          "x": 257.25,
+          "y": 366.3125,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 15.249999999999774,
+          "x": 462.75,
+          "y": 225.43750000000003,
+          "ground": null,
+          "status": "playing"
+        }
+      ],
+      "buttonTimes": [
+        3.1583333333333248,
+        7.150000000000145,
+        9.925000000000077,
+        13.98333333333318
+      ],
+      "reset": true
+    },
+    {
+      "hz": 60,
+      "time": 17.291666666666327,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.2833333333333334,
+          "x": 474,
+          "y": 367,
+          "ground": "bar-4",
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 1.8999999999999957,
+          "x": 764.25,
+          "y": 367,
+          "ground": "right-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 3.1583333333333248,
+          "x": 774,
+          "y": 245.37500000000003,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 6.491666666666779,
+          "x": 174.75,
+          "y": 344.125,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 7.150000000000145,
+          "x": 174,
+          "y": 245.37500000000003,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 10.025000000000071,
+          "x": 690.75,
+          "y": 366.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 11.191666666666672,
+          "x": 485.25,
+          "y": 236.50000000000003,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 11.824999999999969,
+          "x": 594.75,
+          "y": 76,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 12.124999999999952,
+          "x": 609,
+          "y": 91,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 14.083333333333174,
+          "x": 257.25,
+          "y": 366.3125,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 15.249999999999774,
+          "x": 462.75,
+          "y": 225.43750000000003,
+          "ground": null,
+          "status": "playing"
+        }
+      ],
+      "buttonTimes": [
+        3.1583333333333248,
+        7.150000000000145,
+        9.925000000000077,
+        13.98333333333318
+      ],
+      "reset": true
+    },
+    {
+      "hz": 120,
+      "time": 17.291666666666327,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.2833333333333334,
+          "x": 474,
+          "y": 367,
+          "ground": "bar-4",
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 1.8999999999999957,
+          "x": 764.25,
+          "y": 367,
+          "ground": "right-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 3.1583333333333248,
+          "x": 774,
+          "y": 245.37500000000003,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 6.491666666666779,
+          "x": 174.75,
+          "y": 344.125,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 7.150000000000145,
+          "x": 174,
+          "y": 245.37500000000003,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 10.025000000000071,
+          "x": 690.75,
+          "y": 366.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 11.191666666666672,
+          "x": 485.25,
+          "y": 236.50000000000003,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 11.824999999999969,
+          "x": 594.75,
+          "y": 76,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 12.124999999999952,
+          "x": 609,
+          "y": 91,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 14.083333333333174,
+          "x": 257.25,
+          "y": 366.3125,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 15.249999999999774,
+          "x": 462.75,
+          "y": 225.43750000000003,
+          "ground": null,
+          "status": "playing"
+        }
+      ],
+      "buttonTimes": [
+        3.1583333333333248,
+        7.150000000000145,
+        9.925000000000077,
+        13.98333333333318
+      ],
+      "reset": true
+    }
+  ],
+  "comparisons": [
+    "continuous Right",
+    "unpressed hatch",
+    "immediate left after third button"
+  ],
+  "exactFidelityVerified": false
+}

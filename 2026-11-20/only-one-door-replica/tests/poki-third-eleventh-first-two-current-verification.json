@@ -1,0 +1,58 @@
+{
+  "scope": "Guide reconstruction, not original source fidelity.",
+  "routes": [
+    {
+      "stage": 1,
+      "hz": 30,
+      "won": true,
+      "reset": true
+    },
+    {
+      "stage": 1,
+      "hz": 60,
+      "won": true,
+      "reset": true
+    },
+    {
+      "stage": 1,
+      "hz": 120,
+      "won": true,
+      "reset": true
+    },
+    {
+      "stage": 2,
+      "hz": 30,
+      "won": true,
+      "reset": true
+    },
+    {
+      "stage": 2,
+      "hz": 60,
+      "won": true,
+      "reset": true
+    },
+    {
+      "stage": 2,
+      "hz": 120,
+      "won": true,
+      "reset": true
+    }
+  ],
+  "comparisons": [
+    {
+      "stage": 1,
+      "idleDies": true,
+      "missedFirstJumpDies": true
+    },
+    {
+      "stage": 2,
+      "idleDies": true,
+      "missedFirstJumpDies": true
+    },
+    {
+      "earlyJumpAt300Fails": true,
+      "correctedJumpAt258Wins": true
+    }
+  ],
+  "invertedAndNormalGroundContact": true
+}

@@ -1,0 +1,457 @@
+{
+  "method": "Ordinary input on isolated flat support; compare visible y at equal sprite-center x, no source engine access.",
+  "results": [
+    {
+      "stage": 1,
+      "source": "poki14-1-door-spike-complete-route.json",
+      "samples": [
+        {
+          "frame": 65,
+          "x": 453,
+          "y": 313
+        },
+        {
+          "frame": 66,
+          "x": 472,
+          "y": 292
+        },
+        {
+          "frame": 67,
+          "x": 478,
+          "y": 290
+        },
+        {
+          "frame": 68,
+          "x": 484,
+          "y": 292
+        },
+        {
+          "frame": 69,
+          "x": 490,
+          "y": 295
+        },
+        {
+          "frame": 70,
+          "x": 499,
+          "y": 304
+        },
+        {
+          "frame": 71,
+          "x": 502,
+          "y": 308
+        },
+        {
+          "frame": 72,
+          "x": 508,
+          "y": 317
+        },
+        {
+          "frame": 73,
+          "x": 514,
+          "y": 328
+        }
+      ],
+      "candidates": [
+        {
+          "runSpeed": 360,
+          "jumpSpeed": 800,
+          "gravity": 8000,
+          "maxFall": 1900,
+          "matched_samples": 9,
+          "rmse_visible_y": 3.4108275910645527
+        },
+        {
+          "runSpeed": 400,
+          "jumpSpeed": 800,
+          "gravity": 8000,
+          "maxFall": 1900,
+          "matched_samples": 9,
+          "rmse_visible_y": 4.703922421278011
+        },
+        {
+          "runSpeed": 440,
+          "jumpSpeed": 800,
+          "gravity": 8000,
+          "maxFall": 1900,
+          "matched_samples": 9,
+          "rmse_visible_y": 8.737825254482718
+        }
+      ],
+      "selected": {
+        "runSpeed": 360,
+        "jumpSpeed": 800,
+        "gravity": 8000,
+        "maxFall": 1900,
+        "matched_samples": 9,
+        "rmse_visible_y": 3.4108275910645527
+      }
+    },
+    {
+      "stage": 2,
+      "source": "poki14-2-rise-before-door-step.json",
+      "samples": [
+        {
+          "frame": 4,
+          "x": 63.5,
+          "y": 352
+        },
+        {
+          "frame": 5,
+          "x": 73,
+          "y": 337
+        },
+        {
+          "frame": 6,
+          "x": 79,
+          "y": 328
+        },
+        {
+          "frame": 7,
+          "x": 85,
+          "y": 319
+        },
+        {
+          "frame": 8,
+          "x": 91,
+          "y": 311
+        },
+        {
+          "frame": 9,
+          "x": 100,
+          "y": 299
+        },
+        {
+          "frame": 10,
+          "x": 109,
+          "y": 287
+        },
+        {
+          "frame": 11,
+          "x": 127.5,
+          "y": 267
+        },
+        {
+          "frame": 12,
+          "x": 137,
+          "y": 258
+        },
+        {
+          "frame": 13,
+          "x": 143,
+          "y": 253
+        },
+        {
+          "frame": 14,
+          "x": 149,
+          "y": 247
+        },
+        {
+          "frame": 15,
+          "x": 155,
+          "y": 243
+        },
+        {
+          "frame": 16,
+          "x": 161,
+          "y": 238
+        },
+        {
+          "frame": 17,
+          "x": 170,
+          "y": 232
+        },
+        {
+          "frame": 18,
+          "x": 176.5,
+          "y": 229
+        },
+        {
+          "frame": 19,
+          "x": 182.5,
+          "y": 225
+        },
+        {
+          "frame": 20,
+          "x": 188.5,
+          "y": 223
+        },
+        {
+          "frame": 21,
+          "x": 195,
+          "y": 220
+        },
+        {
+          "frame": 22,
+          "x": 201,
+          "y": 218
+        },
+        {
+          "frame": 23,
+          "x": 207,
+          "y": 216
+        },
+        {
+          "frame": 24,
+          "x": 210,
+          "y": 215
+        },
+        {
+          "frame": 25,
+          "x": 216,
+          "y": 214
+        },
+        {
+          "frame": 26,
+          "x": 222,
+          "y": 213
+        },
+        {
+          "frame": 27,
+          "x": 231,
+          "y": 212
+        },
+        {
+          "frame": 28,
+          "x": 237.5,
+          "y": 212
+        },
+        {
+          "frame": 29,
+          "x": 243.5,
+          "y": 212
+        },
+        {
+          "frame": 30,
+          "x": 246.5,
+          "y": 212
+        },
+        {
+          "frame": 31,
+          "x": 252.5,
+          "y": 213
+        },
+        {
+          "frame": 32,
+          "x": 258.5,
+          "y": 215
+        },
+        {
+          "frame": 33,
+          "x": 268,
+          "y": 217
+        },
+        {
+          "frame": 34,
+          "x": 274,
+          "y": 219
+        },
+        {
+          "frame": 35,
+          "x": 280,
+          "y": 221
+        },
+        {
+          "frame": 36,
+          "x": 283,
+          "y": 223
+        },
+        {
+          "frame": 37,
+          "x": 289,
+          "y": 225
+        },
+        {
+          "frame": 38,
+          "x": 295,
+          "y": 229
+        },
+        {
+          "frame": 39,
+          "x": 301.5,
+          "y": 232
+        },
+        {
+          "frame": 40,
+          "x": 313.5,
+          "y": 240
+        },
+        {
+          "frame": 41,
+          "x": 319.5,
+          "y": 244
+        },
+        {
+          "frame": 42,
+          "x": 329,
+          "y": 249
+        }
+      ],
+      "candidates": [
+        {
+          "runSpeed": 400,
+          "jumpSpeed": 650,
+          "gravity": 1100,
+          "maxFall": 240,
+          "matched_samples": 39,
+          "rmse_visible_y": 29.879045591891114
+        },
+        {
+          "runSpeed": 400,
+          "jumpSpeed": 650,
+          "gravity": 1350,
+          "maxFall": 240,
+          "matched_samples": 39,
+          "rmse_visible_y": 2.7297496670681025
+        },
+        {
+          "runSpeed": 400,
+          "jumpSpeed": 650,
+          "gravity": 1600,
+          "maxFall": 240,
+          "matched_samples": 39,
+          "rmse_visible_y": 26.46327156845667
+        }
+      ],
+      "selected": {
+        "runSpeed": 400,
+        "jumpSpeed": 650,
+        "gravity": 1350,
+        "maxFall": 240,
+        "matched_samples": 39,
+        "rmse_visible_y": 2.7297496670681025
+      }
+    },
+    {
+      "stage": 3,
+      "source": "poki14-3-middle-end-button-return.json",
+      "samples": [
+        {
+          "frame": 39,
+          "x": 669.5,
+          "y": 229
+        },
+        {
+          "frame": 40,
+          "x": 706.5,
+          "y": 218
+        },
+        {
+          "frame": 41,
+          "x": 719,
+          "y": 221
+        }
+      ],
+      "candidates": [
+        {
+          "runSpeed": 400,
+          "jumpSpeed": 800,
+          "gravity": 8000,
+          "maxFall": 1900,
+          "matched_samples": 3,
+          "rmse_visible_y": 32.48678506260206
+        },
+        {
+          "runSpeed": 800,
+          "jumpSpeed": 800,
+          "gravity": 8000,
+          "maxFall": 1900,
+          "matched_samples": 3,
+          "rmse_visible_y": 2.9822110621031097
+        },
+        {
+          "runSpeed": 1000,
+          "jumpSpeed": 800,
+          "gravity": 8000,
+          "maxFall": 1900,
+          "matched_samples": 3,
+          "rmse_visible_y": 4.112200945524165
+        }
+      ],
+      "selected": {
+        "runSpeed": 800,
+        "jumpSpeed": 800,
+        "gravity": 8000,
+        "maxFall": 1900,
+        "matched_samples": 3,
+        "rmse_visible_y": 2.9822110621031097
+      }
+    },
+    {
+      "stage": 5,
+      "source": "poki14-5-emerging-right-platform-complete-route.json",
+      "samples": [
+        {
+          "frame": 40,
+          "x": 676,
+          "y": 142
+        },
+        {
+          "frame": 41,
+          "x": 670,
+          "y": 136
+        },
+        {
+          "frame": 42,
+          "x": 664,
+          "y": 136
+        },
+        {
+          "frame": 43,
+          "x": 658,
+          "y": 142
+        },
+        {
+          "frame": 44,
+          "x": 652,
+          "y": 152
+        },
+        {
+          "frame": 45,
+          "x": 646,
+          "y": 168
+        },
+        {
+          "frame": 46,
+          "x": 640,
+          "y": 188
+        }
+      ],
+      "candidates": [
+        {
+          "runSpeed": 360,
+          "jumpSpeed": 565,
+          "gravity": 8000,
+          "maxFall": 1900,
+          "matched_samples": 7,
+          "rmse_visible_y": 21.669830863781623
+        },
+        {
+          "runSpeed": 360,
+          "jumpSpeed": 565,
+          "gravity": 12000,
+          "maxFall": 1900,
+          "matched_samples": 7,
+          "rmse_visible_y": 7.165559161380085
+        },
+        {
+          "runSpeed": 360,
+          "jumpSpeed": 565,
+          "gravity": 16000,
+          "maxFall": 1900,
+          "matched_samples": 7,
+          "rmse_visible_y": 10.847894162469576
+        }
+      ],
+      "selected": {
+        "runSpeed": 360,
+        "jumpSpeed": 565,
+        "gravity": 12000,
+        "maxFall": 1900,
+        "matched_samples": 7,
+        "rmse_visible_y": 7.165559161380085
+      }
+    }
+  ],
+  "caveat": "Animation/body-center offsets and input-edge latency affect fit. This compares trajectory curvature, not absolute source frame timing or all colliders.",
+  "ready_for_1_to_1": false
+}

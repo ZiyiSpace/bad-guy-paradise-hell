@@ -1,0 +1,17 @@
+{
+  "source": "poki2-final-continuous-saw-run-r96-0-entry.png",
+  "current": "entrance-current.png",
+  "bounds": [
+    0,
+    80,
+    960,
+    540
+  ],
+  "solid": [
+    20,
+    6,
+    45
+  ],
+  "different_pixels": 0,
+  "actor_HUD_physics_not_tested": true
+}

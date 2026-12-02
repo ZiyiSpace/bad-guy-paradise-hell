@@ -1,0 +1,43 @@
+/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-finale-terrain-comparison.json
+[
+  {
+    "id": "1-16-1",
+    "source": "poki16-1-safe-wait-whole-trap-sequence-0-initial.png",
+    "local": "1-16-1-finale-start.png",
+    "terrain_iou": 0.9999452335787865,
+    "changed_pixels": 22,
+    "difference": "poki-finale-terrain-1-difference.png"
+  },
+  {
+    "id": "1-16-2",
+    "source": "poki16-2-direct-floor-probe-0-initial.png",
+    "local": "1-16-2-finale-start.png",
+    "terrain_iou": 0.999880420485058,
+    "changed_pixels": 22,
+    "difference": "poki-finale-terrain-2-difference.png"
+  },
+  {
+    "id": "1-16-3",
+    "source": "poki16-2-independent-successor-16-3-0-next-stage-initial.png",
+    "local": "1-16-3-finale-start.png",
+    "terrain_iou": 0.9954808345236144,
+    "changed_pixels": 386,
+    "difference": "poki-finale-terrain-3-difference.png"
+  },
+  {
+    "id": "1-16-4",
+    "source": "poki16-4-delayed-last-wall-wrap-0-retry-idle.png",
+    "local": "1-16-4-finale-start.png",
+    "terrain_iou": 0.9993865194313302,
+    "changed_pixels": 46,
+    "difference": "poki-finale-terrain-4-difference.png"
+  },
+  {
+    "id": "1-16-5",
+    "source": "poki16-4-independent-successor-16-5-0-next-stage-initial.png",
+    "local": "1-16-5-finale-start.png",
+    "terrain_iou": 0.9975974350774479,
+    "changed_pixels": 586,
+    "difference": "poki-finale-terrain-5-difference.png"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "status": "won",
+  "time": 5.333333333333388,
+  "route": [
+    {
+      "run": "right",
+      "for": 0.7
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.1
+    },
+    {
+      "run": "right",
+      "for": 0.2
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.2
+    },
+    {
+      "run": "right",
+      "for": 0.1
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.3
+    },
+    {
+      "run": "right",
+      "for": 0.1
+    },
+    {
+      "run": "left",
+      "for": 0.4
+    },
+    {
+      "run": "left",
+      "jump": true,
+      "for": 0.1
+    },
+    {
+      "run": "left",
+      "for": 1
+    },
+    {
+      "run": "left",
+      "jump": true,
+      "for": 0.2
+    },
+    {
+      "run": "left",
+      "for": 0.2
+    },
+    {
+      "run": "right",
+      "for": 0.2
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.2
+    },
+    {
+      "run": "right",
+      "for": 0.1
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.3
+    },
+    {
+      "run": "right",
+      "for": 0.2
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.1
+    },
+    {
+      "run": "right",
+      "for": 0.7
+    }
+  ]
+}

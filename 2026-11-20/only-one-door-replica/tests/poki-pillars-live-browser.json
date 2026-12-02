@@ -1,0 +1,52 @@
+{
+  "spikePixels": {
+    "peak": [
+      204,
+      132,
+      5
+    ],
+    "besidePeak": [
+      247,
+      198,
+      79
+    ],
+    "floor": [
+      204,
+      132,
+      5
+    ],
+    "background": [
+      247,
+      198,
+      79
+    ]
+  },
+  "nativeFinal": {
+    "refuge": {
+      "status": "playing",
+      "player": {
+        "x": 306,
+        "y": 331,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "room-floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal"
+      },
+      "wallX": 318
+    },
+    "exit": {
+      "status": "won",
+      "id": "1-3-5",
+      "completed": true
+    }
+  }
+}

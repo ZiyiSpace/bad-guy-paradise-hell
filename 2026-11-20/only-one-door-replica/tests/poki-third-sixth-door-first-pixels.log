@@ -1,0 +1,57 @@
+[
+  {
+    "case": "initial",
+    "source": "poki3-sixth-door-first-native-r7-back-jump-teeth-0-entry.png",
+    "compared": 491155,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "moving floor, all blocks, exit support, final block teeth",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "moving",
+    "source": "poki3-sixth-door-first-native-r7-back-jump-teeth-10-floor-ready-0.png",
+    "compared": 489315,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "moving floor, all blocks, exit support, final block teeth",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "second-shifted",
+    "source": "poki3-sixth-door-first-native-r7-back-jump-teeth-30-frame-252.png",
+    "compared": 489209,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "moving floor, all blocks, exit support, final block teeth",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "teeth-raised",
+    "source": "poki3-sixth-door-first-native-r7-back-jump-teeth-49-frame-420.png",
+    "compared": 489180,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "moving floor, all blocks, exit support, final block teeth",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "final",
+    "source": "poki3-sixth-door-first-native-r7-back-jump-teeth-59-frame-480.png",
+    "compared": 489405,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "moving floor, all blocks, exit support, final block teeth",
+    "timingExact": false,
+    "referenceComplete": false
+  }
+]

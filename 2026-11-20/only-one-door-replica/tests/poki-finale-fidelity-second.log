@@ -1,0 +1,93 @@
+{
+  "count": 16,
+  "checks": [
+    "All five complete routes reach the door",
+    "First main route lures both saws, survives a return portal and jumps the left pit",
+    "Jumping under the lowest ceiling cannot clear the saw",
+    "The long platform punishes direct walking into its first cut",
+    "Second route is pushed left, then restores the extra tile and reaches the shifted door",
+    "Ground markers one and two are harmless; the third approach is a ground trap",
+    "Rising tile bounces without held jump and three hidden steps supply support",
+    "Third route uses one upper and three lower transports with the recorded arrival offsets",
+    "Running right after the upper arrival misses repeated lower transports",
+    "Six beam buttons activate in order and reveal three trap groups",
+    "Direct beam traversal without the six-button detour loses to a saw",
+    "Walking straight along the underside after the fourth button hits the new left spikes",
+    "A longer final delay meets the returning upper saw",
+    "Six slowing buttons all fire before the return; continuing right meets the giant",
+    "Restart restores all initial doors, buttons, saws, portals and physics",
+    "Unnumbered finale rejection transports rather than killing and exposes the purple door"
+  ],
+  "traces": [
+    {
+      "id": "1-16-1",
+      "status": "won",
+      "time": 12.099999999999953,
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "portals": [
+        [
+          "return-portal",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "1-16-2",
+      "status": "won",
+      "time": 7.933333333333517,
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "portals": []
+    },
+    {
+      "id": "1-16-3",
+      "status": "won",
+      "time": 6.51666666666678,
+      "events": [
+        true,
+        true
+      ],
+      "portals": [
+        [
+          "upper-portal",
+          1
+        ],
+        [
+          "lower-portal",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "1-16-4",
+      "status": "won",
+      "time": 23.091666666665997,
+      "events": [],
+      "portals": []
+    },
+    {
+      "id": "1-16-5",
+      "status": "won",
+      "time": 13.608333333333201,
+      "events": [
+        true
+      ],
+      "portals": []
+    }
+  ],
+  "ready_for_1_to_1": false
+}

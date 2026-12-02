@@ -1,0 +1,99 @@
+{
+  power: 660,
+  hz: 30,
+  status: 'won',
+  t: 25.33333333333375,
+  phase: 33,
+  cause: '',
+  x: 714,
+  y: 223,
+  bounces: [ 1, 0 ]
+}
+{
+  power: 660,
+  hz: 60,
+  status: 'won',
+  t: 25.299999999999844,
+  phase: 33,
+  cause: '',
+  x: 711,
+  y: 223,
+  bounces: [ 1, 0 ]
+}
+{
+  power: 660,
+  hz: 120,
+  status: 'won',
+  t: 25.299999999999205,
+  phase: 33,
+  cause: '',
+  x: 708.75,
+  y: 223,
+  bounces: [ 1, 0 ]
+}
+{
+  power: 680,
+  hz: 30,
+  status: 'won',
+  t: 25.33333333333375,
+  phase: 33,
+  cause: '',
+  x: 714,
+  y: 223,
+  bounces: [ 1, 0 ]
+}
+{
+  power: 680,
+  hz: 60,
+  status: 'won',
+  t: 25.299999999999844,
+  phase: 33,
+  cause: '',
+  x: 711,
+  y: 223,
+  bounces: [ 1, 0 ]
+}
+{
+  power: 680,
+  hz: 120,
+  status: 'won',
+  t: 25.299999999999205,
+  phase: 33,
+  cause: '',
+  x: 708.75,
+  y: 223,
+  bounces: [ 1, 0 ]
+}
+{
+  power: 700,
+  hz: 30,
+  status: 'won',
+  t: 25.33333333333375,
+  phase: 33,
+  cause: '',
+  x: 714,
+  y: 223,
+  bounces: [ 1, 0 ]
+}
+{
+  power: 700,
+  hz: 60,
+  status: 'won',
+  t: 25.299999999999844,
+  phase: 33,
+  cause: '',
+  x: 711,
+  y: 223,
+  bounces: [ 1, 0 ]
+}
+{
+  power: 700,
+  hz: 120,
+  status: 'won',
+  t: 25.299999999999205,
+  phase: 33,
+  cause: '',
+  x: 708.75,
+  y: 223,
+  bounces: [ 1, 0 ]
+}

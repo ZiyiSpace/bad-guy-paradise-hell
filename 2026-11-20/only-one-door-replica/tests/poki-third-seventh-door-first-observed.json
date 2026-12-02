@@ -1,0 +1,2408 @@
+[
+  {
+    "route": "r1-ramp",
+    "frame": 48,
+    "source": "poki3-seventh-door-first-native-r1-ramp-4-frame-48.png",
+    "player": {
+      "x": 369,
+      "y": 252,
+      "w": 15,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 769.5,
+        "y": 60,
+        "pixels": 4124,
+        "bounds": [
+          733,
+          24,
+          806,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r1-ramp",
+    "frame": 60,
+    "source": "poki3-seventh-door-first-native-r1-ramp-5-frame-60.png",
+    "player": {
+      "x": 450,
+      "y": 228,
+      "w": 12,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 744.0,
+        "y": 94,
+        "pixels": 4115,
+        "bounds": [
+          708,
+          58,
+          780,
+          130
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r1-ramp",
+    "frame": 72,
+    "source": "poki3-seventh-door-first-native-r1-ramp-6-frame-72.png",
+    "player": {
+      "x": 522,
+      "y": 201,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 681.0,
+        "y": 56,
+        "pixels": 4118,
+        "bounds": [
+          645,
+          20,
+          717,
+          92
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r1-ramp",
+    "frame": 84,
+    "source": "poki3-seventh-door-first-native-r1-ramp-7-frame-84.png",
+    "player": {
+      "x": 597,
+      "y": 177,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 617.5,
+        "y": 80,
+        "pixels": 4050,
+        "bounds": [
+          582,
+          44,
+          653,
+          115
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r1-ramp",
+    "frame": 96,
+    "source": "poki3-seventh-door-first-native-r1-ramp-8-frame-96.png",
+    "player": {
+      "x": 672,
+      "y": 156,
+      "w": 18,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 557.0,
+        "y": 161,
+        "pixels": 4105,
+        "bounds": [
+          521,
+          125,
+          593,
+          197
+        ]
+      },
+      {
+        "x": 770.0,
+        "y": 36,
+        "pixels": 3590,
+        "bounds": [
+          734,
+          0,
+          806,
+          59
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r1-ramp",
+    "frame": 106,
+    "source": "poki3-seventh-door-first-native-r1-ramp-9-absent.png",
+    "player": null,
+    "circles": [
+      {
+        "x": 478.5,
+        "y": 174,
+        "pixels": 4071,
+        "bounds": [
+          443,
+          138,
+          514,
+          210
+        ]
+      },
+      {
+        "x": 770.0,
+        "y": 117,
+        "pixels": 4124,
+        "bounds": [
+          734,
+          81,
+          806,
+          153
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r1-ramp",
+    "frame": 108,
+    "source": "poki3-seventh-door-first-native-r1-ramp-10-frame-108.png",
+    "player": {
+      "x": 690,
+      "y": 132,
+      "w": 108,
+      "h": 36
+    },
+    "circles": [
+      {
+        "x": 762.0,
+        "y": 112,
+        "pixels": 4087,
+        "bounds": [
+          726,
+          76,
+          798,
+          148
+        ]
+      },
+      {
+        "x": 454.0,
+        "y": 170,
+        "pixels": 4096,
+        "bounds": [
+          418,
+          134,
+          490,
+          206
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r1-ramp",
+    "frame": 120,
+    "source": "poki3-seventh-door-first-native-r1-ramp-11-frame-120.png",
+    "player": {
+      "x": 480,
+      "y": 12,
+      "w": 270,
+      "h": 228
+    },
+    "circles": [
+      {
+        "x": 694.5,
+        "y": 55,
+        "pixels": 4088,
+        "bounds": [
+          659,
+          19,
+          730,
+          91
+        ]
+      },
+      {
+        "x": 337.0,
+        "y": 185,
+        "pixels": 4120,
+        "bounds": [
+          301,
+          149,
+          373,
+          221
+        ]
+      },
+      {
+        "x": 459.5,
+        "y": 141,
+        "pixels": 3078,
+        "bounds": [
+          30,
+          105,
+          889,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r1-ramp",
+    "frame": 128,
+    "source": "poki3-seventh-door-first-native-r1-ramp-12-absent-settled.png",
+    "player": {
+      "x": 366,
+      "y": 63,
+      "w": 588,
+      "h": 219
+    },
+    "circles": [
+      {
+        "x": 656.5,
+        "y": 56,
+        "pixels": 4054,
+        "bounds": [
+          621,
+          20,
+          692,
+          91
+        ]
+      },
+      {
+        "x": 267.0,
+        "y": 233,
+        "pixels": 4118,
+        "bounds": [
+          231,
+          197,
+          303,
+          269
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 48,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-4-frame-48.png",
+    "player": {
+      "x": 369,
+      "y": 252,
+      "w": 15,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 769.5,
+        "y": 52,
+        "pixels": 4091,
+        "bounds": [
+          733,
+          16,
+          806,
+          87
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 60,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-5-frame-60.png",
+    "player": {
+      "x": 447,
+      "y": 228,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 749.0,
+        "y": 100,
+        "pixels": 4111,
+        "bounds": [
+          713,
+          64,
+          785,
+          136
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 61,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-6-middle-wait.png",
+    "player": {
+      "x": 450,
+      "y": 225,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 744.0,
+        "y": 95,
+        "pixels": 4085,
+        "bounds": [
+          708,
+          59,
+          780,
+          130
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 72,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-7-frame-72.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 686.0,
+        "y": 56,
+        "pixels": 4125,
+        "bounds": [
+          650,
+          20,
+          722,
+          92
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 84,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-8-frame-84.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 623.0,
+        "y": 74,
+        "pixels": 4116,
+        "bounds": [
+          587,
+          38,
+          659,
+          110
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 96,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-9-frame-96.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 560.0,
+        "y": 155,
+        "pixels": 4102,
+        "bounds": [
+          524,
+          119,
+          596,
+          191
+        ]
+      },
+      {
+        "x": 770.0,
+        "y": 36,
+        "pixels": 3568,
+        "bounds": [
+          734,
+          0,
+          806,
+          58
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 106,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-10-middle-resume.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 770.0,
+        "y": 112,
+        "pixels": 4116,
+        "bounds": [
+          734,
+          76,
+          806,
+          148
+        ]
+      },
+      {
+        "x": 489.5,
+        "y": 181,
+        "pixels": 4088,
+        "bounds": [
+          454,
+          145,
+          525,
+          217
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 108,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-11-frame-108.png",
+    "player": {
+      "x": 474,
+      "y": 216,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 765.0,
+        "y": 123,
+        "pixels": 4106,
+        "bounds": [
+          729,
+          87,
+          801,
+          159
+        ]
+      },
+      {
+        "x": 463.0,
+        "y": 174,
+        "pixels": 4119,
+        "bounds": [
+          427,
+          138,
+          499,
+          210
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 120,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-12-frame-120.png",
+    "player": {
+      "x": 549,
+      "y": 192,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 702.0,
+        "y": 64,
+        "pixels": 4120,
+        "bounds": [
+          666,
+          28,
+          738,
+          100
+        ]
+      },
+      {
+        "x": 350.5,
+        "y": 185,
+        "pixels": 4079,
+        "bounds": [
+          315,
+          149,
+          386,
+          221
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 132,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-13-frame-132.png",
+    "player": {
+      "x": 627,
+      "y": 171,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 238.0,
+        "y": 259,
+        "pixels": 4102,
+        "bounds": [
+          202,
+          223,
+          274,
+          295
+        ]
+      },
+      {
+        "x": 639.0,
+        "y": 68,
+        "pixels": 4079,
+        "bounds": [
+          603,
+          32,
+          675,
+          103
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 144,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-14-frame-144.png",
+    "player": {
+      "x": 714,
+      "y": 141,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 566.0,
+        "y": 151,
+        "pixels": 4105,
+        "bounds": [
+          530,
+          115,
+          602,
+          187
+        ]
+      },
+      {
+        "x": 107.0,
+        "y": 294,
+        "pixels": 4125,
+        "bounds": [
+          71,
+          258,
+          143,
+          330
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 156,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-15-frame-156.png",
+    "player": {
+      "x": 792,
+      "y": 120,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 130.0,
+        "y": 315,
+        "pixels": 4114,
+        "bounds": [
+          94,
+          279,
+          166,
+          351
+        ]
+      },
+      {
+        "x": 929.0,
+        "y": 108,
+        "pixels": 3780,
+        "bounds": [
+          898,
+          72,
+          960,
+          144
+        ]
+      },
+      {
+        "x": 473.0,
+        "y": 170,
+        "pixels": 4096,
+        "bounds": [
+          437,
+          134,
+          509,
+          206
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 161,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-16-absent.png",
+    "player": null,
+    "circles": [
+      {
+        "x": 175.0,
+        "y": 300,
+        "pixels": 4111,
+        "bounds": [
+          139,
+          264,
+          211,
+          336
+        ]
+      },
+      {
+        "x": 428.0,
+        "y": 166,
+        "pixels": 4106,
+        "bounds": [
+          392,
+          130,
+          464,
+          202
+        ]
+      },
+      {
+        "x": 840.0,
+        "y": 108,
+        "pixels": 3715,
+        "bounds": [
+          804,
+          72,
+          876,
+          144
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 168,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-17-frame-168.png",
+    "player": {
+      "x": 708,
+      "y": 90,
+      "w": 252,
+      "h": 81
+    },
+    "circles": [
+      {
+        "x": 234.0,
+        "y": 281,
+        "pixels": 4133,
+        "bounds": [
+          198,
+          245,
+          270,
+          318
+        ]
+      },
+      {
+        "x": 710.0,
+        "y": 107,
+        "pixels": 4089,
+        "bounds": [
+          674,
+          71,
+          746,
+          142
+        ]
+      },
+      {
+        "x": 365.5,
+        "y": 176,
+        "pixels": 4078,
+        "bounds": [
+          330,
+          140,
+          401,
+          212
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 180,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-18-frame-180.png",
+    "player": {
+      "x": 504,
+      "y": 141,
+      "w": 444,
+      "h": 99
+    },
+    "circles": [
+      {
+        "x": 253.0,
+        "y": 246,
+        "pixels": 4088,
+        "bounds": [
+          217,
+          210,
+          289,
+          281
+        ]
+      },
+      {
+        "x": 476.0,
+        "y": 108,
+        "pixels": 4116,
+        "bounds": [
+          440,
+          72,
+          512,
+          144
+        ]
+      },
+      {
+        "x": 327.0,
+        "y": 253,
+        "pixels": 4142,
+        "bounds": [
+          291,
+          217,
+          363,
+          290
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r2-middle-wait",
+    "frame": 183,
+    "source": "poki3-seventh-door-first-native-r2-middle-wait-19-absent-settled.png",
+    "player": {
+      "x": 453,
+      "y": 141,
+      "w": 501,
+      "h": 114
+    },
+    "circles": [
+      {
+        "x": 226.0,
+        "y": 271,
+        "pixels": 4114,
+        "bounds": [
+          190,
+          235,
+          262,
+          307
+        ]
+      },
+      {
+        "x": 420.0,
+        "y": 108,
+        "pixels": 4124,
+        "bounds": [
+          384,
+          72,
+          456,
+          144
+        ]
+      },
+      {
+        "x": 346.5,
+        "y": 247,
+        "pixels": 4086,
+        "bounds": [
+          311,
+          211,
+          382,
+          283
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 42,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-7-frame-42.png",
+    "player": {
+      "x": 339,
+      "y": 258,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 769.5,
+        "y": 36,
+        "pixels": 2805,
+        "bounds": [
+          733,
+          0,
+          806,
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 48,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-8-frame-48.png",
+    "player": {
+      "x": 393,
+      "y": 240,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 769.5,
+        "y": 92,
+        "pixels": 4111,
+        "bounds": [
+          733,
+          56,
+          806,
+          128
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 54,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-9-frame-54.png",
+    "player": {
+      "x": 429,
+      "y": 228,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 759.0,
+        "y": 113,
+        "pixels": 4096,
+        "bounds": [
+          723,
+          77,
+          795,
+          149
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 57,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-10-middle-wait.png",
+    "player": {
+      "x": 450,
+      "y": 225,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 744.0,
+        "y": 94,
+        "pixels": 4110,
+        "bounds": [
+          708,
+          58,
+          780,
+          130
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 60,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-11-frame-60.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 724.0,
+        "y": 74,
+        "pixels": 4124,
+        "bounds": [
+          688,
+          38,
+          760,
+          110
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 66,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-12-frame-66.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 693.5,
+        "y": 58,
+        "pixels": 4124,
+        "bounds": [
+          657,
+          22,
+          730,
+          94
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 72,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-13-frame-72.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 661.0,
+        "y": 56,
+        "pixels": 4084,
+        "bounds": [
+          625,
+          20,
+          697,
+          91
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 78,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-14-frame-78.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 628.5,
+        "y": 70,
+        "pixels": 4106,
+        "bounds": [
+          593,
+          34,
+          664,
+          106
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 84,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-15-frame-84.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 598.0,
+        "y": 99,
+        "pixels": 4088,
+        "bounds": [
+          562,
+          63,
+          634,
+          134
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 90,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-16-frame-90.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 567.5,
+        "y": 142,
+        "pixels": 4075,
+        "bounds": [
+          532,
+          106,
+          603,
+          178
+        ]
+      },
+      {
+        "x": 770.0,
+        "y": 36,
+        "pixels": 2112,
+        "bounds": [
+          734,
+          0,
+          806,
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 96,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-17-frame-96.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 537.0,
+        "y": 195,
+        "pixels": 4094,
+        "bounds": [
+          501,
+          159,
+          573,
+          231
+        ]
+      },
+      {
+        "x": 770.0,
+        "y": 54,
+        "pixels": 4062,
+        "bounds": [
+          734,
+          18,
+          806,
+          91
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 102,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-18-frame-102.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 770.0,
+        "y": 113,
+        "pixels": 4124,
+        "bounds": [
+          734,
+          77,
+          806,
+          149
+        ]
+      },
+      {
+        "x": 478.5,
+        "y": 172,
+        "pixels": 4113,
+        "bounds": [
+          443,
+          136,
+          514,
+          209
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 102,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-19-middle-resume.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 770.0,
+        "y": 113,
+        "pixels": 4124,
+        "bounds": [
+          734,
+          77,
+          806,
+          149
+        ]
+      },
+      {
+        "x": 478.5,
+        "y": 172,
+        "pixels": 4113,
+        "bounds": [
+          443,
+          136,
+          514,
+          209
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 108,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-20-frame-108.png",
+    "player": {
+      "x": 498,
+      "y": 213,
+      "w": 9,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 425.0,
+        "y": 166,
+        "pixels": 4106,
+        "bounds": [
+          389,
+          130,
+          461,
+          202
+        ]
+      },
+      {
+        "x": 749.5,
+        "y": 103,
+        "pixels": 4109,
+        "bounds": [
+          714,
+          67,
+          785,
+          140
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 114,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-21-frame-114.png",
+    "player": {
+      "x": 531,
+      "y": 198,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 371.0,
+        "y": 174,
+        "pixels": 4132,
+        "bounds": [
+          335,
+          138,
+          407,
+          211
+        ]
+      },
+      {
+        "x": 719.5,
+        "y": 74,
+        "pixels": 4121,
+        "bounds": [
+          683,
+          38,
+          756,
+          110
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 120,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-22-frame-120.png",
+    "player": {
+      "x": 582,
+      "y": 186,
+      "w": 15,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 677.0,
+        "y": 59,
+        "pixels": 4111,
+        "bounds": [
+          641,
+          23,
+          713,
+          95
+        ]
+      },
+      {
+        "x": 294.0,
+        "y": 212,
+        "pixels": 4128,
+        "bounds": [
+          258,
+          176,
+          330,
+          249
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 126,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-23-frame-126.png",
+    "player": {
+      "x": 621,
+      "y": 174,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 646.5,
+        "y": 65,
+        "pixels": 4110,
+        "bounds": [
+          610,
+          29,
+          683,
+          101
+        ]
+      },
+      {
+        "x": 241.0,
+        "y": 255,
+        "pixels": 4101,
+        "bounds": [
+          205,
+          219,
+          277,
+          291
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 132,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-24-frame-132.png",
+    "player": {
+      "x": 660,
+      "y": 162,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 614.0,
+        "y": 87,
+        "pixels": 4125,
+        "bounds": [
+          578,
+          51,
+          650,
+          123
+        ]
+      },
+      {
+        "x": 182.0,
+        "y": 303,
+        "pixels": 4070,
+        "bounds": [
+          146,
+          267,
+          218,
+          338
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 138,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-25-frame-138.png",
+    "player": {
+      "x": 696,
+      "y": 147,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 128.0,
+        "y": 297,
+        "pixels": 4116,
+        "bounds": [
+          92,
+          261,
+          164,
+          333
+        ]
+      },
+      {
+        "x": 583.5,
+        "y": 123,
+        "pixels": 4146,
+        "bounds": [
+          547,
+          87,
+          620,
+          159
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 144,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-26-frame-144.png",
+    "player": {
+      "x": 729,
+      "y": 138,
+      "w": 15,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 553.0,
+        "y": 173,
+        "pixels": 4112,
+        "bounds": [
+          517,
+          137,
+          589,
+          209
+        ]
+      },
+      {
+        "x": 74.0,
+        "y": 305,
+        "pixels": 4124,
+        "bounds": [
+          38,
+          269,
+          110,
+          341
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 146,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-27-last-ball-approach.png",
+    "player": {
+      "x": 750,
+      "y": 135,
+      "w": 9,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 540.5,
+        "y": 195,
+        "pixels": 4056,
+        "bounds": [
+          505,
+          159,
+          576,
+          232
+        ]
+      },
+      {
+        "x": 78.5,
+        "y": 312,
+        "pixels": 4134,
+        "bounds": [
+          42,
+          276,
+          115,
+          348
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 150,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-28-frame-150.png",
+    "player": {
+      "x": 768,
+      "y": 126,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 114.5,
+        "y": 327,
+        "pixels": 3974,
+        "bounds": [
+          79,
+          291,
+          150,
+          360
+        ]
+      },
+      {
+        "x": 504.5,
+        "y": 180,
+        "pixels": 4079,
+        "bounds": [
+          469,
+          144,
+          540,
+          216
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 152,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-29-last-ball-trigger.png",
+    "player": {
+      "x": 774,
+      "y": 123,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 124.0,
+        "y": 323,
+        "pixels": 4075,
+        "bounds": [
+          88,
+          287,
+          160,
+          359
+        ]
+      },
+      {
+        "x": 495.0,
+        "y": 177,
+        "pixels": 4101,
+        "bounds": [
+          459,
+          141,
+          531,
+          213
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 156,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-30-frame-156.png",
+    "player": {
+      "x": 753,
+      "y": 129,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 896.5,
+        "y": 108,
+        "pixels": 3208,
+        "bounds": [
+          861,
+          72,
+          932,
+          144
+        ]
+      },
+      {
+        "x": 164.0,
+        "y": 308,
+        "pixels": 4101,
+        "bounds": [
+          128,
+          272,
+          200,
+          344
+        ]
+      },
+      {
+        "x": 455.0,
+        "y": 170,
+        "pixels": 4107,
+        "bounds": [
+          419,
+          134,
+          491,
+          206
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 162,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-31-frame-162.png",
+    "player": {
+      "x": 717,
+      "y": 141,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 216.5,
+        "y": 292,
+        "pixels": 4142,
+        "bounds": [
+          180,
+          256,
+          253,
+          329
+        ]
+      },
+      {
+        "x": 783.5,
+        "y": 108,
+        "pixels": 4094,
+        "bounds": [
+          748,
+          72,
+          819,
+          144
+        ]
+      },
+      {
+        "x": 401.0,
+        "y": 172,
+        "pixels": 4120,
+        "bounds": [
+          365,
+          136,
+          437,
+          208
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 168,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-32-frame-168.png",
+    "player": {
+      "x": 684,
+      "y": 153,
+      "w": 15,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 671.0,
+        "y": 108,
+        "pixels": 4110,
+        "bounds": [
+          635,
+          72,
+          707,
+          144
+        ]
+      },
+      {
+        "x": 347.0,
+        "y": 189,
+        "pixels": 4102,
+        "bounds": [
+          311,
+          153,
+          383,
+          225
+        ]
+      },
+      {
+        "x": 265.5,
+        "y": 277,
+        "pixels": 4077,
+        "bounds": [
+          230,
+          241,
+          301,
+          313
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 174,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-33-frame-174.png",
+    "player": {
+      "x": 651,
+      "y": 162,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 558.0,
+        "y": 108,
+        "pixels": 4116,
+        "bounds": [
+          522,
+          72,
+          594,
+          144
+        ]
+      },
+      {
+        "x": 302.0,
+        "y": 220,
+        "pixels": 7231,
+        "bounds": [
+          257,
+          184,
+          347,
+          299
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 176,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-34-last-ball-retreated.png",
+    "player": {
+      "x": 636,
+      "y": 165,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 300.5,
+        "y": 233,
+        "pixels": 7761,
+        "bounds": [
+          239,
+          197,
+          362,
+          295
+        ]
+      },
+      {
+        "x": 521.0,
+        "y": 108,
+        "pixels": 4124,
+        "bounds": [
+          485,
+          72,
+          557,
+          144
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 180,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-35-frame-180.png",
+    "player": {
+      "x": 636,
+      "y": 171,
+      "w": 9,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 239.0,
+        "y": 266,
+        "pixels": 4107,
+        "bounds": [
+          203,
+          230,
+          275,
+          302
+        ]
+      },
+      {
+        "x": 446.0,
+        "y": 108,
+        "pixels": 4120,
+        "bounds": [
+          410,
+          72,
+          482,
+          144
+        ]
+      },
+      {
+        "x": 354.0,
+        "y": 250,
+        "pixels": 4121,
+        "bounds": [
+          318,
+          214,
+          390,
+          287
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 186,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-36-frame-186.png",
+    "player": {
+      "x": 636,
+      "y": 171,
+      "w": 9,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 180.0,
+        "y": 291,
+        "pixels": 4120,
+        "bounds": [
+          144,
+          255,
+          216,
+          327
+        ]
+      },
+      {
+        "x": 323.5,
+        "y": 108,
+        "pixels": 4102,
+        "bounds": [
+          288,
+          72,
+          359,
+          144
+        ]
+      },
+      {
+        "x": 397.0,
+        "y": 238,
+        "pixels": 4083,
+        "bounds": [
+          361,
+          202,
+          433,
+          273
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 192,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-37-frame-192.png",
+    "player": {
+      "x": 636,
+      "y": 171,
+      "w": 9,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 122.0,
+        "y": 290,
+        "pixels": 4147,
+        "bounds": [
+          86,
+          254,
+          158,
+          327
+        ]
+      },
+      {
+        "x": 202.5,
+        "y": 108,
+        "pixels": 4088,
+        "bounds": [
+          167,
+          72,
+          238,
+          144
+        ]
+      },
+      {
+        "x": 437.5,
+        "y": 226,
+        "pixels": 4101,
+        "bounds": [
+          401,
+          190,
+          474,
+          262
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 198,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-38-frame-198.png",
+    "player": {
+      "x": 636,
+      "y": 171,
+      "w": 9,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 70.0,
+        "y": 108,
+        "pixels": 4120,
+        "bounds": [
+          34,
+          72,
+          106,
+          144
+        ]
+      },
+      {
+        "x": 62.0,
+        "y": 309,
+        "pixels": 3890,
+        "bounds": [
+          30,
+          273,
+          94,
+          346
+        ]
+      },
+      {
+        "x": 478.0,
+        "y": 214,
+        "pixels": 4079,
+        "bounds": [
+          442,
+          178,
+          514,
+          250
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 204,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-39-frame-204.png",
+    "player": {
+      "x": 636,
+      "y": 171,
+      "w": 9,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 112.0,
+        "y": 319,
+        "pixels": 4078,
+        "bounds": [
+          76,
+          283,
+          148,
+          354
+        ]
+      },
+      {
+        "x": 509.5,
+        "y": 204,
+        "pixels": 4052,
+        "bounds": [
+          474,
+          168,
+          545,
+          240
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 210,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-40-frame-210.png",
+    "player": {
+      "x": 636,
+      "y": 171,
+      "w": 9,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 541.0,
+        "y": 195,
+        "pixels": 4057,
+        "bounds": [
+          505,
+          159,
+          577,
+          230
+        ]
+      },
+      {
+        "x": 171.0,
+        "y": 297,
+        "pixels": 4120,
+        "bounds": [
+          135,
+          261,
+          207,
+          333
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 212,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-41-last-ball-underpass.png",
+    "player": {
+      "x": 636,
+      "y": 171,
+      "w": 9,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 550.0,
+        "y": 192,
+        "pixels": 4062,
+        "bounds": [
+          514,
+          156,
+          586,
+          227
+        ]
+      },
+      {
+        "x": 189.0,
+        "y": 293,
+        "pixels": 4124,
+        "bounds": [
+          153,
+          257,
+          225,
+          330
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 216,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-42-frame-216.png",
+    "player": {
+      "x": 648,
+      "y": 162,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 568.0,
+        "y": 186,
+        "pixels": 4078,
+        "bounds": [
+          532,
+          150,
+          604,
+          222
+        ]
+      },
+      {
+        "x": 225.0,
+        "y": 292,
+        "pixels": 4071,
+        "bounds": [
+          189,
+          256,
+          261,
+          328
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 222,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-43-frame-222.png",
+    "player": {
+      "x": 684,
+      "y": 150,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 593.5,
+        "y": 178,
+        "pixels": 4058,
+        "bounds": [
+          558,
+          142,
+          629,
+          214
+        ]
+      },
+      {
+        "x": 269.0,
+        "y": 267,
+        "pixels": 4111,
+        "bounds": [
+          233,
+          231,
+          305,
+          303
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 228,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-44-frame-228.png",
+    "player": {
+      "x": 729,
+      "y": 138,
+      "w": 18,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 618.5,
+        "y": 171,
+        "pixels": 4106,
+        "bounds": [
+          582,
+          135,
+          655,
+          207
+        ]
+      },
+      {
+        "x": 317.0,
+        "y": 256,
+        "pixels": 4115,
+        "bounds": [
+          281,
+          220,
+          353,
+          292
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 234,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-45-frame-234.png",
+    "player": {
+      "x": 765,
+      "y": 126,
+      "w": 18,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 638.5,
+        "y": 165,
+        "pixels": 4082,
+        "bounds": [
+          602,
+          129,
+          675,
+          201
+        ]
+      },
+      {
+        "x": 356.5,
+        "y": 244,
+        "pixels": 4121,
+        "bounds": [
+          320,
+          208,
+          393,
+          280
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 240,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-46-frame-240.png",
+    "player": {
+      "x": 804,
+      "y": 117,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 656.0,
+        "y": 160,
+        "pixels": 4062,
+        "bounds": [
+          620,
+          124,
+          692,
+          195
+        ]
+      },
+      {
+        "x": 391.0,
+        "y": 229,
+        "pixels": 4119,
+        "bounds": [
+          355,
+          193,
+          427,
+          265
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 246,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-47-frame-246.png",
+    "player": {
+      "x": 843,
+      "y": 114,
+      "w": 15,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 428.0,
+        "y": 230,
+        "pixels": 4071,
+        "bounds": [
+          392,
+          194,
+          464,
+          266
+        ]
+      },
+      {
+        "x": 673.0,
+        "y": 154,
+        "pixels": 4078,
+        "bounds": [
+          637,
+          118,
+          709,
+          190
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 247,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-48-absent.png",
+    "player": null,
+    "circles": [
+      {
+        "x": 434.0,
+        "y": 223,
+        "pixels": 4120,
+        "bounds": [
+          398,
+          187,
+          470,
+          260
+        ]
+      },
+      {
+        "x": 677.0,
+        "y": 154,
+        "pixels": 4050,
+        "bounds": [
+          641,
+          118,
+          713,
+          190
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 252,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-49-frame-252.png",
+    "player": null,
+    "circles": [
+      {
+        "x": 687.5,
+        "y": 150,
+        "pixels": 4034,
+        "bounds": [
+          652,
+          114,
+          723,
+          186
+        ]
+      },
+      {
+        "x": 456.0,
+        "y": 208,
+        "pixels": 4106,
+        "bounds": [
+          420,
+          172,
+          492,
+          244
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 258,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-50-frame-258.png",
+    "player": null,
+    "circles": [
+      {
+        "x": 700.0,
+        "y": 146,
+        "pixels": 4070,
+        "bounds": [
+          664,
+          110,
+          736,
+          182
+        ]
+      },
+      {
+        "x": 484.0,
+        "y": 205,
+        "pixels": 4120,
+        "bounds": [
+          448,
+          169,
+          520,
+          241
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 264,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-51-frame-264.png",
+    "player": null,
+    "circles": [
+      {
+        "x": 710.0,
+        "y": 145,
+        "pixels": 4012,
+        "bounds": [
+          674,
+          109,
+          746,
+          180
+        ]
+      },
+      {
+        "x": 505.5,
+        "y": 197,
+        "pixels": 4070,
+        "bounds": [
+          470,
+          161,
+          541,
+          233
+        ]
+      },
+      {
+        "x": 875.5,
+        "y": 162,
+        "pixels": 426,
+        "bounds": [
+          862,
+          126,
+          889,
+          144
+        ]
+      }
+    ]
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 269,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-52-absent-settled.png",
+    "player": null,
+    "circles": [
+      {
+        "x": 714.5,
+        "y": 143,
+        "pixels": 4027,
+        "bounds": [
+          679,
+          107,
+          750,
+          179
+        ]
+      },
+      {
+        "x": 517.5,
+        "y": 191,
+        "pixels": 4088,
+        "bounds": [
+          482,
+          155,
+          553,
+          227
+        ]
+      }
+    ]
+  }
+]

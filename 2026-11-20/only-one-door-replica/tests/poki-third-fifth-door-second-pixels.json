@@ -1,0 +1,57 @@
+[
+  {
+    "case": "initial",
+    "source": "poki3-fifth-door-second-native-r2-braked-hops-0-entry.png",
+    "compared": 491898,
+    "exact": 491898,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "all floor and bumps",
+    "referenceComplete": false
+  },
+  {
+    "case": "raised",
+    "source": "poki3-fifth-door-second-native-r2-braked-hops-7-terrain-changed.png",
+    "compared": 490660,
+    "exact": 490660,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "all floor and bumps",
+    "referenceComplete": false
+  },
+  {
+    "case": "shifted",
+    "source": "poki3-fifth-door-second-native-r2-braked-hops-21-terrain-changed.png",
+    "compared": 489995,
+    "exact": 489995,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "all floor and bumps",
+    "referenceComplete": false
+  },
+  {
+    "case": "lowered",
+    "source": "poki3-fifth-door-second-native-r2-braked-hops-26-frame-72.png",
+    "compared": 491327,
+    "exact": 491327,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "all floor and bumps",
+    "referenceComplete": false
+  },
+  {
+    "case": "exit-column",
+    "source": "poki3-fifth-door-second-native-r2-braked-hops-55-frame-156.png",
+    "compared": 73327,
+    "exact": 73327,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "last platform and raised exit-column outside door/actor sprites",
+    "referenceComplete": false
+  }
+]

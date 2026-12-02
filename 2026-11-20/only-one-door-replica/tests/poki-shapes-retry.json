@@ -1,0 +1,333 @@
+[
+  {
+    "spawn": 114,
+    "id": "2-2-1",
+    "train": {
+      "active": false,
+      "offset": 0,
+      "direction": -1,
+      "reversedAt": null
+    },
+    "platforms": [
+      {
+        "id": "left-wall",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "right-wall",
+        "x": 894,
+        "y": 0
+      },
+      {
+        "id": "ceiling",
+        "x": 66,
+        "y": 0
+      },
+      {
+        "id": "left-base",
+        "x": 66,
+        "y": 360
+      },
+      {
+        "id": "right-base",
+        "x": 786,
+        "y": 360
+      },
+      {
+        "id": "ferry-left",
+        "x": 174,
+        "y": 360
+      },
+      {
+        "id": "ferry-middle",
+        "x": 210,
+        "y": 360
+      },
+      {
+        "id": "ferry-right",
+        "x": 246,
+        "y": 360
+      }
+    ],
+    "events": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "spawn": 834,
+    "id": "2-2-2",
+    "train": {
+      "active": false,
+      "offset": 0,
+      "direction": -1,
+      "reversedAt": null
+    },
+    "platforms": [
+      {
+        "id": "left-wall",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "right-wall",
+        "x": 894,
+        "y": 0
+      },
+      {
+        "id": "ceiling",
+        "x": 66,
+        "y": 0
+      },
+      {
+        "id": "left-base",
+        "x": 66,
+        "y": 360
+      },
+      {
+        "id": "train-0",
+        "x": 66,
+        "y": 360
+      },
+      {
+        "id": "train-1",
+        "x": 246,
+        "y": 360
+      },
+      {
+        "id": "train-2",
+        "x": 426,
+        "y": 360
+      },
+      {
+        "id": "train-3",
+        "x": 606,
+        "y": 360
+      },
+      {
+        "id": "train-4",
+        "x": 786,
+        "y": 360
+      }
+    ],
+    "events": []
+  },
+  {
+    "spawn": 222,
+    "id": "2-2-3",
+    "train": {
+      "active": false,
+      "offset": 0,
+      "direction": -1,
+      "reversedAt": null
+    },
+    "platforms": [
+      {
+        "id": "left-wall",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "right-wall",
+        "x": 786,
+        "y": 0
+      },
+      {
+        "id": "ceiling",
+        "x": 174,
+        "y": 0
+      },
+      {
+        "id": "left-bank",
+        "x": 174,
+        "y": 252
+      },
+      {
+        "id": "right-bank",
+        "x": 606,
+        "y": 252
+      },
+      {
+        "id": "center-pad",
+        "x": 426,
+        "y": 432
+      },
+      {
+        "id": "stack-0",
+        "x": 606,
+        "y": 396
+      },
+      {
+        "id": "stack-1",
+        "x": 246,
+        "y": 360
+      },
+      {
+        "id": "stack-2",
+        "x": 606,
+        "y": 324
+      },
+      {
+        "id": "stack-3",
+        "x": 246,
+        "y": 288
+      },
+      {
+        "id": "stack-4",
+        "x": 606,
+        "y": 252
+      }
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "spawn": 114,
+    "id": "2-2-4",
+    "train": {
+      "active": false,
+      "offset": 0,
+      "direction": -1,
+      "reversedAt": null
+    },
+    "platforms": [
+      {
+        "id": "left-wall",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "right-wall",
+        "x": 858,
+        "y": 0
+      },
+      {
+        "id": "ceiling",
+        "x": 102,
+        "y": 0
+      },
+      {
+        "id": "left-bank",
+        "x": 102,
+        "y": 252
+      },
+      {
+        "id": "right-bank",
+        "x": 678,
+        "y": 252
+      },
+      {
+        "id": "vanishing-pad-0",
+        "x": 318,
+        "y": 252
+      },
+      {
+        "id": "vanishing-pad-1",
+        "x": 390,
+        "y": 252
+      },
+      {
+        "id": "vanishing-pad-2",
+        "x": 462,
+        "y": 252
+      },
+      {
+        "id": "vanishing-pad-3",
+        "x": 534,
+        "y": 252
+      },
+      {
+        "id": "vanishing-pad-4",
+        "x": 606,
+        "y": 252
+      }
+    ],
+    "events": [
+      false
+    ]
+  },
+  {
+    "spawn": 222,
+    "id": "2-2-5",
+    "train": {
+      "active": false,
+      "offset": 0,
+      "direction": -1,
+      "reversedAt": null
+    },
+    "platforms": [
+      {
+        "id": "left-wall",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "right-wall",
+        "x": 858,
+        "y": 0
+      },
+      {
+        "id": "ceiling",
+        "x": 102,
+        "y": 0
+      },
+      {
+        "id": "left-bank",
+        "x": 102,
+        "y": 432
+      },
+      {
+        "id": "right-bank",
+        "x": 786,
+        "y": 144
+      },
+      {
+        "id": "stair-0",
+        "x": 282,
+        "y": 396
+      },
+      {
+        "id": "stair-1",
+        "x": 354,
+        "y": 360
+      },
+      {
+        "id": "stair-2",
+        "x": 426,
+        "y": 324
+      },
+      {
+        "id": "stair-3",
+        "x": 498,
+        "y": 288
+      },
+      {
+        "id": "stair-4",
+        "x": 570,
+        "y": 252
+      },
+      {
+        "id": "stair-5",
+        "x": 642,
+        "y": 216
+      },
+      {
+        "id": "stair-6",
+        "x": 714,
+        "y": 180
+      }
+    ],
+    "events": [
+      false,
+      false,
+      false
+    ]
+  }
+]

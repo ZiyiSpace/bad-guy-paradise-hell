@@ -1,0 +1,121 @@
+{
+  id: '2-7-1',
+  variant: 'straight',
+  end: 'dead',
+  cause: 'projectile',
+  time: 2.8499999999999925,
+  phase: 0,
+  x: 554.0833333333333,
+  y: 222,
+  sequence: 0
+}
+{
+  id: '2-7-1',
+  variant: 'early-lower',
+  end: 'dead',
+  cause: 'projectile',
+  time: 21.633333333332747,
+  phase: 16,
+  x: 774,
+  y: 330,
+  sequence: 0
+}
+{
+  id: '2-7-2',
+  variant: 'direct-wall',
+  end: 'dead',
+  cause: 'projectile',
+  time: 5.9166666666667505,
+  phase: 5,
+  x: 666,
+  y: 294,
+  sequence: 0
+}
+{
+  id: '2-7-3',
+  variant: 'old-gap',
+  end: 'dead',
+  cause: 'projectile',
+  time: 10.000000000000073,
+  phase: 6,
+  x: 227.41666666666652,
+  y: 186,
+  sequence: 0
+}
+{
+  id: '2-7-3',
+  variant: 'false-gap',
+  end: 'playing',
+  cause: '',
+  time: 12.4416666666666,
+  phase: 11,
+  x: 724.2777777777776,
+  y: 258,
+  sequence: 0
+}
+{
+  id: '2-7-3',
+  variant: 'old-door',
+  end: 'dead',
+  cause: 'projectile',
+  time: 16.333333333333048,
+  phase: 13,
+  x: 649.8611111111109,
+  y: 330,
+  sequence: 0
+}
+{
+  id: '2-7-4',
+  variant: 'early-button',
+  end: 'dead',
+  cause: 'projectile',
+  time: 0.7749999999999997,
+  phase: 1,
+  x: 262.5,
+  y: 366,
+  sequence: 0
+}
+{
+  id: '2-7-4',
+  variant: 'no-stair-jumps',
+  end: 'dead',
+  cause: 'projectile',
+  time: 12.183333333333282,
+  phase: 11,
+  x: 66,
+  y: 294,
+  sequence: 0
+}
+{
+  id: '2-7-5',
+  variant: 'wrong-button',
+  end: 'playing',
+  cause: '',
+  time: 6.45000000000011,
+  phase: 2,
+  x: 805.5,
+  y: 402,
+  sequence: 0
+}
+{
+  id: '2-7-5',
+  variant: 'skip-third',
+  end: 'dead',
+  cause: 'projectile',
+  time: 9.40833333333344,
+  phase: 10,
+  x: 476.19444444444446,
+  y: 342.2500000000037,
+  sequence: 2
+}
+{
+  id: '2-7-5',
+  variant: 'central-pad',
+  end: 'dead',
+  cause: 'projectile',
+  time: 10.891666666666689,
+  phase: 12,
+  x: 321.3611111111111,
+  y: 280.75000000000114,
+  sequence: 3
+}

@@ -1,0 +1,6 @@
+{ mode: 'main', end: 'won', cause: '', time: 19.708333333332856, phase: 21 }
+{ mode: 'straight', end: 'dead', cause: 'fall', time: 1.2083333333333315, phase: 0 }
+{ mode: 'passive', end: 'dead', cause: 'saw', time: 2.949999999999992, phase: 1 }
+{ mode: 'no-return-dodge', end: 'dead', cause: 'saw', time: 16.899999999999682, phase: 14 }
+{ resets: 4, passed: true }
+

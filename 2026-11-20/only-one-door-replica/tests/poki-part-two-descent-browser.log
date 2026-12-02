@@ -1,0 +1,5 @@
+{ mode: 'main', end: 'won', cause: '', time: 11.79999999999997 }
+{ mode: 'right', end: 'dead', cause: 'fall', time: 1.2833333333333312 }
+{ mode: 'no-retreat', end: 'dead', cause: 'fall', time: 8.833333333333472 }
+{ resets: 3, passed: true }
+

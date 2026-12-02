@@ -1,0 +1,4 @@
+{ id: '2-8-5', variant: 'idle', end: 'playing', cause: '', time: 3.0083333333333253, phase: 1, x: 42, y: 402, successor: undefined }
+{ id: '2-8-5', variant: 'open-sky', end: 'playing', cause: '', time: 4.041666666666657, phase: 1, x: 42, y: 402, successor: undefined }
+{ passed: true, mode: 'last-two-boundaries', cases: 2 }
+

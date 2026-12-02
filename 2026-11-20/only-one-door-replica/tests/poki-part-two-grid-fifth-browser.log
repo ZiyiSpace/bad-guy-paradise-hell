@@ -1,0 +1,7 @@
+{ id: '2-5-5', mode: 'main', end: 'won', cause: '', time: 3.6166666666666565, phase: 5, x: 618, y: 338.66666666666674 }
+{ id: '2-5-5', mode: 'initial-right', end: 'dead', cause: 'fall', time: 0.7999999999999996, phase: 0, x: 438, y: 634.9444444444442 }
+{ id: '2-5-5', mode: 'low-right', end: 'dead', cause: 'fall', time: 1.8416666666666626, phase: 2, x: 438, y: 633.1111111111107 }
+{ id: '2-5-5', mode: 'no-withdraw', end: 'playing', cause: '', time: 10.000000000000073, phase: 5, x: 618, y: 78 }
+{ id: '2-5-5', mode: 'ceiling', end: 'dead', cause: 'crush', time: 1.2916666666666645, phase: 0, x: 438, y: 71.07692307692308 }
+{ passed: true, cases: 5, resets: 5 }
+

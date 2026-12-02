@@ -1,0 +1,2966 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 30.26666666666559,
+  "phase": 44,
+  "level": "3-12-4",
+  "player": {
+    "x": 876.2249999999998,
+    "y": 60,
+    "w": 24,
+    "h": 48,
+    "vx": 180,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "right-high",
+    "face": 1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 1.1249999999999984,
+    "landT": 0,
+    "size": "custom",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": []
+  },
+  "events": [
+    {
+      "fired": true,
+      "at": 3.908333333333322
+    },
+    {
+      "fired": true,
+      "at": 9.183333333333453
+    },
+    {
+      "fired": true,
+      "at": 12.941666666666572
+    },
+    {
+      "fired": true,
+      "at": 16.849999999999685
+    },
+    {
+      "fired": true,
+      "at": 19.499999999999535
+    },
+    {
+      "fired": true,
+      "at": 25.716666666665848
+    },
+    {
+      "fired": true,
+      "at": 29.13333333333232
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.049999999999999996,
+      "player": {
+        "x": 354,
+        "y": 403,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 416.69999999999993,
+          "y": 396,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "time": 0.6083333333333336,
+      "player": {
+        "x": 453.75,
+        "y": 367,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.5583333333333338,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 446.84999999999917,
+          "y": 396,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "time": 2.999999999999992,
+      "player": {
+        "x": 585,
+        "y": 367,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 576.000000000004,
+          "y": 396,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "time": 3.9249999999999887,
+      "player": {
+        "x": 681.75,
+        "y": 325.375,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 30,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0.07833333333333334,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.9249999999999992,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 584.999999999998,
+          "y": 393.6,
+          "w": 38.400000000000006,
+          "h": 38.400000000000006,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "time": 3.991666666666655,
+      "player": {
+        "x": 693,
+        "y": 331,
+        "w": 12,
+        "h": 29,
+        "vx": 144,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "lower-right",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 576.5999999999974,
+          "y": 384,
+          "w": 48.00000000000003,
+          "h": 48.00000000000003,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 5,
+      "time": 4.366666666666673,
+      "player": {
+        "x": 629.1000000000001,
+        "y": 331,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "extension-0",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.37500000000000033,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 537.3499999999947,
+          "y": 354,
+          "w": 86,
+          "h": 78,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 6,
+      "time": 4.441666666666677,
+      "player": {
+        "x": 615.6000000000001,
+        "y": 293.68750000000017,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -437.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.45000000000000057,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 533.2999999999943,
+          "y": 354,
+          "w": 86,
+          "h": 78,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 7,
+      "time": 5.016666666666706,
+      "player": {
+        "x": 541.3500000000001,
+        "y": 325,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 502.2499999999924,
+          "y": 354,
+          "w": 86,
+          "h": 78,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 8,
+      "time": 8.408333333333497,
+      "player": {
+        "x": 319.5750000000001,
+        "y": 325,
+        "w": 12,
+        "h": 29,
+        "vx": -27,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 319.099999999997,
+          "y": 354,
+          "w": 86,
+          "h": 78,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 9,
+      "time": 8.575000000000154,
+      "player": {
+        "x": 327.975,
+        "y": 255.83333333333368,
+        "w": 12,
+        "h": 29,
+        "vx": -144,
+        "vy": -272.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 325.6499999999998,
+          "y": 354,
+          "w": 86,
+          "h": 78,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 10,
+      "time": 9.191666666666785,
+      "player": {
+        "x": 261.75,
+        "y": 253.125,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 15,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0.08666666666666667,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.6166666666666669,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 358.34999999999894,
+          "y": 352.8,
+          "w": 87.2,
+          "h": 79.2,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 11,
+      "time": 9.266666666666781,
+      "player": {
+        "x": 251.625,
+        "y": 259,
+        "w": 12,
+        "h": 29,
+        "vx": -99,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-low",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 356.99999999999864,
+          "y": 342,
+          "w": 98.00000000000003,
+          "h": 90.00000000000003,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 12,
+      "time": 9.675000000000091,
+      "player": {
+        "x": 322.65000000000003,
+        "y": 259,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "extension-1",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.40833333333333377,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 370.0499999999978,
+          "y": 324,
+          "w": 116,
+          "h": 108,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 13,
+      "time": 9.741666666666754,
+      "player": {
+        "x": 334.65000000000003,
+        "y": 225.33333333333326,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -452.5,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.47500000000000064,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 373.6499999999977,
+          "y": 324,
+          "w": 116,
+          "h": 108,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 14,
+      "time": 10.391666666666717,
+      "player": {
+        "x": 451.65000000000003,
+        "y": 295,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.1249999999999984,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 408.7499999999968,
+          "y": 324,
+          "w": 116,
+          "h": 108,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 15,
+      "time": 12.549999999999928,
+      "player": {
+        "x": 624.9000000000001,
+        "y": 295,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 525.2999999999955,
+          "y": 324,
+          "w": 116,
+          "h": 108,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 16,
+      "time": 12.958333333333238,
+      "player": {
+        "x": 681.75,
+        "y": 253.375,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 30,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0.07833333333333334,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.40833333333333377,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 503.6499999999987,
+          "y": 321.6,
+          "w": 118.4,
+          "h": 110.4,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 17,
+      "time": 13.0249999999999,
+      "player": {
+        "x": 693,
+        "y": 259,
+        "w": 12,
+        "h": 29,
+        "vx": 144,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "right-low",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 495.24999999999864,
+          "y": 312,
+          "w": 128.00000000000003,
+          "h": 120.00000000000003,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 18,
+      "time": 13.433333333333211,
+      "player": {
+        "x": 623.1000000000001,
+        "y": 259,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "extension-2",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.40833333333333377,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 462.6999999999997,
+          "y": 295,
+          "w": 149,
+          "h": 137,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 19,
+      "time": 13.499999999999874,
+      "player": {
+        "x": 611.1000000000001,
+        "y": 225.33333333333326,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -452.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.47500000000000064,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 459.0999999999998,
+          "y": 295,
+          "w": 149,
+          "h": 137,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "time": 14.116666666666505,
+      "player": {
+        "x": 500.10000000000014,
+        "y": 266,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.0916666666666652,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 425.80000000000064,
+          "y": 295,
+          "w": 149,
+          "h": 137,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "time": 16.10833333333306,
+      "player": {
+        "x": 324.60000000000014,
+        "y": 266,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.03333333333333333,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 318.25000000000335,
+          "y": 295,
+          "w": 149,
+          "h": 137,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 22,
+      "time": 16.349999999999714,
+      "player": {
+        "x": 327.60000000000014,
+        "y": 182.02083333333312,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -137.5,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.041666666666666664,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 330.5999999999997,
+          "y": 295,
+          "w": 149,
+          "h": 137,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 23,
+      "time": 16.849999999999685,
+      "player": {
+        "x": 263.25,
+        "y": 181,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-second",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.5416666666666672,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 357.599999999999,
+          "y": 295,
+          "w": 149,
+          "h": 137,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 24,
+      "time": 16.958333333333012,
+      "player": {
+        "x": 252.90000000000003,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-middle",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.03333333333333333,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 355.6499999999993,
+          "y": 279.40000000000015,
+          "w": 164.59999999999985,
+          "h": 152.59999999999985,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 25,
+      "time": 17.33333333333299,
+      "player": {
+        "x": 320.40000000000003,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "extension-3",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.40833333333333377,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 364.69999999999925,
+          "y": 257,
+          "w": 187,
+          "h": 175,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 26,
+      "time": 17.408333333332987,
+      "player": {
+        "x": 333.90000000000003,
+        "y": 149.68749999999991,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -437.5,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.483333333333334,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 368.74999999999915,
+          "y": 257,
+          "w": 187,
+          "h": 175,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 27,
+      "time": 18.09166666666628,
+      "player": {
+        "x": 456.90000000000003,
+        "y": 228,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.166666666666665,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 405.6499999999982,
+          "y": 257,
+          "w": 187,
+          "h": 175,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 28,
+      "time": 19.041666666666227,
+      "player": {
+        "x": 627.1500000000001,
+        "y": 228,
+        "w": 12,
+        "h": 29,
+        "vx": 144,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 453.20000000000005,
+          "y": 257,
+          "w": 187,
+          "h": 175,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 29,
+      "time": 19.524999999999533,
+      "player": {
+        "x": 697.05,
+        "y": 181.75,
+        "w": 12,
+        "h": 29,
+        "vx": 108,
+        "vy": 45,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0.07,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 425.30000000000075,
+          "y": 253.40000000000003,
+          "w": 190.59999999999997,
+          "h": 178.59999999999997,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 30,
+      "time": 19.591666666666196,
+      "player": {
+        "x": 688.4999999999999,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": -144,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "right-middle",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 416.9000000000011,
+          "y": 243.80000000000013,
+          "w": 200.19999999999987,
+          "h": 188.19999999999987,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 31,
+      "time": 19.933333333332843,
+      "player": {
+        "x": 626.9999999999999,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "extension-4",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.3416666666666669,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 385.0500000000021,
+          "y": 220,
+          "w": 227,
+          "h": 212,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 32,
+      "time": 19.999999999999506,
+      "player": {
+        "x": 614.9999999999999,
+        "y": 153.33333333333326,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -452.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.40833333333333377,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 381.4500000000022,
+          "y": 220,
+          "w": 227,
+          "h": 212,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 33,
+      "time": 20.583333333332806,
+      "player": {
+        "x": 509.9999999999999,
+        "y": 191,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.9916666666666656,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 349.950000000003,
+          "y": 220,
+          "w": 227,
+          "h": 212,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 34,
+      "time": 24.749999999999236,
+      "player": {
+        "x": 318.74999999999994,
+        "y": 191,
+        "w": 12,
+        "h": 29,
+        "vx": -9,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 319.6000000000024,
+          "y": 220,
+          "w": 227,
+          "h": 212,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 35,
+      "time": 24.96666666666589,
+      "player": {
+        "x": 323.3999999999999,
+        "y": 110.83333333333321,
+        "w": 12,
+        "h": 29,
+        "vx": -108,
+        "vy": -182.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 327.89999999999975,
+          "y": 220,
+          "w": 227,
+          "h": 212,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 36,
+      "time": 25.716666666665848,
+      "player": {
+        "x": 254.39999999999972,
+        "y": 109,
+        "w": 12,
+        "h": 29,
+        "vx": -144,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-third",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 368.3999999999987,
+          "y": 220,
+          "w": 227,
+          "h": 212,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 37,
+      "time": 25.824999999999175,
+      "player": {
+        "x": 261.1499999999997,
+        "y": 115,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-high",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.075,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 366.449999999999,
+          "y": 204.40000000000015,
+          "w": 242.59999999999985,
+          "h": 227.59999999999985,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 38,
+      "time": 26.15833333333249,
+      "player": {
+        "x": 321.1499999999997,
+        "y": 115,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "extension-5",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.40833333333333377,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 372.74999999999903,
+          "y": 183,
+          "w": 266,
+          "h": 249,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 39,
+      "time": 26.233333333332485,
+      "player": {
+        "x": 334.6499999999997,
+        "y": 77.68750000000004,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -437.5,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.483333333333334,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 375.55,
+          "y": 183,
+          "w": 266,
+          "h": 249,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 40,
+      "time": 26.77499999999912,
+      "player": {
+        "x": 432.1499999999997,
+        "y": 154,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.0249999999999988,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 346.30000000000075,
+          "y": 183,
+          "w": 266,
+          "h": 249,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 41,
+      "time": 28.366666666665697,
+      "player": {
+        "x": 627.5249999999996,
+        "y": 154,
+        "w": 12,
+        "h": 29,
+        "vx": 135,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "growing-companion",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 375.59999999999854,
+          "y": 183,
+          "w": 266,
+          "h": 249,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 42,
+      "time": 28.599999999999017,
+      "player": {
+        "x": 619.8749999999995,
+        "y": 71.16666666666673,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -152.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.041666666666666664,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 363.8500000000003,
+          "y": 183,
+          "w": 266,
+          "h": 249,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 43,
+      "time": 29.141666666665653,
+      "player": {
+        "x": 682.3249999999997,
+        "y": 72.80833333333334,
+        "w": 12.2,
+        "h": 29.316666666666666,
+        "vx": -108,
+        "vy": 15,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0.08666666666666667,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "custom",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "blocks": [
+        {
+          "id": "growing-companion",
+          "x": 334.60000000000105,
+          "y": 183,
+          "w": 266,
+          "h": 249,
+          "alive": true
+        }
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    }
+  ],
+  "method": "Current local browser animation loop and trusted native keyboard. Ordinary level selection; no manual physics steps or world mutation during the route.",
+  "originalNativeEquivalenceVerified": false,
+  "finalImage": "poki-third-twelfth-4-native-1795832634977.png"
+}

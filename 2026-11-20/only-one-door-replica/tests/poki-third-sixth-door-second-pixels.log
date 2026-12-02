@@ -1,0 +1,68 @@
+[
+  {
+    "case": "initial",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-0-entry.png",
+    "compared": 491017,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "both staircase corridors, moving floor, gap and shortened column",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "before-reset",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-23-frame-144.png",
+    "compared": 489317,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "both staircase corridors, moving floor, gap and shortened column",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "hold",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-26-frame-180.png",
+    "compared": 489317,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "both staircase corridors, moving floor, gap and shortened column",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "gap-open",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-54-stairs-landing-9.png",
+    "compared": 489204,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "both staircase corridors, moving floor, gap and shortened column",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "column-shortened",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-57-floor-ready-10.png",
+    "compared": 489317,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "both staircase corridors, moving floor, gap and shortened column",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "exit-carry",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-65-frame-468.png",
+    "compared": 489271,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "scope": "both staircase corridors, moving floor, gap and shortened column",
+    "timingExact": false,
+    "referenceComplete": false
+  }
+]

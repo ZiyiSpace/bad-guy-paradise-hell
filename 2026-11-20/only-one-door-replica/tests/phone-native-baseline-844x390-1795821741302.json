@@ -1,0 +1,169 @@
+{
+  "results": [
+    {
+      "reached": true,
+      "label": "ready",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 0.03333333333333333,
+      "player": {
+        "x": 150,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "reached": true,
+      "label": "direct walk dies",
+      "id": "1-1-1",
+      "status": "dead",
+      "statusT": 0.025,
+      "player": {
+        "x": 679.6111111111113,
+        "y": 603.2222222222223,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "reached": true,
+      "label": "retry delay",
+      "id": "1-1-1",
+      "status": "dead",
+      "statusT": 0.7083333333333333,
+      "player": {
+        "x": 679.6111111111113,
+        "y": 603.2222222222223,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "label": "touch retry",
+      "id": "1-1-1",
+      "status": "dead",
+      "statusT": 1.0249999999999988,
+      "player": {
+        "x": 679.6111111111113,
+        "y": 603.2222222222223,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": true
+      },
+      "active": [
+        "jump"
+      ]
+    },
+    {
+      "layout": {
+        "viewport": [
+          844,
+          390
+        ],
+        "canvas": {
+          "x": 21.25,
+          "y": 88.5625,
+          "width": 801.5,
+          "height": 198,
+          "top": 88.5625,
+          "right": 822.75,
+          "bottom": 286.5625,
+          "left": 21.25
+        },
+        "stage": {
+          "x": 20.25,
+          "y": 87.5625,
+          "width": 803.5,
+          "height": 200,
+          "top": 87.5625,
+          "right": 823.75,
+          "bottom": 287.5625,
+          "left": 20.25
+        },
+        "buttons": [
+          {
+            "key": "left",
+            "x": 39.25,
+            "y": 194.5625,
+            "width": 76,
+            "height": 76,
+            "top": 194.5625,
+            "right": 115.25,
+            "bottom": 270.5625,
+            "left": 39.25
+          },
+          {
+            "key": "right",
+            "x": 127.25,
+            "y": 194.5625,
+            "width": 76,
+            "height": 76,
+            "top": 194.5625,
+            "right": 203.25,
+            "bottom": 270.5625,
+            "left": 127.25
+          },
+          {
+            "key": "jump",
+            "x": 718.510009765625,
+            "y": 184.322509765625,
+            "width": 84.47998046875,
+            "height": 84.47998046875,
+            "top": 184.322509765625,
+            "right": 802.989990234375,
+            "bottom": 268.802490234375,
+            "left": 718.510009765625
+          }
+        ],
+        "overflow": 0
+      }
+    }
+  ],
+  "audit": [
+    {
+      "type": "pointerdown",
+      "pointerId": 2,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 2,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerdown",
+      "pointerId": 3,
+      "trusted": true,
+      "target": "jump"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 3,
+      "trusted": true,
+      "target": "jump"
+    }
+  ]
+}

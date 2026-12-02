@@ -1,0 +1,9 @@
+Error: 1-12-5 visible browser route failed
+    at file:////[eval2]:71:56
+{ id: '1-12-1', end: 'won', cause: '', completed: true, images: { start: '1-12-1-flappy-start.png', 'event-0': '1-12-1-flappy-event-0.png' } }
+{ id: '1-12-2', end: 'won', cause: '', completed: true, images: { start: '1-12-2-flappy-start.png', 'button-right-middle': '1-12-2-flappy-button-right-middle.png', 'button-left-low': '1-12-2-flappy-button-left-low.png', 'button-right-high': '1-12-2-flappy-button-right-high.png' } }
+{ id: '1-12-3', end: 'won', cause: '', completed: true, images: { start: '1-12-3-flappy-start.png', 'event-0': '1-12-3-flappy-event-0.png', 'button-left-turn': '1-12-3-flappy-button-left-turn.png', 'event-1': '1-12-3-flappy-event-1.png' } }
+{ id: '1-12-4', end: 'won', cause: '', completed: true, images: { start: '1-12-4-flappy-start.png', 'event-0': '1-12-4-flappy-event-0.png', 'button-right-turn': '1-12-4-flappy-button-right-turn.png' } }
+{ id: '1-12-5', end: 'timeout', cause: '', completed: false, images: { start: '1-12-5-flappy-start.png', 'button-right-low': '1-12-5-flappy-button-right-low.png' } }
+
+ego's nodejs process exited with code 1.

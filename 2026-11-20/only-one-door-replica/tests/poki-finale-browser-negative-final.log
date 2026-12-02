@@ -1,0 +1,7 @@
+{ gateway: 'won', menu: true }
+{ id: '1-16-1', wrong: 'dead', cause: 'saw', restart: '1-16-1' }
+{ id: '1-16-2', wrong: 'dead', cause: 'fall', restart: '1-16-2' }
+{ id: '1-16-3', wrong: 'dead', cause: 'ground-trap', restart: '1-16-3' }
+{ id: '1-16-4', wrong: 'dead', cause: 'saw', restart: '1-16-4' }
+{ id: '1-16-5', wrong: 'dead', cause: 'saw', restart: '1-16-5' }
+

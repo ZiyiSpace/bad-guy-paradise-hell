@@ -1,0 +1,880 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.783333333333333,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.033333333333332,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 2,
+          "time": 1.4499999999999973,
+          "x": 331.33333333333417,
+          "y": 87.33333333333334,
+          "ground": null
+        },
+        {
+          "phase": 3,
+          "time": 1.5833333333333302,
+          "x": 331.33333333333417,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 4,
+          "time": 2.5249999999999937,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 5,
+          "time": 2.774999999999993,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 6,
+          "time": 3.9499999999999886,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 7,
+          "time": 4.199999999999998,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 8,
+          "time": 5.691666666666739,
+          "x": 834.6666666666702,
+          "y": 187,
+          "ground": "right-ladder-3"
+        },
+        {
+          "phase": 9,
+          "time": 6.11666666666676,
+          "x": 834.6666666666702,
+          "y": 79,
+          "ground": "right-ladder-0"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.783333333333333,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.033333333333332,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 2,
+          "time": 1.4499999999999973,
+          "x": 331.33333333333417,
+          "y": 87.33333333333334,
+          "ground": null
+        },
+        {
+          "phase": 3,
+          "time": 1.5833333333333302,
+          "x": 331.33333333333417,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 4,
+          "time": 2.5249999999999937,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 5,
+          "time": 2.774999999999993,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 6,
+          "time": 3.9499999999999886,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 7,
+          "time": 4.199999999999998,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 8,
+          "time": 5.691666666666739,
+          "x": 834.6666666666702,
+          "y": 187,
+          "ground": "right-ladder-3"
+        },
+        {
+          "phase": 9,
+          "time": 6.11666666666676,
+          "x": 834.6666666666702,
+          "y": 79,
+          "ground": "right-ladder-0"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.783333333333333,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.033333333333332,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 2,
+          "time": 1.4499999999999973,
+          "x": 331.33333333333417,
+          "y": 87.33333333333334,
+          "ground": null
+        },
+        {
+          "phase": 3,
+          "time": 1.5833333333333302,
+          "x": 331.33333333333417,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 4,
+          "time": 2.5249999999999937,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 5,
+          "time": 2.774999999999993,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 6,
+          "time": 3.9499999999999886,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 7,
+          "time": 4.199999999999998,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 8,
+          "time": 5.691666666666739,
+          "x": 834.6666666666702,
+          "y": 187,
+          "ground": "right-ladder-3"
+        },
+        {
+          "phase": 9,
+          "time": 6.11666666666676,
+          "x": 834.6666666666702,
+          "y": 79,
+          "ground": "right-ladder-0"
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "source-confirmed early lower turn dies",
+    "buttons alone do not open exit",
+    "neutral spawn leaves terrain intact"
+  ],
+  "referenceComplete": false
+}
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.3499999999999976,
+          "x": 726.0000000000011,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.441666666666664,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 2,
+          "time": 1.5666666666666635,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 3,
+          "time": 1.6583333333333299,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 4,
+          "time": 1.7833333333333294,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 5,
+          "time": 1.8749999999999958,
+          "x": 726.0000000000011,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 6,
+          "time": 2.2249999999999948,
+          "x": 585.9999999999995,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 7,
+          "time": 2.316666666666661,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 8,
+          "time": 2.4416666666666607,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 9,
+          "time": 2.533333333333327,
+          "x": 585.9999999999995,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 10,
+          "time": 2.858333333333326,
+          "x": 716.000000000001,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 11,
+          "time": 2.949999999999992,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 12,
+          "time": 3.0749999999999917,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 13,
+          "time": 3.166666666666658,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 14,
+          "time": 3.2916666666666576,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 15,
+          "time": 3.466666666666657,
+          "x": 716.000000000001,
+          "y": 439,
+          "ground": "exit-floor"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.3499999999999976,
+          "x": 726.0000000000011,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.441666666666664,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 2,
+          "time": 1.5666666666666635,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 3,
+          "time": 1.6583333333333299,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 4,
+          "time": 1.7833333333333294,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 5,
+          "time": 1.8749999999999958,
+          "x": 726.0000000000011,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 6,
+          "time": 2.2249999999999948,
+          "x": 585.9999999999995,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 7,
+          "time": 2.316666666666661,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 8,
+          "time": 2.4416666666666607,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 9,
+          "time": 2.533333333333327,
+          "x": 585.9999999999995,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 10,
+          "time": 2.858333333333326,
+          "x": 716.000000000001,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 11,
+          "time": 2.949999999999992,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 12,
+          "time": 3.0749999999999917,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 13,
+          "time": 3.166666666666658,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 14,
+          "time": 3.2916666666666576,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 15,
+          "time": 3.466666666666657,
+          "x": 716.000000000001,
+          "y": 439,
+          "ground": "exit-floor"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.3499999999999976,
+          "x": 726.0000000000011,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.441666666666664,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 2,
+          "time": 1.5666666666666635,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 3,
+          "time": 1.6583333333333299,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 4,
+          "time": 1.7833333333333294,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 5,
+          "time": 1.8749999999999958,
+          "x": 726.0000000000011,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 6,
+          "time": 2.2249999999999948,
+          "x": 585.9999999999995,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 7,
+          "time": 2.316666666666661,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 8,
+          "time": 2.4416666666666607,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 9,
+          "time": 2.533333333333327,
+          "x": 585.9999999999995,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 10,
+          "time": 2.858333333333326,
+          "x": 716.000000000001,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 11,
+          "time": 2.949999999999992,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 12,
+          "time": 3.0749999999999917,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 13,
+          "time": 3.166666666666658,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 14,
+          "time": 3.2916666666666576,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 15,
+          "time": 3.466666666666657,
+          "x": 716.000000000001,
+          "y": 439,
+          "ground": "exit-floor"
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "right opening lands on teeth",
+    "held jump drops one surface only",
+    "wrong first safe gap",
+    "neutral stays on spawn bank"
+  ],
+  "referenceComplete": false
+}
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "phase": 4,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.4250000000000005,
+          "x": 268.00000000000097,
+          "y": 223
+        },
+        {
+          "phase": 1,
+          "time": 1.5999999999999968,
+          "x": 498,
+          "y": 223
+        },
+        {
+          "phase": 2,
+          "time": 1.9499999999999955,
+          "x": 642,
+          "y": 331
+        },
+        {
+          "phase": 3,
+          "time": 1.9999999999999953,
+          "x": 642,
+          "y": 331
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "phase": 4,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.4250000000000005,
+          "x": 268.00000000000097,
+          "y": 223
+        },
+        {
+          "phase": 1,
+          "time": 1.5999999999999968,
+          "x": 498,
+          "y": 223
+        },
+        {
+          "phase": 2,
+          "time": 1.9499999999999955,
+          "x": 642,
+          "y": 331
+        },
+        {
+          "phase": 3,
+          "time": 1.9999999999999953,
+          "x": 642,
+          "y": 331
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "phase": 4,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.4250000000000005,
+          "x": 268.00000000000097,
+          "y": 223
+        },
+        {
+          "phase": 1,
+          "time": 1.5999999999999968,
+          "x": 498,
+          "y": 223
+        },
+        {
+          "phase": 2,
+          "time": 1.9499999999999955,
+          "x": 642,
+          "y": 331
+        },
+        {
+          "phase": 3,
+          "time": 1.9999999999999953,
+          "x": 642,
+          "y": 331
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "right input",
+    "walk into column barbs",
+    "pushed upper spike without jump",
+    "neutral does not trigger column"
+  ],
+  "referenceComplete": false
+}
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "phase": 6,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.41666666666666713,
+          "x": 316.66666666666663,
+          "y": 223
+        },
+        {
+          "phase": 1,
+          "time": 1.549999999999997,
+          "x": 316.66666666666663,
+          "y": 223
+        },
+        {
+          "phase": 2,
+          "time": 2.308333333333328,
+          "x": 620.0000000000001,
+          "y": 223
+        },
+        {
+          "phase": 3,
+          "time": 2.5416666666666603,
+          "x": 620.0000000000001,
+          "y": 303.55555555555554
+        },
+        {
+          "phase": 4,
+          "time": 3.4833333333333236,
+          "x": 417,
+          "y": 331
+        },
+        {
+          "phase": 5,
+          "time": 3.8333333333333224,
+          "x": 249,
+          "y": 331
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "phase": 6,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.41666666666666713,
+          "x": 316.66666666666663,
+          "y": 223
+        },
+        {
+          "phase": 1,
+          "time": 1.549999999999997,
+          "x": 316.66666666666663,
+          "y": 223
+        },
+        {
+          "phase": 2,
+          "time": 2.308333333333328,
+          "x": 620.0000000000001,
+          "y": 223
+        },
+        {
+          "phase": 3,
+          "time": 2.5416666666666603,
+          "x": 620.0000000000001,
+          "y": 303.55555555555554
+        },
+        {
+          "phase": 4,
+          "time": 3.4833333333333236,
+          "x": 417,
+          "y": 331
+        },
+        {
+          "phase": 5,
+          "time": 3.8333333333333224,
+          "x": 249,
+          "y": 331
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "phase": 6,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.41666666666666713,
+          "x": 316.66666666666663,
+          "y": 223
+        },
+        {
+          "phase": 1,
+          "time": 1.549999999999997,
+          "x": 316.66666666666663,
+          "y": 223
+        },
+        {
+          "phase": 2,
+          "time": 2.308333333333328,
+          "x": 620.0000000000001,
+          "y": 223
+        },
+        {
+          "phase": 3,
+          "time": 2.5416666666666603,
+          "x": 620.0000000000001,
+          "y": 303.55555555555554
+        },
+        {
+          "phase": 4,
+          "time": 3.4833333333333236,
+          "x": 417,
+          "y": 331
+        },
+        {
+          "phase": 5,
+          "time": 3.8333333333333224,
+          "x": 249,
+          "y": 331
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "left input",
+    "straight saw",
+    "push without spike jump",
+    "neutral leaves wall still"
+  ],
+  "referenceComplete": false
+}
+{
+  "result": [
+    {
+      "id": "3-1-4",
+      "status": "won",
+      "phase": 21,
+      "jumps": 6,
+      "negative": "fall",
+      "reset": "passed"
+    },
+    {
+      "id": "3-1-5",
+      "status": "won",
+      "phase": 0,
+      "jumps": 0,
+      "negative": "fall",
+      "reset": "passed"
+    }
+  ],
+  "referenceComplete": false
+}

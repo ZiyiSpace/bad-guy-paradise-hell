@@ -1,0 +1,436 @@
+{
+  "results": [
+    {
+      "id": "1-8-1",
+      "status": "won",
+      "entries": [
+        {
+          "from": {
+            "x": 179.27777777777783,
+            "y": 237.5
+          },
+          "to": {
+            "x": 438,
+            "y": 72
+          },
+          "id": "first-entry",
+          "count": 1,
+          "time": 0.3416666666666669
+        },
+        {
+          "from": {
+            "x": 540.9444444444443,
+            "y": 237.5
+          },
+          "to": {
+            "x": 690,
+            "y": 72
+          },
+          "id": "second-entry",
+          "count": 1,
+          "time": 1.2583333333333313
+        },
+        {
+          "from": {
+            "x": 623.2222222222215,
+            "y": 479.8333333333334
+          },
+          "to": {
+            "x": 834,
+            "y": 223
+          },
+          "id": "bottom-entry",
+          "count": 1,
+          "time": 2.099999999999995
+        }
+      ],
+      "portals": [
+        {
+          "id": "first-entry",
+          "x": 192,
+          "y": 234,
+          "uses": 1,
+          "hidden": false
+        },
+        {
+          "id": "second-entry",
+          "x": 552,
+          "y": 234,
+          "uses": 1,
+          "hidden": false
+        },
+        {
+          "id": "bottom-entry",
+          "x": 624,
+          "y": 486,
+          "uses": 1,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "id": "1-8-2",
+      "status": "won",
+      "entries": [
+        {
+          "from": {
+            "x": 211.11111111111126,
+            "y": 365.7222222222222
+          },
+          "to": {
+            "x": 438,
+            "y": 79
+          },
+          "id": "moving-entry",
+          "count": 1,
+          "time": 0.5666666666666671
+        },
+        {
+          "from": {
+            "x": 504.5000000000001,
+            "y": 365.7222222222222
+          },
+          "to": {
+            "x": 654,
+            "y": 79
+          },
+          "id": "moving-entry",
+          "count": 2,
+          "time": 3.1583333333333248
+        },
+        {
+          "from": {
+            "x": 713.0555555555565,
+            "y": 376.83333333333326
+          },
+          "to": {
+            "x": 870,
+            "y": 187
+          },
+          "id": "last-entry",
+          "count": 1,
+          "time": 3.9999999999999885
+        }
+      ],
+      "portals": [
+        {
+          "id": "moving-entry",
+          "x": 506,
+          "y": 378,
+          "uses": 2,
+          "hidden": false
+        },
+        {
+          "id": "flee-entry",
+          "x": 480,
+          "y": 700,
+          "uses": 0,
+          "hidden": false
+        },
+        {
+          "id": "last-entry",
+          "x": 767,
+          "y": 378,
+          "uses": 1,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "id": "1-8-3",
+      "status": "won",
+      "entries": [
+        {
+          "from": {
+            "x": 95.72222222222297,
+            "y": 308.72222222222223
+          },
+          "to": {
+            "x": 656,
+            "y": 79
+          },
+          "id": "upper-entry",
+          "count": 1,
+          "time": 1.8499999999999959
+        },
+        {
+          "from": {
+            "x": 711.6111111111112,
+            "y": 376.83333333333326
+          },
+          "to": {
+            "x": 872,
+            "y": 259
+          },
+          "id": "last-entry",
+          "count": 1,
+          "time": 2.6833333333333265
+        }
+      ],
+      "portals": [
+        {
+          "id": "bait-entry",
+          "x": 156,
+          "y": 378,
+          "uses": 0,
+          "hidden": false
+        },
+        {
+          "id": "upper-entry",
+          "x": 84,
+          "y": 306,
+          "uses": 1,
+          "hidden": false
+        },
+        {
+          "id": "last-entry",
+          "x": 731,
+          "y": 378,
+          "uses": 1,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "id": "1-8-4",
+      "status": "won",
+      "entries": [
+        {
+          "from": {
+            "x": 129.27777777777771,
+            "y": 237.5
+          },
+          "to": {
+            "x": 43,
+            "y": 223
+          },
+          "id": "repeated-entry",
+          "count": 1,
+          "time": 0.21666666666666665
+        },
+        {
+          "from": {
+            "x": 202.61111111111123,
+            "y": 237.5
+          },
+          "to": {
+            "x": 115,
+            "y": 223
+          },
+          "id": "repeated-entry",
+          "count": 2,
+          "time": 0.9666666666666657
+        },
+        {
+          "from": {
+            "x": 274.61111111111137,
+            "y": 237.5
+          },
+          "to": {
+            "x": 187,
+            "y": 223
+          },
+          "id": "repeated-entry",
+          "count": 3,
+          "time": 1.716666666666663
+        },
+        {
+          "from": {
+            "x": 346.6111111111108,
+            "y": 237.5
+          },
+          "to": {
+            "x": 259,
+            "y": 223
+          },
+          "id": "repeated-entry",
+          "count": 4,
+          "time": 2.4666666666666606
+        },
+        {
+          "from": {
+            "x": 418.6111111111103,
+            "y": 237.5
+          },
+          "to": {
+            "x": 331,
+            "y": 223
+          },
+          "id": "repeated-entry",
+          "count": 5,
+          "time": 3.216666666666658
+        },
+        {
+          "from": {
+            "x": 490.6111111111103,
+            "y": 237.5
+          },
+          "to": {
+            "x": 403,
+            "y": 223
+          },
+          "id": "repeated-entry",
+          "count": 6,
+          "time": 3.9666666666666552
+        },
+        {
+          "from": {
+            "x": 352.88888888888914,
+            "y": 399.96666666666675
+          },
+          "to": {
+            "x": 729,
+            "y": 223
+          },
+          "id": "return-entry",
+          "count": 1,
+          "time": 5.058333333333374
+        }
+      ],
+      "portals": [
+        {
+          "id": "repeated-entry",
+          "x": 570,
+          "y": 227,
+          "uses": 6,
+          "hidden": false
+        },
+        {
+          "id": "return-entry",
+          "x": 354,
+          "y": 414,
+          "uses": 1,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "id": "1-8-5",
+      "status": "won",
+      "entries": [
+        {
+          "from": {
+            "x": 191.77777777777786,
+            "y": 404.5
+          },
+          "to": {
+            "x": 405,
+            "y": 43
+          },
+          "id": "start-entry",
+          "count": 1,
+          "time": 0.4666666666666673
+        },
+        {
+          "from": {
+            "x": 480.4444444444441,
+            "y": 405.1666666666667
+          },
+          "to": {
+            "x": 403,
+            "y": 43
+          },
+          "id": "right-entry",
+          "count": 1,
+          "time": 1.358333333333331
+        },
+        {
+          "from": {
+            "x": 336.22222222222257,
+            "y": 405.1666666666667
+          },
+          "to": {
+            "x": 762,
+            "y": 43
+          },
+          "id": "left-entry",
+          "count": 1,
+          "time": 2.2499999999999947
+        },
+        {
+          "from": {
+            "x": 695.2222222222215,
+            "y": 405.1666666666667
+          },
+          "to": {
+            "x": 834,
+            "y": 187
+          },
+          "id": "last-left-entry",
+          "count": 1,
+          "time": 3.141666666666658
+        },
+        {
+          "from": {
+            "x": 840,
+            "y": 402.1666666666667
+          },
+          "to": {
+            "x": 906,
+            "y": 151
+          },
+          "id": "final-entry",
+          "count": 1,
+          "time": 3.8416666666666557
+        }
+      ],
+      "portals": [
+        {
+          "id": "roaming-entry",
+          "x": -30,
+          "y": 342,
+          "uses": 0,
+          "hidden": false
+        },
+        {
+          "id": "start-entry",
+          "x": 192,
+          "y": 414,
+          "uses": 1,
+          "hidden": true
+        },
+        {
+          "id": "left-entry",
+          "x": 336,
+          "y": 414,
+          "uses": 1,
+          "hidden": true
+        },
+        {
+          "id": "right-entry",
+          "x": 480,
+          "y": 414,
+          "uses": 1,
+          "hidden": true
+        },
+        {
+          "id": "last-left-entry",
+          "x": 696,
+          "y": 414,
+          "uses": 1,
+          "hidden": true
+        },
+        {
+          "id": "final-entry",
+          "x": 840,
+          "y": 414,
+          "uses": 1,
+          "hidden": false
+        }
+      ]
+    }
+  ],
+  "sourceFailures": [
+    "1-straight-after-second",
+    "2-fleeing-middle",
+    "3-lower-bait",
+    "5-skip-first-right"
+  ],
+  "additionalChecks": [
+    "4-sixth-lower-pad-and-left-return",
+    "transit-input",
+    "retry-state"
+  ],
+  "method": "Runtime behavior against frozen original success routes, screenshots and observed failures",
+  "parity": "Exact movement law, some destinations, wrong branches and native device behavior still need calibration"
+}

@@ -1,0 +1,414 @@
+{
+  "results": [
+    {
+      "id": "1-5-1",
+      "phase": 0,
+      "elapsed": 0.3583333333333336,
+      "trace": [],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    },
+    {
+      "id": "1-5-2",
+      "phase": 12,
+      "elapsed": 0.18333333333333332,
+      "trace": [
+        {
+          "phase": 0,
+          "x": 773.7222222222215,
+          "y": 295,
+          "time": 0.26666666666666666,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 1,
+          "x": 660.3888888888869,
+          "y": 267.13888888888886,
+          "time": 0.5500000000000005,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 2,
+          "x": 653.999999999998,
+          "y": 295,
+          "time": 0.7583333333333331,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 3,
+          "x": 607.0555555555529,
+          "y": 295,
+          "time": 0.8916666666666659,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 4,
+          "x": 493.72222222221865,
+          "y": 267.13888888888886,
+          "time": 1.1749999999999983,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 5,
+          "x": 487.33333333332973,
+          "y": 295,
+          "time": 1.3833333333333309,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 6,
+          "x": 460.3888888888854,
+          "y": 295,
+          "time": 1.466666666666664,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 7,
+          "x": 347.0555555555527,
+          "y": 267.13888888888886,
+          "time": 1.7499999999999962,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 8,
+          "x": 340.6666666666638,
+          "y": 295,
+          "time": 1.9583333333333288,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 9,
+          "x": 317.05555555555276,
+          "y": 295,
+          "time": 2.0333333333333288,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 10,
+          "x": 203.7222222222196,
+          "y": 267.13888888888886,
+          "time": 2.316666666666661,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 11,
+          "x": 197.33333333333073,
+          "y": 295,
+          "time": 2.5249999999999937,
+          "invert": true,
+          "spikeOffset": 0
+        }
+      ],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    },
+    {
+      "id": "1-5-3",
+      "phase": 10,
+      "elapsed": 0.15833333333333333,
+      "trace": [
+        {
+          "phase": 0,
+          "x": 250.94444444444477,
+          "y": 259,
+          "time": 0.4416666666666672,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 1,
+          "x": 350.94444444444423,
+          "y": 259,
+          "time": 0.6916666666666667,
+          "invert": true,
+          "spikeOffset": -180
+        },
+        {
+          "phase": 2,
+          "x": 357.33333333333314,
+          "y": 259,
+          "time": 1.141666666666665,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 3,
+          "x": 430.9444444444439,
+          "y": 259,
+          "time": 1.3416666666666643,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 4,
+          "x": 530.9444444444437,
+          "y": 259,
+          "time": 1.5916666666666635,
+          "invert": true,
+          "spikeOffset": -180
+        },
+        {
+          "phase": 5,
+          "x": 537.3333333333326,
+          "y": 259,
+          "time": 2.041666666666662,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 6,
+          "x": 610.9444444444446,
+          "y": 259,
+          "time": 2.2416666666666614,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 7,
+          "x": 710.9444444444457,
+          "y": 259,
+          "time": 2.4916666666666605,
+          "invert": true,
+          "spikeOffset": -180
+        },
+        {
+          "phase": 8,
+          "x": 717.3333333333346,
+          "y": 259,
+          "time": 2.941666666666659,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 9,
+          "x": 754.2777777777795,
+          "y": 259,
+          "time": 3.049999999999992,
+          "invert": true,
+          "spikeOffset": 0
+        }
+      ],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    },
+    {
+      "id": "1-5-4",
+      "phase": 11,
+      "elapsed": 0.05833333333333333,
+      "trace": [
+        {
+          "phase": 0,
+          "x": 248.9444444444447,
+          "y": 331,
+          "time": 0.6083333333333336,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 1,
+          "x": 255.3333333333336,
+          "y": 61.00000000000001,
+          "time": 0.7416666666666665,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 2,
+          "x": 345.6111111111109,
+          "y": 302.6666666666667,
+          "time": 0.9833333333333323,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 3,
+          "x": 351.99999999999983,
+          "y": 331,
+          "time": 1.1499999999999984,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 4,
+          "x": 522.2777777777769,
+          "y": 331,
+          "time": 1.5916666666666635,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 5,
+          "x": 528.6666666666658,
+          "y": 61.00000000000001,
+          "time": 1.7249999999999963,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 6,
+          "x": 618.9444444444447,
+          "y": 302.6666666666667,
+          "time": 1.9666666666666621,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 7,
+          "x": 625.3333333333336,
+          "y": 331,
+          "time": 2.1333333333333284,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 8,
+          "x": 662.2777777777785,
+          "y": 331,
+          "time": 2.2416666666666614,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 9,
+          "x": 828.9444444444471,
+          "y": 331,
+          "time": 2.6583333333333266,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 10,
+          "x": 835.333333333336,
+          "y": 331,
+          "time": 2.808333333333326,
+          "invert": false,
+          "spikeOffset": 0
+        }
+      ],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    },
+    {
+      "id": "1-5-5",
+      "phase": 12,
+      "elapsed": 0.3166666666666668,
+      "trace": [
+        {
+          "phase": 0,
+          "x": 216.27777777777794,
+          "y": 151,
+          "time": 0.508333333333334,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 1,
+          "x": 296.2777777777778,
+          "y": 104.66666666666669,
+          "time": 0.7083333333333333,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 2,
+          "x": 302.66666666666674,
+          "y": 151,
+          "time": 0.9666666666666657,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 3,
+          "x": 359.6111111111109,
+          "y": 151,
+          "time": 1.1249999999999984,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 4,
+          "x": 439.61111111111046,
+          "y": 104.66666666666669,
+          "time": 1.3249999999999977,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 5,
+          "x": 445.9999999999994,
+          "y": 151,
+          "time": 1.5833333333333302,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 6,
+          "x": 502.94444444444355,
+          "y": 151,
+          "time": 1.741666666666663,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 7,
+          "x": 582.9444444444443,
+          "y": 104.66666666666669,
+          "time": 1.9416666666666622,
+          "invert": true,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 8,
+          "x": 589.3333333333333,
+          "y": 151,
+          "time": 2.199999999999995,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 9,
+          "x": 646.2777777777784,
+          "y": 151,
+          "time": 2.3583333333333276,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 10,
+          "x": 726.2777777777793,
+          "y": 104.66666666666669,
+          "time": 2.558333333333327,
+          "invert": false,
+          "spikeOffset": 0
+        },
+        {
+          "phase": 11,
+          "x": 732.6666666666682,
+          "y": 151,
+          "time": 2.8166666666666593,
+          "invert": false,
+          "spikeOffset": 0
+        }
+      ],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    }
+  ],
+  "method": "Visible Chromium; actual game loop and DOM KeyboardEvent input; no direct runtime stepping"
+}

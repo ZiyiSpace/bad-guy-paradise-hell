@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "Held jump gives one flap and falls",
+      "cause": "fall",
+      "flaps": 1
+    },
+    {
+      "name": "Repeated flaps cross open pit and reach raised exit",
+      "flaps": 19
+    },
+    {
+      "name": "Flying at old exit height misses raised platform",
+      "x": 940
+    },
+    {
+      "name": "Direction keys do not override automatic bird flight",
+      "x": 425.1111111110762
+    },
+    {
+      "name": "Three buttons retract column and return left",
+      "turns": 3
+    },
+    {
+      "name": "Wrong first-button height does not unlock next button",
+      "turns": 0
+    },
+    {
+      "name": "Return slows, spikes squeeze, door shifts right",
+      "rate": 0.32,
+      "doorX": 822
+    },
+    {
+      "name": "Stopping flaps on squeeze return dies",
+      "cause": "spike"
+    },
+    {
+      "name": "Right button turns back through seven pipes to swapped left exit",
+      "turns": 1
+    },
+    {
+      "name": "Fixed flight height stalls at wrong pipe gap",
+      "x": 370
+    },
+    {
+      "name": "Five reversals climb and catch final block before right wall",
+      "contactX": 697.555555555485
+    },
+    {
+      "name": "Restart restores humanoid, buttons and flight state"
+    }
+  ],
+  "sourceConstantsVerified": false,
+  "readyFor1To1": false
+}

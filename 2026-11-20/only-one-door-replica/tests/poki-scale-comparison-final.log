@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1-9-1",
+    "compared_pixels": 443055,
+    "different_solid_pixels": 565,
+    "difference_fraction": 0.001275,
+    "source": "poki-live/ninth-door-raw/poki9-1-entry-final.png",
+    "replica": "tests/1-9-1-scale-start.png"
+  },
+  {
+    "id": "1-9-2",
+    "compared_pixels": 443055,
+    "different_solid_pixels": 1525,
+    "difference_fraction": 0.003442,
+    "source": "poki-live/ninth-door-raw/poki9-2-entry-final.png",
+    "replica": "tests/1-9-2-scale-start.png"
+  },
+  {
+    "id": "1-9-3",
+    "compared_pixels": 443479,
+    "different_solid_pixels": 359,
+    "difference_fraction": 0.00081,
+    "source": "poki-live/ninth-door-raw/poki9-3-entry-final.png",
+    "replica": "tests/1-9-3-scale-start.png"
+  },
+  {
+    "id": "1-9-4",
+    "compared_pixels": 443055,
+    "different_solid_pixels": 78,
+    "difference_fraction": 0.000176,
+    "source": "poki-live/ninth-door-raw/poki9-4-entry-final.png",
+    "replica": "tests/1-9-4-scale-start.png"
+  },
+  {
+    "id": "1-9-5",
+    "compared_pixels": 443055,
+    "different_solid_pixels": 71,
+    "difference_fraction": 0.00016,
+    "source": "poki-live/ninth-door-raw/poki9-5-entry-final.png",
+    "replica": "tests/1-9-5-scale-start.png"
+  }
+]

@@ -1,0 +1,724 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "time": 7.225000000000149,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.09166666666666666,
+          "x": 78.66666666666666,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 1,
+          "time": 0.11666666666666665,
+          "x": 84.49999999999999,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 2,
+          "time": 0.26666666666666666,
+          "x": 144.49999999999997,
+          "y": 151,
+          "ground": "first-block",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 3,
+          "time": 0.3166666666666668,
+          "x": 150.88888888888886,
+          "y": 151,
+          "ground": "first-block",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 4,
+          "time": 1.2333333333333314,
+          "x": 150.88888888888886,
+          "y": 151,
+          "ground": "first-block",
+          "status": "playing",
+          "floor": 104,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 5,
+          "time": 2.3583333333333276,
+          "x": 300.05555555555554,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 239,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 6,
+          "time": 2.508333333333327,
+          "x": 361.0555555555552,
+          "y": 151,
+          "ground": "second-block",
+          "status": "playing",
+          "floor": 257,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 7,
+          "time": 2.558333333333327,
+          "x": 367.4444444444441,
+          "y": 151,
+          "ground": "second-block",
+          "status": "playing",
+          "floor": 263,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 8,
+          "time": 3.033333333333325,
+          "x": 367.4444444444441,
+          "y": 151,
+          "ground": "second-block",
+          "status": "playing",
+          "floor": 320,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 9,
+          "time": 3.8083333333333225,
+          "x": 516,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 413,
+          "second": 480,
+          "teeth": 0
+        },
+        {
+          "phase": 10,
+          "time": 3.9499999999999886,
+          "x": 577.3333333333338,
+          "y": 151,
+          "ground": "third-block",
+          "status": "playing",
+          "floor": 430,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 11,
+          "time": 3.9999999999999885,
+          "x": 583.7222222222227,
+          "y": 151,
+          "ground": "third-block",
+          "status": "playing",
+          "floor": 436,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 12,
+          "time": 4.833333333333363,
+          "x": 583.7222222222227,
+          "y": 151,
+          "ground": "third-block",
+          "status": "playing",
+          "floor": 536,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 13,
+          "time": 6.11666666666676,
+          "x": 750.5555555555563,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 690,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 14,
+          "time": 6.18333333333343,
+          "x": 724.8888888888894,
+          "y": 150.33333333333334,
+          "ground": null,
+          "status": "playing",
+          "floor": 698,
+          "second": 498,
+          "teeth": 0.876
+        },
+        {
+          "phase": 15,
+          "time": 6.325000000000104,
+          "x": 718.5000000000005,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 715,
+          "second": 498,
+          "teeth": 1
+        },
+        {
+          "phase": 16,
+          "time": 6.6750000000001215,
+          "x": 753.5000000000005,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 1
+        },
+        {
+          "phase": 17,
+          "time": 6.800000000000128,
+          "x": 753.5000000000005,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 1.942890293094024e-16
+        },
+        {
+          "phase": 18,
+          "time": 6.8416666666667965,
+          "x": 770.1666666666673,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 19,
+          "time": 6.958333333333469,
+          "x": 794.0000000000002,
+          "y": 146.16666666666669,
+          "ground": null,
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 20,
+          "time": 7.008333333333471,
+          "x": 800.3888888888891,
+          "y": 151,
+          "ground": "last-block",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 0
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "time": 7.225000000000149,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.09166666666666666,
+          "x": 78.66666666666666,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 1,
+          "time": 0.11666666666666665,
+          "x": 84.49999999999999,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 2,
+          "time": 0.26666666666666666,
+          "x": 144.49999999999997,
+          "y": 151,
+          "ground": "first-block",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 3,
+          "time": 0.3166666666666668,
+          "x": 150.88888888888886,
+          "y": 151,
+          "ground": "first-block",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 4,
+          "time": 1.2333333333333314,
+          "x": 150.88888888888886,
+          "y": 151,
+          "ground": "first-block",
+          "status": "playing",
+          "floor": 104,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 5,
+          "time": 2.3583333333333276,
+          "x": 300.05555555555554,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 239,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 6,
+          "time": 2.508333333333327,
+          "x": 361.0555555555552,
+          "y": 151,
+          "ground": "second-block",
+          "status": "playing",
+          "floor": 257,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 7,
+          "time": 2.558333333333327,
+          "x": 367.4444444444441,
+          "y": 151,
+          "ground": "second-block",
+          "status": "playing",
+          "floor": 263,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 8,
+          "time": 3.033333333333325,
+          "x": 367.4444444444441,
+          "y": 151,
+          "ground": "second-block",
+          "status": "playing",
+          "floor": 320,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 9,
+          "time": 3.8083333333333225,
+          "x": 516,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 413,
+          "second": 480,
+          "teeth": 0
+        },
+        {
+          "phase": 10,
+          "time": 3.9499999999999886,
+          "x": 577.3333333333338,
+          "y": 151,
+          "ground": "third-block",
+          "status": "playing",
+          "floor": 430,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 11,
+          "time": 3.9999999999999885,
+          "x": 583.7222222222227,
+          "y": 151,
+          "ground": "third-block",
+          "status": "playing",
+          "floor": 436,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 12,
+          "time": 4.833333333333363,
+          "x": 583.7222222222227,
+          "y": 151,
+          "ground": "third-block",
+          "status": "playing",
+          "floor": 536,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 13,
+          "time": 6.11666666666676,
+          "x": 750.5555555555563,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 690,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 14,
+          "time": 6.18333333333343,
+          "x": 724.8888888888894,
+          "y": 150.33333333333334,
+          "ground": null,
+          "status": "playing",
+          "floor": 698,
+          "second": 498,
+          "teeth": 0.876
+        },
+        {
+          "phase": 15,
+          "time": 6.325000000000104,
+          "x": 718.5000000000005,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 715,
+          "second": 498,
+          "teeth": 1
+        },
+        {
+          "phase": 16,
+          "time": 6.6750000000001215,
+          "x": 753.5000000000005,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 1
+        },
+        {
+          "phase": 17,
+          "time": 6.800000000000128,
+          "x": 753.5000000000005,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 1.942890293094024e-16
+        },
+        {
+          "phase": 18,
+          "time": 6.8416666666667965,
+          "x": 770.1666666666673,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 19,
+          "time": 6.958333333333469,
+          "x": 794.0000000000002,
+          "y": 146.16666666666669,
+          "ground": null,
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 20,
+          "time": 7.008333333333471,
+          "x": 800.3888888888891,
+          "y": 151,
+          "ground": "last-block",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 0
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "time": 7.225000000000149,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.09166666666666666,
+          "x": 78.66666666666666,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 1,
+          "time": 0.11666666666666665,
+          "x": 84.49999999999999,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 2,
+          "time": 0.26666666666666666,
+          "x": 144.49999999999997,
+          "y": 151,
+          "ground": "first-block",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 3,
+          "time": 0.3166666666666668,
+          "x": 150.88888888888886,
+          "y": 151,
+          "ground": "first-block",
+          "status": "playing",
+          "floor": 0,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 4,
+          "time": 1.2333333333333314,
+          "x": 150.88888888888886,
+          "y": 151,
+          "ground": "first-block",
+          "status": "playing",
+          "floor": 104,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 5,
+          "time": 2.3583333333333276,
+          "x": 300.05555555555554,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 239,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 6,
+          "time": 2.508333333333327,
+          "x": 361.0555555555552,
+          "y": 151,
+          "ground": "second-block",
+          "status": "playing",
+          "floor": 257,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 7,
+          "time": 2.558333333333327,
+          "x": 367.4444444444441,
+          "y": 151,
+          "ground": "second-block",
+          "status": "playing",
+          "floor": 263,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 8,
+          "time": 3.033333333333325,
+          "x": 367.4444444444441,
+          "y": 151,
+          "ground": "second-block",
+          "status": "playing",
+          "floor": 320,
+          "second": 354,
+          "teeth": 0
+        },
+        {
+          "phase": 9,
+          "time": 3.8083333333333225,
+          "x": 516,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 413,
+          "second": 480,
+          "teeth": 0
+        },
+        {
+          "phase": 10,
+          "time": 3.9499999999999886,
+          "x": 577.3333333333338,
+          "y": 151,
+          "ground": "third-block",
+          "status": "playing",
+          "floor": 430,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 11,
+          "time": 3.9999999999999885,
+          "x": 583.7222222222227,
+          "y": 151,
+          "ground": "third-block",
+          "status": "playing",
+          "floor": 436,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 12,
+          "time": 4.833333333333363,
+          "x": 583.7222222222227,
+          "y": 151,
+          "ground": "third-block",
+          "status": "playing",
+          "floor": 536,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 13,
+          "time": 6.11666666666676,
+          "x": 750.5555555555563,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 690,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 14,
+          "time": 6.18333333333343,
+          "x": 724.8888888888894,
+          "y": 150.33333333333334,
+          "ground": null,
+          "status": "playing",
+          "floor": 698,
+          "second": 498,
+          "teeth": 0.876
+        },
+        {
+          "phase": 15,
+          "time": 6.325000000000104,
+          "x": 718.5000000000005,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 715,
+          "second": 498,
+          "teeth": 1
+        },
+        {
+          "phase": 16,
+          "time": 6.6750000000001215,
+          "x": 753.5000000000005,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 1
+        },
+        {
+          "phase": 17,
+          "time": 6.800000000000128,
+          "x": 753.5000000000005,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 1.942890293094024e-16
+        },
+        {
+          "phase": 18,
+          "time": 6.8416666666667965,
+          "x": 770.1666666666673,
+          "y": 187,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 19,
+          "time": 6.958333333333469,
+          "x": 794.0000000000002,
+          "y": 146.16666666666669,
+          "ground": null,
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 0
+        },
+        {
+          "phase": 20,
+          "time": 7.008333333333471,
+          "x": 800.3888888888891,
+          "y": 151,
+          "ground": "last-block",
+          "status": "playing",
+          "floor": 750,
+          "second": 498,
+          "teeth": 0
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "comparisons": [
+    "running ahead vs wider support",
+    "early forward jump vs absent teeth"
+  ],
+  "source": "r7+r8 native42/42 trusted events, victory demon",
+  "referenceComplete": false
+}

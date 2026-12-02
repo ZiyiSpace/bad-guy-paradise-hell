@@ -1,0 +1,532 @@
+{
+  "before": {
+    "time": 0,
+    "status": "playing",
+    "player": {
+      "x": 81,
+      "y": 294,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "buttons": [
+      {
+        "id": "ceiling-first",
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "left-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "right-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fourth",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fifth",
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "door": {
+      "id": null,
+      "x": 924,
+      "y": 288,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 90,
+        "acceleration": 0,
+        "maxSpeed": null,
+        "to": 858,
+        "origin": 924,
+        "from": 924,
+        "target": 858,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0,
+        "curve": null,
+        "period": 1,
+        "phase": 0,
+        "elapsed": 0
+      },
+      "parallelMotion": null
+    },
+    "spikes": [
+      {
+        "id": "fourth-teeth",
+        "rise": 0
+      }
+    ]
+  },
+  "moved": {
+    "time": 0.09999999999999999,
+    "status": "playing",
+    "player": {
+      "x": 98.25,
+      "y": 294,
+      "w": 12,
+      "h": 30,
+      "vx": 180,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "left-wall",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0.09999999999999999,
+      "landT": 0,
+      "size": "normal"
+    },
+    "buttons": [
+      {
+        "id": "ceiling-first",
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "left-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "right-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fourth",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fifth",
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "door": {
+      "id": null,
+      "x": 924,
+      "y": 288,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 90,
+        "acceleration": 0,
+        "maxSpeed": null,
+        "to": 858,
+        "origin": 924,
+        "from": 924,
+        "target": 858,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0,
+        "curve": null,
+        "period": 1,
+        "phase": 0,
+        "elapsed": 0
+      },
+      "parallelMotion": null
+    },
+    "spikes": [
+      {
+        "id": "fourth-teeth",
+        "rise": 0
+      }
+    ]
+  },
+  "early": {
+    "time": 1.166666666666665,
+    "status": "playing",
+    "player": {
+      "x": 109.875,
+      "y": 81.1875,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": -225,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "buttons": [
+      {
+        "id": "ceiling-first",
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "left-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "right-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fourth",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fifth",
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "door": {
+      "id": null,
+      "x": 924,
+      "y": 288,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 90,
+        "acceleration": 0,
+        "maxSpeed": null,
+        "to": 858,
+        "origin": 924,
+        "from": 924,
+        "target": 858,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0,
+        "curve": null,
+        "period": 1,
+        "phase": 0,
+        "elapsed": 0
+      },
+      "parallelMotion": null
+    },
+    "spikes": [
+      {
+        "id": "fourth-teeth",
+        "rise": 0
+      }
+    ]
+  },
+  "held": {
+    "time": 2.291666666666661,
+    "status": "playing",
+    "player": {
+      "x": 109.875,
+      "y": 72,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": true,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "buttons": [
+      {
+        "id": "ceiling-first",
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "left-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "right-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fourth",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fifth",
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "door": {
+      "id": null,
+      "x": 924,
+      "y": 288,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 90,
+        "acceleration": 0,
+        "maxSpeed": null,
+        "to": 858,
+        "origin": 924,
+        "from": 924,
+        "target": 858,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0,
+        "curve": null,
+        "period": 1,
+        "phase": 0,
+        "elapsed": 0
+      },
+      "parallelMotion": null
+    },
+    "spikes": [
+      {
+        "id": "fourth-teeth",
+        "rise": 0
+      }
+    ]
+  },
+  "released": {
+    "time": 3.1999999999999913,
+    "status": "playing",
+    "player": {
+      "x": 109.875,
+      "y": 249.1875,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 225,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": true,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "buttons": [
+      {
+        "id": "ceiling-first",
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "left-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "right-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fourth",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fifth",
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "door": {
+      "id": null,
+      "x": 924,
+      "y": 288,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 90,
+        "acceleration": 0,
+        "maxSpeed": null,
+        "to": 858,
+        "origin": 924,
+        "from": 924,
+        "target": 858,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0,
+        "curve": null,
+        "period": 1,
+        "phase": 0,
+        "elapsed": 0
+      },
+      "parallelMotion": null
+    },
+    "spikes": [
+      {
+        "id": "fourth-teeth",
+        "rise": 0
+      }
+    ]
+  },
+  "reset": {
+    "time": 0,
+    "status": "playing",
+    "player": {
+      "x": 81,
+      "y": 294,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "buttons": [
+      {
+        "id": "ceiling-first",
+        "fired": false,
+        "hidden": false
+      },
+      {
+        "id": "left-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "right-button",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fourth",
+        "fired": false,
+        "hidden": true
+      },
+      {
+        "id": "ceiling-fifth",
+        "fired": false,
+        "hidden": true
+      }
+    ],
+    "door": {
+      "id": null,
+      "x": 924,
+      "y": 288,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 90,
+        "acceleration": 0,
+        "maxSpeed": null,
+        "to": 858,
+        "origin": 924,
+        "from": 924,
+        "target": 858,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0,
+        "curve": null,
+        "period": 1,
+        "phase": 0,
+        "elapsed": 0
+      },
+      "parallelMotion": null
+    },
+    "spikes": [
+      {
+        "id": "fourth-teeth",
+        "rise": 0
+      }
+    ]
+  },
+  "ready_for_1_to_1": false,
+  "method": "Native direction, sustained ArrowUp, release, R; live browser animation."
+}

@@ -1,0 +1,4098 @@
+/*
+ * 关卡数据（纯数据，不含引擎逻辑）
+ * 坐标系：960×540，y 向下。地面顶面默认 y=450。
+ * 新增关卡只需往 LEVELS 里追加对象，不需要改引擎。
+ */
+(function (root) {
+  'use strict';
+
+  var GY = 450;
+  var DOOR_W = 46;
+  var DOOR_H = 66;
+
+  function floor(x, w, y, extra) {
+    y = y === undefined ? GY : y;
+    var p = { x: x, y: y, w: w, h: 540 - y, kind: 'floor' };
+    if (extra) for (var k in extra) p[k] = extra[k];
+    return p;
+  }
+  function thin(x, y, w, extra) {
+    var p = { x: x, y: y, w: w, h: 16, kind: 'ledge' };
+    if (extra) for (var k in extra) p[k] = extra[k];
+    return p;
+  }
+  function crumble(x, w, y, extra) {
+    var p = floor(x, w, y);
+    p.crumble = true;
+    p.kind = 'crumble';
+    if (extra) for (var k in extra) p[k] = extra[k];
+    return p;
+  }
+  function door(x, topY, extra) {
+    var d = { x: x, y: topY - DOOR_H, w: DOOR_W, h: DOOR_H };
+    if (extra) for (var k in extra) d[k] = extra[k];
+    return d;
+  }
+  function spawn(x, topY) {
+    return { x: x, y: topY - 34 };
+  }
+  function spike(x, topY, w, extra) {
+    var s = { x: x, y: topY - 26, w: w, h: 26, dir: 'up' };
+    if (extra) for (var k in extra) s[k] = extra[k];
+    return s;
+  }
+  function ceilSpike(x, y, w, extra) {
+    var s = { x: x, y: y, w: w, h: 26, dir: 'down' };
+    if (extra) for (var k in extra) s[k] = extra[k];
+    return s;
+  }
+
+  var LEVELS = [];
+
+  function pokiFirst(stage, ceiling, left, right, startX, exitX, pits, events, route) {
+    LEVELS.push({
+      id: '1-1-' + stage, chapter: 1, doorNo: 1, stage: stage,
+      name: ['门前开坑', '落脚后再开第二坑', '坑朝玩家移回来', '越过小坑后地面追来', '大坑停下后门前再开坑'][stage - 1],
+      theme: 'poki-reference', inferred: true, doorRequiresGround: true, retryOnInput: true,
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24',
+        geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true
+      },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: { x: startX, y: 331 },
+      door: { x: exitX, y: 324, w: 36, h: 36 },
+      platforms: [
+        { id: 'room-left', x: 0, y: 0, w: left, h: 540 },
+        { id: 'room-right', x: right, y: 0, w: 960 - right, h: 540 },
+        { id: 'room-ceiling', x: left, y: 0, w: right - left, h: ceiling },
+        floor(left, right - left, 360, { id: 'room-floor' })
+      ],
+      pits: pits, events: events, route: route
+    });
+  }
+
+  /* ───────────────────────── 第 1 道门 ───────────────────────── */
+
+  pokiFirst(1, 252, 102, 858, 150, 724,
+    [{ id: 'door-pit', x: 642, y: 360, w: 36, open: false }],
+    [{ when: { x: 620 }, actions: [{ type: 'pitOpen', ids: ['door-pit'] }] }],
+    [{ run: 'right', untilX: 620 }, { run: 'right', jump: true, for: 0.22 },
+      { jump: true, for: 0.18 }, { run: 'right', untilX: 999 }]);
+
+  pokiFirst(2, 216, 102, 858, 223, 750,
+    [{ id: 'first-pit', x: 606, y: 360, w: 36, open: false },
+      { id: 'second-pit', x: 714, y: 360, w: 36, open: false }],
+    [{ when: { x: 540 }, actions: [{ type: 'pitOpen', ids: ['first-pit'] }] },
+      { when: { x: 696 }, actions: [{ type: 'pitOpen', ids: ['second-pit'] }] }],
+    [{ run: 'right', untilX: 582 }, { run: 'right', jump: true, untilX: 658 },
+      { jump: true, for: 0.2 }, { run: 'right', untilX: 690 },
+      { run: 'right', jump: true, untilX: 752 }, { jump: true, for: 0.25 },
+      { run: 'right', untilX: 999 }]);
+
+  pokiFirst(3, 252, 210, 750, 295, 642,
+    [{ id: 'sliding-pit', x: 570, y: 360, w: 72 }],
+    [{ when: { x: 480 }, actions: [{ type: 'pitMorph', ids: ['sliding-pit'],
+      left: 426, right: 498, speed: 360 }] }],
+    [{ run: 'right', untilX: 468 }, { run: 'right', jump: true, for: 0.36 },
+      { run: 'right', untilX: 999 }]);
+
+  pokiFirst(4, 180, 174, 786, 223, 714,
+    [{ id: 'growing-pit', x: 246, y: 360, w: 36, open: false }],
+    [{ when: { x: 240 }, actions: [{ type: 'pitMorph', ids: ['growing-pit'],
+      left: 174, right: 282, speed: 720 }] },
+      { when: { x: 360 }, actions: [{ type: 'pitMorph', ids: ['growing-pit'],
+        right: 714, speed: 360 }] }],
+    [{ run: 'right', jump: true, untilX: 330 }, { run: 'right', untilX: 999 }]);
+
+  // 连续录像 37–42 秒与独立攻略 GIF：初始是一条平地。
+  // 深槽从左墙向右吞地，停在中部；门前随后另开一条窄缝。
+  pokiFirst(5, 180, 102, 858, 150, 790,
+    [{ id: 'left-growth', x: 102, y: 360, w: 0, open: false },
+      { id: 'last-pit', x: 678, y: 360, w: 36, open: false }],
+    [{ when: { x: 192 }, actions: [{ type: 'pitMorph', ids: ['left-growth'],
+      right: 498, speed: 340 }] },
+      { when: { x: 630 }, actions: [{ type: 'pitOpen', ids: ['last-pit'] }] }],
+    [{ run: 'right', untilX: 540 }, { for: 0.45 },
+      { run: 'right', untilX: 650 }, { for: 0.18 },
+      { run: 'right', jump: true, untilX: 735 }, { jump: true, for: 0.2 },
+      { run: 'right', untilX: 999 }]);
+  LEVELS[LEVELS.length - 1].reference.geometry = 'screen-measured';
+  LEVELS[LEVELS.length - 1].reference.sources = [
+    'https://www.bilibili.com/video/BV1gzGA64EvM/?t=37',
+    'https://m.ghzs666.com/bbs/thread-313082'
+  ];
+
+  /* ───────────────────────── 第 2 道门 ───────────────────────── */
+
+  LEVELS.push({
+    id: '1-2-1', chapter: 1, doorNo: 2, stage: 1,
+    name: '落台后地刺向左挪',
+    theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+    reference: {
+      url: 'https://poki.com/zh/g/level-devil',
+      build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+      observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+      mechanicVerified: true, originalSolutionVerified: true
+    },
+    physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+      gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+    spawn: { x: 582, y: 187 },
+    door: { x: 246, y: 324, w: 36, h: 36 },
+    platforms: [
+      { x: 0, y: 0, w: 174, h: 540 },
+      { x: 750, y: 0, w: 210, h: 540 },
+      { x: 174, y: 0, w: 576, h: 144 },
+      { x: 174, y: 144, w: 324, h: 108 },
+      { x: 498, y: 216, w: 144, h: 36 },
+      floor(174, 576, 360)
+    ],
+    spikes: [
+      { id: 'first-spike', x: 606, y: 348, w: 36, h: 12 },
+      { id: 'moving-spike', x: 426, y: 348, w: 36, h: 12 }
+    ],
+    events: [{
+      when: { xLt: 480 },
+      actions: [{ type: 'move', ids: ['moving-spike'], to: 390, speed: 360 }]
+    }],
+    route: [
+      { run: 'right', untilX: 722 }, { for: 0.35 },
+      { run: 'left', dir: 'left', untilX: 660 },
+      { run: 'left', jump: true, for: 0.36 },
+      { run: 'left', dir: 'left', untilX: 474 }, { for: 0.18 },
+      { run: 'left', dir: 'left', untilX: 442 },
+      { run: 'left', jump: true, for: 0.36 },
+      { run: 'left', dir: 'left', untilX: 0 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '1-2-2', chapter: 1, doorNo: 2, stage: 2,
+    name: '中刺退来末刺挪走',
+    theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+    reference: {
+      url: 'https://poki.com/zh/g/level-devil',
+      build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+      observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+      mechanicVerified: true, originalSolutionVerified: true
+    },
+    physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+      gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+    spawn: { x: 114, y: 295 },
+    door: { x: 822, y: 288, w: 36, h: 36 },
+    platforms: [
+      { x: 0, y: 0, w: 66, h: 540 },
+      { x: 894, y: 0, w: 66, h: 540 },
+      { x: 66, y: 0, w: 828, h: 216 },
+      floor(66, 828, 324)
+    ],
+    spikes: [
+      { id: 'first-spike', x: 246, y: 312, w: 36, h: 12 },
+      { id: 'retreat-spike', x: 462, y: 312, w: 36, h: 12 },
+      { id: 'last-spike', x: 678, y: 312, w: 36, h: 12 }
+    ],
+    events: [
+      { when: { x: 414 }, actions: [{ type: 'move', ids: ['retreat-spike'], to: 426, speed: 180 }] },
+      { when: { x: 648 }, actions: [{ type: 'move', ids: ['last-spike'], to: 714, speed: 360 }] }
+    ],
+    route: [
+      { run: 'right', untilX: 222 }, { run: 'right', jump: true, for: 0.36 },
+      { run: 'right', untilX: 408 }, { run: 'left', dir: 'left', untilX: 396 },
+      { for: 0.25 }, { run: 'right', jump: true, for: 0.36 },
+      { run: 'right', untilX: 646 }, { for: 0.18 },
+      { run: 'right', untilX: 690 }, { run: 'left', dir: 'left', untilX: 682 },
+      { run: 'right', jump: true, for: 0.36 }, { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '1-2-3', chapter: 1, doorNo: 2, stage: 3,
+    name: '退到柱外跨过追刺',
+    theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+    reference: {
+      url: 'https://poki.com/zh/g/level-devil',
+      build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+      observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+      mechanicVerified: true, originalSolutionVerified: true
+    },
+    physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+      gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+    spawn: { x: 474, y: 43 },
+    door: { x: 642, y: 360, w: 36, h: 36 },
+    platforms: [
+      floor(0, 714, 396),
+      { x: 714, y: 0, w: 246, h: 540 },
+      { x: 0, y: 0, w: 534, h: 36 },
+      { x: 390, y: 0, w: 36, h: 360, kind: 'column' },
+      { x: 462, y: 72, w: 36, h: 288, kind: 'column' },
+      { x: 534, y: 0, w: 36, h: 360, kind: 'column' },
+      { x: 570, y: 0, w: 144, h: 324 }
+    ],
+    spikes: [
+      { id: 'leading-spike', x: 498, y: 384, w: 36, h: 12 },
+      { id: 'chasing-spike', x: 714, y: 384, w: 36, h: 12, hidden: true }
+    ],
+    events: [{
+      when: { x: 500 },
+      actions: [
+        { type: 'move', ids: ['leading-spike'], to: -36, speed: 240 },
+        { type: 'spikeUp', ids: ['chasing-spike'] },
+        { type: 'move', ids: ['chasing-spike'], to: -36, speed: 240 }
+      ]
+    }],
+    route: [
+      { run: 'right', untilX: 510 }, { for: 0.45 },
+      { run: 'left', dir: 'left', untilX: 320 }, { for: 0.4 },
+      { run: 'right', jump: true, for: 0.08 }, { jump: true, for: 0.28 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  (function () {
+    var steps = [
+      [0, 210, 252], [210, 36, 288], [246, 36, 324],
+      [282, 36, 360], [318, 36, 396], [354, 252, 432],
+      [606, 36, 396], [642, 36, 360], [678, 36, 324],
+      [714, 36, 288], [750, 210, 252]
+    ];
+    var platforms = [{ x: 0, y: 0, w: 960, h: 144 }];
+    var spikes = [], wave = [], route = [{ run: 'right', untilX: 594 }];
+    steps.forEach(function (step) {
+      platforms.push(floor(step[0], step[1], step[2]));
+      for (var x = step[0]; x < step[0] + step[1]; x += 12) {
+        var id = 'wave-' + x;
+        spikes.push({ id: id, x: x, y: step[2] - 12, w: 12, h: 12, hidden: true });
+        wave.push({ type: 'spikeUp', ids: [id], delay: x / 360 });
+      }
+    });
+    for (var i = 0; i < 5; i++) {
+      route.push({ run: 'right', jump: true, for: 0.27 });
+      route.push({ run: 'right', for: 0.025 });
+    }
+    route.push({ run: 'right', untilX: 999 });
+    LEVELS.push({
+      id: '1-2-4', chapter: 1, doorNo: 2, stage: 4,
+      name: '下谷后追刺爬上阶梯',
+      theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true
+      },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: { x: 150, y: 223 },
+      door: { x: 786, y: 216, w: 36, h: 36 },
+      platforms: platforms, spikes: spikes,
+      events: [{ when: { x: 354 }, actions: wave }], route: route
+    });
+  })();
+
+  (function () {
+    var spikes = [{ id: 'outward-spike', x: 30, y: 312, w: 144, h: 12, hidden: true }];
+    var wave = [];
+    for (var x = 66; x < 894; x += 12) {
+      var id = 'return-wave-' + x;
+      spikes.push({ id: id, x: x, y: 312, w: 12, h: 12, hidden: true });
+      wave.push({ type: 'spikeUp', ids: [id], delay: (882 - x) / 600 });
+    }
+    LEVELS.push({
+      id: '1-2-5', chapter: 1, doorNo: 2, stage: 5,
+      name: '回凹槽避刺再冲左门',
+      theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true
+      },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: { x: 866, y: 295 },
+      door: { x: 66, y: 288, w: 36, h: 36 },
+      platforms: [
+        { x: 0, y: 0, w: 30, h: 540 },
+        { x: 30, y: 0, w: 108, h: 252 },
+        { x: 138, y: 0, w: 822, h: 288 },
+        floor(30, 864, 324), floor(894, 36, 360), floor(930, 30, 324)
+      ],
+      spikes: spikes,
+      events: [
+        { when: { xLt: 660 }, actions: [
+          { type: 'spikeUp', ids: ['outward-spike'] },
+          { type: 'move', ids: ['outward-spike'], to: 960, speed: 480 }
+        ] },
+        { when: { x: 900 }, actions: [] },
+        { when: { afterEvent: 1, xLt: 570 }, actions: wave }
+      ],
+      route: [
+        { run: 'left', dir: 'left', untilX: 650 },
+        { run: 'right', untilX: 918 }, { for: 1.6 },
+        { run: 'left', jump: true, for: 0.35 },
+        { run: 'left', dir: 'left', untilX: 0 }
+      ]
+    });
+  })();
+
+  /* ───────────────────────── 第 3 道门 ───────────────────────── */
+
+  function pokiPillar(stage, startX, startFloor, exitX, exitFloor, platforms, pits, events, route) {
+    LEVELS.push({
+      id: '1-3-' + stage, chapter: 1, doorNo: 3, stage: stage,
+      name: ['退过窄坑让柱子过去', '跑赢后柱跨过新坑', '越过扫柱再借柱跨坑',
+        '跳回移动柱上再换乘门台', '停在窄地等挡柱沉下'][stage - 1],
+      theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true
+      },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: { x: startX, y: startFloor - 29 },
+      door: { x: exitX, y: exitFloor - 36, w: 36, h: 36 },
+      platforms: platforms, pits: pits, events: events, route: route
+    });
+  }
+  function pillarRoom(left, right, floorY) {
+    return [
+      { id: 'room-left', x: 0, y: 0, w: left, h: 540 },
+      { id: 'room-right', x: right, y: 0, w: 960 - right, h: 540 },
+      { id: 'room-ceiling', x: left, y: 0, w: right - left, h: 180 },
+      floor(left, right - left, floorY, { id: 'room-floor' })
+    ];
+  }
+
+  pokiPillar(1, 223, 360, 714, 360,
+    pillarRoom(174, 786, 360).concat([
+      { id: 'retreat-column', x: 570, y: 360, w: 36, h: 180, kind: 'column' }
+    ]),
+    [{ id: 'visible-pit', x: 462, y: 360, w: 36 }],
+    [{ when: { x: 534 }, actions: [
+      { type: 'move', ids: ['retreat-column'], axis: 'y', to: 288, speed: 720 },
+      { type: 'move', ids: ['retreat-column'], axis: 'x', to: 498, speed: 240, delay: 0.35 },
+      { type: 'move', ids: ['retreat-column'], axis: 'y', to: 360, speed: 360, delay: 0.95 }
+    ] }],
+    [
+      { run: 'right', untilX: 438 }, { run: 'right', jump: true, untilX: 542 },
+      { jump: true, for: 0.12 },
+      { run: 'left', dir: 'left', untilX: 518 },
+      { run: 'left', jump: true, for: 0.35 }, { for: 1.2 },
+      { run: 'right', untilX: 438 }, { run: 'right', jump: true, for: 0.35 },
+      { run: 'right', untilX: 999 }
+    ]);
+
+  pokiPillar(2, 223, 360, 714, 360,
+    pillarRoom(174, 786, 360).concat([
+      { id: 'chasing-column', x: 462, y: 360, w: 36, h: 180, kind: 'column' }
+    ]),
+    [{ id: 'new-pit', x: 570, y: 360, w: 72, open: false }],
+    [{ when: { x: 510 }, actions: [
+      { type: 'pitOpen', ids: ['new-pit'] },
+      { type: 'move', ids: ['chasing-column'], axis: 'y', to: 324, speed: 720 },
+      { type: 'move', ids: ['chasing-column'], axis: 'x', to: 606, speed: 400, delay: 0.2 },
+      { type: 'move', ids: ['chasing-column'], axis: 'y', to: 360, speed: 360, delay: 1.1 }
+    ] }],
+    [
+      { run: 'right', untilX: 550 }, { run: 'right', jump: true, for: 0.36 },
+      { run: 'right', untilX: 999 }
+    ]);
+
+  pokiPillar(3, 223, 360, 714, 360,
+    pillarRoom(174, 786, 360).concat([
+      { id: 'sweeping-column', x: 210, y: 360, w: 36, h: 180, kind: 'column' }
+    ]),
+    [{ id: 'left-pit', x: 174, y: 360, w: 36 },
+      { id: 'door-pit', x: 642, y: 360, w: 72 }],
+    [{ when: { x: 236 }, actions: [
+      { type: 'move', ids: ['sweeping-column'], axis: 'y', to: 324, speed: 360 },
+      { type: 'move', ids: ['sweeping-column'], axis: 'x', to: 606, speed: 900, delay: 0.11 }
+    ] }],
+    [
+      { run: 'right', jump: true, for: 0.32 }, { run: 'right', untilX: 584 },
+      { run: 'right', jump: true, untilX: 620 }, { jump: true, for: 0.28 },
+      { for: 0.04 }, { run: 'right', jump: true, untilX: 724 }, { jump: true, for: 0.3 },
+      { run: 'right', untilX: 999 }
+    ]);
+
+  pokiPillar(4, 223, 432, 750, 360,
+    [
+      { id: 'room-left', x: 0, y: 0, w: 174, h: 540 },
+      { id: 'room-ceiling', x: 174, y: 0, w: 648, h: 180 },
+      { id: 'room-right', x: 822, y: 0, w: 138, h: 360 },
+      floor(174, 180, 432, { id: 'start-floor' }),
+      { id: 'exit-ledge', x: 714, y: 360, w: 246, h: 36, kind: 'ledge' },
+      { id: 'carrier-column', x: 210, y: 432, w: 72, h: 36, kind: 'column' }
+    ],
+    [{ id: 'departing-floor', x: 354, y: 432, w: 0, open: false }],
+    [{ when: { x: 306 }, actions: [
+      { type: 'move', ids: ['carrier-column'], axis: 'y', to: 396, speed: 360 },
+      { type: 'move', ids: ['carrier-column'], axis: 'x', to: 774, speed: 360, delay: 0.15 },
+      { type: 'pitMorph', ids: ['departing-floor'], left: 174, right: 354, speed: 360, delay: 0.4 },
+      { type: 'move', ids: ['exit-ledge'], axis: 'x', to: 642, speed: 360, delay: 1.3 }
+    ] }],
+    [
+      { run: 'right', untilX: 302 },
+      { run: 'left', jump: true, for: 0.055 }, { jump: true, for: 0.3 },
+      { untilX: 618 }, { run: 'right', jump: true, for: 0.4 },
+      { run: 'right', untilX: 999 }
+    ]);
+
+  pokiPillar(5, 834, 360, 66, 360,
+    [
+      { id: 'room-left', x: 0, y: 0, w: 30, h: 540 },
+      { id: 'room-ceiling', x: 30, y: 0, w: 864, h: 180 },
+      floor(30, 864, 360, { id: 'room-floor' }),
+      { id: 'closing-wall', x: 894, y: 0, w: 960, h: 540 },
+      { id: 'blocking-column', x: 174, y: 360, w: 36, h: 180, kind: 'column' }
+    ],
+    [{ id: 'visible-pit', x: 210, y: 360, w: 72 }],
+    [{ when: { xLt: 786 }, actions: [
+      { type: 'move', ids: ['blocking-column'], axis: 'y', to: 288, speed: 720 },
+      { type: 'move', ids: ['closing-wall'], axis: 'x', to: 318, speed: 440 },
+      { type: 'move', ids: ['blocking-column'], axis: 'y', to: 360, speed: 144, delay: 1.35 }
+    ] }],
+    [
+      { run: 'left', dir: 'left', untilX: 306 }, { for: 0.8 },
+      { run: 'left', dir: 'left', untilX: 294 }, { run: 'left', jump: true, for: 0.36 },
+      { run: 'left', dir: 'left', untilX: 0 }
+    ]);
+
+  /* ───────────────────────── 第 4 道门：圆点含义逐关改变 ───────────────────────── */
+
+  function referenceDot(id, x, y, extra) {
+    var dot = { id: id, x: x - 6, y: y - 6, w: 12, h: 12, kind: 'dot', drawRadius: 6 };
+    if (extra) for (var k in extra) dot[k] = extra[k];
+    return dot;
+  }
+  function pokiDots(stage, name, startX, top, exitX, platforms, pickups, events, route) {
+    LEVELS.push({
+      id: '1-4-' + stage, chapter: 1, doorNo: 4, stage: stage, name: name,
+      theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895', observedAt: '2026-11-24',
+        geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true
+      },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: { x: startX, y: top - 29 }, door: { x: exitX, y: top - 36, w: 36, h: 36 },
+      platforms: platforms, pickups: pickups, events: events, route: route
+    });
+  }
+  var firstDots = [];
+  for (var dotNo = 0; dotNo < 11; dotNo++) firstDots.push(referenceDot('dot-' + dotNo, 300 + 36 * dotNo, 270));
+  for (var baitNo = 0; baitNo < 3; baitNo++) firstDots.push(referenceDot('bait-' + baitNo, 624, 306 + 36 * baitNo, { hidden: true }));
+  pokiDots(1, '坑里圆点诱人回头', 186, 288, 750,
+    [{ id: 'dot-floor', x: 0, y: 288, w: 960, h: 108 }], firstDots,
+    [{ when: { x: 600 }, actions: [
+      { type: 'pitOpen', ids: ['late-dot-pit'] },
+      { type: 'move', ids: ['dot-10'], to: 618, speed: 720 },
+      { type: 'show', ids: ['bait-0', 'bait-1', 'bait-2'] }
+    ] }],
+    [{ run: 'right', untilX: 586 }, { run: 'right', jump: true, for: 0.34 },
+      { for: 0.12 }, { run: 'right', untilX: 999 }]);
+  LEVELS[LEVELS.length - 1].pits = [{ id: 'late-dot-pit', x: 606, y: 288, w: 36, open: false }];
+
+  var bridgeDots = [{ x: 0, y: 252, w: 282, h: 108 }, { x: 606, y: 252, w: 354, h: 108 }];
+  for (var bridgeNo = 0; bridgeNo < 9; bridgeNo++) bridgeDots.push({
+    id: 'bridge-' + bridgeNo, x: 282 + 36 * bridgeNo, y: 224, w: 36, h: 20, kind: 'dot'
+  });
+  pokiDots(2, '最后两颗承重圆点消失', 186, 252, 750, bridgeDots, [],
+    [{ when: { x: 528 }, actions: [{ type: 'hide', ids: ['bridge-7', 'bridge-8'] }] }],
+    [{ run: 'right', untilX: 254 }, { run: 'right', jump: true, for: 0.22 }, { for: 0.15 },
+      { run: 'right', untilX: 510 }, { run: 'right', jump: true, for: 0.34 },
+      { for: 0.16 }, { run: 'right', untilX: 999 }]);
+
+  var lowDots = [];
+  for (var lowNo = 0; lowNo < 11; lowNo++) {
+    if (lowNo === 6) continue;
+    lowDots.push(referenceDot('low-' + lowNo, 300 + 36 * lowNo, 234));
+  }
+  lowDots.push(referenceDot('high-bait', 516, 198, { actions: [{ type: 'drop', ids: ['middle-floor'] }] }));
+  pokiDots(3, '高处圆点让中段整块掉落', 186, 252, 750,
+    [{ x: 0, y: 252, w: 210, h: 108 }, { id: 'middle-floor', x: 210, y: 252, w: 540, h: 108 },
+      { x: 750, y: 252, w: 210, h: 108 }], lowDots, [], [{ run: 'right', untilX: 999 }]);
+
+  pokiDots(4, '最后一颗圆点向右逃开', 66, 252, 858,
+    [{ x: 0, y: 252, w: 354, h: 108 }, { x: 606, y: 252, w: 354, h: 108 },
+      { id: 'dot-support-1', x: 390, y: 252, w: 36, h: 108, kind: 'invisible' },
+      { id: 'dot-support-2', x: 462, y: 252, w: 36, h: 108, kind: 'invisible' },
+      { id: 'dot-support-3', x: 534, y: 252, w: 36, h: 108, kind: 'invisible' }],
+    [referenceDot('sparse-1', 408, 234), referenceDot('sparse-2', 480, 234), referenceDot('sparse-3', 552, 234)],
+    [{ when: { x: 510 }, actions: [
+      { type: 'move', ids: ['sparse-3'], to: 582, speed: 360 },
+      { type: 'move', ids: ['dot-support-3'], to: 570, speed: 360 }
+    ] }],
+    [{ run: 'right', untilX: 328 }, { run: 'right', jump: true, for: 0.18 }, { for: 0.2 },
+      { run: 'right', jump: true, for: 0.18 }, { for: 0.2 },
+      { run: 'right', jump: true, for: 0.34 }, { for: 0.15 },
+      { run: 'right', untilX: 999 }]);
+
+  var dotStairs = [floor(0, 960, 324)];
+  [138, 318, 498, 678].forEach(function (start, group) {
+    var count = group === 3 ? 5 : 3;
+    for (var step = 0; step < count; step++) dotStairs.push({
+      id: 'dot-stair-' + group + '-' + step,
+      x: start + step * 36, y: 288 - step * 36, w: 36, h: 36 + step * 36
+    });
+  });
+  var chaseDots = [];
+  [[48, 306], [444, 306], [660, 306], [156, 198], [336, 198], [516, 198]].forEach(function (pos, i) {
+    chaseDots.push(referenceDot('chase-dot-' + i, pos[0], pos[1], { trap: true }));
+  });
+  for (var columnNo = 0; columnNo < 7; columnNo++) {
+    chaseDots.push(referenceDot('dot-column-' + columnNo, -132, 90 + 36 * columnNo, { trap: true }));
+  }
+  var chaseActions = chaseDots.map(function (dot) {
+    return { type: 'move', ids: [dot.id], to: dot.x + 1600, speed: 90, acceleration: 120, maxSpeed: 300 };
+  });
+  var stairRoute = [];
+  function climbDotStep(edge, target) {
+    stairRoute.push({ run: 'right', untilX: edge - 13 },
+      { run: 'right', jump: true, untilX: target }, { jump: true, for: 0.22 }, { for: 0.04 });
+  }
+  climbDotStep(138, 156); climbDotStep(174, 192); climbDotStep(210, 228);
+  stairRoute.push({ run: 'right', untilX: 292 }, { for: 0.25 });
+  climbDotStep(318, 336); climbDotStep(354, 372); climbDotStep(390, 408);
+  stairRoute.push({ run: 'right', jump: true, untilX: 470 }, { jump: true, for: 0.35 }, { for: 0.04 });
+  climbDotStep(498, 516); climbDotStep(534, 552); climbDotStep(570, 588);
+  stairRoute.push({ run: 'right', jump: true, untilX: 640 }, { jump: true, for: 0.35 }, { for: 0.04 });
+  climbDotStep(678, 696); climbDotStep(714, 732);
+  stairRoute.push({ for: 0.18 });
+  climbDotStep(750, 768); climbDotStep(786, 804); climbDotStep(822, 840);
+  stairRoute.push({ for: 0.3 }, { run: 'right', untilX: 904 }, { for: 0.5 });
+  pokiDots(5, '圆点追着玩家翻过阶梯', 66, 324, 894, dotStairs, chaseDots,
+    [{ when: { x: 576 }, actions: chaseActions }], stairRoute);
+
+  /* ───────────────────────── 第 5 道门：输入误判 ───────────────────────── */
+
+  function pokiControls(stage, name, startX, top, exitX, platforms, spikes, events, route, extra) {
+    var level = {
+      id: '1-5-' + stage, chapter: 1, doorNo: 5, stage: stage, name: name,
+      theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true
+      },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: { x: startX, y: top - 29 },
+      door: { x: exitX, y: top - 36, w: 36, h: 36 },
+      platforms: platforms, spikes: spikes, events: events, route: route
+    };
+    if (extra) for (var k in extra) level[k] = extra[k];
+    LEVELS.push(level);
+  }
+  function controlRoom(ceiling) {
+    return [
+      { x: 0, y: 0, w: 30, h: 540 },
+      { x: 930, y: 0, w: 30, h: 540 },
+      { x: 30, y: 0, w: 900, h: ceiling }
+    ];
+  }
+  function controlSpike(id, x, top, extra) {
+    return Object.assign({ id: id, x: x, y: top - 12, w: 36, h: 12 }, extra || {});
+  }
+
+  pokiControls(1, '按右掉下柱顶，按左进门', 394, 252, 534,
+    controlRoom(36).concat([floor(390, 180, 252)]), [], [],
+    [{ run: 'left', untilX: 999 }], { startInvert: true });
+
+  pokiControls(2, '反向跨刺，第一组向人滑来', 834, 324, 102,
+    [{ x: 0, y: 0, w: 960, h: 72 }, floor(102, 756, 324)],
+    [controlSpike('last-left', 246, 324), controlSpike('third', 390, 324),
+      controlSpike('second', 534, 324), controlSpike('sliding-first', 678, 324)],
+    [{ when: { xLt: 774 }, actions: [{ type: 'move', ids: ['sliding-first'], to: 714, speed: 360 }] }],
+    [
+      { run: 'right', dir: 'left', untilX: 775 },
+      { run: 'right', jump: true, for: 0.28 }, { for: 0.2 },
+      { run: 'right', dir: 'left', untilX: 610 },
+      { run: 'right', jump: true, for: 0.28 }, { for: 0.2 },
+      { run: 'right', dir: 'left', untilX: 462 },
+      { run: 'right', jump: true, for: 0.28 }, { for: 0.2 },
+      { run: 'right', dir: 'left', untilX: 318 },
+      { run: 'right', jump: true, for: 0.28 }, { for: 0.2 },
+      { run: 'right', dir: 'left', untilX: 0 }
+    ], { startInvert: true });
+
+  var liftIds = ['lift-first', 'lift-second', 'lift-third', 'lift-last'];
+  pokiControls(3, '跳跃键让地刺升起，门前还有一组', 114, 288, 822,
+    [{ x: 0, y: 0, w: 960, h: 144 }, floor(102, 756, 288)],
+    [controlSpike(liftIds[0], 282, 288), controlSpike(liftIds[1], 462, 288),
+      controlSpike(liftIds[2], 642, 288), controlSpike(liftIds[3], 786, 288, { hidden: true })],
+    [{ when: { x: 648 }, actions: [{ type: 'spikeUp', ids: [liftIds[3]] }] }],
+    [
+      { run: 'left', untilX: 250 }, { run: 'left', jump: true, untilX: 350 }, { for: 0.45 },
+      { run: 'left', untilX: 430 }, { run: 'left', jump: true, untilX: 530 }, { for: 0.45 },
+      { run: 'left', untilX: 610 }, { run: 'left', jump: true, untilX: 710 }, { for: 0.45 },
+      { run: 'left', untilX: 754 }, { run: 'left', jump: true, untilX: 999 }
+    ], { startInvert: true, jumpControlsSpikes: { ids: liftIds, distance: 240, speed: 1200 } });
+
+  pokiControls(4, '先竖直冲顶，再下降跨刺', 42, 360, 858,
+    controlRoom(36).concat([
+      { x: 30, y: 36, w: 180, h: 288 },
+      floor(30, 648, 360), floor(786, 144, 360)
+    ]),
+    [controlSpike('ground-first', 282, 360), controlSpike('ground-second', 534, 360),
+      { id: 'ceiling-first', x: 282, y: 36, w: 72, h: 12, dir: 'down' },
+      { id: 'ceiling-second', x: 480, y: 36, w: 36, h: 12, dir: 'down' },
+      { id: 'ceiling-third', x: 588, y: 36, w: 36, h: 12, dir: 'down' }],
+    [],
+    [
+      { run: 'right', untilX: 246 },
+      { jump: true, for: 0.13 }, { run: 'right', jump: true, for: 0.24 }, { for: 0.16 },
+      { run: 'right', untilX: 520 },
+      { jump: true, for: 0.13 }, { run: 'right', jump: true, for: 0.24 }, { for: 0.16 },
+      { run: 'right', untilX: 660 },
+      { run: 'right', jump: true, for: 0.41 }, { for: 0.15 },
+      { run: 'right', untilX: 999 }
+    ], {
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 2800,
+        gravity: 3200, maxFall: 3000, acceleration: 10000, friction: 10000 },
+      fixedJump: { fallSpeed: 1000 }
+    });
+
+  pokiControls(5, '前三段换向，最后仍按右', 66, 180, 858,
+    controlRoom(36).concat([
+      floor(30, 216, 180), floor(282, 108, 180), floor(426, 108, 180),
+      floor(570, 108, 180), floor(714, 216, 180)
+    ]), [],
+    [
+      { when: { x: 300 }, actions: [{ type: 'invert', on: false }] },
+      { when: { x: 444 }, actions: [{ type: 'invert', on: true }] },
+      { when: { x: 588 }, actions: [{ type: 'invert', on: false }] }
+    ],
+    [
+      { run: 'left', untilX: 214 }, { run: 'left', jump: true, untilX: 294 }, { for: 0.25 },
+      { run: 'right', untilX: 358 }, { run: 'right', jump: true, untilX: 438 }, { for: 0.25 },
+      { run: 'left', untilX: 502 }, { run: 'left', jump: true, untilX: 582 }, { for: 0.25 },
+      { run: 'right', untilX: 646 }, { run: 'right', jump: true, untilX: 726 }, { for: 0.25 },
+      { run: 'right', untilX: 999 }
+    ], { startInvert: true });
+
+  /* ───────────────────────── 第 6 道门：Poki Platforms 实玩记录 ───────────────────────── */
+
+  function pokiPlatform(stage, left, right, ceiling, start, exit, platforms, events, route, extra) {
+    var level = {
+      id: '1-6-' + stage, chapter: 1, doorNo: 6, stage: stage,
+      name: ['薄舌向右载人', '载人折返再缩窄', '左右叠台，末层下沉',
+        '窄台逐个重现', '倒数第二台升到门边'][stage - 1],
+      theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true
+      },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: start, door: exit,
+      platforms: [
+        { id: 'room-left', x: 0, y: 0, w: left, h: 540 },
+        { id: 'room-right', x: right, y: 0, w: 960 - right, h: 540 },
+        { id: 'room-ceiling', x: left, y: 0, w: right - left, h: ceiling }
+      ].concat(platforms),
+      events: events, route: route, routeTimeout: 24
+    };
+    if (extra) Object.assign(level, extra);
+    LEVELS.push(level);
+  }
+  function platform(id, x, y, w, extra) {
+    return Object.assign({ id: id, x: x, y: y, w: w, h: 36, kind: 'bridge' }, extra || {});
+  }
+  pokiPlatform(1, 66, 894, 144, { x: 114, y: 331 }, { x: 822, y: 324, w: 36, h: 36 },
+    [floor(66, 108, 360), platform('tongue', 174, 360, 108), floor(786, 108, 360)],
+    [{ when: { groundId: 'tongue' }, actions: [{ type: 'move', ids: ['tongue'], to: 750, speed: 120 }] }],
+    [{ run: 'right', untilX: 214 }, { untilEntity: { id: 'tongue', axis: 'x', to: 750 } },
+      { run: 'right', untilX: 999 }]);
+
+  var trainIds = ['train-0', 'train-1', 'train-2', 'train-3'];
+  pokiPlatform(2, 66, 894, 144, { x: 834, y: 331 }, { x: 102, y: 324, w: 36, h: 36 },
+    [floor(66, 108, 360)].concat(trainIds.map(function (id, n) {
+      return platform(id, 246 + n * 180, 360, 108);
+    })), [],
+    [{ run: 'left', dir: 'left', untilX: 798 }, { untilTrainReversed: true },
+      { run: 'left', jump: true, for: 0.2 }, { jump: true, for: 0.15 }, { for: 0.04 },
+      { run: 'left', dir: 'left', untilX: 258 },
+      { run: 'left', jump: true, for: 0.23 }, { jump: true, for: 0.12 },
+      { for: 0.05 }, { run: 'left', dir: 'left', untilX: 0 }],
+    { platformTrain: { ids: trainIds, left: 174, right: 894, travel: 468,
+      speed: 120, shrinkDelay: 0.65, minW: 54, shrinkSpeed: 24 } });
+
+  var stackIds = ['stack-base', 'stack-1', 'stack-2', 'stack-3', 'stack-4', 'stack-5'];
+  var stackPlatforms = [floor(174, 180, 252), floor(606, 180, 252),
+    platform('stack-base', 426, 432, 108)];
+  var stackEvents = [], stackRoute = [
+    { run: 'right', untilX: 328 }, { run: 'right', jump: true, untilX: 466 },
+    { untilGroundId: 'stack-base' }
+  ];
+  for (var si = 1; si <= 5; si++) {
+    var fromRight = si % 2 === 1, incoming = 'stack-' + si;
+    stackPlatforms.push(platform(incoming, fromRight ? 606 : 246, 432 - si * 36, 108,
+      { solid: false, alive: false }));
+    stackEvents.push({
+      when: si === 1 ? { groundId: 'stack-base' } :
+        { afterEvent: si - 2, entityAt: { id: 'stack-' + (si - 1), to: 426 }, elapsed: 0.9 },
+      actions: [{ type: 'show', ids: [incoming] },
+        { type: 'move', ids: [incoming], to: 426, speed: 300, delay: si === 1 ? 0.6 : 0 }]
+    });
+    stackRoute.push({ untilEntity: { id: incoming, axis: 'x',
+      to: fromRight ? 528 : 324, compare: fromRight ? 'lte' : 'gte' } });
+    stackRoute.push(si === 5 ? { run: 'right', jump: true, untilX: 520 } : { jump: true, for: 0.31 });
+    stackRoute.push({ untilGroundId: incoming });
+  }
+  stackEvents.push({ when: { afterEvent: 4, entityAt: { id: 'stack-5', to: 426 } },
+    actions: stackIds.map(function (id, n) {
+      return { type: 'move', ids: [id], axis: 'y', to: 700 + (5 - n) * 36, speed: 180 };
+    }) });
+  stackRoute.push({ run: 'right', jump: true, for: 0.35 }, { run: 'right', untilX: 999 });
+  pokiPlatform(3, 174, 786, 144, { x: 223, y: 223 }, { x: 714, y: 216, w: 36, h: 36 },
+    stackPlatforms, stackEvents, stackRoute);
+
+  var reappearIds = ['return-0', 'return-1', 'return-2', 'return-3', 'return-4'];
+  var returnEvents = [{ when: { input: true }, actions: [{ type: 'hide', ids: reappearIds }] }];
+  var returnRoute = [{ run: 'right', untilX: 260 }];
+  for (var ri = 0; ri < 5; ri++) {
+    returnEvents.push({
+      when: ri === 0 ? { afterEvent: 0, elapsed: 1.0 } : { groundId: reappearIds[ri - 1] },
+      actions: [{ type: 'show', ids: [reappearIds[ri]], delay: ri === 0 ? 0 : 0.35 },
+        { type: 'platformResize', ids: [reappearIds[ri]], to: 40, speed: 72, delay: ri === 0 ? 0 : 0.35 }]
+        .concat(ri > 1 ? [{ type: 'hide', ids: [reappearIds[ri - 2]], delay: 0.35 }] : [])
+    });
+    returnRoute.push({ untilVisible: reappearIds[ri] },
+      { run: 'right', jump: true, untilX: 322 + ri * 72 },
+      { untilGroundId: reappearIds[ri] });
+  }
+  returnRoute.push({ run: 'right', jump: true, untilX: 714 }, { run: 'right', untilX: 999 });
+  pokiPlatform(4, 102, 858, 36, { x: 114, y: 223 }, { x: 786, y: 216, w: 36, h: 36 },
+    [floor(102, 180, 252), floor(678, 180, 252)].concat(reappearIds.map(function (id, n) {
+      return platform(id, 318 + n * 72, 252, 36);
+    })), returnEvents, returnRoute);
+
+  var stairPlatforms = [floor(102, 180, 432), floor(786, 72, 144, { id: 'exit-floor' })];
+  var stairEvents = [], stairRoute = [{ run: 'right', untilX: 264 }];
+  for (var ti = 0; ti < 7; ti++) {
+    stairPlatforms.push(floor(282 + ti * 72, 72, 396 - ti * 36, { id: 'stair-' + ti }));
+    if (ti < 6) {
+      stairRoute.push({ run: 'right', jump: true, untilX: 304 + ti * 72 }, { untilGroundId: 'stair-' + ti });
+    }
+    if (ti < 5) stairEvents.push({ when: { groundId: 'stair-' + (ti + 1) },
+      actions: [{ type: 'move', ids: ['stair-' + ti], axis: 'y', to: 650, speed: 180 }] });
+  }
+  stairEvents.push({ when: { groundId: 'stair-5' }, actions: [
+    { type: 'move', ids: ['stair-5'], axis: 'y', to: 144, speed: 144 },
+    { type: 'move', ids: ['stair-6'], axis: 'y', to: 650, speed: 180 }
+  ] });
+  stairRoute.push({ untilEntity: { id: 'stair-5', axis: 'y', to: 144 } },
+    { run: 'right', untilX: 690 }, { run: 'right', jump: true, untilX: 805 },
+    { untilGroundId: 'exit-floor' },
+    { run: 'right', untilX: 999 });
+  pokiPlatform(5, 102, 858, 36, { x: 223, y: 403 }, { x: 786, y: 108, w: 36, h: 36 },
+    stairPlatforms, stairEvents, stairRoute);
+
+  /* ───────────────────────── 第 7 道门：Poki Springs 实玩记录 ───────────────────────── */
+
+  function spring(id, x, y, extra) {
+    return Object.assign({ id: id, x: x, y: y, w: 36, spring: true,
+      baseH: 0, barW: 36, power: 1440, flightGravity: 7000, compressionTime: 0.04 }, extra || {});
+  }
+  function pokiSpring(stage, name, ceiling, start, exit, platforms, pads, spikes, events, route) {
+    LEVELS.push({
+      id: '1-7-' + stage, chapter: 1, doorNo: 7, stage: stage, name: name,
+      theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+      referenceColors: { background: '#ffce2c', solid: '#ce4c27' },
+      reference: { url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895', observedAt: '2026-11-24',
+        geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true },
+      physics: { playerW: 12, playerH: 29, runSpeed: 360, jumpSpeed: 800,
+        gravity: 7000, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: start, door: exit,
+      platforms: [
+        { id: 'room-left', x: 0, y: 0, w: 30, h: 540 },
+        { id: 'room-right', x: 930, y: 0, w: 30, h: 540 },
+        { id: 'room-ceiling', x: 30, y: 0, w: 900, h: ceiling }
+      ].concat(platforms),
+      pads: pads, spikes: spikes, events: events, route: route, routeTimeout: 24
+    });
+  }
+  pokiSpring(1, '弹簧后冒刺，最后一块要跳过', 36,
+    { x: 331, y: 187 }, { x: 822, y: 396, w: 36, h: 36 },
+    [{ id: 'upper-floor', x: 66, y: 216, w: 864, h: 36 },
+      { x: 354, y: 36, w: 576, h: 180 }, floor(30, 900, 432)],
+    [spring('upper-spring', 138, 216), spring('lower-1', 246, 432),
+      spring('lower-2', 462, 432), spring('last-spring', 678, 432)],
+    [{ id: 'upper-bait', x: 66, y: 204, w: 72, h: 12, hidden: true },
+      { id: 'first-bait', x: 282, y: 420, w: 72, h: 12, hidden: true },
+      { id: 'second-bait', x: 498, y: 420, w: 72, h: 12, hidden: true },
+      { id: 'last-ceiling', x: 678, y: 252, w: 108, h: 12, dir: 'down', hidden: true }],
+    [{ when: { bounce: { id: 'upper-spring' } }, actions: [{ type: 'spikeUp', ids: ['upper-bait'] }] },
+      { when: { bounce: { id: 'lower-1' } }, actions: [{ type: 'spikeUp', ids: ['first-bait'] }] },
+      { when: { bounce: { id: 'lower-2' } }, actions: [{ type: 'spikeUp', ids: ['second-bait'] }] },
+      { when: { x: 678, y: 300 }, actions: [{ type: 'spikeUp', ids: ['last-ceiling'] }] }],
+    [{ run: 'left', dir: 'left', untilX: 38 }, { for: 0.5 },
+      { run: 'right', untilX: 638 }, { untilGround: true },
+      { run: 'right', jump: true, untilX: 735 }, { jump: true, for: 0.2 },
+      { run: 'right', untilX: 999 }]);
+
+  pokiSpring(2, '第一槽救人，第二槽空，第三槽要弹回', 72,
+    { x: 79, y: 295 }, { x: 822, y: 288, w: 36, h: 36 },
+    [floor(30, 216, 324), floor(282, 144, 324), floor(462, 144, 324), floor(642, 288, 324)],
+    [spring('pit-first', 246, 396, { baseH: 36 }),
+      spring('pit-third', 606, 396, { baseH: 36 }),
+      spring('raised-spring', 570, 324, { baseH: 36, alive: false, solid: false })],
+    [{ id: 'pit-spike-1', x: 282, y: 312, w: 72, h: 12 },
+      { id: 'pit-spike-2', x: 462, y: 312, w: 72, h: 12 },
+      { id: 'pit-spike-3', x: 642, y: 312, w: 72, h: 12 },
+      { id: 'third-extension', x: 714, y: 312, w: 24, h: 12, hidden: true }],
+    [{ when: { x: 390 }, actions: [{ type: 'spikeDown', ids: ['pit-spike-2'] }] },
+      { when: { bounce: { id: 'pit-third' } }, actions: [{ type: 'show', ids: ['raised-spring'] },
+        { type: 'move', ids: ['raised-spring'], axis: 'y', to: 288, speed: 180 },
+        { type: 'spikeUp', ids: ['third-extension'] }] }],
+    [{ run: 'right', untilX: 396 }, { untilGround: true },
+      { run: 'right', jump: true, untilX: 498 },
+      { jump: true, for: 0.12 }, { run: 'right', untilX: 614 },
+      { untilBounce: { id: 'pit-third', count: 1 } }, { untilY: { to: 245, compare: 'lte' } },
+      { run: 'left', dir: 'left', untilX: 581 }, { untilY: { to: 248, compare: 'gte', falling: true } },
+      { run: 'right', untilX: 999 }]);
+
+  pokiSpring(3, '跟随移动弹簧反复落脚', 72,
+    { x: 115, y: 259 }, { x: 822, y: 252, w: 36, h: 36 },
+    [floor(30, 180, 288), floor(750, 180, 288), floor(210, 540, 432)],
+    [spring('ferry-spring', 246, 396, { baseH: 36, barW: 54,
+      baseTravel: { detachAt: 480, to: 194, speed: 180 } })],
+    [{ id: 'spike-pit', x: 210, y: 420, w: 540, h: 12 }],
+    [{ when: { bounce: { id: 'ferry-spring' } }, actions: [
+      { type: 'move', ids: ['ferry-spring'], to: 714, speed: 108 }] }],
+    [{ run: 'right', untilX: 250 }, { followSpring: 'ferry-spring',
+      untilEntity: { id: 'ferry-spring', to: 714 } },
+      { followSpring: 'ferry-spring', untilY: { to: 245, compare: 'lte' } },
+      { run: 'right', untilX: 999 }]);
+
+  pokiSpring(4, '出生弹簧左退，出口冒弹簧顶刺', 36,
+    { x: 79, y: 43 }, { x: 858, y: 432, w: 36, h: 36 },
+    [{ x: 30, y: 72, w: 72, h: 36 }, { x: 30, y: 36, w: 36, h: 36 },
+      { x: 138, y: 36, w: 36, h: 180 },
+      floor(174, 216, 288), floor(390, 216, 216), floor(606, 216, 144),
+      floor(822, 108, 468)],
+    [spring('retreat-spring', 102, 396, { baseH: 144 }),
+      spring('middle-spring', 318, 288), spring('high-spring', 534, 216),
+      spring('exit-spring', 750, 144, { alive: false, solid: false })],
+    [{ id: 'exit-ceiling', x: 714, y: 36, w: 108, h: 12, dir: 'down', hidden: true }],
+    [{ when: { x: 102 }, actions: [{ type: 'move', ids: ['retreat-spring'], to: 66, speed: 180 }] },
+      { when: { x: 702, yLt: 144 }, actions: [{ type: 'show', ids: ['exit-spring'] },
+        { type: 'spikeUp', ids: ['exit-ceiling'] }] }],
+    [{ run: 'right', untilX: 108 }, { run: 'left', dir: 'left', untilX: 75 },
+      { untilY: { to: 348, compare: 'gte' } }, { run: 'right', untilX: 205 },
+      { untilGround: true }, { run: 'right', untilX: 330 },
+      { untilBounce: { id: 'middle-spring', count: 1 } },
+      { run: 'right', untilX: 426 }, { untilGround: true },
+      { run: 'right', untilX: 545 }, { untilBounce: { id: 'high-spring', count: 1 } },
+      { run: 'right', untilX: 640 }, { untilGround: true },
+      { run: 'right', untilX: 715 }, { run: 'right', jump: true, untilX: 800 },
+      { jump: true, for: 0.1 }, { run: 'right', untilX: 886 }, { untilGround: true },
+      { run: 'left', dir: 'left', untilX: 858 }]);
+
+  var groupSpringIds = ['group-0', 'group-1', 'group-2', 'group-3'];
+  function shiftSprings(offset) {
+    return groupSpringIds.map(function (id, n) {
+      return { type: 'move', ids: [id], to: 282 + n * 108 + offset, speed: 360 };
+    });
+  }
+  pokiSpring(5, '四弹簧整组错位，稳定后再换落点', 108,
+    { x: 115, y: 295 }, { x: 858, y: 288, w: 36, h: 36 },
+    [floor(30, 216, 324), floor(714, 216, 324)],
+    groupSpringIds.map(function (id, n) { return spring(id, 282 + n * 108, 396, { baseH: 36, barW: 54 }); }),
+    [],
+    [{ when: { x: 246 }, actions: shiftSprings(36) },
+      { when: { x: 374 }, actions: shiftSprings(0) },
+      { when: { x: 476 }, actions: shiftSprings(36) },
+      { when: { x: 614 }, actions: shiftSprings(72) }],
+    [{ run: 'right', untilX: 215 }, { run: 'right', jump: true, untilX: 328 },
+      { followSpring: 'group-0', untilBounce: { id: 'group-0', count: 2 } },
+      { run: 'right', untilX: 403 }, { followSpring: 'group-1', untilBounce: { id: 'group-1', count: 2 } },
+      { run: 'right', untilX: 549 }, { followSpring: 'group-2', untilBounce: { id: 'group-2', count: 2 } },
+      { run: 'right', untilX: 690 }, { followSpring: 'group-3', untilBounce: { id: 'group-3', count: 2 } },
+      { run: 'right', untilX: 999 }]);
+
+  /* ───────────────────────── 第 8 道门：旋涡/传送 ───────────────────────── */
+
+  function pokiPortal(stage, name, ceiling, start, exit, platforms, portals, spikes, events, route, extra) {
+    var lv = {
+      id: '1-8-' + stage, chapter: 1, doorNo: 8, stage: stage, name: name,
+      theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+      referenceColors: { background: '#ed9970', solid: '#b44d2a' },
+      reference: { url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895', observedAt: '2026-11-24',
+        geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true,
+        parameterStatus: 'portal destinations and trigger windows still require calibration' },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: start, door: exit,
+      platforms: [
+        { id: 'room-left', x: 0, y: 0, w: 30, h: 540 },
+        { id: 'room-right', x: 930, y: 0, w: 30, h: 540 },
+        { id: 'room-ceiling', x: 30, y: 0, w: 900, h: ceiling }
+      ].concat(platforms),
+      portals: portals, spikes: spikes, events: events, route: route, routeTimeout: 24
+    };
+    if (extra) Object.assign(lv, extra);
+    LEVELS.push(lv);
+  }
+  // 入口用圆心；实玩量得的出生坐标用角色左上角，不能混用。
+  function portal(id, x, y, to, extra) {
+    var p = { id: id, x: x, y: y, r: 18, to: to,
+      topLeft: true, transitTime: 0.35 };
+    if (extra) Object.assign(p, extra);
+    return p;
+  }
+
+  pokiPortal(1, '两次上层传送后回头落入刺坑窄缝', 72,
+    { x: 43, y: 223 }, { x: 858, y: 216, w: 36, h: 36 },
+    [{ x: 30, y: 72, w: 180, h: 144 },
+      floor(30, 180, 252), floor(426, 144, 252, { id: 'center-floor' }), floor(822, 108, 252),
+      floor(30, 900, 396)],
+    [portal('first-entry', 192, 234, { x: 438, y: 72 }),
+      portal('second-entry', 552, 234, { x: 690, y: 72 }, { actions: [
+        { type: 'spikeDown', ids: ['shaft-spikes'] },
+        { type: 'pitOpen', ids: ['portal-shaft'] },
+        { type: 'portalConfigure', ids: ['bottom-entry'], hidden: false }] }),
+      portal('bottom-entry', 624, 486, { x: 834, y: 223 }, { hidden: true })],
+    [{ id: 'left-pit-spikes', x: 210, y: 384, w: 216, h: 12 },
+      { id: 'right-pit-left', x: 570, y: 384, w: 36, h: 12 },
+      { id: 'shaft-spikes', x: 606, y: 384, w: 36, h: 12 },
+      { id: 'right-pit-right', x: 642, y: 384, w: 180, h: 12 }],
+    [],
+    [{ run: 'right', untilPortal: { id: 'first-entry', arrived: true } },
+      { untilGroundId: 'center-floor' }, { run: 'right', untilPortal: { id: 'second-entry', arrived: true } },
+      { run: 'left', dir: 'left', untilX: 618 },
+      { followPortal: 'bottom-entry', untilPortal: { id: 'bottom-entry', arrived: true } },
+      { run: 'right', untilX: 999 }],
+    { pits: [{ id: 'portal-shaft', x: 606, y: 396, w: 36, open: false }] });
+
+  pokiPortal(2, '等旧点移到中缝再用一次，避开下逃点', 72,
+    { x: 79, y: 79 }, { x: 858, y: 288, w: 36, h: 36 },
+    [{ id: 'start-ledge', x: 30, y: 108, w: 108, h: 36 },
+      { id: 'second-ledge', x: 282, y: 108, w: 180, h: 36 },
+      { id: 'third-ledge', x: 498, y: 108, w: 180, h: 36 },
+      { x: 786, y: 72, w: 36, h: 288 },
+      { id: 'right-shelf', x: 858, y: 216, w: 72, h: 36 },
+      { x: 822, y: 324, w: 108, h: 36 }],
+    [portal('moving-entry', 210, 378, null, { arrivals: [
+        { to: { x: 438, y: 79 }, actions: [{ type: 'move', ids: ['moving-entry'], to: 506, speed: 120 }] },
+        { to: { x: 654, y: 79 } }] }),
+      portal('flee-entry', 480, 270, { x: 654, y: 79 }),
+      portal('last-entry', 695, 378, { x: 870, y: 187 })],
+    [],
+    [{ when: { x: 450, xLt: 510, y: 150 }, actions: [
+        { type: 'move', ids: ['flee-entry'], axis: 'y', to: 700, speed: 1900 }] },
+      { when: { x: 680, y: 260 }, actions: [
+        { type: 'move', ids: ['last-entry'], to: 767, speed: 360 }] }],
+    [{ run: 'right', untilX: 204 },
+      { followPortal: 'moving-entry', untilPortal: { id: 'moving-entry', count: 1, arrived: true } },
+      { untilEntity: { id: 'moving-entry', to: 450, compare: 'gte' } },
+      { followPortal: 'moving-entry', untilPortal: { id: 'moving-entry', count: 2, arrived: true } },
+      { run: 'right', untilX: 694 },
+      { followPortal: 'last-entry', untilPortal: { id: 'last-entry', arrived: true } },
+      { run: 'left', dir: 'left', untilX: 840 },
+      { untilGround: true }, { run: 'right', untilX: 999 }]);
+
+  pokiPortal(3, '避开下层诱饵，追左移点并跨新坑', 72,
+    { x: 259, y: 367 }, { x: 858, y: 360, w: 36, h: 36 },
+    [{ x: 30, y: 72, w: 468, h: 180 }, { x: 498, y: 72, w: 36, h: 468 },
+      { x: 606, y: 72, w: 36, h: 468 }, { x: 642, y: 0, w: 72, h: 72 },
+      { x: 714, y: 72, w: 36, h: 72 }, { x: 750, y: 72, w: 72, h: 360 },
+      { x: 822, y: 72, w: 36, h: 72 }, { x: 894, y: 72, w: 36, h: 72 },
+      { id: 'upper-ledge', x: 30, y: 324, w: 432, h: 36 },
+      { id: 'lower-ledge', x: 30, y: 396, w: 432, h: 36 },
+      { id: 'step', x: 462, y: 360, w: 36, h: 36 },
+      { id: 'middle-ledge', x: 642, y: 108, w: 36, h: 36 },
+      { id: 'right-shelf', x: 858, y: 288, w: 72, h: 36 },
+      { id: 'exit-floor', x: 822, y: 396, w: 108, h: 36 }],
+    [portal('bait-entry', 156, 378, { x: 562, y: 72 }),
+      portal('upper-entry', 264, 306, { x: 656, y: 79 }),
+      portal('last-entry', 695, 378, { x: 872, y: 259 })],
+    [],
+    [{ when: { x: 420, y: 350 }, actions: [
+        { type: 'platformResize', ids: ['upper-ledge'], to: 396, speed: 360 }] },
+      { when: { xLt: 330, yLt: 324 }, actions: [
+        { type: 'move', ids: ['upper-entry'], to: 84, speed: 360 },
+        { type: 'pitOpen', ids: ['upper-gap'], bottom: 360 }] },
+      { when: { x: 680, y: 260 }, actions: [
+        { type: 'move', ids: ['last-entry'], to: 731, speed: 360 }] }],
+    [{ run: 'right', untilX: 444 }, { run: 'right', jump: true, untilX: 473 },
+      { jump: true, untilGroundId: 'step' }, { for: 0.05 },
+      { run: 'left', jump: true, untilX: 392, dir: 'left' },
+      { jump: true, untilGroundId: 'upper-ledge' },
+      { run: 'left', untilX: 204, dir: 'left' },
+      { run: 'left', jump: true, untilX: 100, dir: 'left' },
+      { followPortal: 'upper-entry', untilPortal: { id: 'upper-entry', arrived: true } },
+      { run: 'right', untilX: 694 },
+      { followPortal: 'last-entry', untilPortal: { id: 'last-entry', arrived: true } },
+      { run: 'left', dir: 'left', untilX: 840 }, { untilGround: true },
+      { run: 'right', untilX: 999 }],
+    { pits: [{ id: 'upper-gap', x: 138, y: 324, w: 36, bottom: 360, open: false }] });
+
+  var repeatedArrivals = [];
+  for (var repeat = 0; repeat < 6; repeat++) {
+    repeatedArrivals.push({ to: { x: 43 + repeat * 72, y: 223 }, actions: [
+      { type: 'move', ids: ['repeated-entry'], to: 210 + repeat * 72, speed: 360 },
+      { type: 'pitMorph', ids: ['retreat-floor'], right: 30 + repeat * 72, bottom: 288, speed: 720 }
+    ].concat(repeat >= 1 ? [
+      { type: 'show', ids: ['lower-pad'] },
+      { type: 'move', ids: ['lower-pad'], to: repeat * 72 - 42, speed: 720 },
+      { type: 'portalConfigure', ids: ['return-entry'], hidden: false },
+      { type: 'move', ids: ['return-entry'], to: repeat * 72 - 78, speed: 720 }
+    ] : []).concat(repeat === 5 ? [
+      { type: 'pitMorph', ids: ['retreat-floor'], right: 462, bottom: 288, speed: 720, delay: 0.43 },
+      { type: 'move', ids: ['lower-pad'], to: 390, speed: 720, delay: 0.43 },
+      { type: 'move', ids: ['return-entry'], to: 354, speed: 720, delay: 0.43 }
+    ] : []) });
+  }
+  pokiPortal(4, '传送六次地面退走，落下后跳左回去', 180,
+    { x: 43, y: 223 }, { x: 858, y: 216, w: 36, h: 36 },
+    [{ x: 0, y: 252, w: 960, h: 36 },
+      { id: 'lower-pad', x: -42, y: 432, w: 72, h: 36, alive: false, solid: false }],
+    [portal('repeated-entry', 138, 227, null, { arrivals: repeatedArrivals }),
+      portal('return-entry', 354, 414, { x: 729, y: 223 }, { hidden: true })],
+    [], [],
+    [{ run: 'right', untilPortal: { id: 'repeated-entry', count: 6, arrived: true } },
+      { untilGroundId: 'lower-pad' },
+      { run: 'left', jump: true, untilX: 348, dir: 'left' },
+      { followPortal: 'return-entry', untilPortal: { id: 'return-entry', arrived: true } },
+      { run: 'right', untilX: 999 }],
+    { pits: [{ id: 'retreat-floor', x: 0, y: 252, w: 0, bottom: 288, open: false }] });
+  LEVELS[LEVELS.length - 1].platforms[0].h = 252;
+  LEVELS[LEVELS.length - 1].platforms[1].h = 252;
+
+  pokiPortal(5, '空中窄台按右左右选点', 36,
+    { x: 43, y: 79 }, { x: 894, y: 144, w: 36, h: 36 },
+    [{ x: 30, y: 36, w: 36, h: 36 }, { x: 30, y: 108, w: 36, h: 288 },
+      { id: 'first-block', x: 390, y: 72, w: 36, h: 36 },
+      { id: 'second-block', x: 750, y: 72, w: 36, h: 36 }, floor(894, 36, 180)],
+    [portal('roaming-entry', 120, 342, null, { trap: true }),
+      portal('start-entry', 192, 414, { x: 405, y: 43 }, { oneUse: true, hideOnUse: true,
+        actions: [{ type: 'move', ids: ['roaming-entry'], to: 480, speed: 1800 }] }),
+      portal('left-entry', 336, 414, { x: 762, y: 43 }, { oneUse: true, hideOnUse: true }),
+      portal('right-entry', 480, 414, { x: 403, y: 43 }, { oneUse: true, hideOnUse: true,
+        actions: [{ type: 'move', ids: ['roaming-entry'], to: 696, speed: 1800 }] }),
+      portal('last-left-entry', 696, 414, { x: 834, y: 187 }, { oneUse: true, hideOnUse: true,
+        actions: [{ type: 'move', ids: ['roaming-entry'], to: -30, speed: 960 }] }),
+      portal('final-entry', 840, 414, { x: 906, y: 151 })],
+    [],
+    [{ when: { portal: { id: 'start-entry', arrived: true }, y: 72 }, actions: [
+        { type: 'move', ids: ['roaming-entry'], to: 336, speed: 1440 }] },
+      { when: { portal: { id: 'left-entry', arrived: true }, y: 72 }, actions: [
+        { type: 'move', ids: ['roaming-entry'], to: 840, speed: 1440 }] }],
+    [{ run: 'right', jump: true, untilX: 186 },
+      { followPortal: 'start-entry', untilPortal: { id: 'start-entry', arrived: true } },
+      { untilGroundId: 'first-block' },
+      { run: 'right', jump: true, untilX: 474 },
+      { followPortal: 'right-entry', untilPortal: { id: 'right-entry', arrived: true } },
+      { untilGroundId: 'first-block' },
+      { run: 'left', jump: true, untilX: 330, dir: 'left' },
+      { followPortal: 'left-entry', untilPortal: { id: 'left-entry', arrived: true } },
+      { untilGroundId: 'second-block' },
+      { run: 'left', jump: true, untilX: 690, dir: 'left' },
+      { followPortal: 'last-left-entry', untilPortal: { id: 'last-left-entry', arrived: true } },
+      { followPortal: 'final-entry', untilPortal: { id: 'final-entry', arrived: true } },
+      { run: 'right', untilX: 999 }]);
+  LEVELS[LEVELS.length - 1].platforms[0].h = 396;
+  LEVELS[LEVELS.length - 1].reference.parameterStatus =
+    'Moving trap and wrong-first-left route observed; final warp coordinates, trap animation and exact trigger windows remain uncalibrated';
+
+  /* ───────────────────────── 第 9 道门：人物变形 ───────────────────────── */
+
+  function shapeButton(id, x, y, face, actions, hidden) {
+    return { id: id, x: x - 10, y: face === 'up' ? y - 12 : y,
+      w: 20, h: 12, kind: 'shape', face: face, once: true,
+      hideOnUse: true, hidden: !!hidden, enabled: !hidden, actions: actions };
+  }
+  function shape(width, height, duration) {
+    return { type: 'resize', width: width, height: height, duration: duration };
+  }
+  function pokiScale(stage, name, start, exit, geometry, sensors, spikes, pads, pits, events, route) {
+    LEVELS.push({
+      id: '1-9-' + stage, chapter: 1, doorNo: 9, stage: stage, name: name,
+      theme: 'poki-reference', retryOnInput: true, doorRequiresGround: true, autoJump: true,
+      shapeAnimation: true, hazardInset: 4, referenceColors: { background: '#ccb67d', solid: '#a24728' },
+      reference: { url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895', observedAt: '2026-11-24',
+        geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true,
+        parameterStatus: 'Size targets, tween anchors/durations, spike schedules and collision bounds remain provisional',
+        readyFor1To1: false },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 3200, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: start, door: exit,
+      platforms: [{ id: 'room-left', x: 0, y: 0, w: 30, h: 540 },
+        { id: 'room-right', x: 930, y: 0, w: 30, h: 540 }].concat(geometry),
+      sensors: sensors, spikes: spikes, pads: pads, pits: pits, events: events,
+      route: route, routeTimeout: 24
+    });
+  }
+  pokiScale(1, '先抢过顶刺，再缩矮穿柱，最后抢在长满前进门',
+    { x: 115, y: 259 }, { x: 894, y: 360, w: 36, h: 36 },
+    [{ x: 30, y: 0, w: 252, h: 180 }, { x: 282, y: 0, w: 144, h: 144 },
+      { x: 426, y: 0, w: 72, h: 360 }, floor(30, 360, 288), floor(390, 540, 396)],
+    [shapeButton('tall-button', 48, 288, 'up', [shape(12, 100, 1.3)]),
+      shapeButton('short-button', 354, 144, 'down', [shape(12, 15, 0.25)]),
+      shapeButton('giant-button', 552, 396, 'up', [shape(6, 351, 2.2)])],
+    [{ id: 'low-ceiling', x: 138, y: 180, w: 144, h: 12, dir: 'down' },
+      { id: 'drop-edge', x: 390, y: 384, w: 36, h: 12 },
+      { id: 'column-tip', x: 426, y: 360, w: 72, h: 12, dir: 'down' },
+      { id: 'giant-side', x: 882, y: 36, w: 48, h: 36, dir: 'left' }],
+    [], [], [],
+    [{ run: 'left', untilSensor: 'tall-button' }, { run: 'right', untilX: 337 },
+      { jump: true, untilSensor: 'short-button' }, { for: 0.3 },
+      { run: 'right', untilX: 999 }]);
+
+  pokiScale(2, '放大碰顶，缩小跨坑，再回跳恢复尺寸',
+    { x: 151, y: 403 }, { x: 894, y: 396, w: 36, h: 36 },
+    [{ x: 30, y: 0, w: 900, h: 72 }, { x: 30, y: 72, w: 36, h: 108 },
+      { x: 30, y: 180, w: 108, h: 36 },
+      { x: 858, y: 0, w: 72, h: 360 }, floor(30, 216, 432, { id: 'left-floor' }),
+      floor(282, 360, 432, { id: 'middle-floor', alive: false, solid: false }),
+      floor(678, 252, 432)],
+    [shapeButton('grow-left', 48, 432, 'up', [shape(68, 175, 0.6)]),
+      shapeButton('tiny-ceiling', 120, 216, 'down', [shape(3, 7, 0.45),
+        { type: 'show', ids: ['middle-floor'] }, { type: 'pitOpen', ids: ['left-gap'] }]),
+      shapeButton('grow-right', 696, 432, 'up', [shape(136, 351, 1.1),
+        { type: 'show', ids: ['restore-middle'] }]),
+      shapeButton('restore-middle', 462, 432, 'up', [shape(12, 29, 0.35)], true)],
+    [{ id: 'upper-spikes', x: 66, y: 72, w: 792, h: 12, dir: 'down' }],
+    [], [{ id: 'left-gap', x: 102, y: 432, w: 36, open: false }], [],
+    [{ run: 'left', untilSensor: 'grow-left' }, { run: 'right', untilX: 91 },
+      { jump: true, untilSensor: 'tiny-ceiling' }, { run: 'right', untilX: 150 }, { for: 0.5 },
+      { run: 'right', untilX: 224 }, { run: 'right', jump: true, untilX: 300 },
+      { for: 0.25 }, { run: 'right', untilX: 626 },
+      { run: 'right', jump: true, untilX: 685 }, { untilSensor: 'grow-right' },
+      { run: 'left', jump: true, untilSensor: 'restore-middle' },
+      { for: 0.4 }, { run: 'right', untilX: 622 },
+      { run: 'right', jump: true, untilX: 700 }, { for: 0.25 },
+      { run: 'right', untilX: 999 }]);
+
+  pokiScale(3, '变窄落井，回程开坑，变宽跳三根横线',
+    { x: 115, y: 187 }, { x: 858, y: 72, w: 36, h: 36 },
+    [{ x: 30, y: 0, w: 252, h: 72 }, { x: 30, y: 216, w: 252, h: 72 },
+      { x: 174, y: 180, w: 36, h: 36 }, { x: 210, y: 144, w: 36, h: 72 },
+      { x: 246, y: 108, w: 36, h: 108 }, { x: 318, y: 0, w: 36, h: 288 },
+      { x: 354, y: 0, w: 576, h: 36 }, { x: 30, y: 396, w: 756, h: 72, id: 'lower-floor' },
+      floor(0, 246, 468), { x: 786, y: 108, w: 144, h: 36 }],
+    [shapeButton('narrow-top', 48, 216, 'up', [shape(3, 29, 0.45)]),
+      shapeButton('wide-bottom', 48, 396, 'up', [shape(112, 29, 0.7),
+        { type: 'show', ids: ['first-line'] }]),
+      shapeButton('restore-top', 804, 108, 'up', [Object.assign(shape(12, 29, 0.35), { anchor: 'feet-right' })]),
+      { id: 'unobserved-wall', x: 918, y: 332, w: 12, h: 20, face: 'left', kind: 'shape', enabled: false }],
+    [{ id: 'shaft-side', x: 282, y: 144, w: 22, h: 36, dir: 'right' }],
+    [spring('first-line', 498, 396, { requiresJump: true, alive: false, solid: false }),
+      spring('second-line', 606, 288, { requiresJump: true, baseH: 36 }),
+      spring('third-line', 714, 180, { requiresJump: true, baseH: 36 })],
+    [{ id: 'return-gap', x: 246, y: 396, w: 144, open: false }],
+    [{ when: { groundId: 'lower-floor', xLt: 390 }, actions: [{ type: 'pitOpen', ids: ['return-gap'] }] }],
+    [{ run: 'left', untilSensor: 'narrow-top' }, { for: 0.5 },
+      { run: 'right', jump: true, untilX: 307 }, { untilGroundId: 'lower-floor' },
+      { run: 'left', dir: 'left', jump: true, untilX: 208 }, { for: 0.2 },
+      { run: 'left', untilSensor: 'wide-bottom' }, { for: 0.75 },
+      { run: 'right', jump: true, untilBounce: { id: 'third-line', count: 1 } },
+      { run: 'left', dir: 'left', jump: true, untilX: 657 },
+      { jump: true, untilY: { compare: 'lte', to: 79 } },
+      { run: 'right', jump: true, untilSensor: 'restore-top' },
+      { for: 0.4 }, { run: 'right', untilX: 999 }]);
+
+  var scaleStairSpikes = [
+    { id: 'late-floor', x: 30, y: 420, w: 504, h: 12, hidden: true }
+  ];
+  [534, 642, 750, 858].forEach(function (x, i) {
+    scaleStairSpikes.push({ id: 'late-step-' + i, x: x, y: 384 - i * 36, w: 36, h: 12, hidden: true });
+  });
+  pokiScale(4, '两次加宽，跳回左长台，身后阶梯长刺',
+    { x: 510, y: 403 }, { x: 66, y: 216, w: 36, h: 36 },
+    [{ x: 30, y: 0, w: 900, h: 216 }, { x: 30, y: 252, w: 432, h: 36, id: 'exit-ledge' },
+      floor(30, 540, 432), { x: 534, y: 396, w: 36, h: 36 },
+      { x: 642, y: 360, w: 36, h: 36 }, { x: 750, y: 324, w: 36, h: 36 },
+      { x: 858, y: 288, w: 36, h: 36 }],
+    [shapeButton('wide-first', 444, 432, 'up', [shape(100, 29, 1.5)]),
+      shapeButton('wide-second', 876, 288, 'up', [shape(315, 29, 0.7)])],
+    scaleStairSpikes, [], [],
+    [{ when: { sensor: 'wide-second', elapsed: 0.7 }, actions: [{ type: 'spikeUp', ids: ['late-floor'] }] },
+      { when: { sensor: 'wide-second', elapsed: 1.2 }, actions: [{ type: 'spikeUp', ids: ['late-step-0'] }] },
+      { when: { sensor: 'wide-second', elapsed: 1.6 }, actions: [{ type: 'spikeUp', ids: ['late-step-1'] }] },
+      { when: { sensor: 'wide-second', elapsed: 2 }, actions: [{ type: 'spikeUp', ids: ['late-step-2'] }] },
+      { when: { sensor: 'wide-second', elapsed: 2.4 }, actions: [{ type: 'spikeUp', ids: ['late-step-3'] }] }],
+    [{ run: 'left', untilSensor: 'wide-first' },
+      { run: 'right', jump: true, untilSensor: 'wide-second' },
+      { run: 'left', jump: true, untilGroundId: 'exit-ledge' },
+      { run: 'left', dir: 'left', untilX: -999 }]);
+  LEVELS[LEVELS.length - 1].wideSupportScale = 1.8;
+  LEVELS[LEVELS.length - 1].reference.parameterStatus +=
+    '; wide running foot support uses a provisional 1.8 multiplier inferred from visible 315/566 bounds';
+
+  pokiScale(5, '缩小落井，中左右顶按钮，弹回上井',
+    { x: 331, y: 259 }, { x: 606, y: 252, w: 36, h: 36 },
+    [{ x: 0, y: 0, w: 282, h: 540 }, { x: 678, y: 0, w: 282, h: 540 },
+      { x: 282, y: 0, w: 396, h: 216 }, { x: 282, y: 216, w: 108, h: 36 },
+      { x: 606, y: 216, w: 72, h: 36 },
+      { x: 282, y: 288, w: 126, h: 36 }, { id: 'entry-gate', x: 408, y: 288, w: 18, h: 36 },
+      { x: 426, y: 288, w: 108, h: 36 }, { id: 'exit-gate', x: 534, y: 288, w: 36, h: 36 },
+      { x: 570, y: 288, w: 108, h: 36 },
+      { x: 282, y: 324, w: 72, h: 72 }, { x: 606, y: 324, w: 72, h: 72 },
+      floor(282, 396, 396)],
+    [shapeButton('small-entry', 300, 288, 'up', [shape(6, 15, 0.8),
+        { type: 'hide', ids: ['entry-gate'] }, { type: 'show', ids: ['middle-top'] }]),
+      shapeButton('middle-top', 480, 324, 'down', [shape(24, 15, 0.5),
+        { type: 'show', ids: ['left-top'], delay: 0.3 }, { type: 'spikeUp', ids: ['room-left-spike', 'room-right-spike'] }], true),
+      shapeButton('left-top', 444, 324, 'down', [shape(112, 20, 0.8),
+        { type: 'show', ids: ['right-top'], delay: 0.3 }], true),
+      shapeButton('right-top', 516, 324, 'down', [shape(12, 29, 0.4),
+        { type: 'hide', ids: ['exit-gate'] }, { type: 'show', ids: ['exit-line'] }], true)],
+    [{ id: 'upper-tip', x: 354, y: 252, w: 36, h: 12, dir: 'down' },
+      { id: 'room-left-spike', x: 354, y: 360, w: 12, h: 36, dir: 'right', hidden: true },
+      { id: 'room-right-spike', x: 594, y: 360, w: 12, h: 36, dir: 'left', hidden: true }],
+    [spring('exit-line', 534, 396, { requiresJump: true, alive: false, solid: false })],
+    [], [],
+    [{ run: 'left', untilSensor: 'small-entry' }, { for: 0.85 },
+      { run: 'right', untilX: 411 }, { untilGround: true },
+      { run: 'right', untilX: 474 }, { jump: true, untilSensor: 'middle-top' },
+      { for: 0.55 }, { run: 'left', dir: 'left', untilX: 432 },
+      { jump: true, untilSensor: 'left-top' }, { for: 0.85 },
+      { run: 'right', untilX: 416 }, { jump: true, untilSensor: 'right-top' }, { for: 0.45 },
+      { run: 'right', untilX: 546 }, { jump: true, untilY: { compare: 'lte', to: 252 } },
+      { run: 'right', untilX: 999 }]);
+
+  /* ───────────────────────── 第 10 道门：会移动的门 ───────────────────────── */
+
+  LEVELS.push({
+    id: '1-10-1', chapter: 1, doorNo: 10, stage: 1,
+    name: '追门两次后折返避追刺',
+    theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+    shapeAnimation: true, referenceColors: { background: '#f48b7c', solid: '#844934' },
+    reference: {
+      url: 'https://poki.com/zh/g/level-devil',
+      build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+      observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+      mechanicVerified: true, originalSolutionVerified: true,
+      uncertainties: 'Door trigger bounds, disappearance, return spike timing and physics need calibration.'
+    },
+    physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+      gravity: 4000, maxFall: 1900, acceleration: 10000, friction: 10000 },
+    spawn: { x: 223, y: 331 },
+    door: { x: 462, y: 324, w: 36, h: 36 },
+    platforms: [
+      { id: 'room-left', x: 0, y: 0, w: 102, h: 540 },
+      { id: 'room-right', x: 858, y: 0, w: 102, h: 540 },
+      { id: 'room-ceiling', x: 102, y: 0, w: 756, h: 252 },
+      floor(102, 756, 360, { id: 'room-floor' })
+    ],
+    spikes: [
+      { id: 'first-door-spike', x: 462, y: 348, w: 36, h: 12, hidden: true },
+      { id: 'second-door-spike', x: 570, y: 348, w: 36, h: 12, hidden: true }
+    ],
+    events: [
+      { when: { x: 402 }, actions: [
+        { type: 'doorMove', to: 570, speed: 360 },
+        { type: 'spikeUp', ids: ['first-door-spike'] }
+      ] },
+      { when: { x: 510 }, actions: [
+        { type: 'doorMove', to: 678, speed: 360 },
+        { type: 'spikeUp', ids: ['second-door-spike'] }
+      ] },
+      { when: { x: 606 }, actions: [
+        { type: 'doorHide' },
+        { type: 'doorMove', to: 210, speed: 99999, delay: 0.18 },
+        { type: 'doorShow', delay: 0.25 }
+      ] },
+      { when: { afterEvent: 2, xLt: 420 }, actions: [
+        { type: 'move', ids: ['first-door-spike'], to: 246, speed: 360 }
+      ] }
+    ],
+    route: [
+      { run: 'right', untilX: 422 },
+      { run: 'right', jump: true, untilX: 526 }, { for: 0.03 },
+      { run: 'right', jump: true, for: 0.27 },
+      { run: 'right', untilX: 810 }, { for: 0.12 },
+      { run: 'left', dir: 'left', untilX: 633 },
+      { run: 'left', jump: true, dir: 'left', untilX: 527 }, { for: 0.03 },
+      { run: 'left', jump: true, for: 0.27 },
+      { run: 'left', dir: 'left', untilX: 0 }
+    ]
+  });
+
+  (function () {
+    var roofs = [534, 462, 390, 318, 246, 174, 102];
+    var platforms = [
+      { id: 'room-left', x: 0, y: 0, w: 102, h: 540 },
+      { id: 'room-right', x: 858, y: 0, w: 102, h: 540 },
+      { id: 'room-ceiling', x: 102, y: 0, w: 756, h: 216 },
+      floor(102, 756, 360, { id: 'room-floor' })
+    ];
+    var events = [], route = [{ run: 'left', dir: 'left', untilX: 621 }, { for: 0.03 }];
+    roofs.forEach(function (x, i) {
+      platforms.push({ id: 'door-roof-' + x, kind: 'door', x: x, y: 324, w: 36, h: 36,
+        alive: i === 0, solid: i === 0 });
+      route.push({ run: 'left', dir: 'left', jump: true, untilX: x + 12 },
+        { jump: true, untilGroundId: 'door-roof-' + x }, { for: 0.03 });
+      if (i < roofs.length - 1) events.push({
+        when: { groundId: 'door-roof-' + x },
+        actions: [{ type: 'show', ids: ['door-roof-' + roofs[i + 1]] }]
+      });
+    });
+    events.push({ when: { groundId: 'door-roof-102' }, actions: [
+      { type: 'doorShow' },
+      { type: 'move', ids: roofs.map(function (x) { return 'door-roof-' + x; }),
+        axis: 'y', to: 360, speed: 8 }
+    ] });
+    roofs.slice(0, -1).reverse().forEach(function (x) {
+      route.push({ run: 'right', jump: true, untilX: x + 6 },
+        { jump: true, untilGroundId: 'door-roof-' + x }, { for: 0.03 });
+    });
+    route.push({ run: 'right', jump: true, untilX: 642 }, { run: 'right', untilX: 999 });
+    LEVELS.push({
+      id: '1-10-2', chapter: 1, doorNo: 10, stage: 2,
+      name: '踩门顶去最左再趁下沉折返',
+      theme: 'poki-reference', doorRequiresGround: true, retryOnInput: true,
+      shapeAnimation: true, referenceColors: { background: '#f48b7c', solid: '#844934' },
+      referenceDoorFloor: 360,
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true,
+        uncertainties: 'Appearance/contact bounds, sink speed 8 and physics remain local calibration.'
+      },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+        gravity: 4000, maxFall: 1900, acceleration: 10000, friction: 10000 },
+      spawn: { x: 798, y: 331 },
+      door: { x: 786, y: 324, w: 36, h: 36, hidden: true },
+      platforms: platforms,
+      spikes: [{ id: 'long-spike-strip', x: 102, y: 348, w: 504, h: 12 }],
+      events: events, route: route
+    });
+  })();
+
+  LEVELS.push({
+    id: '1-10-3', chapter: 1, doorNo: 10, stage: 3,
+    name: '蛇形长廊后跃刺追门',
+    theme: 'poki-reference', retryOnInput: true,
+    shapeAnimation: true, referenceColors: { background: '#f48b7c', solid: '#844934' },
+    reference: {
+      url: 'https://poki.com/zh/g/level-devil',
+      build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+      observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+      mechanicVerified: true, originalSolutionVerified: true,
+      uncertainties: 'Door speed/start, spike trigger, physics and the observed exit-face transition need calibration.'
+    },
+    physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+      gravity: 4000, maxFall: 1900, acceleration: 10000, friction: 10000 },
+    spawn: { x: 474, y: 43 },
+    door: { x: 354, y: 396, w: 36, h: 36 },
+    platforms: [
+      { id: 'room-left', x: 0, y: 0, w: 102, h: 540 },
+      { id: 'room-right', x: 858, y: 0, w: 102, h: 540 },
+      { id: 'room-ceiling', x: 102, y: 0, w: 756, h: 36 },
+      { id: 'spawn-left', x: 102, y: 36, w: 360, h: 36 },
+      { id: 'first-divider', x: 102, y: 72, w: 720, h: 36 },
+      { id: 'second-divider', x: 138, y: 144, w: 720, h: 36 },
+      { id: 'third-divider', x: 102, y: 216, w: 720, h: 36 },
+      { id: 'fourth-divider', x: 138, y: 288, w: 720, h: 36 },
+      floor(102, 756, 432, { id: 'room-floor' })
+    ],
+    spikes: [
+      { id: 'middle-floor-spike', x: 462, y: 420, w: 36, h: 12, hidden: true },
+      { id: 'exit-spike-strip', x: 678, y: 420, w: 180, h: 12 }
+    ],
+    events: [
+      { when: { input: true }, actions: [{ type: 'doorMove', to: 678, speed: 40 }] },
+      { when: { y: 360, x: 414 }, actions: [{ type: 'spikeUp', ids: ['middle-floor-spike'] }] }
+    ],
+    route: [
+      { run: 'right', untilGroundId: 'second-divider' },
+      { run: 'left', dir: 'left', untilGroundId: 'third-divider' },
+      { run: 'right', untilGroundId: 'fourth-divider' },
+      { run: 'left', dir: 'left', untilGroundId: 'room-floor' },
+      { run: 'right', untilX: 428 },
+      { run: 'right', jump: true, untilX: 523 },
+      { jump: true, untilGroundId: 'room-floor' }, { for: 0.03 },
+      { run: 'right', untilX: 644 },
+      { run: 'right', jump: true, untilX: 690 },
+      { jump: true, for: 0.5 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '1-10-4', chapter: 1, doorNo: 10, stage: 4,
+    name: '自动弹门顶后跃向右岸',
+    theme: 'poki-reference', retryOnInput: true, doorRequiresGround: true,
+    shapeAnimation: true, referenceColors: { background: '#f48b7c', solid: '#844934' },
+    reference: {
+      url: 'https://poki.com/zh/g/level-devil',
+      build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+      observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+      mechanicVerified: true, originalSolutionVerified: true,
+      uncertainties: 'Bounce power 1040, carrier speed 168, drop x738 and physics are local calibration. Exit-face transition remains unbuilt.'
+    },
+    physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+      gravity: 4000, maxFall: 1900, acceleration: 10000, friction: 10000 },
+    spawn: { x: 115, y: 115 },
+    door: { x: 894, y: 360, w: 36, h: 36, hidden: true },
+    platforms: [
+      { id: 'room-left', x: 0, y: 0, w: 66, h: 540 },
+      { id: 'room-right', x: 930, y: 0, w: 30, h: 540 },
+      { id: 'room-ceiling', x: 66, y: 0, w: 864, h: 72 },
+      floor(66, 216, 144, { id: 'high-left-floor' }),
+      floor(858, 72, 396, { id: 'right-bank' }),
+      { id: 'carrier-door', kind: 'door', x: 282, y: 360, w: 36, h: 36, bouncePower: 1040 },
+      { id: 'carrier-base', x: 282, y: 396, w: 36, h: 36 }
+    ],
+    events: [
+      { when: { bounce: { id: 'carrier-door' } }, actions: [
+        { type: 'move', ids: ['carrier-door', 'carrier-base'], to: 738, speed: 168 }
+      ] },
+      { when: { entityAt: { id: 'carrier-door', to: 738 } }, actions: [
+        { type: 'drop', ids: ['carrier-door', 'carrier-base'] }, { type: 'doorShow' }
+      ] }
+    ],
+    route: [
+      { run: 'right', untilX: 292 },
+      { followPlatform: 'carrier-door', untilBounce: { id: 'carrier-door', count: 6 } },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '1-10-5', chapter: 1, doorNo: 10, stage: 5,
+    name: '控制门跳刺回到角色',
+    theme: 'poki-reference', controlDoor: true, retryOnInput: true, doorRequiresGround: true,
+    referenceSpikeSteps: true,
+    referenceColors: { background: '#f48b7c', solid: '#844934' },
+    reference: {
+      url: 'https://poki.com/zh/g/level-devil',
+      build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+      observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+      mechanicVerified: true, originalSolutionVerified: true,
+      uncertainties: 'Door movement/collision physics remain calibrated locally; exit-face and world-map transition are unbuilt.'
+    },
+    physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 565,
+      gravity: 4000, maxFall: 1900, acceleration: 10000, friction: 10000 },
+    spawn: { x: 150, y: 331 },
+    door: { id: 'controlled-door', x: 786, y: 324, w: 36, h: 36 },
+    platforms: [
+      { id: 'room-left', x: 0, y: 0, w: 102, h: 540 },
+      { id: 'room-right', x: 858, y: 0, w: 102, h: 540 },
+      { id: 'room-ceiling', x: 102, y: 0, w: 756, h: 72 },
+      floor(138, 684, 360, { id: 'room-floor' })
+    ],
+    spikes: [{ id: 'middle-spike', x: 570, y: 348, w: 36, h: 12 }],
+    route: [
+      { run: 'left', untilEntity: { id: 'controlled-door', compare: 'lte', to: 638 } },
+      { run: 'left', jump: true, untilEntity: { id: 'controlled-door', compare: 'lte', to: 520 } },
+      { run: 'left', untilEntity: { id: 'controlled-door', compare: 'lte', to: 0 } }
+    ]
+  });
+
+  /* ───────────────────────── 第 11 道门：圆形锯齿 ───────────────────────── */
+
+  function pokiSaw(stage, name, data) {
+    var level = {
+      id: '1-11-' + stage, chapter: 1, doorNo: 11, stage: stage, name: name,
+      theme: 'poki-reference', shapeAnimation: true, retryOnInput: true, doorRequiresGround: true,
+      referenceColors: { background: '#f9be77', solid: '#724f3a' },
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true, exactFidelityVerified: false
+      },
+      // y(x)来自第3关可见跳弧；加上本地半隐式积分的半步补偿，非原引擎常量。
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 893.41684546,
+        gravity: 8569.11870782, maxFall: 1000, acceleration: 10000, friction: 10000 },
+      spawn: { x: 142, y: 331 }, door: { x: 822, y: 324, w: 36, h: 36 }
+    };
+    Object.keys(data).forEach(function (key) { level[key] = data[key]; });
+    LEVELS.push(level);
+  }
+  function sawRoom(leftFloor, floorWidth) {
+    return [
+      { x: 0, y: 0, w: 30, h: 540 }, { x: 930, y: 0, w: 30, h: 540 },
+      { x: 30, y: 0, w: 900, h: 36 },
+      { x: leftFloor, y: 360, w: floorWidth, h: 108 }
+    ];
+  }
+  // 原作锯轮会自动来回；越过后停住，再变大从背后追来。
+  pokiSaw(1, '越过停锯后大锯追来', {
+    platforms: sawRoom(66, 828),
+    saws: [{ id: 'floor-saw', x: 480, y: 360, r: 18,
+      motion: { from: 282, to: 678, speed: 360, auto: true, pingpong: true } }],
+    events: [
+      { when: { overEntity: 'floor-saw' }, actions: [
+        { type: 'stop', ids: ['floor-saw'] },
+        { type: 'sawGrow', ids: ['floor-saw'], r: 38, speed: 160, delay: 0.28 },
+        { type: 'move', ids: ['floor-saw'], to: 858, speed: 660, pingpong: false, delay: 0.5 }
+      ] }
+    ],
+    route: [
+      { run: 'right', untilRelative: { id: 'floor-saw', compare: 'gte', to: -90 } },
+      { run: 'right', jump: true, for: 0.35 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+  pokiSaw(2, '停锯再从背后高速冲刺', {
+    platforms: sawRoom(102, 756),
+    saws: [{ id: 'floor-saw', x: 318, y: 360, r: 18,
+      motion: { to: 426, speed: 340, auto: true, pingpong: true } }],
+    events: [
+      { when: { overEntity: 'floor-saw' }, actions: [{ type: 'stop', ids: ['floor-saw'] }] },
+      { when: { afterEvent: 0, x: 564 }, actions: [
+        { type: 'move', ids: ['floor-saw'], to: 822, speed: 1060, pingpong: false }
+      ] },
+      { when: { entityAt: { id: 'floor-saw', to: 738, compare: 'gte' }, afterEvent: 1 },
+        actions: [{ type: 'sawShrink', ids: ['floor-saw'], r: 9, speed: 1000 }] },
+      { when: { entityAt: { id: 'floor-saw', to: 822 }, afterEvent: 1 }, actions: [
+        { type: 'position', ids: ['floor-saw'], x: 694 },
+        { type: 'sawGrow', ids: ['floor-saw'], r: 64, speed: 145 }
+      ] }
+    ],
+    route: [
+      { run: 'right', untilX: 264 },
+      { untilEntity: { id: 'floor-saw', compare: 'gte', to: 412, movingRight: true } },
+      { run: 'right', untilX: 310 }, { run: 'right', jump: true, for: 0.34 },
+      { run: 'right', untilX: 636 }, { run: 'right', jump: true, for: 0.34 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+  pokiSaw(3, '靠近缩锯稍后暴长左移', {
+    spawn: { x: 70, y: 259 }, door: { x: 858, y: 252, w: 36, h: 36 },
+    // 右下弹板外观已量到；支路弹跳行为尚未在原作实测，暂只画可见横条与底座。
+    referenceDecorations: [
+      { x: 786, y: 389, w: 36, h: 2 }, { x: 800, y: 391, w: 8, h: 5 }
+    ],
+    platforms: [
+      { x: 0, y: 0, w: 30, h: 540 }, { x: 930, y: 0, w: 30, h: 540 },
+      { x: 30, y: 0, w: 900, h: 36 },
+      floor(0, 138, 288), { x: 174, y: 288, w: 612, h: 72 },
+      floor(138, 684, 396), floor(822, 138, 288)
+    ],
+    saws: [{ id: 'middle-saw', x: 480, y: 288, r: 18 }],
+    events: [
+      { when: { time: 0.05 }, actions: [{ type: 'sawGrow', ids: ['middle-saw'], r: 64, speed: 100 }] },
+      { when: { x: 336 }, actions: [
+        { type: 'sawShrink', ids: ['middle-saw'], r: 18, speed: 200 },
+        { type: 'sawGrow', ids: ['middle-saw'], r: 134, speed: 380, delay: 0.85 },
+        { type: 'move', ids: ['middle-saw'], to: 174, speed: 240, delay: 1.6 }
+      ] }
+    ],
+    route: [
+      { run: 'right', untilX: 108 }, { run: 'right', jump: true, for: 0.35 },
+      { run: 'right', untilX: 330 },
+      { untilEntity: { id: 'middle-saw', axis: 'r', to: 18 } },
+      { run: 'right', untilX: 427 }, { run: 'right', jump: true, for: 0.35 },
+      { run: 'right', untilX: 757 }, { run: 'right', jump: true, untilX: 841 },
+      { jump: true, untilGround: true },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+  // 地形为三层蛇形窄廊，两组横条从下方可跳穿，上方可落脚。
+  pokiSaw(4, '下井换边爬梯躲伏击', {
+    spawn: { x: 106, y: 43 }, door: { x: 858, y: 396, w: 36, h: 36 },
+    platforms: [
+      { x: 0, y: 0, w: 960, h: 36 }, { x: 0, y: 36, w: 30, h: 36 },
+      { x: 210, y: 36, w: 750, h: 72 }, { x: 0, y: 72, w: 138, h: 360 },
+      { x: 210, y: 108, w: 36, h: 288 },
+      { x: 282, y: 144, w: 324, h: 108 },
+      { x: 246, y: 288, w: 288, h: 108 },
+      { x: 570, y: 144, w: 36, h: 288 },
+      { x: 642, y: 108, w: 318, h: 216 },
+      { x: 930, y: 324, w: 30, h: 108 }, floor(0, 960, 432)
+    ].concat([288, 324, 360, 396].map(function (y, i) {
+      return { id: 'right-bar-' + i, x: 534, y: y, w: 36, h: 4, oneWay: true, kind: 'ladder' };
+    }), [144, 180, 216, 252].map(function (y, i) {
+      return { id: 'left-bar-' + i, x: 246, y: y, w: 36, h: 4, oneWay: true, kind: 'ladder' };
+    })),
+    saws: [
+      { id: 'shaft-upper', x: 210, y: 144, r: 28 },
+      { id: 'shaft-lower', x: 138, y: 342, r: 28 },
+      { id: 'ladder-ambush', x: 606, y: 342, r: 28, alive: false },
+      { id: 'upper-wall', x: 578, y: 180, r: 28, alive: false },
+      { id: 'exit-saw', x: 714, y: 432, r: 18, alive: false }
+    ],
+    events: [
+      { when: { input: true }, actions: [
+        { type: 'move', ids: ['shaft-upper'], to: 138, speed: 500 },
+        { type: 'move', ids: ['shaft-lower'], to: 210, speed: 500 }
+      ] },
+      { when: { x: 528, yLt: 275, afterEvent: 0 }, actions: [
+        { type: 'show', ids: ['ladder-ambush'] },
+        { type: 'move', ids: ['ladder-ambush'], to: 570, speed: 180 },
+        { type: 'move', ids: ['ladder-ambush'], axis: 'y', to: 270, speed: 360, delay: 0.2 }
+      ] },
+      { when: { x: 606, y: 212, afterEvent: 1 }, actions: [
+        { type: 'show', ids: ['upper-wall'] },
+        { type: 'move', ids: ['upper-wall'], to: 606, speed: 180 }
+      ] },
+      { when: { x: 646, y: 340 }, actions: [{ type: 'show', ids: ['exit-saw'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 191 },
+      { untilY: { to: 204 } }, { run: 'left', dir: 'left', untilX: 138 },
+      { untilGround: true }, { run: 'right', untilX: 544 }, { for: 0.05 },
+      { jump: true, untilGroundId: 'right-bar-3' }, { for: 0.06 },
+      { jump: true, untilGroundId: 'right-bar-2' }, { for: 0.06 },
+      { jump: true, untilGroundId: 'right-bar-1' }, { for: 0.06 },
+      { jump: true, untilY: { compare: 'lte', to: 259 } },
+      { run: 'left', dir: 'left', untilX: 254 }, { for: 0.06 },
+      { jump: true, untilGroundId: 'left-bar-3' }, { for: 0.06 },
+      { jump: true, untilGroundId: 'left-bar-2' }, { for: 0.06 },
+      { jump: true, untilGroundId: 'left-bar-1' }, { for: 0.06 },
+      { jump: true, untilY: { compare: 'lte', to: 115 } },
+      { run: 'right', untilX: 662 }, { untilGround: true },
+      { run: 'right', jump: true, for: 0.35 }, { run: 'right', untilX: 999 }
+    ],
+    routeTimeout: 25
+  });
+  pokiSaw(5, '上层折返落到下层载轮', {
+    doorRequiresGround: false,
+    spawn: { x: 142, y: 115 }, door: { x: 858, y: 396, w: 36, h: 36 },
+    platforms: [
+      { x: 0, y: 0, w: 174, h: 108 }, { x: 0, y: 144, w: 210, h: 252 },
+      floor(0, 210, 432), { x: 174, y: 0, w: 612, h: 36 },
+      { x: 786, y: 0, w: 174, h: 180 },
+      { x: 786, y: 216, w: 174, h: 144 },
+      { x: 930, y: 360, w: 30, h: 36 }, floor(822, 138, 432)
+    ],
+    saws: [
+      { id: 'upper-wheel', x: -72, y: 162, r: 38, support: true, supportInset: 2, alive: false },
+      { id: 'middle-wheel', x: 1032, y: 234, r: 38, support: true, supportInset: 2, alive: false },
+      { id: 'lower-wheel', x: -72, y: 450, r: 38, support: true, supportInset: 2, alive: false }
+    ],
+    events: [
+      { when: { x: 184 }, actions: [
+        { type: 'show', ids: ['upper-wheel'] },
+        { type: 'move', ids: ['upper-wheel'], to: 750, speed: 280 },
+        { type: 'show', ids: ['middle-wheel'], delay: 1.45 },
+        { type: 'move', ids: ['middle-wheel'], to: -72, speed: 480, delay: 1.45 },
+        { type: 'show', ids: ['lower-wheel'], delay: 2.65 },
+        { type: 'move', ids: ['lower-wheel'], to: 1032, speed: 360, delay: 2.65 }
+      ] },
+      { when: { entityAt: { id: 'upper-wheel', to: 750 } },
+        actions: [{ type: 'move', ids: ['upper-wheel'], to: -72, speed: 320 }] }
+    ],
+    route: [
+      { run: 'right', untilX: 190 },
+      { untilEntity: { id: 'upper-wheel', compare: 'gte', to: 116 } },
+      { jump: true, untilGroundId: 'upper-wheel' },
+      { untilRelative: { id: 'lower-wheel', compare: 'lte', to: 107 },
+        note: '上层折返后，下层轮位于玩家左侧约百像素。' },
+      { run: 'right', for: 0.06 }, { untilGroundId: 'lower-wheel' },
+      { untilX: 795 }, { run: 'right', untilX: 999 }
+    ],
+    routeTimeout: 20
+  });
+
+  /* 第12门：指定Poki五关的可见实玩。触发阈值和物理仍是重建参数。 */
+  function pokiFlappy(stage, name, data) {
+    var level = {
+      id: '1-12-' + stage, chapter: 1, doorNo: 12, stage: stage, name: name,
+      theme: 'poki-reference', retryOnInput: true, doorRequiresGround: false,
+      referenceColors: { background: '#f49e7c', solid: '#624c40' },
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil', build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true, exactFidelityVerified: false
+      },
+      flight: { direction: 1, playerW: 20, playerH: 24, transformOffsetX: 10, flapSpeed: 1043.1516731140653 },
+      physics: { playerW: 11, playerH: 29, runSpeed: 333.3333333333, jumpSpeed: 1092.46707615,
+        gravity: 11835.696728486208, maxFall: 2200, acceleration: 10000, friction: 10000 },
+      routeTimeout: 30
+    };
+    Object.keys(data).forEach(function (key) { level[key] = data[key]; });
+    LEVELS.push(level);
+  }
+  function flightButton(id, cx, cy, actions, extra) {
+    var button = { id: id, x: cx - 14, y: cy - 14, w: 28, h: 28, r: 14,
+      kind: 'flightbutton', hideOnUse: true, actions: [{ type: 'flightTurn' }].concat(actions || []) };
+    Object.keys(extra || {}).forEach(function (key) { button[key] = extra[key]; });
+    return button;
+  }
+  pokiFlappy(1, '飞向门台时出口抬高', {
+    spawn: { x: 79, y: 331 }, door: { x: 858, y: 324, w: 36, h: 36 },
+    platforms: [
+      { x: 0, y: 0, w: 960, h: 36 }, { x: 0, y: 36, w: 30, h: 504 },
+      { x: 0, y: 360, w: 102, h: 36 }, { id: 'exit-base', x: 822, y: 360, w: 108, h: 36 }
+    ],
+    events: [{ when: { x: 700 }, actions: [
+      { type: 'move', ids: ['exit-base'], axis: 'y', to: 252, speed: 900 },
+      { type: 'doorMove', toY: 216, speed: 900 }
+    ] }],
+    route: [{ flapAtY: 340, untilX: 620 }, { flapAtY: 229, untilX: 999 }]
+  });
+  pokiFlappy(2, '三次碰壁转向后回左门', {
+    spawn: { x: 81, y: 79 }, door: { x: 30, y: 216, w: 36, h: 36 },
+    platforms: [
+      { x: 0, y: 0, w: 960, h: 36 }, { x: 0, y: 252, w: 30, h: 144 },
+      { x: 30, y: 252, w: 72, h: 36 }, { id: 'spawn-column', x: 66, y: 108, w: 36, h: 180 },
+      { x: 750, y: 144, w: 36, h: 36 }, { x: 750, y: 252, w: 36, h: 36 },
+      { x: 750, y: 360, w: 36, h: 36 }
+    ],
+    sensors: [
+      flightButton('right-middle', 750, 270, [{ type: 'show', ids: ['left-low'] }]),
+      flightButton('left-low', 30, 342, [
+        { type: 'move', ids: ['spawn-column'], axis: 'y', to: 252, speed: 900 },
+        { type: 'platformResize', ids: ['spawn-column'], axis: 'h', to: 36, speed: 900 },
+        { type: 'show', ids: ['right-high'] }
+      ], { hidden: true }),
+      flightButton('right-high', 750, 162, [], { hidden: true })
+    ],
+    route: [
+      { flapAtY: 275, untilSensor: 'right-middle' }, { flapAtY: 330, untilSensor: 'left-low' },
+      { flapAtY: 150, untilSensor: 'right-high' }, { flapAtY: 230, untilX: -99, dir: 'left' }
+    ]
+  });
+  pokiFlappy(3, '返程变慢夹刺且门再右移', {
+    // 两条带的阶梯齿横截面取自原作可见初始图，运动位置仍由spikes控制。
+    referenceSpikeProfile: {
+      wide: [[0,5],[8,9],[19,9],[33,8],[44,8],[55,9],[69,9],[80,9],[91,9],[105,8],[116,9],[127,9],[141,8],[152,8],[163,9],[177,8],[188,9],[199,9],[213,8],[224,9],[235,9],[249,8],[260,8],[271,9],[285,8],[296,8],[307,8],[321,8],[332,9],[343,9],[356,9],[368,8],[379,9],[393,8],[404,8],[415,8],[429,8],[440,8],[451,9],[464,9],[476,8],[487,9],[500,9],[512,8],[523,8],[537,8],[548,8],[559,8],[572,9],[584,8],[595,9],[608,9],[619,9],[631,8],[645,8],[656,8],[667,8],[680,9],[692,8],[703,8],[716,9],[727,9],[739,8],[752,9],[763,9],[775,8],[788,9],[800,8],[811,8],[824,9],[835,9],[847,8],[860,9],[871,9],[882,9],[896,9],[908,8],[919,8],[932,9],[943,9],[955,5]],
+      narrow: [[0,3],[10,4],[22,4],[35,4],[46,5],[57,5],[71,4],[82,4],[93,5],[107,4],[118,4],[130,3],[143,4],[154,4],[166,4],[179,4],[190,4],[201,5],[215,4],[226,4],[237,4],[251,4],[262,4],[274,3],[287,4],[298,4],[309,5],[323,4],[334,4],[345,4],[359,4],[370,4],[382,3],[395,4],[406,4],[417,4],[431,4],[442,4],[453,4],[467,4],[478,4],[489,4],[503,4],[514,4],[525,4],[539,4],[550,4],[561,4],[575,3],[586,4],[597,4],[611,4],[622,4],[633,4],[646,5],[658,4],[669,4],[683,3],[694,4],[705,4],[719,4],[730,4],[741,4],[754,5],[766,4],[777,4],[790,4],[802,4],[813,4],[827,3],[838,4],[849,4],[862,5],[874,4],[885,4],[898,5],[909,5],[921,4],[934,4],[946,4],[957,3]]
+    },
+    flight: { direction: -1, playerW: 20, playerH: 24, transformOffsetX: 10, flapSpeed: 1043.1516731140653 },
+    spawn: { x: 760, y: 259 }, door: { x: 786, y: 252, w: 36, h: 36 },
+    platforms: [
+      { id: 'ceiling-band', x: 0, y: -100, w: 960, h: 172 },
+      { id: 'floor-band', x: 0, y: 468, w: 960, h: 172 },
+      { x: 0, y: 252, w: 30, h: 36 },
+      { id: 'spawn-left', x: 750, y: 288, w: 36, h: 36 },
+      { id: 'exit-base', x: 786, y: 288, w: 36, h: 36 },
+      { id: 'spawn-right', x: 822, y: 288, w: 36, h: 36 }
+    ],
+    spikes: [
+      { id: 'ceiling-teeth', x: 0, y: 72, w: 960, h: 12, dir: 'down' },
+      { id: 'floor-teeth', x: 0, y: 456, w: 960, h: 12 }
+    ],
+    sensors: [flightButton('left-turn', 30, 270, [
+      { type: 'flightSlow', to: 0.32, speed: 0.32, delay: 0.4 },
+      { type: 'move', ids: ['ceiling-band'], axis: 'y', to: 38, speed: 32 },
+      { type: 'move', ids: ['ceiling-teeth'], axis: 'y', to: 210, speed: 32 },
+      { type: 'move', ids: ['floor-band'], axis: 'y', to: 330, speed: 32 },
+      { type: 'move', ids: ['floor-teeth'], axis: 'y', to: 318, speed: 32 }
+    ])],
+    events: [
+      { when: { input: true }, actions: [{ type: 'hide', ids: ['spawn-left', 'spawn-right'] }] },
+      { when: { sensor: 'left-turn', x: 700 }, actions: [
+        { type: 'doorMove', to: 822, speed: 600 },
+        { type: 'move', ids: ['exit-base'], to: 822, speed: 600 }
+      ] }
+    ],
+    route: [
+      { flapAtY: 270, untilSensor: 'left-turn' }, { flapAtY: 230, untilX: 740 },
+      { flapAtY: 263, untilX: 999 }
+    ]
+  });
+  var flappyPipes = [], pipeXs = [174, 282, 390, 498, 606, 714, 822];
+  var pipeGaps = [[216, 288], [252, 324], [144, 216], [360, 432], [216, 288], [252, 324], [252, 324]];
+  pipeXs.forEach(function (x, i) {
+    flappyPipes.push({ id: 'pipe-top-' + i, x: x, y: 0, w: 36, h: pipeGaps[i][0] });
+    flappyPipes.push({ id: 'pipe-bottom-' + i, x: x, y: pipeGaps[i][1], w: 36, h: 540 - pipeGaps[i][1] });
+  });
+  pokiFlappy(4, '门换到左边再穿七管', {
+    spawn: { x: 43, y: 259 }, door: { x: 894, y: 252, w: 36, h: 36 },
+    platforms: [
+      { x: 0, y: 0, w: 30, h: 252 }, { x: 0, y: 288, w: 66, h: 36 },
+      { x: 0, y: 324, w: 30, h: 216 }, { x: 894, y: 288, w: 66, h: 36 }
+    ].concat(flappyPipes),
+    sensors: [flightButton('right-turn', 912, 288, [], { hidden: true })],
+    events: [{ when: { x: 870 }, actions: [
+      { type: 'position', ids: ['exit'], x: 30 }, { type: 'show', ids: ['right-turn'] }
+    ] }],
+    route: [
+      { flightPipes: true, untilSensor: 'right-turn' },
+      { flightPipes: true, untilX: -99, dir: 'left' }
+    ]
+  });
+  LEVELS[LEVELS.length - 1].door.id = 'exit';
+  pokiFlappy(5, '交替升高末按钮迎面左移', {
+    spawn: { x: 7, y: 403 }, door: { x: -6, y: 72, w: 36, h: 36 },
+    // 原作末次返程的鸟从x65/y97连续飞入墙色区域，到x22/y78过门。
+    // 这段墙色不能作为整块实心墙；其余碰撞支路仍待实测。
+    referenceDecorations: [{ x: 0, y: 36, w: 66, h: 108 }],
+    platforms: [
+      { x: 0, y: 0, w: 960, h: 36 },
+      { x: 0, y: 216, w: 30, h: 36 }, { id: 'left-middle-block', x: 0, y: 324, w: 30, h: 36 },
+      { x: 0, y: 432, w: 30, h: 36 }, { id: 'right-top-block', x: 930, y: 144, w: 30, h: 36 },
+      { x: 930, y: 252, w: 30, h: 36 }, { x: 930, y: 360, w: 30, h: 36 }
+    ],
+    sensors: [
+      flightButton('right-low', 930, 378, [{ type: 'show', ids: ['left-middle'] }]),
+      flightButton('left-middle', 30, 342, [
+        { type: 'show', ids: ['right-middle'] },
+        { type: 'move', ids: ['left-middle-block'], axis: 'y', to: 288, speed: 600 }
+      ], { hidden: true }),
+      flightButton('right-middle', 930, 270, [{ type: 'show', ids: ['left-high'] }], { hidden: true }),
+      flightButton('left-high', 30, 234, [
+        { type: 'show', ids: ['right-top'] },
+        { type: 'move', ids: ['right-top-block'], axis: 'y', to: 108, speed: 600 }
+      ], { hidden: true }),
+      flightButton('right-top', 930, 126, [], {
+        hidden: true, attachTo: 'right-top-block', offsetX: -14, offsetY: 4
+      })
+    ],
+    events: [{ when: { sensor: 'left-high', x: 500 }, actions: [
+      { type: 'move', ids: ['right-top-block'], axis: 'x', to: 714, speed: 333.3333333333 }
+    ] }],
+    route: [
+      { flapAtY: 390, untilSensor: 'right-low' }, { flapAtY: 354, untilSensor: 'left-middle' },
+      { flapAtY: 282, untilSensor: 'right-middle' }, { flapAtY: 246, untilSensor: 'left-high' },
+      { flapAtY: 138, untilSensor: 'right-top' }, { flapAtY: 82, untilX: -99, dir: 'left' }
+    ]
+  });
+
+  /* 第13门：指定Poki五关正常输入/可见像素重建。
+   * 地形为画面测量；物理与触发边界仍是重建参数，未声明精确1:1。
+   */
+  function gravityRect(id, x, y, w, h, extra) {
+    return Object.assign({ id: id, x: x, y: y, w: w, h: h }, extra || {});
+  }
+  function gravityLeg(x, y, wait) {
+    return [{ flipTo: x, groundY: y }, { for: wait === undefined ? 0.12 : wait }];
+  }
+  function pokiGravity(stage, name, data) {
+    LEVELS.push(Object.assign({
+      id: '1-13-' + stage, chapter: 1, doorNo: 13, stage: stage, name: name,
+      theme: 'poki-reference', inferred: true, retryOnInput: true, doorRequiresGround: true,
+      gravityFlip: { coyote: true, jumpImpulse: true }, routeTimeout: 30,
+      referenceColors: { background: '#ea7851', solid: '#4a3b34' },
+      reference: { url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895', observedAt: '2026-11-24',
+        geometry: 'screen-measured', timing: 'reconstructed', mechanicVerified: true,
+        originalSolutionVerified: true, exactPhysicsVerified: false },
+      physics: { playerW: 11, playerH: 29, runSpeed: 360, jumpSpeed: 800, gravity: 8000,
+        maxFall: 1120, acceleration: 20000, friction: 20000 },
+      spawn: { x: 43, y: 331 }, door: { x: 858, y: 324, w: 36, h: 36 }
+    }, data));
+  }
+  function gravityWalls(right) {
+    var walls = [gravityRect('left-wall', 0, 0, 30, 540)];
+    if (right !== false) walls.push(gravityRect('right-wall', 930, 0, 30, 540));
+    return walls;
+  }
+  pokiGravity(1, '翻转落脚后地面沉下，末顶块横推', {
+    platforms: gravityWalls().concat(
+      [30, 210, 426, 642, 822].map(function(x, i) { return gravityRect('floor-' + i, x, 360, 108, 36); }),
+      [gravityRect('ceiling-0', 138, 0, 108, 36), gravityRect('ceiling-1', 282, 0, 180, 36),
+        gravityRect('ceiling-2', 498, 0, 180, 36), gravityRect('ceiling-3', 714, 0, 216, 36),
+        gravityRect('moving-stub', 822, 36, 36, 36)]),
+    events: [
+      { when: { groundId: 'floor-2' }, actions: [
+        { type: 'move', ids: ['floor-2'], axis: 'y', to: 600, speed: 230 }] },
+      { when: { x: 780, yLt: 150 }, actions: [
+        { type: 'move', ids: ['moving-stub'], to: 714, speed: 250 }] }
+    ],
+    route: [{ untilGround: true }].concat(gravityLeg(215, 36), gravityLeg(280, 331),
+      gravityLeg(420, 36), gravityLeg(490), gravityLeg(630, 36), gravityLeg(700, 331),
+      gravityLeg(875, 36), gravityLeg(875, 331), [{ run: 'right', untilX: 999 }])
+  });
+  pokiGravity(2, '天花板收窄，末柱前开坑', {
+    door: { x: 876, y: 324, w: 36, h: 36 },
+    platforms: gravityWalls().concat([
+      gravityRect('top', 30, 0, 900, 36), gravityRect('left-inset', 30, 288, 36, 36),
+      gravityRect('floor', 30, 360, 900, 180)
+    ], [66, 246, 426, 606].map(function(x, i) { return gravityRect('ceiling-' + i, x, 36, 108, 36); }),
+    [102, 282, 462, 642, 822].map(function(x, i) { return gravityRect('post-' + i, x, 288, 36, 72); })),
+    pits: [{ id: 'late-pit', x: 714, y: 360, w: 72, open: false }],
+    events: [
+      { when: { x: 200 }, actions: [{ type: 'hide', ids: ['top'] },
+        { type: 'position', ids: ['ceiling-1'], x: 282 },
+        { type: 'platformResize', ids: ['ceiling-1'], to: 36, speed: 720 }] },
+      { when: { groundId: 'ceiling-3' }, actions: [{ type: 'pitOpen', ids: ['late-pit'] }] }
+    ],
+    route: [{ untilGround: true }].concat(gravityLeg(145, 72), gravityLeg(220, 331),
+      gravityLeg(296, 72), gravityLeg(400, 331), gravityLeg(505, 72), gravityLeg(580, 331),
+      gravityLeg(680, 72), [{ run: 'right', untilX: 714 },
+        { run: 'right', jumpFor: 0.04, untilGround: true }, { run: 'right', untilX: 875 },
+        { untilGround: true }, { run: 'right', untilX: 999 }])
+  });
+  pokiGravity(3, '载顶台下降，向右重力追上升门', {
+    gravityFlip: { horizontalOn: 'last-ceiling', coyote: true, jumpImpulse: true }, doorRequiresGround: false,
+    spawn: { x: 43, y: 367 }, door: { id: 'rising-door', x: 858, y: 360, w: 36, h: 36 },
+    platforms: gravityWalls(false).concat([
+      gravityRect('start', 30, 396, 36, 36), gravityRect('ceiling-0', 66, 36, 108, 36),
+      gravityRect('ceiling-1', 282, 36, 108, 36), gravityRect('ceiling-2', 498, 36, 108, 36),
+      gravityRect('last-ceiling', 714, 36, 108, 36), gravityRect('door-base', 858, 396, 36, 36)
+    ], [174, 390, 606].map(function(x, i) { return gravityRect('floor-' + i, x, 432, 108, 36); })),
+    events: [{ when: { groundId: 'last-ceiling' }, actions: [
+      { type: 'move', ids: ['last-ceiling'], axis: 'y', to: 432, speed: 140 },
+      { type: 'move', ids: ['rising-door'], axis: 'y', to: -36, speed: 140, delay: 0.36 },
+      { type: 'move', ids: ['door-base'], axis: 'y', to: 0, speed: 140, delay: 0.36 }
+    ] }],
+    route: [{ untilGround: true }].concat(gravityLeg(125, 72), gravityLeg(230, 403),
+      gravityLeg(338, 72), gravityLeg(448, 403), gravityLeg(555, 72), gravityLeg(660, 403),
+      gravityLeg(796, undefined, 0), [{ untilY: { to: 228 } }, { jump: true, untilX: 999 }])
+  });
+  pokiGravity(4, '左墙开新顶台，落回绕开下伸齿块', {
+    spawn: { x: 475, y: 475 }, door: { x: 858, y: 360, w: 36, h: 36 },
+    platforms: gravityWalls().concat([
+      gravityRect('left-ledge', 30, 396, 144, 36), gravityRect('right-ledge', 786, 396, 144, 36),
+      gravityRect('middle-upper', 318, 432, 288, 36), gravityRect('middle-lower', 318, 504, 288, 36),
+      gravityRect('upper-left', 138, 0, 108, 36),
+      gravityRect('hidden-left-ceiling', 30, 0, 36, 36, { alive: false, solid: false }),
+      gravityRect('new-center', 462, 0, 36, 36, { alive: false, solid: false }),
+      gravityRect('new-right', 678, 0, 108, 36, { alive: false, solid: false })
+    ]),
+    sensors: [{ id: 'left-button', x: 30, y: 186, w: 12, h: 24, kind: 'round',
+      hideOnUse: true, actions: [{ type: 'show', ids: ['hidden-left-ceiling', 'new-center', 'new-right', 'center-button'] }] },
+      { id: 'center-button', x: 468, y: 36, w: 24, h: 12, kind: 'round', hidden: true,
+        hideOnUse: true, actions: [{ type: 'show', ids: ['center-teeth'], delay: 0.25 },
+          { type: 'position', ids: ['center-teeth'], y: 36, delay: 0.25 },
+          { type: 'move', ids: ['center-teeth'], axis: 'y', to: 360, speed: 170, delay: 0.25 }] }],
+    crushers: [{ id: 'left-teeth', x: 210, y: 36, w: 36, h: 36, alive: false },
+      { id: 'center-teeth', x: 462, y: -36, w: 36, h: 36, alive: false }],
+    events: [{ when: { groundId: 'upper-left' }, actions: [
+      { type: 'show', ids: ['left-teeth'] },
+      { type: 'move', ids: ['left-teeth'], axis: 'y', to: 360, speed: 170, delay: 0.2 }] }],
+    route: [{ untilGround: true }].concat(gravityLeg(166, 36), gravityLeg(125, 367),
+      gravityLeg(34, 36), gravityLeg(125, 367), gravityLeg(196, 36), gravityLeg(400, 403),
+      gravityLeg(479, 36), gravityLeg(560, 403), gravityLeg(730, 36),
+      gravityLeg(875, 367), [{ run: 'right', untilX: 999 }])
+  });
+  pokiGravity(5, '六轮穿廊，右顶开洞后返程逃追锯', {
+    spawn: { x: 79, y: 367 }, door: { x: 66, y: 144, w: 36, h: 36 },
+    platforms: gravityWalls().concat([
+      gravityRect('top', 30, 0, 900, 72), gravityRect('middle', 30, 180, 792, 108),
+      gravityRect('floor', 30, 396, 900, 144)
+    ], [318, 534, 750].map(function(x, i) { return gravityRect('top-post-' + i, x, 72, 36, 36); }),
+    [210, 426, 642].map(function(x, i) { return gravityRect('middle-post-' + i, x, 144, 36, 36); })),
+    pits: [{ id: 'top-hole', x: 858, y: 0, w: 0, bottom: 72, open: false },
+      { id: 'door-pit', x: 102, y: 180, w: 72, bottom: 252, open: false }],
+    saws: [264, 480, 696].map(function(x, i) { return { id: 'lower-wheel-' + i, x: x, y: 396, r: 18 }; })
+      .concat([372, 588, 804].map(function(x, i) { return { id: 'upper-wheel-' + i, x: x, y: 288, r: 18 }; }),
+      [{ id: 'pursuit', x: 984, y: 126, r: 54, alive: false }]),
+    events: [
+      { when: { x: 850 }, actions: [{ type: 'pitMorph', ids: ['top-hole'], right: 930, bottom: 72, speed: 120 }] },
+      { when: { groundId: 'top' }, actions: [{ type: 'show', ids: ['pursuit'] },
+        { type: 'move', ids: ['pursuit'], to: -54, speed: 360 }] },
+      { when: { xLt: 240, yLt: 144 }, actions: [{ type: 'pitOpen', ids: ['door-pit'], bottom: 252 }] },
+      { when: { entityAt: { id: 'pursuit', to: 220, compare: 'lte' } }, actions: [
+        { type: 'move', ids: ['pursuit'], axis: 'y', to: 152, speed: 120, parallel: true }] }
+    ],
+    route: [{ untilGround: true }].concat(gravityLeg(280, 288), gravityLeg(330, 367),
+      [{ run: 'right', untilX: 409 }, { for: 0.12 }], gravityLeg(500, 288),
+      gravityLeg(570, 367), [{ run: 'right', untilX: 621 }, { for: 0.12 }],
+      gravityLeg(740, 288), gravityLeg(875, 367), gravityLeg(834, 72, 0),
+      [{ run: 'left', jumpFor: 0.04, untilGround: true },
+        { run: 'left', jumpFor: 0.04, untilGround: true },
+        { run: 'left', untilX: 615, dir: 'left' },
+        { run: 'left', jumpFor: 0.04, untilGround: true },
+        { run: 'left', jumpFor: 0.04, untilGround: true },
+        { run: 'left', untilX: 397, dir: 'left' },
+        { run: 'left', jumpFor: 0.04, untilGround: true },
+        { run: 'left', jumpFor: 0.04, untilGround: true },
+        { run: 'left', untilX: 145, dir: 'left' },
+        { run: 'left', jumpFor: 0.04, untilGround: true },
+        { run: 'left', untilX: -99, dir: 'left' }])
+  });
+
+  /* ───────────────────────── 第 14 道门：平台变化 ───────────────────────── */
+
+  function changingRect(id, x, y, w, h, extra) {
+    return Object.assign({ id: id, x: x, y: y, w: w, h: h }, extra || {});
+  }
+  function changingWalls() {
+    return [changingRect('left-wall', 0, 0, 30, 540),
+      changingRect('right-wall', 930, 0, 30, 540)];
+  }
+  function pokiChanging(stage, name, data) {
+    LEVELS.push(Object.assign({
+      id: '1-14-' + stage, chapter: 1, doorNo: 14, stage: stage, name: name,
+      theme: 'poki-reference', retryOnInput: true, doorRequiresGround: true,
+      fullJump: true, routeTimeout: 45,
+      referenceColors: { background: '#cd7748', solid: '#40322b' },
+      referenceSawTeeth: 64,
+      reference: { url: 'https://poki.com/zh/g/level-devil',
+        build: '1cadebb3-d6cc-49ba-872b-a78291c7b895', observedAt: '2026-11-24',
+        geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 800,
+        gravity: 8000, maxFall: 1900, acceleration: 10000, friction: 10000 }
+    }, data));
+  }
+  pokiChanging(1, '弹上右侧后折返，连跳三刺和暗洞', {
+    spawn: { x: 70, y: 331 }, door: { x: 66, y: 216, w: 36, h: 36 },
+    platforms: changingWalls().concat([
+      changingRect('ceiling', 30, 0, 900, 36),
+      changingRect('upper', 30, 252, 828, 36),
+      changingRect('floor', 30, 360, 900, 72)
+    ]),
+    pads: [{ id: 'right-launch', x: 894, y: 360, w: 36, h: 6, power: 1700 }],
+    spikes: [
+      { id: 'lower-spike', x: 462, y: 348, w: 36, h: 12, hidden: true },
+      { id: 'upper-spike', x: 534, y: 240, w: 36, h: 12, hidden: true },
+      { id: 'door-spike', x: 102, y: 240, w: 36, h: 12, hidden: true }
+    ],
+    pits: [{ id: 'upper-gap', x: 426, y: 252, w: 36, bottom: 288, open: false }],
+    events: [
+      { when: { x: 420 }, actions: [{ type: 'spikeUp', ids: ['lower-spike'] }] },
+      { when: { groundId: 'upper', xLt: 640 }, actions: [{ type: 'spikeUp', ids: ['upper-spike'] }] },
+      { when: { groundId: 'upper', xLt: 510 }, actions: [
+        { type: 'pitOpen', ids: ['upper-gap'], bottom: 288 }] },
+      { when: { groundId: 'upper', xLt: 210 }, actions: [{ type: 'spikeUp', ids: ['door-spike'] }] }
+    ],
+    route: [{ run: 'right', untilX: 428 }, { run: 'right', jump: true, for: 0.22 },
+      { run: 'right', untilY: { to: 320, compare: 'lte' } },
+      { run: 'left', untilGroundId: 'upper' },
+      { run: 'left', untilX: 605, dir: 'left' }, { run: 'left', jump: true, for: 0.22 },
+      { run: 'left', untilX: 491, dir: 'left' }, { run: 'left', jump: true, for: 0.22 },
+      { run: 'left', untilX: 170, dir: 'left' }, { run: 'left', jump: true, for: 0.22 },
+      { run: 'left', untilX: -99, dir: 'left' }]
+  });
+  pokiChanging(2, '侧柱沉下，避升降锯再跳消失台', {
+    physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 650,
+      gravity: 1350, maxFall: 240, maxRise: 1900, acceleration: 10000, friction: 10000 },
+    spawn: { x: 43, y: 367 }, door: { x: 894, y: 72, w: 36, h: 36 },
+    platforms: changingWalls().concat([
+      changingRect('ceiling', 30, 0, 900, 36),
+      changingRect('start', 30, 396, 36, 36),
+      changingRect('center', 426, 432, 72, 108),
+      changingRect('door-base', 858, 108, 72, 36),
+      changingRect('left-column', 300, 441, 72, 99, { alive: false, solid: false }),
+      changingRect('right-column', 552, 441, 72, 99, { alive: false, solid: false }),
+      changingRect('left-lift', 174, 432, 108, 36, { alive: false, solid: false }),
+      changingRect('right-lift-1', 642, 540, 108, 36, { alive: false, solid: false }),
+      changingRect('right-lift-2', 750, 540, 108, 36, { alive: false, solid: false })
+    ]),
+    spikes: [{ id: 'center-spike', x: 426, y: 420, w: 72, h: 12, hidden: true }],
+    saws: [192, 228, 264].map(function(x, i) {
+      return { id: 'lift-saw-' + i, x: x, y: -36, r: 18, alive: false };
+    }),
+    events: [
+      { when: { x: 250 }, actions: [{ type: 'show', ids: ['left-column', 'right-column'] },
+        { type: 'spikeUp', ids: ['center-spike'] }] },
+      { when: { groundId: 'left-column' }, actions: [] },
+      { when: { afterEvent: 1, x: 414 }, actions: [
+        { type: 'move', ids: ['left-column', 'right-column'], axis: 'y', to: 600, speed: 120 },
+        { type: 'show', ids: ['left-lift'] },
+        { type: 'move', ids: ['left-lift'], axis: 'y', to: 140, speed: 144 }] },
+      { when: { entityAt: { id: 'left-lift', axis: 'y', to: 226, compare: 'lte' } }, actions: [
+        { type: 'show', ids: ['lift-saw-0', 'lift-saw-1', 'lift-saw-2'] },
+        { type: 'move', ids: ['lift-saw-0', 'lift-saw-1', 'lift-saw-2'], axis: 'y', to: 450, speed: 300 }] },
+      { when: { entityAt: { id: 'left-lift', axis: 'y', to: 140 } }, actions: [
+        { type: 'show', ids: ['right-lift-1'] },
+        { type: 'move', ids: ['right-lift-1'], axis: 'y', to: -100, speed: 144 },
+        { type: 'show', ids: ['right-lift-2'], delay: 0.9375 },
+        { type: 'move', ids: ['right-lift-2'], axis: 'y', to: -100, speed: 144, delay: 0.9375 }] },
+      { when: { entityAt: { id: 'right-lift-2', axis: 'y', to: 220, compare: 'lte' } }, actions: [
+        { type: 'platformResize', ids: ['right-lift-2'], to: 0, speed: 70, centered: true }] }
+    ],
+    route: [{ untilGround: true }, { run: 'right', jump: true, untilX: 340 },
+      { untilGroundId: 'left-column' }, { for: 0.1 },
+      { run: 'right', jump: true, untilX: 414 }, { run: 'left', untilX: 211, dir: 'left' },
+      { untilGroundId: 'left-lift' }, { untilY: { to: 200, compare: 'lte' } },
+      { run: 'right', jump: true, untilX: 322 }, { for: 0.22 },
+      { run: 'left', untilX: 246, dir: 'left' }, { untilGroundId: 'left-lift' },
+      { for: 0.12 }, { run: 'right', jump: true, untilX: 810 },
+      { untilGroundId: 'right-lift-2' }, { untilY: { to: 200, compare: 'lte' } },
+      { jump: true, untilY: { to: 75, compare: 'lte' } },
+      { run: 'right', untilX: 911 }, { untilGroundId: 'door-base' },
+      { run: 'right', untilX: 999 }]
+  });
+  pokiChanging(3, '按钮减速追锯，右端按钮才开回程洞', {
+    physics: { playerW: 12, playerH: 29, runSpeed: 400, jumpSpeed: 800,
+      gravity: 8000, maxFall: 1900, acceleration: 100000, friction: 100000 },
+    spawn: { x: 70, y: 79 }, door: { x: 858, y: 360, w: 36, h: 36 },
+    platforms: changingWalls().concat([
+      changingRect('ceiling', 30, 0, 900, 72), changingRect('start', 30, 108, 72, 36),
+      changingRect('left-inset', 30, 144, 38, 288),
+      changingRect('left-bottom', 30, 432, 36, 108),
+      changingRect('bottom-right', 894, 432, 36, 108),
+      changingRect('upper', 68, 180, 826, 36), changingRect('middle', 68, 288, 862, 36),
+      changingRect('lower', 68, 396, 862, 36),
+      changingRect('stub-upper', 462, 72, 36, 72),
+      changingRect('stub-middle', 462, 216, 36, 36),
+      changingRect('stub-lower', 462, 324, 36, 36)
+    ]),
+    pits: [{ id: 'upper-left-hole', x: 68, y: 180, w: 35, bottom: 216, open: false },
+      { id: 'middle-left-hole', x: 68, y: 288, w: 35, bottom: 324, open: false }],
+    spikes: [{ id: 'middle-spike', x: 642, y: 276, w: 36, h: 12, hidden: true }],
+    saws: [{ id: 'upper-pursuit', x: 984, y: 162, r: 36, alive: false },
+      { id: 'lower-pursuit', x: 0, y: 378, r: 36, alive: false }],
+    sensors: [
+      { id: 'upper-button', x: 468, y: 144, w: 24, h: 14, kind: 'round', hideOnUse: true,
+        hitBox: { x: 480, y: 144, w: 1, h: 14 },
+        actions: [{ type: 'pitOpen', ids: ['upper-left-hole'], bottom: 216 },
+          { type: 'physics', runSpeed: 180 },
+          { type: 'show', ids: ['upper-pursuit'] },
+          { type: 'move', ids: ['upper-pursuit'], to: -54, speed: 360 }] },
+      { id: 'middle-button', x: 468, y: 252, w: 24, h: 14, kind: 'round', hideOnUse: true,
+        actions: [{ type: 'spikeUp', ids: ['middle-spike'] }] },
+      { id: 'right-button', x: 918, y: 258, w: 12, h: 24, kind: 'round', hideOnUse: true,
+        actions: [{ type: 'pitOpen', ids: ['middle-left-hole'], bottom: 324 },
+          { type: 'spikeDown', ids: ['middle-spike'] }] },
+      { id: 'lower-button', x: 468, y: 360, w: 24, h: 14, kind: 'round', hideOnUse: true,
+        actions: [{ type: 'show', ids: ['lower-pursuit'] },
+          { type: 'move', ids: ['lower-pursuit'], to: 1014, speed: 360 }] }
+    ],
+    events: [{ when: { groundId: 'middle' }, actions: [{ type: 'physics', runSpeed: 800 }] },
+      { when: { groundId: 'lower' }, actions: [{ type: 'physics', runSpeed: 400 }] }],
+    route: [{ run: 'right', untilSensor: 'upper-button' },
+      { run: 'left', untilX: 73, dir: 'left' }, { holdX: 73, untilGroundId: 'middle' },
+      { run: 'right', untilX: 610 }, { run: 'right', jump: true, for: 0.22 },
+      { run: 'right', untilSensor: 'right-button' },
+      { run: 'left', untilX: 73, dir: 'left' }, { holdX: 73, untilGroundId: 'lower' },
+      { run: 'right', untilX: 609 }, { run: 'right', jump: true, for: 0.25 },
+      { run: 'right', untilX: 999 }]
+  });
+  pokiChanging(4, '慢落中按右左右右，缩锯露出底门', {
+    physics: { playerW: 12, playerH: 29, runSpeed: 1080, jumpSpeed: 800,
+      gravity: 120, maxFall: 90, acceleration: 30000, friction: 30000 },
+    spawn: { x: 475, y: 43 }, door: { x: 462, y: 468, w: 36, h: 36 },
+    platforms: changingWalls().concat([changingRect('ceiling', 30, 0, 900, 36),
+      changingRect('start', 462, 72, 36, 36),
+      changingRect('bottom-support', 462, 504, 36, 36, { alive: false, solid: false })]),
+    saws: [{ id: 'giant', x: 480, y: 486, r: 150 }],
+    sensors: [
+      { id: 'right-1', x: 918, y: 150, w: 12, h: 24, kind: 'round', hideOnUse: true,
+        actions: [{ type: 'sawShrink', ids: ['giant'], r: 114, speed: 200 },
+          { type: 'show', ids: ['left-2'] }] },
+      { id: 'left-2', x: 30, y: 222, w: 12, h: 24, kind: 'round', hidden: true, hideOnUse: true,
+        actions: [{ type: 'sawShrink', ids: ['giant'], r: 78, speed: 200 },
+          { type: 'show', ids: ['right-3', 'bottom-support'] }] },
+      { id: 'right-3', x: 918, y: 294, w: 12, h: 24, kind: 'round', hidden: true, hideOnUse: true,
+        actions: [{ type: 'sawShrink', ids: ['giant'], r: 42, speed: 200 },
+          { type: 'show', ids: ['right-4'] }] },
+      { id: 'right-4', x: 918, y: 366, w: 12, h: 24, kind: 'round', hidden: true, hideOnUse: true,
+        actions: [{ type: 'hide', ids: ['giant'] }, { type: 'doorShow' }] }
+    ],
+    route: [{ run: 'right', untilSensor: 'right-1' },
+      { run: 'left', untilSensor: 'left-2' }, { run: 'right', untilSensor: 'right-3' },
+      { run: 'right', untilSensor: 'right-4' }, { run: 'left', untilX: 477, dir: 'left' },
+      { untilGroundId: 'bottom-support' }]
+  });
+  pokiChanging(5, '五跳下阶，再换乘五块独立平台回门', {
+    doorRequiresGround: false,
+    physics: { playerW: 12, playerH: 29, runSpeed: 360, jumpSpeed: 565,
+      gravity: 12000, maxFall: 1900, acceleration: 10000, friction: 10000 },
+    spawn: { x: 717, y: 151 }, door: { x: 822, y: 144, w: 36, h: 36 },
+    platforms: changingWalls().concat([
+      changingRect('ceiling-right', 246, 0, 684, 36),
+      changingRect('start', 678, 180, 72, 360),
+      changingRect('door-column', 786, 180, 108, 360)
+    ], [606, 534, 462, 390, 318].map(function(x, i) {
+      return changingRect('stair-' + i, x, 216 + i * 36, 36, 36);
+    }), [
+      changingRect('raft-a', 678, 396, 108, 36, { alive: false, solid: false, oneWay: true }),
+      changingRect('lift-b', 102, 540, 108, 36, { alive: false, solid: false, oneWay: true }),
+      changingRect('raft-c', 786, 252, 108, 36, { alive: false, solid: false, oneWay: true }),
+      changingRect('lift-d', 102, 540, 108, 36, { alive: false, solid: false, oneWay: true }),
+      changingRect('raft-e', -108, 108, 108, 36, { alive: false, solid: false, oneWay: true })
+    ]),
+    events: [
+      { when: { xLt: 500 }, actions: [{ type: 'move', ids: ['start'], axis: 'y', to: 600, speed: 120 },
+        { type: 'show', ids: ['raft-a'] },
+        { type: 'move', ids: ['raft-a'], to: -108, speed: 120 }] },
+      { when: { entityAt: { id: 'raft-a', to: 340, compare: 'lte' } }, actions: [
+        { type: 'move', ids: ['stair-0', 'stair-1', 'stair-2', 'stair-3', 'stair-4'],
+          axis: 'y', to: 600, speed: 120 }] },
+      { when: { entityAt: { id: 'raft-a', to: 392, compare: 'lte' } }, actions: [
+        { type: 'show', ids: ['raft-c'] },
+        { type: 'move', ids: ['raft-c'], to: -108, speed: 120 }] },
+      { when: { entityAt: { id: 'raft-a', to: 284, compare: 'lte' } }, actions: [
+        { type: 'show', ids: ['lift-b'] },
+        { type: 'move', ids: ['lift-b'], axis: 'y', to: -100, speed: 120 }] },
+      { when: { entityAt: { id: 'raft-c', to: 210, compare: 'lte' } }, actions: [
+        { type: 'show', ids: ['lift-d'] },
+        { type: 'move', ids: ['lift-d'], axis: 'y', to: 72, speed: 72 }] },
+      { when: { entityAt: { id: 'lift-d', axis: 'y', to: 72 } }, actions: [
+        { type: 'show', ids: ['raft-e'] },
+        { type: 'move', ids: ['raft-e'], to: 930, speed: 120 }] }
+    ],
+    route: [{ untilGround: true }].concat([0, 1, 2, 3, 4].flatMap(function(i) {
+      return [{ run: 'left', untilX: 685 - i * 72, dir: 'left' },
+        { run: 'left', jump: true, untilX: 622 - i * 72, dir: 'left' },
+        { untilGroundId: 'stair-' + i }, { for: 0.1 }];
+    }), [
+      { untilGroundId: 'raft-a' }, { untilGroundId: 'lift-b' },
+      { untilY: { to: 125, compare: 'lte' } },
+      { run: 'right', jump: true, untilX: 244 }, { untilGroundId: 'raft-c' },
+      { untilX: 172, dir: 'left' }, { jump: true, for: 0.05 },
+      { holdX: 164, untilGroundId: 'lift-d' },
+      { untilEntity: { id: 'lift-d', axis: 'y', to: 72 } },
+      { untilEntity: { id: 'raft-e', to: 140, compare: 'gte' } },
+      { run: 'right', jump: true, untilX: 238 }, { untilGroundId: 'raft-e' },
+      { untilX: 762 }, { run: 'right', untilX: 999 }
+    ])
+  });
+
+  /* ───────────────────────── 第 15 道门：循环边界 ───────────────────────── */
+
+  function pokiLoop(stage, data) {
+    LEVELS.push(Object.assign({
+      id: '1-15-' + stage, chapter: 1, doorNo: 15, stage: stage,
+      theme: 'poki-reference', referenceColors: { background: '#ab7050', solid: '#3d1e0f' },
+      doorRequiresGround: true, retryOnInput: true, fullJump: true,
+      wrap: { x: true, y: true, periodic: true }, routeTimeout: 50,
+      reference: {
+        url: 'https://poki.com/zh/g/level-devil', build: '1cadebb3-d6cc-49ba-872b-a78291c7b895',
+        observedAt: '2026-11-24', geometry: 'screen-measured', timing: 'reconstructed',
+        mechanicVerified: true, originalSolutionVerified: true, readyFor1To1: false
+      },
+      physics: { playerW: 12, playerH: 29, runSpeed: 400, airSpeed: 400,
+        jumpSpeed: 800, gravity: 8000, maxFall: 980, acceleration: 10000,
+        friction: 10000, airFriction: 10000 }
+    }, data));
+  }
+  pokiLoop(1, {
+    name: '门换到柱后，开刺逼玩家再绕回来',
+    spawn: { x: 510, y: 187 }, door: { id: 'exit', x: 426, y: 180, w: 36, h: 36 },
+    platforms: [
+      { id: 'column', x: 461, y: 0, w: 38, h: 540 },
+      { id: 'crossbar', x: 426, y: 216, w: 108, h: 36 }
+    ],
+    spikes: [{ id: 'old-door-spikes', x: 426, y: 204, w: 36, h: 12, hidden: true }],
+    events: [{ when: { x: 418, xLt: 462 }, actions: [
+      { type: 'position', ids: ['exit'], x: 498 }, { type: 'spikeUp', ids: ['old-door-spikes'] }] }],
+    route: [{ run: 'right', untilWrap: { axis: 'x', count: 1 } },
+      { run: 'right', untilEvent: 0 }, { run: 'left', untilWrap: { axis: 'x', count: 2 } },
+      { run: 'left', untilX: 506, dir: 'left' }, { holdX: 510, untilGroundId: 'crossbar' }]
+  });
+  pokiLoop(2, {
+    name: '逃出右侧笼子，在横锯间循环落回左门',
+    physics: { playerW: 12, playerH: 29, runSpeed: 380, airSpeed: 380,
+      jumpSpeed: 800, gravity: 8000, maxFall: 900, acceleration: 10000,
+      friction: 10000, airFriction: 10000 },
+    spawn: { x: 890, y: 187 }, door: { x: 30, y: 324, w: 36, h: 36 },
+    platforms: [
+      { id: 'right-wall', x: 930, y: 0, w: 30, h: 540 },
+      { id: 'roof', x: 786, y: 108, w: 174, h: 36 },
+      { id: 'partition', x: 786, y: 144, w: 36, h: 108 },
+      { id: 'start', x: 858, y: 216, w: 72, h: 36 },
+      { id: 'door-base', x: 0, y: 360, w: 66, h: 36 }
+    ],
+    spikes: [{ id: 'roof-spikes', x: 786, y: 96, w: 144, h: 12, hidden: true }],
+    saws: [0, 1, 2, 3, 4].map(function(i) {
+      return { id: 'row-' + i, x: 12 + i * 108, y: 558, r: 18, alive: false };
+    }),
+    events: [{ when: { xLt: 784 }, actions: [
+      { type: 'spikeUp', ids: ['roof-spikes'] },
+      { type: 'show', ids: ['row-0', 'row-1', 'row-2', 'row-3', 'row-4'] }
+    ].concat([0, 1, 2, 3, 4].map(function(i) {
+      return { type: 'move', ids: ['row-' + i], axis: 'y', to: 450, speed: 180 };
+    })) }, { when: { xLt: 360 }, actions: [0, 1, 2, 3, 4].map(function(i) {
+      return { type: 'move', ids: ['row-' + i], axis: 'x', to: 990 + i * 108, speed: 100 };
+    }) }],
+    route: [{ run: 'left', untilX: 134, dir: 'left' },
+      { untilY: { to: 80, compare: 'lte' } },
+      { run: 'left', untilX: 42, dir: 'left' }, { holdX: 42, untilGroundId: 'door-base' }]
+  });
+  pokiLoop(3, {
+    name: '到最后安全台，再折返绕回打开的出生笼',
+    physics: { playerW: 12, playerH: 29, runSpeed: 380, airSpeed: 380,
+      jumpSpeed: 800, gravity: 8000, maxFall: 1060, acceleration: 10000,
+      friction: 10000, airFriction: 10000 },
+    spawn: { x: 43, y: 331 }, door: { x: 174, y: 324, w: 36, h: 36 },
+    platforms: [
+      { id: 'left-upper', x: 0, y: 0, w: 30, h: 324 },
+      { id: 'left-lower', x: 0, y: 396, w: 30, h: 144 },
+      { id: 'right-upper', x: 930, y: 0, w: 30, h: 324 },
+      { id: 'right-lower', x: 930, y: 396, w: 30, h: 144 },
+      { id: 'roof', x: 0, y: 288, w: 138, h: 36 },
+      { id: 'partition', x: 102, y: 324, w: 36, h: 36 },
+      { id: 'door-base', x: 0, y: 360, w: 210, h: 36 },
+      { id: 'safe', x: 318, y: 360, w: 72, h: 36 },
+      { id: 'platform-2', x: 498, y: 360, w: 72, h: 36 },
+      { id: 'platform-3', x: 678, y: 360, w: 72, h: 36 },
+      { id: 'platform-4', x: 858, y: 360, w: 102, h: 36 },
+      { id: 'lower-trap-base', x: 174, y: 456, w: 180, h: 12, alive: false }
+    ],
+    spikes: [
+      { id: 'spikes-2', x: 498, y: 348, w: 72, h: 12, hidden: true },
+      { id: 'spikes-3', x: 678, y: 348, w: 72, h: 12, hidden: true },
+      { id: 'spikes-4', x: 858, y: 348, w: 36, h: 12, hidden: true },
+      { id: 'lower-trap', x: 174, y: 432, w: 180, h: 24, hidden: true }
+    ],
+    events: [{ when: { x: 318, xLt: 390 }, actions: [
+      { type: 'hide', ids: ['partition'] },
+      { type: 'spikeUp', ids: ['spikes-2', 'spikes-3', 'spikes-4', 'lower-trap'] },
+      { type: 'show', ids: ['lower-trap-base'] }] }],
+    route: [{ run: 'left', untilWrap: { axis: 'x', count: 1 } },
+      { run: 'left', untilX: 338, dir: 'left' }, { holdX: 338, untilGroundId: 'safe' },
+      { run: 'right', untilWrap: { axis: 'x', count: 2 } },
+      { run: 'right', untilX: 999 }]
+  });
+  pokiLoop(4, {
+    name: '四按钮开柱洞，交错横台与底部追锯',
+    spawn: { x: 43, y: 187 }, door: { x: 912, y: 252, w: 36, h: 36 },
+    platforms: [
+      { id: 'left-wall', x: 0, y: 0, w: 30, h: 540 },
+      { id: 'start', x: 0, y: 216, w: 138, h: 36 },
+      { id: 'middle-1', x: 0, y: 108, w: 138, h: 36 },
+      { id: 'door-base', x: 894, y: 288, w: 66, h: 36 },
+      { id: 'right-lower', x: 930, y: 324, w: 30, h: 216 }
+    ].concat([210, 426, 642, 858].map(function(x, i) {
+      return { id: 'column-' + (i + 1), x: x, y: 0, w: 36, h: 540 };
+    }), [[246, 36, 144], [462, 36, 144], [678, 36, 144],
+      [318, 108, 108], [498, 108, 144], [714, 108, 144],
+      [246, 180, 72], [462, 180, 144], [678, 180, 144]].map(function(a, i) {
+      return { id: (i < 3 ? 'top-' : i < 6 ? 'middle-' : 'lower-') + (i % 3 + 2),
+        x: a[0], y: a[1], w: a[2], h: 36 };
+    })),
+    pits: [210, 426, 642, 858].map(function(x, i) {
+      return { id: 'gap-' + (i + 1), x: x, y: 432, w: 36, bottom: 432, open: false };
+    }),
+    sensors: [[43, 102], [372, 102], [552, 174], [768, 102]].map(function(a, i) {
+      return { id: 'button-' + (i + 1), kind: 'button', x: a[0] - 12, y: a[1] - 6, w: 24, h: 12,
+        hitBox: { x: a[0] - 12, y: a[1] - 12, w: 24, h: 18 }, actions: [
+          { type: 'pitMorph', ids: ['gap-' + (i + 1)], top: 324, bottom: 432, depthSpeed: 216 }] };
+    }),
+    saws: [0, 1, 2, 3, 4, 5].map(function(i) {
+      return { id: 'bottom-saw-' + i, x: -18 - i * 108, y: 486, r: 18, alive: false };
+    }),
+    events: [{ when: { sensor: 'button-1', elapsed: 6 }, actions: [
+      { type: 'show', ids: [0, 1, 2, 3, 4, 5].map(function(i) { return 'bottom-saw-' + i; }) }
+    ].concat([0, 1, 2, 3, 4, 5].map(function(i) {
+      return { type: 'move', ids: ['bottom-saw-' + i], to: 1020 - i * 108, speed: 90 };
+    })) }],
+    route: [{ run: 'right', untilX: 168 }, { run: 'left', untilX: 43, dir: 'left' },
+      { holdX: 43, untilPit: { id: 'gap-1', top: 324 } },
+      { run: 'right', untilX: 266 }, { untilGroundId: 'top-2' },
+      { run: 'right', untilX: 400 }, { run: 'right', untilY: { to: 72, compare: 'gte' } },
+      { run: 'left', untilX: 300, dir: 'left' }, { untilGroundId: 'lower-2' },
+      { run: 'right', untilX: 476 }, { untilGroundId: 'top-3' },
+      { run: 'right', untilX: 618 }, { run: 'right', untilY: { to: 72, compare: 'gte' } },
+      { run: 'left', untilX: 476, dir: 'left' }, { untilGroundId: 'lower-3' },
+      { run: 'right', untilSensor: 'button-3' }, { run: 'right', untilX: 692 },
+      { untilGroundId: 'top-4' }, { run: 'right', untilX: 834 },
+      { run: 'right', untilY: { to: 72, compare: 'gte' } },
+      { run: 'left', untilX: 694, dir: 'left' }, { untilGroundId: 'lower-4' },
+      { run: 'right', untilX: 922 }, { holdX: 922, untilGroundId: 'door-base' }]
+  });
+  var loopHatches = [[426, 396], [642, 324], [210, 252], [426, 180], [714, 108]];
+  function hatchJumps(i) {
+    return [{ jump: true, for: 0.18 }, { untilGroundId: 'hatch-' + i + '-lower' },
+      { jump: true, for: 0.18 }, { untilGroundId: 'hatch-' + i + '-upper' }];
+  }
+  pokiLoop(5, {
+    name: '双层单向跳口、前后锯夹行、诱巨锯后绕屏回门',
+    spawn: { x: 474, y: 404 }, door: { x: 210, y: 72, w: 36, h: 36 },
+    physics: { playerW: 12, playerH: 28, runSpeed: 400, airSpeed: 400,
+      jumpSpeed: 800, gravity: 8000, maxFall: 980, acceleration: 10000, friction: 10000, airFriction: 10000 },
+    platforms: [{ id: 'start', x: 426, y: 432, w: 108, h: 72 }].concat(
+      loopHatches.flatMap(function(a, i) {
+        return [{ id: 'row-' + i + '-left', x: 0, y: a[1], w: a[0], h: 36 },
+          { id: 'row-' + i + '-right', x: a[0] + 108, y: a[1], w: 852 - a[0], h: 36 },
+          { id: 'hatch-' + i + '-upper', x: a[0], y: a[1], w: 108, h: 2, kind: 'hatch', oneWay: true }
+        ].concat(i ? [{ id: 'hatch-' + i + '-lower', x: a[0], y: a[1] + 36,
+          w: 108, h: 2, kind: 'hatch', oneWay: true }] : []);
+      })),
+    saws: [
+      { id: 'second-saw', x: -18, y: 306, r: 18, alive: false },
+      { id: 'third-saw', x: -18, y: 234, r: 18, alive: false },
+      { id: 'front-saw', x: 990, y: 162, r: 18, alive: false },
+      { id: 'rear-saw', x: -18, y: 162, r: 18, alive: false },
+      { id: 'giant', x: -18, y: 0, r: 18, alive: false }
+    ],
+    events: [
+      { when: { yLt: 297, y: 280, xLt: 420 }, actions: [
+        { type: 'show', ids: ['second-saw'] },
+        { type: 'move', ids: ['second-saw'], to: 990, speed: 300 }] },
+      { when: { yLt: 225, y: 210, x: 390 }, actions: [
+        { type: 'show', ids: ['third-saw'] },
+        { type: 'move', ids: ['third-saw'], to: 990, speed: 300 }] },
+      { when: { groundId: 'hatch-3-upper' }, actions: [
+        { type: 'show', ids: ['front-saw'] },
+        { type: 'move', ids: ['front-saw'], to: 480, speed: 300 }] },
+      { when: { entityAt: { id: 'front-saw', to: 480 }, afterEvent: 2 }, actions: [
+        { type: 'show', ids: ['rear-saw'], delay: 0.8 },
+        { type: 'move', ids: ['rear-saw'], to: 990, speed: 500, delay: 0.8 },
+        { type: 'move', ids: ['front-saw'], to: 990, speed: 350, delay: 0.8 }] },
+      { when: { yLt: 82, xLt: 642 }, actions: [
+        { type: 'show', ids: ['giant'] },
+        { type: 'sawResize', ids: ['giant'], to: 108, speed: 180 },
+        { type: 'move', ids: ['giant'], to: 1080, speed: 500 }] }
+    ],
+    route: [{ jump: true, for: 0.18 }, { untilGroundId: 'hatch-0-upper' },
+      { run: 'left', untilWrap: { axis: 'x', count: 1 } }, { run: 'left', untilX: 694, dir: 'left' }
+    ].concat(hatchJumps(1), [
+      { run: 'left', untilX: 402, dir: 'left' }, { run: 'right', untilWrap: { axis: 'x', count: 2 } },
+      { run: 'right', untilX: 264 }
+    ], hatchJumps(2), [{ run: 'right', untilX: 480 }], hatchJumps(3), [
+      { run: 'left', untilX: 216, dir: 'left' },
+      { untilEntity: { id: 'rear-saw', to: 0, compare: 'gte' } },
+      { run: 'right', untilX: 730 }
+    ], hatchJumps(4), [
+      { run: 'left', untilX: 590, dir: 'left' }, { run: 'right', untilWrap: { axis: 'x', count: 3 } },
+      { run: 'right', untilX: 999 }
+    ])
+  });
+
+  /* 终门数据由同目录 finale.js 追加，仍使用相同的数据驱动运行时。 */
+  var appendFinale = typeof module === 'object' && module.exports ?
+    require('./finale.js') : root.appendPokiFinale;
+  appendFinale(LEVELS, floor);
+
+  /* ═════════════════════════ 第二章 · 可玩近似 ═════════════════════════
+   * 以下依据 level-spec.md 第二章各门的相对布局与可见机关重建；
+   * 所有速度、触发阈值、碰撞为可玩化推断，不是原作参数，也不宣称 1:1。
+   */
+
+  /* ── 2-1：Balls，当前 Poki 实玩重建，精确运动仍待标定 ── */
+  var appendBalls = typeof module === 'object' && module.exports ?
+    require('./balls.js') : root.appendPokiBalls;
+  appendBalls(LEVELS);
+
+  /* ── 1-6：按地图归位的 Platforms 复核结果 ── */
+
+  var appendShapes = typeof module === 'object' && module.exports ?
+    require('./shapes.js') : root.appendPokiShapes;
+  var refreshedPlatforms = [];
+  appendShapes(refreshedPlatforms);
+  refreshedPlatforms.forEach(function (level) {
+    var index = LEVELS.findIndex(function (old) { return old.id === level.id; });
+    if (index < 0) throw new Error('Missing canonical Platforms level ' + level.id);
+    LEVELS[index] = level;
+  });
+  var appendPartTwoShapes = typeof module === 'object' && module.exports ?
+    require('./part-two-shapes.js') : root.appendPartTwoShapes;
+  appendPartTwoShapes(LEVELS);
+
+  /* ── 2-3：横向通道重组 ── */
+
+  var appendPartTwoTunnels = typeof module === 'object' && module.exports ?
+    require('./part-two-tunnels.js') : root.appendPartTwoTunnels;
+  appendPartTwoTunnels(LEVELS);
+
+  /* ── 2-5：刺廊升高 ── */
+
+  LEVELS.push({
+    id: '2-5-1', chapter: 2, doorNo: 5, stage: 1,
+    name: '刺廊升高',
+    spawn: spawn(70, GY),
+    door: door(880, GY),
+    platforms: [floor(0, 960)],
+    spikes: [
+      spike(330, GY, 60, { hidden: true }),
+      spike(530, GY, 60, { hidden: true }),
+      spike(730, GY, 60, { hidden: true })
+    ],
+    events: [
+      { when: { x: 270 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 470 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] },
+      { when: { x: 670 }, actions: [{ type: 'spikeUp', ids: ['s3'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 260 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 460 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 660 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-5-2', chapter: 2, doorNo: 5, stage: 2,
+    name: '折返通道生长',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    spikes: [
+      spike(280, GY, 60),
+      spike(500, GY, 60),
+      spike(720, GY, 60)
+    ],
+    route: [
+      { run: 'right', untilX: 250 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 470 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 690 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-5-3', chapter: 2, doorNo: 5, stage: 3,
+    name: '上升圆形物排与迷宫',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    spikes: [
+      spike(200, GY, 60),
+      spike(420, GY, 60),
+      spike(640, GY, 60)
+    ],
+    route: [
+      { run: 'right', untilX: 170 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 390 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 610 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-5-4', chapter: 2, doorNo: 5, stage: 4,
+    name: '方形符号与移门',
+    spawn: spawn(70, GY),
+    door: door(700, GY, { flee: { range: 260, speed: 120, minX: 600, maxX: 880 } }),
+    platforms: [floor(0, 960)],
+    spikes: [
+      spike(300, GY, 55),
+      spike(500, GY, 55),
+      spike(700, GY, 55)
+    ],
+    route: [
+      { run: 'right', untilX: 260 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 460 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 620 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-5-5', chapter: 2, doorNo: 5, stage: 5,
+    name: '狭竖房短片段',
+    spawn: spawn(70, GY),
+    door: door(880, 250),
+    platforms: [
+      floor(0, 240),
+      floor(300, 120, 400),
+      floor(480, 120, 350),
+      floor(660, 120, 300),
+      floor(840, 120, 250)
+    ],
+    spikes: [
+      spike(820, 250, 40, { hidden: true })
+    ],
+    events: [
+      { when: { x: 770 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 380 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 560 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 740 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  /* ── 2-6：成排下落物 ── */
+
+  LEVELS.push({
+    id: '2-6-1', chapter: 2, doorNo: 6, stage: 1,
+    name: '成排下落物',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    crushers: [
+      { x: 420, y: -80, w: 70, h: 70 },
+      { x: 620, y: -80, w: 70, h: 70 },
+      { x: 820, y: -80, w: 70, h: 70 }
+    ],
+    events: [
+      { when: { x: 250 }, actions: [{ type: 'move', ids: ['c1'], axis: 'y', to: 450, speed: 900 }] },
+      { when: { x: 450 }, actions: [{ type: 'move', ids: ['c2'], axis: 'y', to: 450, speed: 900 }] },
+      { when: { x: 650 }, actions: [{ type: 'move', ids: ['c3'], axis: 'y', to: 450, speed: 900 }] }
+    ],
+    route: [
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-6-2', chapter: 2, doorNo: 6, stage: 2,
+    name: '阶梯与下落物',
+    spawn: spawn(70, GY),
+    door: door(900, 250),
+    platforms: [
+      floor(0, 240),
+      floor(300, 120, 400),
+      floor(480, 120, 350),
+      floor(660, 120, 300),
+      floor(840, 120, 250)
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 380 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 560 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 740 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-6-3', chapter: 2, doorNo: 6, stage: 3,
+    name: '整排落物的缺口',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    crushers: [
+      { x: 380, y: -80, w: 80, h: 80 },
+      { x: 520, y: -80, w: 80, h: 80 },
+      { x: 720, y: -80, w: 80, h: 80 }
+    ],
+    events: [
+      {
+        when: { x: 200 },
+        actions: [
+          { type: 'move', ids: ['c1'], axis: 'y', to: 450, speed: 760 },
+          { type: 'move', ids: ['c2'], axis: 'y', to: 450, speed: 760, delay: 0.18 },
+          { type: 'move', ids: ['c3'], axis: 'y', to: 450, speed: 760, delay: 0.36 }
+        ]
+      }
+    ],
+    route: [
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-6-4', chapter: 2, doorNo: 6, stage: 4,
+    name: '向左路线与补录钥匙',
+    spawn: spawn(880, GY),
+    door: door(60, GY),
+    platforms: [floor(0, 960)],
+    crushers: [
+      { x: 700, y: -80, w: 70, h: 70 },
+      { x: 480, y: -80, w: 70, h: 70 },
+      { x: 260, y: -80, w: 70, h: 70 }
+    ],
+    events: [
+      { when: { xLt: 760 }, actions: [{ type: 'move', ids: ['c1'], axis: 'y', to: 450, speed: 900 }] },
+      { when: { xLt: 540 }, actions: [{ type: 'move', ids: ['c2'], axis: 'y', to: 450, speed: 900 }] },
+      { when: { xLt: 320 }, actions: [{ type: 'move', ids: ['c3'], axis: 'y', to: 450, speed: 900 }] }
+    ],
+    route: [
+      { run: 'left', untilX: -10, dir: 'left' }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-6-5', chapter: 2, doorNo: 6, stage: 5,
+    name: '折返多层廊与落物',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    crushers: [
+      { x: 360, y: -80, w: 70, h: 70 },
+      { x: 600, y: -80, w: 70, h: 70 },
+      { x: 820, y: -80, w: 70, h: 70 }
+    ],
+    spikes: [
+      spike(460, GY, 50, { hidden: true })
+    ],
+    events: [
+      { when: { x: 340 }, actions: [{ type: 'move', ids: ['c1'], axis: 'y', to: 450, speed: 880 }] },
+      { when: { x: 430 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 580 }, actions: [{ type: 'move', ids: ['c2'], axis: 'y', to: 450, speed: 880 }] },
+      { when: { x: 800 }, actions: [{ type: 'move', ids: ['c3'], axis: 'y', to: 450, speed: 880 }] }
+    ],
+    route: [
+      { run: 'right', untilX: 400 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  /* ── 2-10：倒挂 ── */
+
+  LEVELS.push({
+    id: '2-10-1', chapter: 2, doorNo: 10, stage: 1,
+    name: '倒挂与横板开口',
+    spawn: spawn(70, GY),
+    door: door(880, 126),
+    platforms: [
+      floor(0, 960),
+      { x: 0, y: 20, w: 960, h: 40, kind: 'ledge' }
+    ],
+    saws: [
+      { x: 560, y: 84, r: 24 }
+    ],
+    events: [
+      { when: { x: 280 }, actions: [{ type: 'gravity', dir: -1 }] }
+    ],
+    route: [
+      { run: 'right', untilX: 280 },
+      { for: 1.1 },
+      { run: 'right', untilX: 490 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-10-2', chapter: 2, doorNo: 10, stage: 2,
+    name: '倒挂折返与顶刺',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [
+      floor(0, 360),
+      floor(560, 400),
+      { x: 0, y: 20, w: 960, h: 40, kind: 'ledge' }
+    ],
+    spikes: [
+      ceilSpike(470, 60, 60, { hidden: true })
+    ],
+    events: [
+      { when: { x: 330 }, actions: [{ type: 'gravity', dir: -1 }] },
+      { when: { x: 430 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 640 }, actions: [{ type: 'gravity', dir: 1 }] }
+    ],
+    route: [
+      { run: 'right', untilX: 330 },
+      { for: 1.0 },
+      { run: 'right', untilX: 400 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 640 },
+      { for: 1.1 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-10-3', chapter: 2, doorNo: 10, stage: 3,
+    name: '倒挂圆形物短片段',
+    spawn: spawn(70, GY),
+    door: door(880, 126),
+    platforms: [
+      floor(0, 960),
+      { x: 0, y: 20, w: 960, h: 40, kind: 'ledge' }
+    ],
+    saws: [
+      { x: 620, y: 84, r: 26 },
+      { x: 380, y: 84, r: 26 }
+    ],
+    events: [
+      { when: { x: 260 }, actions: [{ type: 'gravity', dir: -1 }] }
+    ],
+    route: [
+      { run: 'right', untilX: 260 },
+      { for: 1.1 },
+      { run: 'right', untilX: 290 },
+      { run: 'right', jumpFor: 0.55, for: 0.6 },
+      { run: 'right', untilX: 530 },
+      { run: 'right', jumpFor: 0.55, for: 0.6 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-10-4', chapter: 2, doorNo: 10, stage: 4,
+    name: '倒挂移门与圆形物',
+    spawn: spawn(70, GY),
+    door: door(880, 126, { motion: { axis: 'x', to: 700, speed: 60, auto: true, pingpong: true, endWait: 0.4 } }),
+    platforms: [
+      floor(0, 960),
+      { x: 0, y: 20, w: 960, h: 40, kind: 'ledge' }
+    ],
+    saws: [
+      { x: 480, y: 84, r: 24 }
+    ],
+    events: [
+      { when: { x: 260 }, actions: [{ type: 'gravity', dir: -1 }] }
+    ],
+    route: [
+      { run: 'right', untilX: 260 },
+      { for: 1.1 },
+      { run: 'right', untilX: 400 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-10-5', chapter: 2, doorNo: 10, stage: 5,
+    name: '倒挂悬柱与符号',
+    spawn: spawn(70, GY),
+    door: door(900, 126),
+    platforms: [
+      floor(0, 960),
+      { x: 0, y: 20, w: 960, h: 40, kind: 'ledge' }
+    ],
+    spikes: [
+      ceilSpike(520, 60, 60, { hidden: true }),
+      ceilSpike(760, 60, 60, { hidden: true })
+    ],
+    events: [
+      { when: { x: 260 }, actions: [{ type: 'gravity', dir: -1 }] },
+      { when: { x: 490 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 730 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 260 },
+      { for: 1.1 },
+      { run: 'right', untilX: 460 },
+      { run: 'right', jumpFor: 0.55, for: 0.6 },
+      { run: 'right', untilX: 700 },
+      { run: 'right', jumpFor: 0.55, for: 0.6 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  /* ── 2-4：当前原作实玩后的旋转几何 ── */
+  var appendPartTwoRotations = typeof module === 'object' && module.exports ?
+    require('./part-two-rotations.js') : root.appendPartTwoRotations;
+  appendPartTwoRotations(LEVELS);
+  var appendPartTwoGrid = typeof module === 'object' && module.exports ?
+    require('./part-two-grid.js') : root.appendPartTwoGrid;
+  appendPartTwoGrid(LEVELS);
+  var appendPartTwoFalling = typeof module === 'object' && module.exports ?
+    require('./part-two-falling.js') : root.appendPartTwoFalling;
+  appendPartTwoFalling(LEVELS);
+
+  /* ── 2-7：按五关原作通过记录重建 ── */
+  var appendPartTwoProjectiles = typeof module === 'object' && module.exports ?
+    require('./part-two-projectiles.js') : root.appendPartTwoProjectiles;
+  appendPartTwoProjectiles(LEVELS);
+
+  /* ── 2-8：底部深缝与悬柱 ── */
+
+  LEVELS.push({
+    id: '2-8-1', chapter: 2, doorNo: 8, stage: 1,
+    name: '底部深缝与悬柱',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [
+      floor(0, 700),
+      floor(800, 160),
+      { x: 250, y: 0, w: 50, h: 250, kind: 'column' },
+      { x: 450, y: 0, w: 50, h: 250, kind: 'column' },
+      { x: 650, y: 0, w: 50, h: 250, kind: 'column' }
+    ],
+    spikes: [
+      spike(300, GY, 60),
+      spike(520, GY, 60)
+    ],
+    route: [
+      { run: 'right', untilX: 260 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 480 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 680 },
+      { run: 'right', jumpFor: 0.55, for: 0.6 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-8-2', chapter: 2, doorNo: 8, stage: 2,
+    name: '阶梯顶与中央高门',
+    spawn: spawn(70, GY),
+    door: door(880, 250),
+    platforms: [
+      floor(0, 240),
+      floor(300, 120, 400),
+      floor(480, 120, 350),
+      floor(660, 120, 300),
+      floor(840, 120, 250)
+    ],
+    spikes: [
+      spike(420, 400, 40, { hidden: true })
+    ],
+    events: [
+      { when: { x: 380 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 380 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 560 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 740 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-8-3', chapter: 2, doorNo: 8, stage: 3,
+    name: '阶梯刺顶与地面凸点',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    spikes: [
+      spike(300, GY, 60, { hidden: true }),
+      spike(560, GY, 60, { hidden: true }),
+      ceilSpike(200, 180, 140),
+      ceilSpike(420, 220, 140)
+    ],
+    events: [
+      { when: { x: 250 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 510 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 240 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 500 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-8-4', chapter: 2, doorNo: 8, stage: 4,
+    name: '下压刺顶与虚线台',
+    spawn: spawn(70, GY),
+    door: door(760, 300),
+    platforms: [
+      floor(0, 260),
+      floor(320, 120, 400),
+      floor(500, 120, 350),
+      floor(680, 140, 300)
+    ],
+    crushers: [
+      { x: 330, y: -140, w: 380, h: 70 }
+    ],
+    events: [
+      { when: { x: 280 }, actions: [{ type: 'move', ids: ['c1'], axis: 'y', to: 250, speed: 90 }] }
+    ],
+    route: [
+      { run: 'right', untilX: 240 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 420 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 620 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-8-5', chapter: 2, doorNo: 8, stage: 5,
+    name: '悬块与宽坑',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [
+      floor(0, 300),
+      floor(360, 80, 400),
+      { x: 440, y: 360, w: 220, h: 16, kind: 'ledge' },
+      floor(760, 200)
+    ],
+    route: [
+      { run: 'right', untilX: 280 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 400 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 620 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  /* ── 2-9：虚线台上升与顶板分裂 ── */
+
+  LEVELS.push({
+    id: '2-9-1', chapter: 2, doorNo: 9, stage: 1,
+    name: '虚线台上升与左刺墙',
+    spawn: spawn(70, GY),
+    door: door(880, 250),
+    platforms: [
+      floor(0, 240),
+      floor(300, 120, 400),
+      floor(480, 120, 350),
+      floor(660, 120, 300),
+      floor(840, 120, 250)
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 380 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 560 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 740 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-9-2', chapter: 2, doorNo: 9, stage: 2,
+    name: '竖井虚线梯与柱顶刺',
+    spawn: spawn(70, GY),
+    door: door(900, 380),
+    platforms: [
+      floor(0, 300),
+      floor(360, 140, 380),
+      floor(540, 140, 320),
+      floor(720, 240, 380)
+    ],
+    saws: [
+      { x: 520, y: 240, r: 24 }
+    ],
+    route: [
+      { run: 'right', untilX: 280 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 480 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 680 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-9-3', chapter: 2, doorNo: 9, stage: 3,
+    name: '虚线台间连接',
+    spawn: spawn(70, GY),
+    door: door(900, 380),
+    platforms: [
+      floor(0, 300),
+      { x: 340, y: 430, w: 260, h: 16, kind: 'bridge' },
+      floor(660, 160, 430),
+      floor(780, 180, 380)
+    ],
+    route: [
+      { run: 'right', untilX: 280 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 540 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 740 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-9-4', chapter: 2, doorNo: 9, stage: 4,
+    name: '左侧逼近刺墙与移门',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    crushers: [
+      { x: -120, y: 330, w: 90, h: 120, motion: { axis: 'x', to: 260, speed: 90, auto: true } }
+    ],
+    spikes: [
+      spike(450, GY, 55, { hidden: true }),
+      spike(650, GY, 55, { hidden: true })
+    ],
+    events: [
+      { when: { x: 410 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 610 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 400 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 600 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-9-5', chapter: 2, doorNo: 9, stage: 5,
+    name: '虚线环与中央高门',
+    spawn: spawn(70, GY),
+    door: door(480, 290),
+    platforms: [
+      floor(0, 960),
+      floor(200, 160, 370),
+      floor(610, 160, 350),
+      floor(410, 140, 290)
+    ],
+    route: [
+      { run: 'right', untilX: 170 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 340 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+
+
+  /* ── 2-11：双层刺道 ── */
+
+  LEVELS.push({
+    id: '2-11-1', chapter: 2, doorNo: 11, stage: 1,
+    name: '双层刺道与末段圆形物',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [
+      floor(0, 960),
+      thin(0, 300, 400)
+    ],
+    spikes: [
+      spike(300, GY, 60, { hidden: true }),
+      spike(550, GY, 60, { hidden: true }),
+      spike(800, GY, 60, { hidden: true })
+    ],
+    events: [
+      { when: { x: 260 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 510 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] },
+      { when: { x: 760 }, actions: [{ type: 'spikeUp', ids: ['s3'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 250 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 500 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 750 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-11-2', chapter: 2, doorNo: 11, stage: 2,
+    name: '四层缺口重组',
+    spawn: spawn(70, 370),
+    door: door(900, 300),
+    platforms: [
+      floor(0, 960),
+      floor(0, 420, 370),
+      floor(520, 440, 370),
+      floor(600, 360, 300)
+    ],
+    route: [
+      { run: 'right', untilX: 380 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 520 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-11-3', chapter: 2, doorNo: 11, stage: 3,
+    name: '分段阶梯与钥匙补录',
+    spawn: spawn(70, GY),
+    door: door(880, 250),
+    platforms: [
+      floor(0, 240),
+      floor(300, 120, 400),
+      floor(480, 120, 350),
+      floor(660, 120, 300),
+      floor(840, 120, 250)
+    ],
+    spikes: [
+      spike(560, 350, 50, { hidden: true })
+    ],
+    events: [
+      { when: { x: 520 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 380 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 520 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 740 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-11-4', chapter: 2, doorNo: 11, stage: 4,
+    name: '双层间歇刺槽',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    spikes: [
+      spike(260, GY, 60),
+      spike(520, GY, 60),
+      spike(760, GY, 60)
+    ],
+    saws: [
+      { x: 840, y: 430, r: 24 }
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 480 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 720 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-11-5', chapter: 2, doorNo: 11, stage: 5,
+    name: '短台与斜向弹体',
+    spawn: spawn(70, GY),
+    door: door(880, 250),
+    platforms: [
+      floor(0, 240),
+      floor(300, 120, 400),
+      floor(480, 120, 350),
+      floor(660, 120, 300),
+      floor(840, 120, 250)
+    ],
+    saws: [
+      { x: 380, y: 280, r: 20 },
+      { x: 560, y: 230, r: 20 },
+      { x: 740, y: 180, r: 20 }
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 380 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 560 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 740 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  /* ── 2-12：大空隙与空中反复改向 ── */
+
+  LEVELS.push({
+    id: '2-12-1', chapter: 2, doorNo: 12, stage: 1,
+    name: '大空隙与空中反复改向',
+    spawn: spawn(70, GY),
+    door: door(900, 380),
+    airJumps: 2,
+    platforms: [
+      floor(0, 260),
+      floor(340, 120, 380),
+      floor(560, 120, 300),
+      floor(780, 180, 380)
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 440 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 660 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-12-2', chapter: 2, doorNo: 12, stage: 2,
+    name: '伸长悬柱与门栅打开',
+    spawn: spawn(70, GY),
+    door: door(900, 380),
+    platforms: [
+      floor(0, 300),
+      { x: 340, y: 520, w: 260, h: 16, kind: 'bridge', motion: { axis: 'y', to: 420, speed: 44, auto: true } },
+      floor(700, 260, 380)
+    ],
+    route: [
+      { run: 'right', untilX: 280 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { for: 2.2 },
+      { run: 'right', untilX: 560 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-12-3', chapter: 2, doorNo: 12, stage: 3,
+    name: 'T形刺顶、移门与追踪圆形物',
+    spawn: spawn(70, GY),
+    door: door(700, GY, { flee: { range: 260, speed: 120, minX: 600, maxX: 880 } }),
+    platforms: [floor(0, 960)],
+    saws: [
+      { x: -100, y: 420, r: 60, motion: { axis: 'x', to: 1000, speed: 110, auto: true } }
+    ],
+    spikes: [
+      spike(500, GY, 55, { hidden: true })
+    ],
+    events: [
+      { when: { x: 460 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 450 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-12-4', chapter: 2, doorNo: 12, stage: 4,
+    name: '小台突出与移门',
+    spawn: spawn(70, GY),
+    door: door(700, GY, { flee: { range: 260, speed: 120, minX: 600, maxX: 880 } }),
+    platforms: [
+      floor(0, 960),
+      floor(300, 120, 400),
+      floor(500, 120, 400)
+    ],
+    saws: [
+      { x: 400, y: 430, r: 24 }
+    ],
+    route: [
+      { run: 'right', untilX: 260 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 460 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-12-5', chapter: 2, doorNo: 12, stage: 5,
+    name: '长综合路线',
+    spawn: spawn(70, GY),
+    door: door(880, 250),
+    platforms: [
+      floor(0, 240),
+      floor(300, 120, 400),
+      floor(480, 120, 350),
+      floor(660, 120, 300),
+      floor(840, 120, 250)
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 380 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 560 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 740 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  /* ── 2-13：地面细节与阶梯山 ── */
+
+  LEVELS.push({
+    id: '2-13-1', chapter: 2, doorNo: 13, stage: 1,
+    name: '少量地面细节',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    spikes: [
+      spike(300, GY, 55, { hidden: true }),
+      spike(600, GY, 55, { hidden: true })
+    ],
+    events: [
+      { when: { x: 260 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 560 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 250 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 550 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-13-2', chapter: 2, doorNo: 13, stage: 2,
+    name: '下降阶梯山',
+    spawn: spawn(70, 250),
+    door: door(900, GY),
+    platforms: [
+      floor(0, 300, 250),
+      floor(360, 140, 330),
+      floor(560, 140, 400),
+      floor(760, 200, GY)
+    ],
+    spikes: [
+      spike(820, GY, 50, { hidden: true })
+    ],
+    events: [
+      { when: { x: 760 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 760 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-13-3', chapter: 2, doorNo: 13, stage: 3,
+    name: '地面小刺换位',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    spikes: [
+      spike(300, GY, 55, { hidden: true }),
+      spike(520, GY, 55, { hidden: true }),
+      spike(740, GY, 55, { hidden: true })
+    ],
+    events: [
+      { when: { x: 260 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 480 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] },
+      { when: { x: 700 }, actions: [{ type: 'spikeUp', ids: ['s3'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 250 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 470 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 690 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-13-4', chapter: 2, doorNo: 13, stage: 4,
+    name: '折返长道与追赶圆形物',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    saws: [
+      { x: -120, y: 420, r: 60, motion: { axis: 'x', to: 1000, speed: 120, auto: true } }
+    ],
+    spikes: [
+      spike(400, GY, 55, { hidden: true }),
+      spike(700, GY, 55, { hidden: true })
+    ],
+    events: [
+      { when: { x: 360 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 660 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 350 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 650 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '2-13-5', chapter: 2, doorNo: 13, stage: 5,
+    name: '虚线台与移刺墙',
+    spawn: spawn(70, GY),
+    door: door(880, 400),
+    platforms: [
+      floor(0, 300),
+      { x: 340, y: 430, w: 280, h: 16, kind: 'bridge' },
+      floor(660, 300, 400)
+    ],
+    crushers: [
+      { x: -140, y: 340, w: 90, h: 110, motion: { axis: 'x', to: 240, speed: 90, auto: true } }
+    ],
+    route: [
+      { run: 'right', untilX: 280 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 590 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  /* ── 2-14-final：连续末门（单屏压缩版） ── */
+
+  LEVELS.push({
+    id: '2-14-final', chapter: 2, doorNo: 14, stage: 1,
+    name: '连续末门：变形走廊与收集圆点',
+    spawn: spawn(70, GY),
+    door: door(700, GY, { flee: { range: 260, speed: 120, minX: 600, maxX: 880 } }),
+    platforms: [floor(0, 960)],
+    saws: [
+      { x: -140, y: 420, r: 64, motion: { axis: 'x', to: 1000, speed: 100, auto: true } }
+    ],
+    spikes: [
+      spike(300, GY, 55, { hidden: true }),
+      spike(520, GY, 55, { hidden: true })
+    ],
+    events: [
+      { when: { x: 260 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+      { when: { x: 480 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 250 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 470 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  /* ═════════════════════════ 第三章 · 可玩近似 ═════════════════════════ */
+
+  LEVELS.push({
+    id: '3-1-1', chapter: 3, doorNo: 1, stage: 1,
+    name: '锯齿星形物与折返',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [floor(0, 960)],
+    saws: [
+      { x: 350, y: 430, r: 24 },
+      { x: 550, y: 430, r: 26 },
+      { x: 750, y: 430, r: 24 }
+    ],
+    route: [
+      { run: 'right', untilX: 270 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 470 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 670 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '3-1-2', chapter: 3, doorNo: 1, stage: 2,
+    name: '虚线竖梯与星形物',
+    spawn: spawn(70, GY),
+    door: door(880, 250),
+    platforms: [
+      floor(0, 240),
+      floor(300, 120, 400),
+      floor(480, 120, 350),
+      floor(660, 120, 300),
+      floor(840, 120, 250)
+    ],
+    saws: [
+      { x: 600, y: 430, r: 24 }
+    ],
+    route: [
+      { run: 'right', untilX: 220 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 380 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 560 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 740 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '3-1-3', chapter: 3, doorNo: 1, stage: 3,
+    name: '长板与移门',
+    spawn: spawn(70, GY),
+    door: door(700, GY, { flee: { range: 280, speed: 130, minX: 600, maxX: 880 } }),
+    platforms: [floor(0, 960)],
+    saws: [
+      { x: 400, y: 430, r: 24 }
+    ],
+    spikes: [
+      spike(600, GY, 50, { hidden: true })
+    ],
+    events: [
+      { when: { x: 540 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] }
+    ],
+    route: [
+      { run: 'right', untilX: 320 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 560 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '3-1-4', chapter: 3, doorNo: 1, stage: 4,
+    name: '虚线长台转到底台',
+    spawn: spawn(70, 250),
+    door: door(900, GY),
+    platforms: [
+      floor(0, 460, 250),
+      floor(0, 960)
+    ],
+    saws: [
+      { x: 300, y: 230, r: 22 },
+      { x: 760, y: 430, r: 24 }
+    ],
+    route: [
+      { run: 'right', untilX: 240 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 690 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  LEVELS.push({
+    id: '3-1-5', chapter: 3, doorNo: 1, stage: 5,
+    name: '星形物阵与圆形物',
+    spawn: spawn(70, GY),
+    door: door(900, GY),
+    platforms: [
+      floor(0, 400),
+      floor(700, 260)
+    ],
+    saws: [
+      { x: 250, y: 430, r: 22 },
+      { x: 820, y: 430, r: 24 }
+    ],
+    portals: [
+      { x: 360, y: 415, r: 24, to: { x: 740, y: 415 } }
+    ],
+    route: [
+      { run: 'right', untilX: 190 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 760 },
+      { run: 'right', jumpFor: 0.5, for: 0.55 },
+      { run: 'right', untilX: 999 }
+    ]
+  });
+
+  /* ═══════════════ 第三章 第 2–16 门：按门级主题生成的可玩近似 ═══════════════
+   * 录像与攻略只给出相对布局和可见机关，精确几何/触发未核实。
+   * 这里把每一门的主题映射到已验证的模板，并用每小关参数生成数据；
+   * 全部 inferred/generated，仅用于补足可玩关卡与门级节奏，不宣称逐关还原。
+   */
+
+  var CH3_NAMES = {
+    2: ['开深槽与双门', '柱段消失', '深槽与左门升高', '浮台与深槽变形', '阶梯裂成细柱'],
+    3: ['双层通道开口', '刺通道与左墙破口', '满刺折返道', '两板与右虚线梯', '三板变刺与圆形物'],
+    4: ['刺地面与高凸块', '折返楼梯长刺', '底刺与短台连接', '四处地刺与新深缝', '深坑填平'],
+    5: ['裂缝与移柱', '分段平台单帧', '斜小块与悬柱', '低顶压下', '双板刺道与柱连接'],
+    6: ['可移动承载台', '移动台穿阶梯通道', '移动台与新增方块', '移动台与悬柱底刺', '满刺房升降台'],
+    7: ['斜坡滚动物', '尖山消失', '斜道刺顶', '多山改变与地刺', '锯齿通道与换门'],
+    9: ['新增段：方向变化 1', '新增段：方向变化 2', '新增段：方向变化 3', '新增段：方向变化 4', '新增段：方向变化 5'],
+    10: ['多角色折返通道', '多角色合流与换层', '对称迷宫多角色', '角色分裂与双层绕行', '五竖井同步角色'],
+    11: ['窄横板消失凸块', '低顶与倒挂', '极低廊刺段与换门', '上下边界改位', '地刺、圆物与末门'],
+    12: ['方形物与满刺折返', '方形物、虚线梯与门栅', '成排方形物下落', '巨大方形物上升', '方形物与横板消失'],
+    13: ['升降方台与卷动刺廊', '圆物阵扩张', '左壁圆物梯', '阶梯斜刺道', '框形台与竖缝'],
+    14: ['两侧刺墙与改位台', '八边形房与旋转星形物', '多星形物扩张', '倾斜角色绕复杂几何', '砖墙逐块消失'],
+    15: ['小房、倒挂与换门', '小房地刺与刺墙', '无台空房', '小房遮挡与场景重组', '袋形落物与换门'],
+    16: ['无显刺折返廊', '虚线梯与长板重组', '卷动竖井方台', '双柱竖梯与符号', '长卷动综合路线']
+  };
+
+  function make3(doorNo, stage, name, build, idOverride) {
+    var lv = {
+      id: idOverride || ('3-' + doorNo + '-' + stage),
+      chapter: 3, doorNo: doorNo, stage: stage, name: name,
+      inferred: true, generated: true, spec: idOverride || ('3-' + doorNo + '-' + stage)
+    };
+    build(lv);
+    LEVELS.push(lv);
+  }
+
+  function spikeRun3(doorNo, stage, name, variant, visible) {
+    var xs = [[280, 520, 760], [260, 500, 740], [300, 540, 780], [270, 510, 750], [290, 530, 770]][variant % 5];
+    var spikes = [], events = [], route = [];
+    xs.forEach(function (x, i) {
+      spikes.push(spike(x, GY, 60, visible ? undefined : { hidden: true }));
+      if (!visible) {
+        events.push({ when: { x: x - 40 }, actions: [{ type: 'spikeUp', ids: ['s' + (i + 1)] }] });
+      }
+      route.push({ run: 'right', untilX: x - 40 });
+      route.push({ run: 'right', jumpFor: 0.5, for: 0.55 });
+    });
+    route.push({ run: 'right', untilX: 999 });
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(900, GY);
+      lv.platforms = [floor(0, 960)];
+      if (doorNo === 3) lv.platforms.push(thin(0, 300, 400));
+      lv.spikes = spikes;
+      lv.events = events;
+      lv.route = route;
+    });
+  }
+
+  function sawRun3(doorNo, stage, name, variant) {
+    var xs = [[360, 600, 820], [340, 580, 800], [380, 620, 840], [350, 590, 810], [370, 610, 830]][variant % 5];
+    var saws = [], route = [];
+    xs.forEach(function (x, i) {
+      saws.push({ x: x, y: 430, r: i === 1 ? 24 : 22 });
+      route.push({ run: 'right', untilX: x - 75 });
+      route.push({ run: 'right', jumpFor: 0.5, for: 0.55 });
+    });
+    route.push({ run: 'right', untilX: 999 });
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(900, GY);
+      lv.platforms = [floor(0, 960)];
+      lv.saws = saws;
+      lv.route = route;
+    });
+  }
+
+  function dropGap3(doorNo, stage, name, variant) {
+    var gaps = [[400, 80, 720, 70], [380, 90, 700, 80], [420, 80, 740, 60], [390, 100, 710, 90], [410, 70, 730, 70]][variant % 5];
+    var g1 = gaps[0], w1 = gaps[1], g2 = gaps[2], w2 = gaps[3];
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(900, GY);
+      lv.platforms = [
+        floor(0, g1),
+        crumble(g1, w1),
+        floor(g1 + w1, g2 - (g1 + w1)),
+        crumble(g2, w2),
+        floor(g2 + w2, 960 - (g2 + w2))
+      ];
+      lv.events = [
+        { when: { x: g1 - 20 }, actions: [{ type: 'collapse', ids: ['p2'], hold: 0.1 }] },
+        { when: { x: g2 - 20 }, actions: [{ type: 'collapse', ids: ['p4'], hold: 0.1 }] }
+      ];
+      lv.route = [
+        { run: 'right', untilX: g1 - 35 },
+        { run: 'right', jumpFor: 0.55, for: 0.6 },
+        { run: 'right', untilX: g2 - 35 },
+        { run: 'right', jumpFor: 0.55, for: 0.6 },
+        { run: 'right', untilX: 999 }
+      ];
+    });
+  }
+
+  function columns3(doorNo, stage, name) {
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(900, GY);
+      lv.platforms = [
+        floor(0, 700),
+        floor(800, 160),
+        { x: 250, y: 0, w: 50, h: 250, kind: 'column' },
+        { x: 450, y: 0, w: 50, h: 250, kind: 'column' },
+        { x: 650, y: 0, w: 50, h: 250, kind: 'column' }
+      ];
+      lv.spikes = [spike(300, GY, 60), spike(520, GY, 60)];
+      lv.route = [
+        { run: 'right', untilX: 260 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 480 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 680 },
+        { run: 'right', jumpFor: 0.55, for: 0.6 },
+        { run: 'right', untilX: 999 }
+      ];
+    });
+  }
+
+  function bridge3(doorNo, stage, name) {
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(900, GY);
+      lv.platforms = [
+        floor(0, 300),
+        { x: 320, y: 520, w: 240, h: 16, kind: 'bridge', motion: { axis: 'y', to: 420, speed: 46, auto: true } },
+        floor(600, 160, 420),
+        floor(760, 200)
+      ];
+      lv.route = [
+        { run: 'right', untilX: 280 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { for: 2.2 },
+        { run: 'right', untilX: 520 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 999 }
+      ];
+    });
+  }
+
+  function climb3(doorNo, stage, name) {
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(880, 250);
+      lv.platforms = [
+        floor(0, 240),
+        floor(300, 120, 400),
+        floor(480, 120, 350),
+        floor(660, 120, 300),
+        floor(840, 120, 250)
+      ];
+      lv.route = [
+        { run: 'right', untilX: 220 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 380 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 560 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 740 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 999 }
+      ];
+    });
+  }
+
+  function gravity3(doorNo, stage, name, variant) {
+    var flip = [280, 300, 260, 290, 270][variant % 5];
+    var sawX = [560, 580, 540, 570, 550][variant % 5];
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(880, 126);
+      lv.platforms = [
+        floor(0, 960),
+        { x: 0, y: 20, w: 960, h: 40, kind: 'ledge' }
+      ];
+      lv.saws = [{ x: sawX, y: 84, r: 24 }];
+      lv.events = [{ when: { x: flip }, actions: [{ type: 'gravity', dir: -1 }] }];
+      lv.route = [
+        { run: 'right', untilX: flip },
+        { for: 1.1 },
+        { run: 'right', untilX: sawX - 70 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 999 }
+      ];
+    });
+  }
+
+  function wrap3(doorNo, stage, name, variant) {
+    var wallX = [620, 600, 640, 610, 630][variant % 5];
+    var spikeX = [780, 760, 800, 770, 790][variant % 5];
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(700, GY);
+      lv.door = door(80, GY);
+      lv.wrap = { x: true };
+      lv.platforms = [
+        floor(-80, 1120),
+        { x: wallX, y: 0, w: 50, h: 450, kind: 'column' }
+      ];
+      lv.spikes = [spike(spikeX, GY, 60, { hidden: true })];
+      lv.events = [{ when: { x: spikeX - 40 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] }];
+      lv.route = [
+        { run: 'right', untilX: spikeX - 60 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 999 }
+      ];
+    });
+  }
+
+  function falling3(doorNo, stage, name, variant) {
+    var xs = [[420, 620, 820], [400, 600, 800], [440, 640, 840], [410, 610, 810], [430, 630, 830]][variant % 5];
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(900, GY);
+      lv.platforms = [floor(0, 960)];
+      lv.crushers = xs.map(function (x) { return { x: x, y: -80, w: 70, h: 70 }; });
+      lv.events = xs.map(function (x, i) {
+        return { when: { x: x - 170 }, actions: [{ type: 'move', ids: ['c' + (i + 1)], axis: 'y', to: 450, speed: 900 }] };
+      });
+      lv.route = [{ run: 'right', untilX: 999 }];
+    });
+  }
+
+  function resize3(doorNo, stage, name) {
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(880, GY);
+      lv.platforms = [floor(0, 960), { x: 260, y: 300, w: 300, h: 130, kind: 'beam' }];
+      lv.sensors = [
+        { x: 160, y: 444, w: 60, h: 12, kind: 'resize', actions: [{ type: 'resize', size: 'short' }] },
+        { x: 660, y: 444, w: 60, h: 12, kind: 'resize', actions: [{ type: 'resize', size: 'normal' }] }
+      ];
+      lv.route = [{ run: 'right', untilX: 999 }];
+    });
+  }
+
+  function chase3(doorNo, stage, name) {
+    make3(doorNo, stage, name, function (lv) {
+      lv.spawn = spawn(70, GY);
+      lv.door = door(900, GY);
+      lv.platforms = [floor(0, 960)];
+      lv.saws = [{ x: -120, y: 420, r: 60, motion: { axis: 'x', to: 1000, speed: 120, auto: true } }];
+      lv.spikes = [
+        spike(400, GY, 55, { hidden: true }),
+        spike(700, GY, 55, { hidden: true })
+      ];
+      lv.events = [
+        { when: { x: 360 }, actions: [{ type: 'spikeUp', ids: ['s1'] }] },
+        { when: { x: 660 }, actions: [{ type: 'spikeUp', ids: ['s2'] }] }
+      ];
+      lv.route = [
+        { run: 'right', untilX: 350 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 650 },
+        { run: 'right', jumpFor: 0.5, for: 0.55 },
+        { run: 'right', untilX: 999 }
+      ];
+    });
+  }
+
+  [2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16].forEach(function (doorNo) {
+    for (var s = 1; s <= 5; s++) {
+      var name = CH3_NAMES[doorNo][s - 1];
+      var v = s - 1;
+      if (doorNo === 2 || doorNo === 11) dropGap3(doorNo, s, name, v);
+      else if (doorNo === 3) spikeRun3(doorNo, s, name, v, false);
+      else if (doorNo === 4) spikeRun3(doorNo, s, name, v, true);
+      else if (doorNo === 5) columns3(doorNo, s, name);
+      else if (doorNo === 6 || doorNo === 13) bridge3(doorNo, s, name);
+      else if (doorNo === 7 || doorNo === 14) sawRun3(doorNo, s, name, v);
+      else if (doorNo === 9 && s > 2) wrap3(doorNo, s, name, v);
+      else if (doorNo === 10 || doorNo === 16) climb3(doorNo, s, name);
+      else if (doorNo === 12) falling3(doorNo, s, name, v);
+      else if (doorNo === 15) gravity3(doorNo, s, name, v);
+    }
+  });
+
+  // 3-9-1：右端是上下两层的唯一连通口；下层刺组在折返后左移。
+  make3(9, 1, '下层的刺会移位', function (lv) {
+    delete lv.generated;
+    lv.spawn = spawn(245, 218);
+    lv.door = door(65, 400);
+    lv.platforms = [floor(0, 960, 400), { x: 0, y: 0, w: 25, h: 400, kind: 'column' },
+      { x: 932, y: 0, w: 28, h: 400, kind: 'column' }, { x: 25, y: 218, w: 835, h: 35, kind: 'ledge' }];
+    lv.spikes = [spike(391, 218, 100), spike(391, 400, 100, { id: 'lower-spikes' })];
+    lv.sensors = [{ x: 870, y: 368, w: 62, h: 32, kind: 'hidden',
+      actions: [{ type: 'move', ids: ['lower-spikes'], axis: 'x', to: 285, speed: 115 }] }];
+    lv.route = [
+      { run: 'right', untilX: 351 }, { run: 'right', jump: true, for: 0.65 },
+      { run: 'right', untilX: 888 }, { for: 0.6 },
+      { run: 'left', dir: 'left', untilX: 407 }, { run: 'left', jump: true, for: 0.65 },
+      { run: 'left', dir: 'left', untilX: 60 }
+    ];
+  });
+
+  // 3-9-2：先从右端落下，长台才抽掉，露出左下方凹槽的门。
+  make3(9, 2, '踩到右下才缩回的长台', function (lv) {
+    delete lv.generated;
+    lv.spawn = spawn(460, 65);
+    lv.door = door(670, 438);
+    lv.platforms = [
+      { x: 0, y: 0, w: 25, h: 438, kind: 'column' }, { x: 932, y: 0, w: 28, h: 438, kind: 'column' },
+      floor(25, 617, 325), floor(642, 110, 438), floor(752, 180, 400),
+      { id: 'long-shelf', x: 642, y: 325, w: 252, h: 48, kind: 'ledge' },
+      { id: 'shelf-remnant', x: 855, y: 325, w: 35, h: 35, kind: 'column', alive: false, solid: false }
+    ];
+    lv.sensors = [{ x: 896, y: 378, w: 36, h: 22, kind: 'hidden', actions: [
+      { type: 'hide', ids: ['long-shelf'] }, { type: 'show', ids: ['shelf-remnant'] }
+    ] }];
+    lv.route = [
+      { run: 'right', untilX: 902 }, { for: 0.45 },
+      { run: 'left', dir: 'left', untilX: 660 }
+    ];
+  });
+
+  // 3-8-final：重建两份录像可见的行进顺序。几何和触发阈值仍为推断。
+  make3(8, 1, '旧版连续最终路线', function (lv) {
+    delete lv.generated;
+    lv.width = 3650;
+    lv.scrollX = true;
+    lv.spawn = spawn(70, GY);
+    lv.door = door(3570, 292, { hidden: true });
+    lv.ramps = [{ id: 'approach-slope', x: 350, w: 355, y0: 450, y1: 220 }];
+    lv.platforms = [
+      floor(0, 362), floor(701, 100, 220),
+      floor(800, 460, 465),
+      floor(1160, 164, 429), floor(1338, 123, 387), floor(1474, 118, 349),
+      floor(1652, 83, 349),
+      thin(1735, 349, 103, { id: 'lift' }),
+      thin(1820, 135, 595),
+      thin(1920, 252, 604),
+      floor(1843, 796, 367),
+      { x: 1820, y: 250, w: 24, h: 150, kind: 'column' },
+      { x: 2510, y: 75, w: 24, h: 230, kind: 'column' },
+      floor(2639, 30, 343, { kind: 'ledge' }),
+      floor(2669, 30, 319, { kind: 'ledge' }),
+      floor(2699, 163, 292),
+      floor(2862, 558, 292, { id: 'extended-hall', alive: false, solid: false }),
+      { id: 'hall-roof', x: 2892, y: 0, w: 428, h: 213, kind: 'column', alive: false, solid: false },
+      floor(3420, 92, 292, { id: 'last-gap', alive: false, solid: false }),
+      floor(3512, 138, 292, { id: 'real-exit-floor', alive: false, solid: false }),
+      { id: 'end-wall', x: 2862, y: 125, w: 30, h: 190, kind: 'column' }
+    ];
+    lv.saws = [
+      { x: 880, y: 284, r: 19 }, { x: 924, y: 255, r: 20 },
+      { x: 957, y: 270, r: 20 }, { x: 995, y: 318, r: 18 },
+      { x: 997, y: 380, r: 18 }, { x: 945, y: 416, r: 18 },
+      { x: 871, y: 388, r: 18 },
+      { x: 2130, y: 362, r: 14 }
+    ];
+    lv.spikes = [
+      spike(1045, 465, 53), spike(1283, 429, 31), spike(1421, 387, 31),
+      ceilSpike(2160, 65, 40)
+    ];
+    lv.sensors = [
+      { x: 1772, y: 340, w: 44, h: 14, kind: 'hidden', actions: [
+        { type: 'move', ids: ['lift'], axis: 'y', to: 150, speed: 112 }
+      ] }
+    ];
+    lv.fakeDoors = [
+      door(2785, 292, { usedAlpha: 1, actions: [
+        { type: 'hide', ids: ['end-wall'] },
+        { type: 'show', ids: ['extended-hall', 'hall-roof', 'last-gap', 'real-exit-floor'] },
+        { type: 'doorShow' }
+      ] })
+    ];
+    lv.events = [
+      { when: { x: 3390 }, actions: [{ type: 'hide', ids: ['last-gap'] }] }
+    ];
+    lv.routeTimeout = 40;
+    lv.route = [
+      { run: 'right', untilX: 795 }, { for: 0.7 },
+      { run: 'right', untilX: 1016 }, { run: 'right', jump: true, for: 0.6 },
+      { run: 'right', untilX: 1227 }, { run: 'right', jump: true, for: 0.6 },
+      { run: 'right', untilX: 1379 }, { run: 'right', jump: true, for: 0.6 },
+      { run: 'right', untilX: 1560 }, { run: 'right', jump: true, for: 0.72 },
+      { run: 'right', untilX: 1780 }, { for: 2 },
+      { run: 'right', jump: true, for: 0.65 },
+      { run: 'right', untilX: 2445 }, { for: 0.65 },
+      { run: 'left', untilX: 1880, dir: 'left' }, { for: 0.6 },
+      { run: 'right', untilX: 2080 }, { run: 'right', jump: true, for: 0.36 },
+      { run: 'right', untilX: 2612 }, { run: 'right', jump: true, for: 0.66 },
+      { run: 'right', untilX: 3378 }, { run: 'right', jump: true, for: 0.65 },
+      { run: 'right', untilX: 3650 }
+    ];
+  }, '3-8-final');
+
+  var replacePartTwoBounces = typeof module === 'object' && module.exports ?
+    require('./part-two-bounces.js') : root.replacePartTwoBounces;
+  replacePartTwoBounces(LEVELS);
+
+  var replacePartTwoStairs = typeof module === 'object' && module.exports ?
+    require('./part-two-stairs.js') : root.replacePartTwoStairs;
+  replacePartTwoStairs(LEVELS);
+
+  var replacePartTwoInverted = typeof module === 'object' && module.exports ?
+    require('./part-two-inverted.js') : root.replacePartTwoInverted;
+  replacePartTwoInverted(LEVELS);
+
+  var replacePartTwoCorridors = typeof module === 'object' && module.exports ?
+    require('./part-two-corridors.js') : root.replacePartTwoCorridors;
+  replacePartTwoCorridors(LEVELS);
+
+  var replacePartTwoJetpacks = typeof module === 'object' && module.exports ?
+    require('./part-two-jetpacks.js') : root.replacePartTwoJetpacks;
+  replacePartTwoJetpacks(LEVELS);
+
+  // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
+  LEVELS.sort(function (a, b) {
+    var ca = a.chapter || 1, cb = b.chapter || 1;
+    if (ca !== cb) return ca - cb;
+    if (a.doorNo !== b.doorNo) return a.doorNo - b.doorNo;
+    return a.stage - b.stage;
+  });
+
+  // 逆向资料中所有关卡 ready_for_1_to_1=false；数据层显式标注推断
+  LEVELS.forEach(function (lv) {
+    if (lv.inferred === undefined) lv.inferred = true;
+    if (!lv.spec && lv.chapter) lv.spec = lv.id;
+  });
+
+  // 给所有实体补上稳定 id（事件按 p1.. / s1.. / b1.. 引用）
+  LEVELS.forEach(function (lv) {
+    (lv.platforms || []).forEach(function (p, i) { if (!p.id) p.id = 'p' + (i + 1); });
+    (lv.spikes || []).forEach(function (s, i) { if (!s.id) s.id = 's' + (i + 1); });
+    (lv.blocks || []).forEach(function (b, i) { if (!b.id) b.id = 'b' + (i + 1); });
+    (lv.saws || []).forEach(function (s, i) { if (!s.id) s.id = 'x' + (i + 1); });
+    (lv.crushers || []).forEach(function (c, i) { if (!c.id) c.id = 'c' + (i + 1); });
+    (lv.pickups || []).forEach(function (k, i) { if (!k.id) k.id = 'k' + (i + 1); });
+    (lv.pads || []).forEach(function (k, i) { if (!k.id) k.id = 'a' + (i + 1); });
+    (lv.portals || []).forEach(function (k, i) { if (!k.id) k.id = 'w' + (i + 1); });
+    (lv.sensors || []).forEach(function (k, i) { if (!k.id) k.id = 'e' + (i + 1); });
+    (lv.fakeDoors || []).forEach(function (k, i) { if (!k.id) k.id = 'f' + (i + 1); });
+  });
+
+  if (typeof module === 'object' && module.exports) {
+    module.exports = LEVELS;
+  } else {
+    root.LEVELS = LEVELS;
+  }
+})(typeof globalThis !== 'undefined' ? globalThis : this);

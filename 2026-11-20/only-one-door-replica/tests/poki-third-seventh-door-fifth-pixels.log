@@ -1,0 +1,29 @@
+[
+  {
+    "case": "initial",
+    "offset": 0,
+    "compared": 485898,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, both door positions and actor; moving ceiling included",
+    "exactMotionVerified": false
+  },
+  {
+    "case": "closing",
+    "offset": 64,
+    "compared": 484156,
+    "different": 1517,
+    "bounds": [
+      87,
+      216,
+      873,
+      339
+    ],
+    "excluded": "HUD, both door positions and actor; moving ceiling included",
+    "exactMotionVerified": false
+  }
+]
+Traceback (most recent call last):
+  File "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-third-seventh-door-fifth-pixels.py", line 36, in <module>
+    assert all(c['different']==0 for c in report),'fifth stage world pixels differ'
+AssertionError: fifth stage world pixels differ

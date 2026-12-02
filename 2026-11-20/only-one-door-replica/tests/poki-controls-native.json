@@ -1,0 +1,10 @@
+{
+  "result": {
+    "id": "1-5-1",
+    "status": "won",
+    "time": 35.24166666666531,
+    "x": 530.9444444444441,
+    "completed": true
+  },
+  "method": "Native ArrowLeft held until observed win; actual requestAnimationFrame loop without a step wrapper; first wall-clock attempt retained separately"
+}

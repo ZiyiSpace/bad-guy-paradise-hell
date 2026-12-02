@@ -1,0 +1,21 @@
+{
+  "result": [
+    {
+      "id": "3-1-4",
+      "status": "won",
+      "phase": 21,
+      "jumps": 6,
+      "negative": "fall",
+      "reset": "passed"
+    },
+    {
+      "id": "3-1-5",
+      "status": "won",
+      "phase": 0,
+      "jumps": 0,
+      "negative": "fall",
+      "reset": "passed"
+    }
+  ],
+  "referenceComplete": false
+}

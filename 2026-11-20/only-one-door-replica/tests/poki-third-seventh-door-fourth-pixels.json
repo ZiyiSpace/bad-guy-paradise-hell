@@ -1,0 +1,36 @@
+[
+  {
+    "case": "initial",
+    "compared": 486350,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  },
+  {
+    "case": "first-shifted",
+    "compared": 484551,
+    "different": 123,
+    "bounds": [
+      786,
+      192,
+      935,
+      251
+    ],
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  },
+  {
+    "case": "grown",
+    "compared": 484546,
+    "different": 530,
+    "bounds": [
+      245,
+      0,
+      935,
+      251
+    ],
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  }
+]

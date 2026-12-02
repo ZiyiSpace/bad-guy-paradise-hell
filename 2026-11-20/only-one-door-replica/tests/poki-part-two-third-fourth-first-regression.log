@@ -1,0 +1,11 @@
+{
+  "id": "2-2-1",
+  "checks": 6,
+  "main": "won",
+  "wrong_routes": 2,
+  "source_early_mount_slab_x": 300,
+  "local_early_mount_slab_x": 298.33333333333286,
+  "source_pause_slab_x": 288,
+  "local_pause_slab_x": 288.33333333333275,
+  "ready_for_1_to_1": false
+}

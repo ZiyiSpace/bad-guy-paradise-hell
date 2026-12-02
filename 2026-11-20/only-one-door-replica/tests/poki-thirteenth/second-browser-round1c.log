@@ -1,0 +1,6 @@
+Error: Main browser route failed
+    at eval (eval at <anonymous> (file:////[eval2]:9:7), <anonymous>:118:49)
+    at async file:////[eval2]:9:1
+{ id: '2-13-2', variant: 'main', end: 'playing', cause: '', phase: 2, x: 486, y: 96, time: 60.00833333333057, successor: undefined }
+
+ego's nodejs process exited with code 1.

@@ -1,0 +1,275 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "time": 3.299999999999991,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.6833333333333333,
+          "x": 351.3333333333331,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 9.75,
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.7333333333333332,
+          "x": 357.722222222222,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 14.25,
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 1.166666666666665,
+          "x": 184.38888888888903,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 53.25,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 1.3916666666666642,
+          "x": 187.72222222222237,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 73.5,
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 2.891666666666659,
+          "x": 787.7222222222242,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 178.50000000000037,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 2.941666666666659,
+          "x": 794.1111111111131,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 182.00000000000043,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 3.058333333333325,
+          "x": 830.0000000000002,
+          "y": 290.1666666666667,
+          "ground": null,
+          "ceiling": 190.16666666666723,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 3.108333333333325,
+          "x": 836.3888888888891,
+          "y": 295,
+          "ground": "exit-step",
+          "ceiling": 193.66666666666728,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 3.1833333333333247,
+          "x": 866.3888888888895,
+          "y": 298.3333333333333,
+          "ground": null,
+          "ceiling": 198.91666666666737,
+          "status": "playing"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "time": 3.299999999999991,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.6833333333333333,
+          "x": 351.3333333333331,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 9.75,
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.7333333333333332,
+          "x": 357.722222222222,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 14.25,
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 1.166666666666665,
+          "x": 184.38888888888903,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 53.25,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 1.3916666666666642,
+          "x": 187.72222222222237,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 73.5,
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 2.891666666666659,
+          "x": 787.7222222222242,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 178.50000000000037,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 2.941666666666659,
+          "x": 794.1111111111131,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 182.00000000000043,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 3.058333333333325,
+          "x": 830.0000000000002,
+          "y": 290.1666666666667,
+          "ground": null,
+          "ceiling": 190.16666666666723,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 3.108333333333325,
+          "x": 836.3888888888891,
+          "y": 295,
+          "ground": "exit-step",
+          "ceiling": 193.66666666666728,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 3.1833333333333247,
+          "x": 866.3888888888895,
+          "y": 298.3333333333333,
+          "ground": null,
+          "ceiling": 198.91666666666737,
+          "status": "playing"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "time": 3.299999999999991,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.6833333333333333,
+          "x": 351.3333333333331,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 9.75,
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.7333333333333332,
+          "x": 357.722222222222,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 14.25,
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 1.166666666666665,
+          "x": 184.38888888888903,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 53.25,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 1.3916666666666642,
+          "x": 187.72222222222237,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 73.5,
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 2.891666666666659,
+          "x": 787.7222222222242,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 178.50000000000037,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 2.941666666666659,
+          "x": 794.1111111111131,
+          "y": 331,
+          "ground": "left-floor",
+          "ceiling": 182.00000000000043,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 3.058333333333325,
+          "x": 830.0000000000002,
+          "y": 290.1666666666667,
+          "ground": null,
+          "ceiling": 190.16666666666723,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 3.108333333333325,
+          "x": 836.3888888888891,
+          "y": 295,
+          "ground": "exit-step",
+          "ceiling": 193.66666666666728,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 3.1833333333333247,
+          "x": 866.3888888888895,
+          "y": 298.3333333333333,
+          "ground": null,
+          "ceiling": 198.91666666666737,
+          "status": "playing"
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "straight run crushed",
+    "missing exit jump"
+  ],
+  "comparison": "stationary ceiling and absent exit step change the same route outcomes",
+  "source": "native r4,18/18 trusted keys, victory demon and fifth entry",
+  "referenceComplete": false
+}

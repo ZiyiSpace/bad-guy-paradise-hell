@@ -1,0 +1,32 @@
+{
+  "method": "Normal held-jump runtime at 120 Hz; interpolate visible y at identical source x positions.",
+  "source": "poki-live/twelfth-door-raw/poki12-1-hold-probe.json",
+  "candidates": [
+    {
+      "name": "previous-ground-physics",
+      "offset": 5,
+      "gravity": 1600,
+      "flapSpeed": 565,
+      "rmse_visible_y": 98.50631664158797,
+      "peak_y": 235.13888888888886
+    },
+    {
+      "name": "fit-offset-five",
+      "offset": 5,
+      "gravity": 11835.696728486208,
+      "flapSpeed": 1043.1516731140653,
+      "rmse_visible_y": 18.12011349303329,
+      "peak_y": 285.10412802519784
+    },
+    {
+      "name": "fit-observed-transform-offset",
+      "offset": 10,
+      "gravity": 11835.696728486208,
+      "flapSpeed": 1043.1516731140653,
+      "rmse_visible_y": 1.6255809296020807,
+      "peak_y": 285.10412802519784
+    }
+  ],
+  "selected": "fit-observed-transform-offset",
+  "caveat": "Initial arc and sprite offset only; this does not prove original constants, turn easing or collision boxes."
+}

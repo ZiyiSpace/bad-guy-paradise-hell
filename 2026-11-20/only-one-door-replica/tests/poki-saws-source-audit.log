@@ -1,0 +1,109 @@
+{"level": "1-11-1", "successor_progress_evidence": "poki11-1-exit-confirmation.json", "last_progress": [true, true, false, false, false]}
+{"level": "1-11-2", "successor_progress_evidence": "poki11-2-successor-confirmation.json", "last_progress": [true, true, true, false, false]}
+{"level": "1-11-3", "successor_progress_evidence": "poki11-maze-stable-progress.json", "last_progress": [true, true, true, true, false]}
+{"level": "1-11-4", "successor_progress_evidence": "poki11-4-ready-gated-complete-route.json", "last_progress": [true, true, true, true, true]}
+{
+  "evidence_files_present": 30,
+  "original_route_stages": 5,
+  "local_reconstruction_stages_pending": 5,
+  "ready": false,
+  "verified_total_levels": null,
+  "fifth_transfer": [
+    {
+      "state": "step-off-returning-wheel",
+      "first_frame": 280,
+      "first_player": {
+        "x": 476,
+        "y": 97,
+        "w": 15,
+        "h": 29
+      },
+      "last_frame": 282,
+      "last_player": {
+        "x": 476,
+        "y": 95,
+        "w": 19,
+        "h": 24
+      },
+      "first_wheel_centroids": [
+        null,
+        449.4,
+        null,
+        null,
+        null,
+        382.26
+      ]
+    },
+    {
+      "state": "drop-to-lower-wheel",
+      "first_frame": 283,
+      "first_player": {
+        "x": 478,
+        "y": 97,
+        "w": 20,
+        "h": 25
+      },
+      "last_frame": 306,
+      "last_player": {
+        "x": 502,
+        "y": 385,
+        "w": 10,
+        "h": 29
+      },
+      "first_wheel_centroids": [
+        null,
+        439.81,
+        null,
+        null,
+        null,
+        393.56
+      ]
+    },
+    {
+      "state": "landed-on-lower-wheel",
+      "first_frame": 307,
+      "first_player": {
+        "x": 508,
+        "y": 385,
+        "w": 10,
+        "h": 29
+      },
+      "last_frame": 361,
+      "last_player": {
+        "x": 800,
+        "y": 385,
+        "w": 11,
+        "h": 29
+      },
+      "first_wheel_centroids": [
+        null,
+        324.47,
+        null,
+        null,
+        null,
+        529.49
+      ]
+    },
+    {
+      "state": "lower-exit-approach",
+      "first_frame": 362,
+      "first_player": {
+        "x": 809,
+        "y": 385,
+        "w": 16,
+        "h": 29
+      },
+      "last_frame": 537,
+      "last_player": null,
+      "first_wheel_centroids": [
+        71.89,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "map_confirmed_by_visual_inspection": "poki11-5-upper-to-lower-transfer-final.png"
+}

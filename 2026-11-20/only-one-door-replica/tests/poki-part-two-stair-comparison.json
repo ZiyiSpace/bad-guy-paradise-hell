@@ -1,0 +1,336 @@
+{
+  "method": "Independently decoded frozen PNG blue masks vs current browser PNGs; native PNG nearest-resampled where indicated.",
+  "results": [
+    {
+      "case": "2-9-1-initial",
+      "source": "poki2-ninth1-low-return-progress-guard-1-spawn.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-1-initial-stair-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "exclusions": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          35
+        ],
+        [
+          60,
+          318,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-2-initial",
+      "source": "poki2-ninth2-independent-entry-native.png",
+      "source_size": [
+        2062,
+        1160
+      ],
+      "local": "2-9-2-initial-stair-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "exclusions": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          35
+        ],
+        [
+          852,
+          390,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-3-initial",
+      "source": "poki2-ninth3-right-aligned-top-2-stable-spawn.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-3-initial-stair-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "exclusions": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          35
+        ],
+        [
+          888,
+          246,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-4-initial",
+      "source": "poki2-ninth4-return-hurdle-route-1-stable-spawn.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-4-initial-stair-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "exclusions": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          35
+        ],
+        [
+          888,
+          354,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-5-initial",
+      "source": "poki2-ninth5-edge-saw-jump-2-stable-spawn.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-5-initial-stair-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "exclusions": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          35
+        ],
+        [
+          456,
+          66,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-1-left-teeth",
+      "source": "poki2-ninth1-low-return-progress-guard-29-descend-land-4.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-1-phase-25-stair-browser-main.png",
+      "region": [
+        138,
+        72,
+        150,
+        288
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-2-top-teeth",
+      "source": "poki2-ninth2-middle-gap-route-21-column-2-bottom.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-2-phase-42-stair-browser-main.png",
+      "region": [
+        210,
+        96,
+        282,
+        108
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-2-right-teeth",
+      "source": "poki2-ninth2-middle-gap-route-21-column-2-bottom.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-2-phase-42-stair-browser-main.png",
+      "region": [
+        642,
+        96,
+        714,
+        108
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-2-moved-low-tooth",
+      "source": "poki2-ninth2-middle-gap-route-21-column-2-bottom.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-2-phase-42-stair-browser-main.png",
+      "region": [
+        402,
+        420,
+        414,
+        432
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-1-roof-gap",
+      "source": "poki2-ninth1-low-return-progress-guard-17-central-gap-left-landing.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-1-phase-21-stair-browser-main.png",
+      "region": [
+        246,
+        72,
+        714,
+        108
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-3-shifted-top",
+      "source": "poki2-ninth3-right-aligned-top-18-moved-top-land.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-3-phase-19-stair-browser-main.png",
+      "region": [
+        300,
+        108,
+        546,
+        114
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-4-raised-hurdle",
+      "source": "poki2-ninth4-return-hurdle-route-39-raised-return-block-cleared.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-4-phase-43-stair-browser-main.png",
+      "region": [
+        750,
+        72,
+        786,
+        108
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    },
+    {
+      "case": "2-9-4-left-wall",
+      "source": "poki2-ninth4-return-hurdle-route-39-raised-return-block-cleared.png",
+      "source_size": [
+        960,
+        540
+      ],
+      "local": "2-9-4-phase-43-stair-browser-main.png",
+      "region": [
+        0,
+        144,
+        438,
+        396
+      ],
+      "exclusions": [],
+      "solid_mask_differences": 0,
+      "sample": []
+    }
+  ],
+  "exact_1_to_1": false,
+  "limits": "Selected geometry only; no exact collision, trap time, native full RGB, HUD/door/actor or phone claim."
+}

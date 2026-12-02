@@ -1,0 +1,27 @@
+{
+  "result": [
+    {
+      "hz": 30,
+      "status": "won",
+      "phase": 13,
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "phase": 13,
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "phase": 13,
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "first shaft",
+    "raised exit side spike"
+  ],
+  "referenceComplete": false
+}

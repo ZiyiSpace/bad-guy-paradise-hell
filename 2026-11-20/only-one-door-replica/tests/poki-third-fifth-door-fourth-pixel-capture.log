@@ -1,0 +1,7 @@
+{ case: 'initial', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-4-controlled-initial.png', sourceFrame: 1, method: 'current renderer at source pixel geometry; timing checked separately' }
+{ case: 'raised', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-4-controlled-raised.png', sourceFrame: 12, method: 'current renderer at source pixel geometry; timing checked separately' }
+{ case: 'pressed', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-4-controlled-pressed.png', sourceFrame: 48, method: 'current renderer at source pixel geometry; timing checked separately' }
+{ case: 'right-raised', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-4-controlled-right-raised.png', sourceFrame: 72, method: 'current renderer at source pixel geometry; timing checked separately' }
+{ case: 'left-pressed', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-4-controlled-left-pressed.png', sourceFrame: 120, method: 'current renderer at source pixel geometry; timing checked separately' }
+{ case: 'exit-step', file: '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-5-4-controlled-exit-step.png', sourceFrame: 192, method: 'current renderer at source pixel geometry; timing checked separately' }
+

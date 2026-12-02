@@ -1,0 +1,86 @@
+{
+  "method": "Measured RGB and static ground/ledge mask comparison of actual current-browser PNGs.",
+  "results": [
+    {
+      "id": "2-1-1",
+      "source": "poki2-1-1-initial-0-initial.png",
+      "local": "2-1-1-balls-start.png",
+      "static_ground_mask_iou": 1.0,
+      "source_palette_pixels": {
+        "background": 227142,
+        "solid": 285912
+      },
+      "local_palette_pixels": {
+        "background": 227688,
+        "solid": 289612
+      },
+      "full_frame_exact_match": false
+    },
+    {
+      "id": "2-1-2",
+      "source": "poki2-1-2-earlier-cycle-window-route-0-initial.png",
+      "local": "2-1-2-balls-start.png",
+      "static_ground_mask_iou": 1.0,
+      "source_palette_pixels": {
+        "background": 350379,
+        "solid": 161748
+      },
+      "local_palette_pixels": {
+        "background": 353840,
+        "solid": 162368
+      },
+      "full_frame_exact_match": false
+    },
+    {
+      "id": "2-1-3",
+      "source": "poki2-1-3-direct-run-negative-1-initial.png",
+      "local": "2-1-3-balls-start.png",
+      "static_ground_mask_iou": 1.0,
+      "source_palette_pixels": {
+        "background": 323874,
+        "solid": 188514
+      },
+      "local_palette_pixels": {
+        "background": 326648,
+        "solid": 189364
+      },
+      "full_frame_exact_match": false
+    },
+    {
+      "id": "2-1-4",
+      "source": "poki2-1-4-direct-run-probe-0-initial.png",
+      "local": "2-1-4-balls-start.png",
+      "static_ground_mask_iou": 1.0,
+      "source_palette_pixels": {
+        "background": 325602,
+        "solid": 185769
+      },
+      "local_palette_pixels": {
+        "background": 328240,
+        "solid": 187576
+      },
+      "full_frame_exact_match": false
+    },
+    {
+      "id": "2-1-5",
+      "source": "poki2-1-5-five-circles-rising-jumps-main-route-0-initial.png",
+      "local": "2-1-5-balls-start.png",
+      "static_ground_mask_iou": 1.0,
+      "source_palette_pixels": {
+        "background": 398133,
+        "solid": 114057
+      },
+      "local_palette_pixels": {
+        "background": 402180,
+        "solid": 113440
+      },
+      "full_frame_exact_match": false
+    }
+  ],
+  "ready_for_1_to_1": false,
+  "limitations": [
+    "Circle phase, source retry/spawn animation and HUD are not synchronized.",
+    "First-stage follower is a playable approximation and is not promoted.",
+    "Motion functions, support collider shape, small-spike collider and pixel tooth pattern remain inferred."
+  ]
+}

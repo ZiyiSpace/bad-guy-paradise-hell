@@ -1,0 +1,6 @@
+{ id: '1-9-1', end: 'won', completed: true, buttons: [ 'tall-button', 'short-button', 'giant-button' ] }
+{ id: '1-9-2', end: 'won', completed: true, buttons: [ 'grow-left', 'tiny-ceiling' ] }
+{ id: '1-9-3', end: 'won', completed: true, buttons: [ 'narrow-top', 'wide-bottom', 'restore-top' ] }
+{ id: '1-9-4', end: 'won', completed: true, buttons: [ 'wide-first', 'wide-second' ] }
+{ id: '1-9-5', end: 'won', completed: true, buttons: [ 'small-entry', 'middle-top', 'left-top', 'right-top' ] }
+

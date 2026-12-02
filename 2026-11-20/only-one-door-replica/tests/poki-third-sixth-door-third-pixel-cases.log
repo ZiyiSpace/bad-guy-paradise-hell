@@ -1,0 +1,166 @@
+[
+  {
+    "name": "initial",
+    "frame": 1,
+    "source": "poki3-sixth-door-third-native-r6-block-exit-0-entry.png",
+    "rects": {
+      "moving-floor": [
+        0,
+        324,
+        174,
+        36
+      ]
+    }
+  },
+  {
+    "name": "moving",
+    "frame": 24,
+    "source": "poki3-sixth-door-third-native-r6-block-exit-3-frame-24.png",
+    "rects": {
+      "moving-floor": [
+        6,
+        324,
+        216,
+        36
+      ]
+    }
+  },
+  {
+    "name": "front-raised",
+    "frame": 108,
+    "source": "poki3-sixth-door-third-native-r6-block-exit-11-frame-108.png",
+    "rects": {
+      "moving-floor": [
+        177,
+        324,
+        180,
+        36
+      ],
+      "front-bump": [
+        357,
+        288,
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "name": "front-retreat",
+    "frame": 144,
+    "source": "poki3-sixth-door-third-native-r6-block-exit-22-frame-144.png",
+    "rects": {
+      "moving-floor": [
+        256,
+        324,
+        179,
+        36
+      ],
+      "front-bump": [
+        63,
+        288,
+        35,
+        37
+      ]
+    }
+  },
+  {
+    "name": "split",
+    "frame": 180,
+    "source": "poki3-sixth-door-third-native-r6-block-exit-25-frame-180.png",
+    "rects": {
+      "moving-floor": [
+        330,
+        324,
+        71,
+        36
+      ],
+      "right-pad": [
+        438,
+        324,
+        71,
+        36
+      ]
+    }
+  },
+  {
+    "name": "rear-raised",
+    "frame": 276,
+    "source": "poki3-sixth-door-third-native-r6-block-exit-33-frame-276.png",
+    "rects": {
+      "tail-pad": [
+        566,
+        324,
+        36,
+        36
+      ],
+      "right-pad": [
+        638,
+        324,
+        72,
+        36
+      ],
+      "rear-bump": [
+        530,
+        288,
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "name": "rear-rushing",
+    "frame": 300,
+    "source": "poki3-sixth-door-third-native-r6-block-exit-37-frame-300.png",
+    "rects": {
+      "tail-pad": [
+        616,
+        324,
+        36,
+        36
+      ],
+      "right-pad": [
+        688,
+        324,
+        72,
+        36
+      ],
+      "rear-bump": [
+        789,
+        288,
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "name": "final-fall",
+    "frame": 324,
+    "source": "poki3-sixth-door-third-native-r6-block-exit-41-frame-324.png",
+    "rects": {
+      "last-pad": [
+        776,
+        324,
+        36,
+        36
+      ],
+      "right-pad": [
+        734,
+        346,
+        37,
+        36
+      ],
+      "tail-pad": [
+        647,
+        403,
+        36,
+        35
+      ],
+      "exit-column": [
+        895,
+        324,
+        36,
+        36
+      ]
+    }
+  }
+]

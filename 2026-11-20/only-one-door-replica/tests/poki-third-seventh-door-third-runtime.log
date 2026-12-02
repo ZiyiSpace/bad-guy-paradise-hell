@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "time": 6.825000000000129,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.5666666666666671,
+          "x": 216.6111111111106,
+          "y": 318.38888888888937,
+          "status": "playing",
+          "balls": []
+        },
+        {
+          "phase": 1,
+          "time": 1.1249999999999984,
+          "x": 107.65277777777779,
+          "y": 403,
+          "status": "playing",
+          "balls": []
+        },
+        {
+          "phase": 2,
+          "time": 3.62499999999999,
+          "x": 101.2638888888889,
+          "y": 403,
+          "status": "playing",
+          "balls": []
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "time": 6.825000000000129,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.5666666666666671,
+          "x": 216.6111111111106,
+          "y": 318.38888888888937,
+          "status": "playing",
+          "balls": []
+        },
+        {
+          "phase": 1,
+          "time": 1.1249999999999984,
+          "x": 107.65277777777779,
+          "y": 403,
+          "status": "playing",
+          "balls": []
+        },
+        {
+          "phase": 2,
+          "time": 3.62499999999999,
+          "x": 101.2638888888889,
+          "y": 403,
+          "status": "playing",
+          "balls": []
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "time": 6.825000000000129,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.5666666666666671,
+          "x": 216.6111111111106,
+          "y": 318.38888888888937,
+          "status": "playing",
+          "balls": []
+        },
+        {
+          "phase": 1,
+          "time": 1.1249999999999984,
+          "x": 107.65277777777779,
+          "y": 403,
+          "status": "playing",
+          "balls": []
+        },
+        {
+          "phase": 2,
+          "time": 3.62499999999999,
+          "x": 101.2638888888889,
+          "y": 403,
+          "status": "playing",
+          "balls": []
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "comparisons": [
+    {
+      "route": "constant right",
+      "status": "dead",
+      "x": 343.27777777777806
+    },
+    {
+      "route": "entrance idle then right",
+      "status": "dead"
+    },
+    {
+      "route": "bait and retreat",
+      "status": "won"
+    }
+  ],
+  "exactMotionVerified": false
+}

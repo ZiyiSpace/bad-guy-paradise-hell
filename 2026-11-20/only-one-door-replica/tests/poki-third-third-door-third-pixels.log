@@ -1,0 +1,33 @@
+[
+  {
+    "case": "initial",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-third-door/poki3-third-door-third-native-r6-double-drop-0-entry.png",
+    "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-3-3-measured-native-start.png",
+    "compared": 491988,
+    "exact": 491988,
+    "different": 0,
+    "difference_bounds": null,
+    "excluded": "HUD, doorway, visible actor plus12px margin",
+    "referenceComplete": false
+  },
+  {
+    "case": "first-field",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-third-door/poki3-third-door-third-native-r6-double-drop-35-frame-120.png",
+    "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-3-3-measured-native-room-final.png",
+    "compared": 490764,
+    "exact": 490451,
+    "different": 313,
+    "difference_bounds": [
+      786,
+      95,
+      886,
+      143
+    ],
+    "excluded": "HUD, doorway, visible actor plus12px margin",
+    "referenceComplete": false
+  }
+]
+Traceback (most recent call last):
+  File "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-third-third-door-third-pixels.py", line 45, in <module>
+    assert all(item['different'] == 0 for item in report)
+AssertionError

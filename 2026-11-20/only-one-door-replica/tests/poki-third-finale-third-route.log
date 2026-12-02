@@ -1,0 +1,121 @@
+{
+  "hz": 30,
+  "status": "dead",
+  "phase": 3,
+  "cause": "saw",
+  "player": {
+    "x": 492,
+    "y": 118.5,
+    "w": 12,
+    "h": 29,
+    "vx": -180,
+    "vy": 60,
+    "onGround": false,
+    "groundId": null,
+    "face": -1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 2.724999999999993,
+    "landT": 0,
+    "size": "normal"
+  },
+  "saws": [
+    {
+      "id": "falling-ball",
+      "x": 536.75390625,
+      "y": 110.23284300456861
+    },
+    {
+      "id": "bottom-gear",
+      "x": 1998,
+      "y": 396
+    },
+    {
+      "id": "ring-0",
+      "x": 679.8124493564856,
+      "y": 332.3454562217454
+    },
+    {
+      "id": "ring-1",
+      "x": 661.5570900531736,
+      "y": 251.72687979430412
+    },
+    {
+      "id": "ring-2",
+      "x": 705.6545437782545,
+      "y": 181.8124493564856
+    },
+    {
+      "id": "ring-3",
+      "x": 856.1875506435144,
+      "y": 207.65454377825455
+    },
+    {
+      "id": "ring-4",
+      "x": 874.4429099468264,
+      "y": 288.2731202056959
+    },
+    {
+      "id": "ring-5",
+      "x": 830.3454562217455,
+      "y": 358.1875506435144
+    }
+  ],
+  "events": [
+    {
+      "fired": true,
+      "at": 0.40833333333333377
+    },
+    {
+      "fired": true,
+      "at": 0.9083333333333325
+    },
+    {
+      "fired": true,
+      "at": 2.2749999999999946
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.8249999999999995,
+      "x": 220.5,
+      "y": 295,
+      "ground": "entry-floor",
+      "status": "playing"
+    },
+    {
+      "phase": 1,
+      "time": 1.716666666666663,
+      "x": 381,
+      "y": 282.25,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 2,
+      "time": 2.4583333333333273,
+      "x": 514.5,
+      "y": 164.5,
+      "ground": "approach-slope",
+      "status": "playing"
+    }
+  ]
+}

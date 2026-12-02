@@ -1,0 +1,83 @@
+[
+  {
+    "case": "initial",
+    "compared": 497037,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "sinking",
+    "compared": 495337,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "moving",
+    "compared": 495344,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "first-roof-down",
+    "compared": 495337,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "middle-roof-down",
+    "compared": 495291,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "gap-open",
+    "compared": 495344,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "gap-closing",
+    "compared": 495344,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "exit-rising",
+    "compared": 495302,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "exit-ready",
+    "compared": 495302,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  }
+]

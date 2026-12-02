@@ -1,0 +1,22 @@
+[
+  {
+    "case": "initial",
+    "compared": 491449,
+    "exact": 491449,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "full-width floor, initial tooth silhouettes, opened full-depth pit and moved fourth field at lower turnaround",
+    "referenceComplete": false
+  },
+  {
+    "case": "pit-open",
+    "compared": 490514,
+    "exact": 490514,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "full-width floor, initial tooth silhouettes, opened full-depth pit and moved fourth field at lower turnaround",
+    "referenceComplete": false
+  }
+]

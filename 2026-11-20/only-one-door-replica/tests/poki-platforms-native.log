@@ -1,0 +1,9 @@
+Error: JavaScript evaluation failed at line 0, column 0: TypeError: Cannot read properties of null (reading 'x')
+    at <anonymous>:1:115
+    at __egoWaitForFunction (<anonymous>:1:126)
+    at <anonymous>:1:178; expression: (async function __egoWaitForFunction() { return { matched: Boolean(await (() => __OOD__.runtime.findById('tongue').x === 750)()), url: location.href, title: ...
+    at runtimeValue (file:////[eval1]:9354:15)
+    at file:////[eval1]:20157:39
+    at async file:////[eval1]:17798:28
+
+ego's nodejs process exited with code 1.

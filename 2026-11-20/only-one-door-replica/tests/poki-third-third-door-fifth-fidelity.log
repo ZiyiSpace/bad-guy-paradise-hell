@@ -1,0 +1,158 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "trace": [
+        {
+          "time": 0.008333333333333333,
+          "ground": "middle-floor",
+          "x": 474,
+          "y": 223
+        },
+        {
+          "time": 0.016666666666666666,
+          "ground": null,
+          "x": 474,
+          "y": 216.47222222222223
+        },
+        {
+          "time": 0.21666666666666665,
+          "ground": "middle-floor",
+          "x": 474,
+          "y": 223
+        },
+        {
+          "time": 2.7166666666666597,
+          "ground": null,
+          "x": 198,
+          "y": 223.55555555555554
+        },
+        {
+          "time": 2.8833333333333258,
+          "ground": "lower-floor",
+          "x": 198,
+          "y": 331
+        },
+        {
+          "time": 4.116666666666661,
+          "ground": null,
+          "x": 760.25,
+          "y": 331.55555555555554
+        },
+        {
+          "time": 4.241666666666667,
+          "ground": "right-lift",
+          "x": 774,
+          "y": 403
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "trace": [
+        {
+          "time": 0.008333333333333333,
+          "ground": "middle-floor",
+          "x": 474,
+          "y": 223
+        },
+        {
+          "time": 0.016666666666666666,
+          "ground": null,
+          "x": 474,
+          "y": 216.47222222222223
+        },
+        {
+          "time": 0.21666666666666665,
+          "ground": "middle-floor",
+          "x": 474,
+          "y": 223
+        },
+        {
+          "time": 2.7166666666666597,
+          "ground": null,
+          "x": 198,
+          "y": 223.55555555555554
+        },
+        {
+          "time": 2.8833333333333258,
+          "ground": "lower-floor",
+          "x": 198,
+          "y": 331
+        },
+        {
+          "time": 4.116666666666661,
+          "ground": null,
+          "x": 760.25,
+          "y": 331.55555555555554
+        },
+        {
+          "time": 4.241666666666667,
+          "ground": "right-lift",
+          "x": 774,
+          "y": 403
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "trace": [
+        {
+          "time": 0.008333333333333333,
+          "ground": "middle-floor",
+          "x": 474,
+          "y": 223
+        },
+        {
+          "time": 0.016666666666666666,
+          "ground": null,
+          "x": 474,
+          "y": 216.47222222222223
+        },
+        {
+          "time": 0.21666666666666665,
+          "ground": "middle-floor",
+          "x": 474,
+          "y": 223
+        },
+        {
+          "time": 2.7166666666666597,
+          "ground": null,
+          "x": 198,
+          "y": 223.55555555555554
+        },
+        {
+          "time": 2.8833333333333258,
+          "ground": "lower-floor",
+          "x": 198,
+          "y": 331
+        },
+        {
+          "time": 4.116666666666661,
+          "ground": null,
+          "x": 760.25,
+          "y": 331.55555555555554
+        },
+        {
+          "time": 4.241666666666667,
+          "ground": "right-lift",
+          "x": 774,
+          "y": 403
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "native-source right input dies",
+    "no jump leaves room unchanged",
+    "ordinary saw kills on the same route"
+  ],
+  "comparison": "solid hub contact transports actor; no scripted actor coordinates",
+  "referenceComplete": false
+}

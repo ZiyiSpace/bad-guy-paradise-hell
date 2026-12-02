@@ -1,0 +1,364 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 16.69166666666636,
+  "phase": 11,
+  "player": {
+    "x": 95.25,
+    "y": 367,
+    "w": 12,
+    "h": 29,
+    "vx": -180,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "bottom-floor",
+    "face": -1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 2.1416666666666617,
+    "landT": 0,
+    "size": "normal"
+  },
+  "level": "3-9-1",
+  "trace": [
+    {
+      "phase": 0,
+      "time": 1.2416666666666647,
+      "player": {
+        "x": 300.75,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "upper-ledge",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 1.2416666666666647,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 1,
+      "time": 2.474999999999994,
+      "player": {
+        "x": 315,
+        "y": 166.3375,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": -85.5,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 2,
+      "time": 4.174999999999997,
+      "player": {
+        "x": 620.25,
+        "y": 68.875,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 315,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": true,
+        "flightGravity": 0,
+        "runT": 1.6999999999999964,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 3,
+      "time": 5.658333333333404,
+      "player": {
+        "x": 887.25,
+        "y": 213.25,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 300,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 3.1833333333333247,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 4,
+      "time": 6.016666666666755,
+      "player": {
+        "x": 901.5,
+        "y": 367,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "bottom-floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 5,
+      "time": 7.708333333333506,
+      "player": {
+        "x": 597.75,
+        "y": 256,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": true,
+        "flightGravity": 0,
+        "runT": 1.691666666666663,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 6,
+      "time": 10.533333333333376,
+      "player": {
+        "x": 583.5,
+        "y": 340.1875,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": -97.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 7,
+      "time": 11.033333333333347,
+      "player": {
+        "x": 494.25,
+        "y": 268.5625,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -187.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 0.5000000000000007,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 8,
+      "time": 12.358333333333272,
+      "player": {
+        "x": 480,
+        "y": 362.875,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 450,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": true,
+        "flightGravity": 0,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 9,
+      "time": 14.549999999999814,
+      "player": {
+        "x": 480,
+        "y": 339.3625,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": -99,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal"
+      }
+    },
+    {
+      "phase": 10,
+      "time": 16.091666666666395,
+      "player": {
+        "x": 203.25,
+        "y": 264.25,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 165,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": true,
+        "flightGravity": 0,
+        "runT": 1.5416666666666636,
+        "landT": 0,
+        "size": "normal"
+      }
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    }
+  ],
+  "images": [
+    {
+      "phase": 0,
+      "file": "3-9-1-native-route-1795815662890-phase-0.png"
+    },
+    {
+      "phase": 1,
+      "file": "3-9-1-native-route-1795815662890-phase-1.png"
+    },
+    {
+      "phase": 2,
+      "file": "3-9-1-native-route-1795815662890-phase-2.png"
+    },
+    {
+      "phase": 3,
+      "file": "3-9-1-native-route-1795815662890-phase-3.png"
+    },
+    {
+      "phase": 4,
+      "file": "3-9-1-native-route-1795815662890-phase-4.png"
+    },
+    {
+      "phase": 5,
+      "file": "3-9-1-native-route-1795815662890-phase-5.png"
+    },
+    {
+      "phase": 6,
+      "file": "3-9-1-native-route-1795815662890-phase-6.png"
+    },
+    {
+      "phase": 7,
+      "file": "3-9-1-native-route-1795815662890-phase-7.png"
+    },
+    {
+      "phase": 8,
+      "file": "3-9-1-native-route-1795815662890-phase-8.png"
+    },
+    {
+      "phase": 9,
+      "file": "3-9-1-native-route-1795815662890-phase-9.png"
+    },
+    {
+      "phase": 10,
+      "file": "3-9-1-native-route-1795815662890-phase-10.png"
+    }
+  ],
+  "method": "Actual local animation loop and trusted native keyboard. No manual runtime steps or world mutation after normal level selection.",
+  "finalImage": "3-9-1-native-route-1795815662890-end.png"
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "Guide candidate, native source verification pending.",
+  "routes": [
+    {
+      "hz": 30,
+      "won": true,
+      "reset": true
+    },
+    {
+      "hz": 60,
+      "won": true,
+      "reset": true
+    },
+    {
+      "hz": 120,
+      "won": true,
+      "reset": true
+    }
+  ],
+  "comparison": {
+    "unsafeCenterDies": true,
+    "missedButtonDies": true,
+    "earlyButtonRemainsClear": true
+  }
+}

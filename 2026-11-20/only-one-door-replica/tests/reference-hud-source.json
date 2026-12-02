@@ -1,0 +1,56 @@
+[
+  {
+    "style": "warm",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-first/source-entry.png",
+    "sha256": "a019975e965e23ad960ab72abce2f8267f011044f5332cfdef10ed8e130ab8fb",
+    "boxes": [
+      [
+        18,
+        18,
+        16,
+        43
+      ],
+      [
+        45,
+        18,
+        16,
+        43
+      ],
+      [
+        79,
+        18,
+        42,
+        43
+      ]
+    ],
+    "bands": 31,
+    "method": "Visible screenshot colors within the measured control boxes, quantized to their dominant palette."
+  },
+  {
+    "style": "purple",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/part-two-first-door-raw/poki2-1-4-return-jump-second-door-cycle-route-0-initial.png",
+    "sha256": "11fa89f4ed41df9b8e78ae5fcc3f33df0374988547cefd0038f6825f8d2a8563",
+    "boxes": [
+      [
+        18,
+        18,
+        15,
+        42
+      ],
+      [
+        45,
+        18,
+        15,
+        42
+      ],
+      [
+        78,
+        18,
+        42,
+        42
+      ]
+    ],
+    "bands": 25,
+    "method": "Visible screenshot colors within the measured control boxes, quantized to their dominant palette."
+  }
+]

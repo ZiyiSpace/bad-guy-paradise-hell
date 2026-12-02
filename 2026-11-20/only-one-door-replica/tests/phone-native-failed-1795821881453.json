@@ -1,0 +1,259 @@
+{
+  "error": "Error: Phone condition failed: native touch wins first room {\"label\":\"native touch wins first room\",\"id\":\"1-1-1\",\"status\":\"playing\",\"statusT\":8.758333333333477,\"player\":{\"x\":846,\"y\":331,\"onGround\":true},\"input\":{\"left\":false,\"right\":true,\"jump\":false},\"active\":[\"right\"]}",
+  "results": [
+    {
+      "reached": true,
+      "label": "ready",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 0.075,
+      "player": {
+        "x": 150,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "reached": true,
+      "label": "direct walk dies",
+      "id": "1-1-1",
+      "status": "dead",
+      "statusT": 0,
+      "player": {
+        "x": 679.6111111111113,
+        "y": 603.2222222222223,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "reached": true,
+      "label": "retry delay",
+      "id": "1-1-1",
+      "status": "dead",
+      "statusT": 0.7166666666666666,
+      "player": {
+        "x": 679.6111111111113,
+        "y": 603.2222222222223,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "label": "touch retry",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 0.275,
+      "player": {
+        "x": 150,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "reached": true,
+      "label": "ready after retry",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 0.33333333333333354,
+      "player": {
+        "x": 150,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": false,
+        "jump": false
+      },
+      "active": []
+    },
+    {
+      "reached": true,
+      "label": "approach pit",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 1.5416666666666636,
+      "player": {
+        "x": 613.6111111111111,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "reached": true,
+      "label": "cross pit with two fingers",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 1.6833333333333298,
+      "player": {
+        "x": 670.2777777777784,
+        "y": 290.01388888888886,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": true
+      },
+      "active": [
+        "right",
+        "jump"
+      ]
+    },
+    {
+      "label": "two fingers held",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 1.6833333333333298,
+      "player": {
+        "x": 670.2777777777784,
+        "y": 290.01388888888886,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": true
+      },
+      "active": [
+        "right",
+        "jump"
+      ]
+    },
+    {
+      "label": "jump finger released",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 1.716666666666663,
+      "player": {
+        "x": 683.6111111111119,
+        "y": 284.9583333333333,
+        "onGround": false
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    },
+    {
+      "reached": false,
+      "label": "native touch wins first room",
+      "id": "1-1-1",
+      "status": "playing",
+      "statusT": 8.758333333333477,
+      "player": {
+        "x": 846,
+        "y": 331,
+        "onGround": true
+      },
+      "input": {
+        "left": false,
+        "right": true,
+        "jump": false
+      },
+      "active": [
+        "right"
+      ]
+    }
+  ],
+  "state": {
+    "label": "failed",
+    "id": "1-1-1",
+    "status": "playing",
+    "statusT": 8.758333333333477,
+    "player": {
+      "x": 846,
+      "y": 331,
+      "onGround": true
+    },
+    "input": {
+      "left": false,
+      "right": true,
+      "jump": false
+    },
+    "active": [
+      "right"
+    ]
+  },
+  "audit": [
+    {
+      "type": "pointerdown",
+      "pointerId": 6,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 6,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerdown",
+      "pointerId": 7,
+      "trusted": true,
+      "target": "jump"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 7,
+      "trusted": true,
+      "target": "jump"
+    },
+    {
+      "type": "pointerdown",
+      "pointerId": 8,
+      "trusted": true,
+      "target": "right"
+    },
+    {
+      "type": "pointerdown",
+      "pointerId": 9,
+      "trusted": true,
+      "target": "jump"
+    },
+    {
+      "type": "pointerup",
+      "pointerId": 9,
+      "trusted": true,
+      "target": "jump"
+    }
+  ]
+}

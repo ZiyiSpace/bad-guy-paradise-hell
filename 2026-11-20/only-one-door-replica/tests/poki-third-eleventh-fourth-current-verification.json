@@ -1,0 +1,725 @@
+{
+  "source": "Visible guide beam216..252, triple teeth36px, two wheels and moving door; runtime comparisons and native input are separate evidence.",
+  "rates": [
+    {
+      "hz": 30,
+      "time": 16.16666666666663,
+      "flips": 10,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.06666666666666667,
+          "x": 774,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 1,
+          "time": 1.3000000000000007,
+          "x": 552,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 2,
+          "time": 1.3666666666666676,
+          "x": 540,
+          "y": 214.08333333333334,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 3,
+          "time": 3.3999999999999977,
+          "x": 174,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 4,
+          "time": 4.866666666666659,
+          "x": 438,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 5,
+          "time": 4.933333333333326,
+          "x": 450,
+          "y": 224.91666666666666,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 6,
+          "time": 5.366666666666657,
+          "x": 528,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 7,
+          "time": 5.433333333333324,
+          "x": 540,
+          "y": 214.08333333333334,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 8,
+          "time": 6.799999999999986,
+          "x": 786,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 9,
+          "time": 7.833333333333315,
+          "x": 600,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 10,
+          "time": 7.899999999999982,
+          "x": 588,
+          "y": 224.91666666666666,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 11,
+          "time": 8.899999999999979,
+          "x": 408,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 12,
+          "time": 8.966666666666645,
+          "x": 396,
+          "y": 214.08333333333334,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 13,
+          "time": 9.233333333333311,
+          "x": 348,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 14,
+          "time": 9.299999999999978,
+          "x": 336,
+          "y": 224.91666666666666,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 15,
+          "time": 10.199999999999974,
+          "x": 174,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 16,
+          "time": 11.733333333333302,
+          "x": 450,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 17,
+          "time": 11.799999999999969,
+          "x": 462,
+          "y": 214.08333333333334,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 18,
+          "time": 12.099999999999968,
+          "x": 516,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 19,
+          "time": 12.166666666666634,
+          "x": 528,
+          "y": 224.91666666666666,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 20,
+          "time": 12.599999999999966,
+          "x": 606,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 21,
+          "time": 12.666666666666632,
+          "x": 618,
+          "y": 214.08333333333334,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 22,
+          "time": 13.599999999999962,
+          "x": 786,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 23,
+          "time": 14.699999999999958,
+          "x": 588,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 24,
+          "time": 14.766666666666625,
+          "x": 576,
+          "y": 224.91666666666666,
+          "gravity": 1,
+          "ground": null
+        }
+      ]
+    },
+    {
+      "hz": 60,
+      "time": 16.300000000000356,
+      "flips": 10,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.05,
+          "x": 774,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 1,
+          "time": 1.2833333333333337,
+          "x": 552,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 2,
+          "time": 1.3333333333333335,
+          "x": 543,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 3,
+          "time": 3.383333333333326,
+          "x": 174,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 4,
+          "time": 4.866666666666655,
+          "x": 438,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 5,
+          "time": 4.9166666666666545,
+          "x": 447,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 6,
+          "time": 5.366666666666653,
+          "x": 528,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 7,
+          "time": 5.416666666666653,
+          "x": 537,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 8,
+          "time": 6.799999999999981,
+          "x": 786,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 9,
+          "time": 7.849999999999977,
+          "x": 600,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 10,
+          "time": 7.899999999999977,
+          "x": 591,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 11,
+          "time": 8.91666666666669,
+          "x": 408,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 12,
+          "time": 8.966666666666692,
+          "x": 399,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 13,
+          "time": 9.250000000000039,
+          "x": 348,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 14,
+          "time": 9.300000000000042,
+          "x": 339,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 15,
+          "time": 10.216666666666754,
+          "x": 174,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 16,
+          "time": 11.766666666666831,
+          "x": 450,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 17,
+          "time": 11.816666666666833,
+          "x": 459,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 18,
+          "time": 12.133333333333516,
+          "x": 516,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 19,
+          "time": 12.183333333333518,
+          "x": 525,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 20,
+          "time": 12.63333333333354,
+          "x": 606,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 21,
+          "time": 12.683333333333543,
+          "x": 615,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 22,
+          "time": 13.63333333333359,
+          "x": 786,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 23,
+          "time": 14.750000000000313,
+          "x": 588,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 24,
+          "time": 14.800000000000315,
+          "x": 579,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        }
+      ]
+    },
+    {
+      "hz": 120,
+      "time": 16.42499999999971,
+      "flips": 10,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.049999999999999996,
+          "x": 774,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 1,
+          "time": 1.2916666666666645,
+          "x": 551.25,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 2,
+          "time": 1.3416666666666643,
+          "x": 542.25,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 3,
+          "time": 3.3916666666666573,
+          "x": 173.25,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 4,
+          "time": 4.8916666666666995,
+          "x": 438.75,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 5,
+          "time": 4.941666666666702,
+          "x": 447.75,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 6,
+          "time": 5.391666666666724,
+          "x": 528.75,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 7,
+          "time": 5.441666666666727,
+          "x": 537.75,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 8,
+          "time": 6.825000000000129,
+          "x": 786.75,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 9,
+          "time": 7.891666666666849,
+          "x": 599.25,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 10,
+          "time": 7.941666666666851,
+          "x": 590.25,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 11,
+          "time": 8.958333333333465,
+          "x": 407.25,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 12,
+          "time": 9.008333333333463,
+          "x": 398.25,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 13,
+          "time": 9.29166666666678,
+          "x": 347.25,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 14,
+          "time": 9.341666666666777,
+          "x": 338.25,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 15,
+          "time": 10.258333333333391,
+          "x": 173.25,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 16,
+          "time": 11.824999999999969,
+          "x": 450.75,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 17,
+          "time": 11.874999999999966,
+          "x": 459.75,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 18,
+          "time": 12.191666666666615,
+          "x": 516.75,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 19,
+          "time": 12.241666666666612,
+          "x": 525.75,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        },
+        {
+          "phase": 20,
+          "time": 12.691666666666586,
+          "x": 606.75,
+          "y": 187,
+          "gravity": 1,
+          "ground": "beam"
+        },
+        {
+          "phase": 21,
+          "time": 12.741666666666584,
+          "x": 615.75,
+          "y": 207.3125,
+          "gravity": -1,
+          "ground": null
+        },
+        {
+          "phase": 22,
+          "time": 13.69166666666653,
+          "x": 786.75,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 23,
+          "time": 14.816666666666466,
+          "x": 588.75,
+          "y": 252,
+          "gravity": -1,
+          "ground": "beam"
+        },
+        {
+          "phase": 24,
+          "time": 14.866666666666463,
+          "x": 579.75,
+          "y": 231.6875,
+          "gravity": 1,
+          "ground": null
+        }
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "omitted": 2,
+      "status": "dead",
+      "cause": "spike",
+      "time": 1.6833333333333322
+    },
+    {
+      "omitted": 5,
+      "status": "dead",
+      "cause": "spike",
+      "time": 5.033333333333321
+    },
+    {
+      "omitted": 7,
+      "status": "dead",
+      "cause": "spike",
+      "time": 6.033333333333317
+    },
+    {
+      "omitted": 10,
+      "status": "dead",
+      "cause": "spike",
+      "time": 8.45
+    },
+    {
+      "omitted": 12,
+      "status": "dead",
+      "cause": "spike",
+      "time": 9.450000000000049
+    },
+    {
+      "omitted": 14,
+      "status": "dead",
+      "cause": "spike",
+      "time": 9.450000000000049
+    },
+    {
+      "omitted": 17,
+      "status": "dead",
+      "cause": "saw",
+      "time": 11.96666666666684
+    },
+    {
+      "omitted": 19,
+      "status": "dead",
+      "cause": "saw",
+      "time": 12.30000000000019
+    },
+    {
+      "omitted": 24,
+      "status": "playing",
+      "cause": "",
+      "time": 55.016666666664825
+    }
+  ],
+  "transit": [
+    {
+      "time": 0.03333333333333333,
+      "x": 771,
+      "y": 193.77083333333334,
+      "gravity": -1
+    },
+    {
+      "time": 0.05,
+      "x": 768,
+      "y": 200.54166666666666,
+      "gravity": -1
+    },
+    {
+      "time": 0.06666666666666667,
+      "x": 765,
+      "y": 207.3125,
+      "gravity": -1
+    },
+    {
+      "time": 0.08333333333333333,
+      "x": 762,
+      "y": 214.08333333333334,
+      "gravity": -1
+    },
+    {
+      "time": 0.09999999999999999,
+      "x": 759,
+      "y": 220.85416666666666,
+      "gravity": -1
+    },
+    {
+      "time": 0.11666666666666665,
+      "x": 756,
+      "y": 227.625,
+      "gravity": -1
+    }
+  ],
+  "thirdWaveWidths": [
+    180,
+    180
+  ],
+  "reset": "passed"
+}

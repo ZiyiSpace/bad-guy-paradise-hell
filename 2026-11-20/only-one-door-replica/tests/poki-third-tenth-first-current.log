@@ -1,0 +1,33 @@
+{
+  scope: 'Integrated guide reconstruction; not native source fidelity.',
+  routes: [
+    {
+      hz: 30,
+      won: true,
+      time: 9.133333333333312,
+      allTrapChanges: true,
+      reset: true
+    },
+    {
+      hz: 60,
+      won: true,
+      time: 9.183333333333369,
+      allTrapChanges: true,
+      reset: true
+    },
+    {
+      hz: 120,
+      won: true,
+      time: 9.250000000000115,
+      allTrapChanges: true,
+      reset: true
+    }
+  ],
+  comparison: {
+    continuousRightDiesOnThirdBody: true,
+    missingFinalJumpDiesOnFourthBody: true,
+    idleDoesNotTriggerTraps: true
+  },
+  correction: 'Initial534px right jump and630px return jump died at120Hz on falling contact with570..606 teeth. Start546px right/618px left, and final jump762px, preserving physics and hazards.',
+  pending: 'Native source actor rules, trap control, geometry, timing, full animation and physical phone.'
+}

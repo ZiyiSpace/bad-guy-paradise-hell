@@ -1,0 +1,49 @@
+{
+  "native": "poki-third-ninth-fourth-native-route-1795819823914.json",
+  "region": [
+    0,
+    120,
+    960,
+    420
+  ],
+  "cases": [
+    {
+      "name": "initial",
+      "source": "poki3-ninth4-lower-return-r2-1-target-0.png",
+      "local": "3-9-4-native-route-1795819823914-phase-0.png",
+      "sourceSolid": 172187,
+      "localSolid": 172187,
+      "differences": 0,
+      "differenceBounds": null
+    },
+    {
+      "name": "left-gap",
+      "source": "poki3-ninth4-lower-return-r2-14-target-4.png",
+      "local": "3-9-4-native-route-1795819823914-phase-4.png",
+      "sourceSolid": 174981,
+      "localSolid": 174981,
+      "differences": 0,
+      "differenceBounds": null
+    },
+    {
+      "name": "middle-gap",
+      "source": "poki3-ninth4-lower-return-r2-35-target-8.png",
+      "local": "3-9-4-native-route-1795819823914-phase-8.png",
+      "sourceSolid": 174983,
+      "localSolid": 174983,
+      "differences": 0,
+      "differenceBounds": null
+    },
+    {
+      "name": "returned-left-gap",
+      "source": "poki3-ninth4-lower-return-r2-83-target-17.png",
+      "local": "3-9-4-native-route-1795819823914-phase-17.png",
+      "sourceSolid": 174981,
+      "localSolid": 174981,
+      "differences": 0,
+      "differenceBounds": null
+    }
+  ],
+  "scope": "Actual solid pixels below roof, including shelf, teeth and moving door.",
+  "pending": "Roof motion, timing, full actor animation and phone."
+}

@@ -1,0 +1,106 @@
+{
+  "method": "Independent exact blue drawing-mask comparison of retained original and current browser PNGs.",
+  "results": [
+    {
+      "id": "2-8-1",
+      "source": "poki2-eighth1-pretrigger-bounce-0-initial.png",
+      "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/2-8-1-initial-bounce-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "excluded_hud_and_door": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          32
+        ],
+        [
+          850,
+          316,
+          52,
+          50
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "difference_sample": []
+    },
+    {
+      "id": "2-8-2",
+      "source": "poki2-eighth2-independent-entry-0-released-entry.png",
+      "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/2-8-2-initial-bounce-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "excluded_hud_and_door": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          32
+        ],
+        [
+          454,
+          26,
+          52,
+          52
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "difference_sample": []
+    },
+    {
+      "id": "2-8-3",
+      "source": "poki2-eighth3-middle-return-0-initial.png",
+      "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/2-8-3-initial-bounce-browser-main.png",
+      "region": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "excluded_hud_and_door": [
+        [
+          0,
+          0,
+          130,
+          70
+        ],
+        [
+          420,
+          0,
+          120,
+          32
+        ],
+        [
+          24,
+          354,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "difference_sample": []
+    }
+  ],
+  "ready_for_1_to_1": false,
+  "limits": "Initial solid pixels only; door/player contours, HUD, dynamic pixels and collision remain unverified."
+}

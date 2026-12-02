@@ -1,0 +1,33 @@
+{
+  "scope": "Browser mobile emulation with native trusted touch and keyboard input; physical phone is not verified.",
+  "baseline": "phone-native-baseline-844x390-1795821741302.json",
+  "landscape": "phone-native-verify-844x390-1795821925070.json",
+  "portrait": "phone-native-verify-390x844-1795821980553.json",
+  "keyboardRegression": "poki-third-ninth-fifth-native-route-1795822005428.json",
+  "gravityTouchRoute": "poki-third-ninth-fifth-native-touch-route-1795822253024.json",
+  "changes": [
+    "Keep the game canvas at 16:9 using its intrinsic proportions, including short landscape viewports.",
+    "Place touch controls outside the canvas, in side gutters on landscape and below the canvas on portrait.",
+    "Apply the ordinary retry-on-input rule to touch controls.",
+    "Track individual keyboard keys and touch pointers so releasing one input preserves the other."
+  ],
+  "results": [
+    "Direct walking still dies in the pit.",
+    "A fresh touch after the death delay restarts the same room.",
+    "Two-finger right plus jump wins 1-1-1 and transitions normally to 1-1-2.",
+    "Releasing jump preserves a held direction finger.",
+    "Releasing one of two fingers on the same direction control preserves the other.",
+    "Releasing a keyboard direction preserves a held touch direction.",
+    "Native touch cancellation clears pressed input and button appearance.",
+    "390x844 and 844x390 have no horizontal overflow and no control intersects the canvas.",
+    "Native keyboard 3-9-5 still wins in 11.55 seconds.",
+    "Native touch 3-9-5 wins in 11.55 seconds with 5 recorded trusted pointer events; final release follows the recorded result."
+  ],
+  "harnessCorrections": [
+    "Partial native touchEnd must name the released point; sending the remaining point releases the wrong finger.",
+    "The first room requires stopping over the door before landing; continuing right while airborne overshoots it.",
+    "In 3-9-5 the touch controller stops left at60 instead of42 to allow input release latency and friction. The 42 target overshoots to18 and falls; no game physics or world was changed to fit the touch route."
+  ],
+  "deviceInspection": "adb devices -l returns no attached Android devices. xcrun devicectl is unavailable, so iOS connection status remains unknown. No physical phone validation has been performed.",
+  "pending": "Physical iOS/Android verification, smaller mobile viewport coverage, and remaining mainline comparison."
+}

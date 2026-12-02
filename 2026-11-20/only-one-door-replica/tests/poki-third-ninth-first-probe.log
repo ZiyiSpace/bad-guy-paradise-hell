@@ -1,0 +1,165 @@
+{
+  "hz": 30,
+  "status": "won",
+  "cause": "",
+  "player": {
+    "x": 95.25,
+    "y": 367,
+    "w": 12,
+    "h": 29,
+    "vx": -180,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "bottom-floor",
+    "face": -1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 2.1666666666666616,
+    "landT": 0,
+    "size": "normal"
+  },
+  "trace": [
+    {
+      "phase": 0,
+      "time": 1.2416666666666647,
+      "x": 300.75,
+      "y": 187,
+      "ground": "upper-ledge",
+      "status": "playing"
+    },
+    {
+      "phase": 1,
+      "time": 2.474999999999994,
+      "x": 315,
+      "y": 166.3375,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 2,
+      "time": 4.174999999999997,
+      "x": 620.25,
+      "y": 68.875,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 3,
+      "time": 5.6500000000000705,
+      "x": 885.75,
+      "y": 210.75,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 4,
+      "time": 6.016666666666755,
+      "x": 900,
+      "y": 367,
+      "ground": "bottom-floor",
+      "status": "playing"
+    },
+    {
+      "phase": 5,
+      "time": 7.691666666666839,
+      "x": 599.25,
+      "y": 256,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 6,
+      "time": 10.51666666666671,
+      "x": 585,
+      "y": 341.8,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 7,
+      "time": 11.000000000000016,
+      "x": 498.75,
+      "y": 274.7375,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 8,
+      "time": 12.358333333333272,
+      "x": 484.5,
+      "y": 362.875,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 9,
+      "time": 14.524999999999816,
+      "x": 484.5,
+      "y": 341.8,
+      "ground": null,
+      "status": "playing"
+    },
+    {
+      "phase": 10,
+      "time": 16.058333333333064,
+      "x": 209.25,
+      "y": 259.5,
+      "ground": null,
+      "status": "playing"
+    }
+  ],
+  "spikes": [
+    {
+      "id": "upper-spikes",
+      "x": 390,
+      "y": 204,
+      "w": 180,
+      "h": 12,
+      "dir": "up",
+      "rise": 1,
+      "state": "up",
+      "enabled": true,
+      "lethal": true,
+      "visible": true,
+      "baseY": 204,
+      "collisionBox": null,
+      "collisionPixels": null,
+      "blink": null,
+      "motion": null
+    },
+    {
+      "id": "lower-spikes",
+      "x": 282,
+      "y": 384,
+      "w": 180,
+      "h": 12,
+      "dir": "up",
+      "rise": 1,
+      "state": "up",
+      "enabled": true,
+      "lethal": true,
+      "visible": true,
+      "baseY": 384,
+      "collisionBox": null,
+      "collisionPixels": null,
+      "blink": null,
+      "motion": {
+        "axis": "x",
+        "speed": 168,
+        "origin": 390,
+        "to": 282,
+        "target": 282,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0,
+        "acceleration": 0,
+        "maxSpeed": null
+      }
+    }
+  ]
+}

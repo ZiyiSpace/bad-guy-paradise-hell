@@ -1,0 +1,35 @@
+{
+  results: [
+    {
+      hz: 30,
+      synchronizedJump: true,
+      worldClockOnce: true,
+      sharedWheelOnce: true,
+      reset: true
+    },
+    {
+      hz: 60,
+      synchronizedJump: true,
+      worldClockOnce: true,
+      sharedWheelOnce: true,
+      reset: true
+    },
+    {
+      hz: 120,
+      synchronizedJump: true,
+      worldClockOnce: true,
+      sharedWheelOnce: true,
+      reset: true
+    }
+  ],
+  secondRound: {
+    independentCollision: true,
+    mirroredDirection: true,
+    mirroredInputEdge: true,
+    anyActorDeathBeforeDoor: true,
+    secondaryActorDoor: true,
+    secondarySharedTrigger: true
+  },
+  scope: 'Actual runtime fixtures validate shared world updates and independent physical bodies.',
+  pending: 'Native source tenth-room count, trap timing, death and completion rules.'
+}

@@ -1,0 +1,4 @@
+{ id: '2-8-4', variant: 'main', end: 'won', cause: '', time: 15.458333333333096, phase: 12, x: 456.37500000000006, y: 397.5, successor: undefined }
+{ id: '2-8-5', variant: 'main', end: 'won', cause: '', time: 8.00833333333352, phase: 18, x: 860.1749999999998, y: 402, successor: undefined }
+{ passed: true, mode: 'last-two-main', cases: 2 }
+

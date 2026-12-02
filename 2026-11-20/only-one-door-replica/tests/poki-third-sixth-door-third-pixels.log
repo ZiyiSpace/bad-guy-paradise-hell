@@ -1,0 +1,82 @@
+[
+  {
+    "case": "initial",
+    "compared": 491128,
+    "different": 0,
+    "bounds": null,
+    "scope": "platform growth, both push blocks, split pads and final falling pads",
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "moving",
+    "compared": 489271,
+    "different": 0,
+    "bounds": null,
+    "scope": "platform growth, both push blocks, split pads and final falling pads",
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "front-raised",
+    "compared": 489162,
+    "different": 0,
+    "bounds": null,
+    "scope": "platform growth, both push blocks, split pads and final falling pads",
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "front-retreat",
+    "compared": 489324,
+    "different": 0,
+    "bounds": null,
+    "scope": "platform growth, both push blocks, split pads and final falling pads",
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "split",
+    "compared": 489317,
+    "different": 0,
+    "bounds": null,
+    "scope": "platform growth, both push blocks, split pads and final falling pads",
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "rear-raised",
+    "compared": 489317,
+    "different": 0,
+    "bounds": null,
+    "scope": "platform growth, both push blocks, split pads and final falling pads",
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "rear-rushing",
+    "compared": 489271,
+    "different": 0,
+    "bounds": null,
+    "scope": "platform growth, both push blocks, split pads and final falling pads",
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "final-fall",
+    "compared": 491144,
+    "different": 0,
+    "bounds": null,
+    "scope": "platform growth, both push blocks, split pads and final falling pads",
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  }
+]

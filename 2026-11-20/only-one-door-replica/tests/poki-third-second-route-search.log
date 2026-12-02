@@ -1,0 +1,10 @@
+{ depth: 0, candidates: 4, furthest: 228.00000000000023 }
+{ depth: 15, candidates: 160, furthest: 405.7777777777775 }
+{ depth: 30, candidates: 160, furthest: 562.9444444444449 }
+{ depth: 45, candidates: 160, furthest: 736.2777777777802 }
+{
+  status: 'won',
+  time: 6.058333333333424,
+  phases: 18,
+  x: 780.3055555555584
+}

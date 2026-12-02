@@ -1,0 +1,116 @@
+{
+  phase: 0,
+  x: 164.66666666666765,
+  y: 79,
+  ground: 'upper-floor',
+  time: 0.783333333333333
+}
+{
+  phase: 1,
+  x: 164.66666666666765,
+  y: 79,
+  ground: 'upper-floor',
+  time: 1.0416666666666654
+}
+{
+  phase: 2,
+  x: 331.33333333333417,
+  y: 87.33333333333334,
+  ground: null,
+  time: 1.4583333333333306
+}
+{
+  phase: 3,
+  x: 331.33333333333417,
+  y: 187,
+  ground: 'lower-floor',
+  time: 1.5916666666666635
+}
+{
+  phase: 4,
+  x: 708.000000000002,
+  y: 187,
+  ground: 'lower-floor',
+  time: 2.533333333333327
+}
+{
+  phase: 5,
+  x: 708.000000000002,
+  y: 187,
+  ground: 'lower-floor',
+  time: 2.7916666666666594
+}
+{
+  phase: 6,
+  x: 238.00000000000125,
+  y: 187,
+  ground: 'lower-floor',
+  time: 3.9666666666666552
+}
+{
+  phase: 7,
+  x: 238.00000000000125,
+  y: 187,
+  ground: 'lower-floor',
+  time: 4.225
+}
+{
+  phase: 8,
+  x: 834.6666666666702,
+  y: 187,
+  ground: 'right-ladder-3',
+  time: 5.7166666666667405
+}
+{
+  phase: 9,
+  x: 834.6666666666702,
+  y: 79,
+  ground: 'right-ladder-0',
+  time: 6.141666666666762
+}
+{
+  phase: 10,
+  x: 834.6666666666702,
+  y: 79,
+  ground: 'right-ladder-0',
+  time: 9.150000000000121
+}
+{
+  phase: 11,
+  status: 'playing',
+  cause: '',
+  player: {
+    x: 834.6666666666702,
+    y: 79,
+    w: 12,
+    h: 29,
+    vx: 0,
+    vy: 0,
+    onGround: true,
+    groundId: 'right-ladder-0',
+    face: 1,
+    coyote: 0.095,
+    buffer: 0,
+    jumpCut: false,
+    flightGravity: 0,
+    runT: 0,
+    landT: 0,
+    size: 'normal'
+  },
+  events: [
+    [ true, 0.47500000000000064 ],
+    [ true, 1.5583333333333302 ],
+    [ false, undefined ],
+    [ false, undefined ],
+    [ true, 2.258333333333328 ],
+    [ false, undefined ],
+    [ true, 5.6833333333334055 ],
+    [ true, 6.075000000000092 ],
+    [ true, 6.38333333333344 ]
+  ],
+  sensors: [
+    [ 'upper-button', true ],
+    [ 'right-button', true ],
+    [ 'left-button', true ]
+  ]
+}

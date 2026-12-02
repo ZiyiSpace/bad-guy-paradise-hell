@@ -1,0 +1,241 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.783333333333333,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.033333333333332,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 2,
+          "time": 1.4499999999999973,
+          "x": 331.33333333333417,
+          "y": 87.33333333333334,
+          "ground": null
+        },
+        {
+          "phase": 3,
+          "time": 1.5833333333333302,
+          "x": 331.33333333333417,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 4,
+          "time": 2.5249999999999937,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 5,
+          "time": 2.774999999999993,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 6,
+          "time": 3.9499999999999886,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 7,
+          "time": 4.199999999999998,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 8,
+          "time": 5.691666666666739,
+          "x": 834.6666666666702,
+          "y": 187,
+          "ground": "right-ladder-3"
+        },
+        {
+          "phase": 9,
+          "time": 6.11666666666676,
+          "x": 834.6666666666702,
+          "y": 79,
+          "ground": "right-ladder-0"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.783333333333333,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.033333333333332,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 2,
+          "time": 1.4499999999999973,
+          "x": 331.33333333333417,
+          "y": 87.33333333333334,
+          "ground": null
+        },
+        {
+          "phase": 3,
+          "time": 1.5833333333333302,
+          "x": 331.33333333333417,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 4,
+          "time": 2.5249999999999937,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 5,
+          "time": 2.774999999999993,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 6,
+          "time": 3.9499999999999886,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 7,
+          "time": 4.199999999999998,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 8,
+          "time": 5.691666666666739,
+          "x": 834.6666666666702,
+          "y": 187,
+          "ground": "right-ladder-3"
+        },
+        {
+          "phase": 9,
+          "time": 6.11666666666676,
+          "x": 834.6666666666702,
+          "y": 79,
+          "ground": "right-ladder-0"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.783333333333333,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.033333333333332,
+          "x": 164.66666666666765,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 2,
+          "time": 1.4499999999999973,
+          "x": 331.33333333333417,
+          "y": 87.33333333333334,
+          "ground": null
+        },
+        {
+          "phase": 3,
+          "time": 1.5833333333333302,
+          "x": 331.33333333333417,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 4,
+          "time": 2.5249999999999937,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 5,
+          "time": 2.774999999999993,
+          "x": 708.000000000002,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 6,
+          "time": 3.9499999999999886,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 7,
+          "time": 4.199999999999998,
+          "x": 238.00000000000125,
+          "y": 187,
+          "ground": "lower-floor"
+        },
+        {
+          "phase": 8,
+          "time": 5.691666666666739,
+          "x": 834.6666666666702,
+          "y": 187,
+          "ground": "right-ladder-3"
+        },
+        {
+          "phase": 9,
+          "time": 6.11666666666676,
+          "x": 834.6666666666702,
+          "y": 79,
+          "ground": "right-ladder-0"
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "source-confirmed early lower turn dies",
+    "buttons alone do not open exit",
+    "neutral spawn leaves terrain intact"
+  ],
+  "referenceComplete": false
+}

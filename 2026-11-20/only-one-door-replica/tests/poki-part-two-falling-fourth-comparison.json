@@ -1,0 +1,216 @@
+{
+  "method": "Frozen visible source PNG masks and row columns versus current browser evidence.",
+  "ready_for_1_to_1": false,
+  "results": [
+    {
+      "name": "floor-and-first-raised-button",
+      "source": "0-initial",
+      "local": "initial",
+      "region": [
+        66,
+        300,
+        840,
+        240
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "first-pressed-button",
+      "source": "7-first-low",
+      "local": "phase-3",
+      "region": [
+        678,
+        375,
+        36,
+        21
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "second-raised-button",
+      "source": "20-third-cleared-before-button",
+      "local": "second-button-raised",
+      "region": [
+        630,
+        375,
+        60,
+        21
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "second-pressed-button",
+      "source": "25-fourth-cleared-fast-route",
+      "local": "second-button-pressed",
+      "region": [
+        642,
+        381,
+        30,
+        15
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "exit-raised-wall",
+      "source": "29-frame-475",
+      "local": "exit-wall-raised",
+      "region": [
+        102,
+        360,
+        36,
+        36
+      ],
+      "solid_mask_differences": 0
+    },
+    {
+      "name": "translated-falling-pot",
+      "source_bounds": [
+        180,
+        300,
+        27,
+        36
+      ],
+      "local_bounds": [
+        180,
+        309,
+        27,
+        36
+      ],
+      "solid_mask_differences": 0,
+      "limit": "Translated silhouette; no native motion or collision claim."
+    }
+  ],
+  "rows": [
+    {
+      "row": 1,
+      "source": {
+        "frame": 103,
+        "teal_lefts": [
+          180,
+          252,
+          324,
+          396,
+          468,
+          648,
+          720,
+          792,
+          864
+        ],
+        "y": 102
+      },
+      "local_teal_lefts": [
+        180,
+        252,
+        324,
+        396,
+        468,
+        648,
+        720,
+        792,
+        864
+      ],
+      "local_time": 2.1666666666666616
+    },
+    {
+      "row": 2,
+      "source": {
+        "frame": 172,
+        "teal_lefts": [
+          72,
+          144,
+          216,
+          288,
+          468,
+          540,
+          612,
+          684,
+          756,
+          828,
+          900
+        ],
+        "y": 102
+      },
+      "local_teal_lefts": [
+        72,
+        144,
+        216,
+        288,
+        468,
+        540,
+        612,
+        684,
+        756,
+        828,
+        900
+      ],
+      "local_time": 4.508333333333347
+    },
+    {
+      "row": 3,
+      "source": {
+        "frame": 250,
+        "teal_lefts": [
+          72,
+          144,
+          216,
+          288,
+          360,
+          432,
+          612,
+          684,
+          756,
+          828,
+          900
+        ],
+        "y": 105
+      },
+      "local_teal_lefts": [
+        72,
+        144,
+        216,
+        288,
+        360,
+        432,
+        612,
+        684,
+        756,
+        828,
+        900
+      ],
+      "local_time": 7.18333333333348
+    },
+    {
+      "row": 4,
+      "source": {
+        "frame": 330,
+        "teal_lefts": [
+          108,
+          180,
+          252,
+          324,
+          396,
+          468,
+          720,
+          792,
+          864
+        ],
+        "y": 105
+      },
+      "local_teal_lefts": [
+        108,
+        180,
+        252,
+        324,
+        396,
+        468,
+        720,
+        792,
+        864
+      ],
+      "local_time": 9.858333333333414
+    }
+  ],
+  "diagonal_adjacent_dy": 18,
+  "diagonal_source_frame": 420,
+  "limit": "Native dynamics, exact trigger boundaries, fragments and collisions remain reconstructed."
+}

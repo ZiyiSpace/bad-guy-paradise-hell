@@ -1,0 +1,64 @@
+{
+  "method": "Native browser keyboard actions; ordinary live game loop.",
+  "before": {
+    "id": "2-10-1",
+    "status": "playing",
+    "x": 81,
+    "y": 324,
+    "gravity": -1,
+    "time": 0,
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "moved": {
+    "id": "2-10-1",
+    "status": "playing",
+    "x": 117.75,
+    "y": 324,
+    "gravity": -1,
+    "time": 0.20833333333333331,
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "jumped": {
+    "id": "2-10-1",
+    "status": "playing",
+    "x": 118.5,
+    "y": 359.875,
+    "gravity": -1,
+    "time": 0.3250000000000002,
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "reset": {
+    "id": "2-10-1",
+    "status": "playing",
+    "x": 81,
+    "y": 324,
+    "gravity": -1,
+    "time": 0,
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "ready_for_1_to_1": false
+}

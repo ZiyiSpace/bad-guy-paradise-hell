@@ -1,0 +1,3 @@
+{ id: '2-8-5', variant: 'open-sky', end: 'playing', cause: '', time: 4.116666666666661, phase: 2, x: 42, y: 402, successor: undefined }
+{ passed: true, mode: 'last-two-open-sky', cases: 1 }
+

@@ -1,0 +1,130 @@
+{
+  "prefix": [
+    {
+      "for": 0.3
+    },
+    {
+      "run": "left",
+      "untilX": 755,
+      "dir": "left"
+    },
+    {
+      "orbitFollowLeft": 105,
+      "untilX": 110,
+      "dir": "left"
+    },
+    {
+      "brakeX": 108,
+      "for": 0.8
+    },
+    {
+      "run": "right",
+      "untilX": 140
+    },
+    {
+      "run": "left",
+      "untilX": 113,
+      "dir": "left"
+    },
+    {
+      "brakeX": 113,
+      "untilY": {
+        "to": 223
+      }
+    },
+    {
+      "run": "right",
+      "untilX": 145
+    },
+    {
+      "brakeX": 145,
+      "untilGroundId": "ladder-3"
+    },
+    {
+      "run": "left",
+      "untilX": 113,
+      "dir": "left"
+    },
+    {
+      "run": "right",
+      "untilX": 212
+    }
+  ],
+  "tail": [
+    {
+      "run": "right",
+      "for": 0.2333333333333333
+    },
+    {
+      "for": 0.06666666666666667
+    },
+    {
+      "run": "right",
+      "for": 0.3333333333333333
+    },
+    {
+      "for": 0.03333333333333333
+    },
+    {
+      "run": "right",
+      "for": 0.03333333333333333
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.1
+    },
+    {
+      "for": 0.03333333333333333
+    },
+    {
+      "run": "right",
+      "for": 0.03333333333333333
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.03333333333333333
+    },
+    {
+      "for": 0.03333333333333333
+    },
+    {
+      "run": "right",
+      "for": 0.19999999999999998
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.03333333333333333
+    },
+    {
+      "run": "right",
+      "for": 0.16666666666666666
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.03333333333333333
+    },
+    {
+      "for": 0.03333333333333333
+    },
+    {
+      "run": "right",
+      "for": 0.1
+    },
+    {
+      "for": 0.03333333333333333
+    },
+    {
+      "run": "right",
+      "for": 0.13333333333333333
+    }
+  ],
+  "status": "won",
+  "time": 6.058333333333424,
+  "x": 780.3055555555584,
+  "y": 295,
+  "method": "Ordinary input search with unchanged runtime and level"
+}

@@ -1,0 +1,70 @@
+{
+  "result": {
+    "id": "1-8-4",
+    "status": "dead",
+    "player": {
+      "x": 333.0000000000003,
+      "y": 604.1666666666666,
+      "w": 12,
+      "h": 29,
+      "vx": 0,
+      "vy": 1248.3333333333335,
+      "onGround": false,
+      "groundId": null,
+      "face": -1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "cause": "fall",
+    "wrappedStep": false,
+    "completed": true,
+    "portals": [
+      {
+        "id": "repeated-entry",
+        "uses": 6,
+        "x": 570,
+        "y": 227
+      },
+      {
+        "id": "return-entry",
+        "uses": 0,
+        "x": 354,
+        "y": 414
+      }
+    ]
+  },
+  "recoveries": [
+    {
+      "lost": [
+        "right"
+      ],
+      "x": 54.11111111111111,
+      "y": 223
+    }
+  ],
+  "departure": {
+    "x": 403,
+    "y": 403,
+    "w": 12,
+    "h": 29,
+    "vx": 0,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "lower-pad",
+    "face": 1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 0,
+    "landT": 0,
+    "size": "normal"
+  },
+  "leftTapMs": 152.5,
+  "method": "Native ArrowRight/ArrowLeft/ArrowUp; unwrapped runtime and real application loop; reissue only after observed input loss"
+}

@@ -1,0 +1,88 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "time": 6.691666666666789,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 4.183333333333331,
+          "x": 882.2777777777717,
+          "y": 319.2777777777717,
+          "status": "playing",
+          "balls": []
+        },
+        {
+          "phase": 1,
+          "time": 5.791666666666744,
+          "x": 267.6944444444356,
+          "y": 360.9,
+          "status": "playing",
+          "balls": []
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "time": 6.691666666666789,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 4.183333333333331,
+          "x": 882.2777777777717,
+          "y": 319.2777777777717,
+          "status": "playing",
+          "balls": []
+        },
+        {
+          "phase": 1,
+          "time": 5.791666666666744,
+          "x": 267.6944444444356,
+          "y": 360.9,
+          "status": "playing",
+          "balls": []
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "time": 6.691666666666789,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 4.183333333333331,
+          "x": 882.2777777777717,
+          "y": 319.2777777777717,
+          "status": "playing",
+          "balls": []
+        },
+        {
+          "phase": 1,
+          "time": 5.791666666666744,
+          "x": 267.6944444444356,
+          "y": 360.9,
+          "status": "playing",
+          "balls": []
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "comparisons": [
+    {
+      "route": "walk return",
+      "status": "dead",
+      "x": 378.3194444444452,
+      "cause": "spike"
+    },
+    {
+      "route": "wait at far end",
+      "status": "dead",
+      "x": 221.72222222221276,
+      "cause": "spike"
+    }
+  ],
+  "exactMotionVerified": false
+}

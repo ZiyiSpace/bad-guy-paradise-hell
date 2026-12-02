@@ -1,0 +1,127 @@
+{
+  "method": "Independent exact blue pixel-mask comparison of frozen source and current browser PNGs.",
+  "results": [
+    {
+      "id": "2-7-1",
+      "source": "poki2-seventh1-full-route2-0-initial.png",
+      "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/2-7-1-initial-projectile-browser-main.png",
+      "region": [
+        0,
+        66,
+        960,
+        474
+      ],
+      "excluded_door_outline": [
+        [
+          890,
+          318,
+          44,
+          48
+        ]
+      ],
+      "solid_mask_differences": 162,
+      "bounds": [
+        177,
+        219,
+        242,
+        221
+      ]
+    },
+    {
+      "id": "2-7-2",
+      "source": "poki2-seventh2-final-retreat-0-initial.png",
+      "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/2-7-2-initial-projectile-browser-main.png",
+      "region": [
+        0,
+        66,
+        960,
+        474
+      ],
+      "excluded_door_outline": [
+        [
+          852,
+          282,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "bounds": null
+    },
+    {
+      "id": "2-7-3",
+      "source": "poki2-seventh3-door-return-0-initial.png",
+      "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/2-7-3-initial-projectile-browser-main.png",
+      "region": [
+        0,
+        66,
+        960,
+        474
+      ],
+      "excluded_door_outline": [
+        [
+          890,
+          318,
+          44,
+          48
+        ]
+      ],
+      "solid_mask_differences": 0,
+      "bounds": null
+    },
+    {
+      "id": "2-7-4",
+      "source": "poki2-seventh4-stair-route2-0-initial.png",
+      "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/2-7-4-initial-projectile-browser-main.png",
+      "region": [
+        0,
+        66,
+        960,
+        474
+      ],
+      "excluded_door_outline": [
+        [
+          96,
+          66,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 162,
+      "bounds": [
+        258,
+        282,
+        878,
+        395
+      ]
+    },
+    {
+      "id": "2-7-5",
+      "source": "poki2-seventh5-three-button-door-0-initial.png",
+      "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/2-7-5-initial-projectile-browser-main.png",
+      "region": [
+        0,
+        66,
+        960,
+        474
+      ],
+      "excluded_door_outline": [
+        [
+          456,
+          66,
+          48,
+          48
+        ]
+      ],
+      "solid_mask_differences": 5355,
+      "bounds": [
+        0,
+        108,
+        890,
+        431
+      ]
+    }
+  ],
+  "ready_for_1_to_1": false,
+  "limits": "Initial terrain and decorations only; door/player outlines, HUD, collision, dynamic steering and phone remain pending."
+}

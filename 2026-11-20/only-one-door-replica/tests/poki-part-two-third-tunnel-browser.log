@@ -1,0 +1,7 @@
+{ mode: 'main', end: 'won', cause: '', time: 7.900000000000182, phase: 24 }
+{ mode: 'walk', end: 'dead', cause: 'fall', time: 1.5416666666666636, phase: 2 }
+{ mode: 'early-jump', end: 'dead', cause: 'fall', time: 1.741666666666663, phase: 1 }
+{ mode: 'long-wait', end: 'dead', cause: 'fall', time: 6.283333333333435, phase: 17 }
+{ mode: 'old-final-edge', end: 'dead', cause: 'fall', time: 7.6000000000001675, phase: 23 }
+{ resets: 5, passed: true }
+

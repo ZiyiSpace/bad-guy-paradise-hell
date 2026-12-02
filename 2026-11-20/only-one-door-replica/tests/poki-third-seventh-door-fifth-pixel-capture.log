@@ -1,0 +1,2 @@
+{ cases: [ { name: 'initial', offset: 0, source: 'poki3-seventh-door-fifth-source-entry-0-entry.png', doorX: 894 }, { name: 'closing', offset: 64, source: 'poki3-seventh-door-fifth-native-r9-turn-on-relocation-42-phase-49-659.png', doorX: 30 } ], method: 'Controlled rendering at visually observed ceiling offsets; no timing claim.' }
+

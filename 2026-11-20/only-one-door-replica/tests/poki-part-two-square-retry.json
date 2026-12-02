@@ -1,0 +1,188 @@
+[
+  {
+    "mode": "main",
+    "time": 0,
+    "player": [
+      78,
+      258
+    ],
+    "rotors": [
+      [
+        "rising-bridge",
+        228,
+        297,
+        252,
+        18,
+        0
+      ],
+      [
+        "square",
+        480,
+        306,
+        252,
+        252,
+        0
+      ]
+    ],
+    "platforms": [
+      [
+        "start-floor",
+        0,
+        288,
+        102,
+        252
+      ],
+      [
+        "door-floor",
+        858,
+        288,
+        102,
+        252
+      ],
+      [
+        "exit-extension",
+        858,
+        288,
+        0,
+        18
+      ]
+    ],
+    "door": [
+      858,
+      252,
+      false
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "mode": "straight",
+    "time": 0,
+    "player": [
+      78,
+      258
+    ],
+    "rotors": [
+      [
+        "rising-bridge",
+        228,
+        297,
+        252,
+        18,
+        0
+      ],
+      [
+        "square",
+        480,
+        306,
+        252,
+        252,
+        0
+      ]
+    ],
+    "platforms": [
+      [
+        "start-floor",
+        0,
+        288,
+        102,
+        252
+      ],
+      [
+        "door-floor",
+        858,
+        288,
+        102,
+        252
+      ],
+      [
+        "exit-extension",
+        858,
+        288,
+        0,
+        18
+      ]
+    ],
+    "door": [
+      858,
+      252,
+      false
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "mode": "early-exit",
+    "time": 0,
+    "player": [
+      78,
+      258
+    ],
+    "rotors": [
+      [
+        "rising-bridge",
+        228,
+        297,
+        252,
+        18,
+        0
+      ],
+      [
+        "square",
+        480,
+        306,
+        252,
+        252,
+        0
+      ]
+    ],
+    "platforms": [
+      [
+        "start-floor",
+        0,
+        288,
+        102,
+        252
+      ],
+      [
+        "door-floor",
+        858,
+        288,
+        102,
+        252
+      ],
+      [
+        "exit-extension",
+        858,
+        288,
+        0,
+        18
+      ]
+    ],
+    "door": [
+      858,
+      252,
+      false
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+]

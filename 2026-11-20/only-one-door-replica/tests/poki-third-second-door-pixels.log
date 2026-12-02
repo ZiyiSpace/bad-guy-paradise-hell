@@ -1,0 +1,50 @@
+[
+  {
+    "id": "3-2-1",
+    "state": "entry",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-second-door/poki3-second-door-first-native-r8-center-wait-0-entry.png",
+    "actual": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-2-1-measured-native-start.png",
+    "compared": 440500,
+    "exact": 440500,
+    "agreement": 1.0,
+    "excluded": "HUD, three door shapes and actor with four-pixel boundary",
+    "mismatches": [],
+    "referenceComplete": false
+  },
+  {
+    "id": "3-2-1",
+    "state": "four-shafts",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-second-door/poki3-second-door-first-native-r8-center-wait-14-center-door-visible.png",
+    "actual": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-2-1-measured-native-center-ready.png",
+    "compared": 439958,
+    "exact": 439958,
+    "agreement": 1.0,
+    "excluded": "HUD, three door shapes and actor with four-pixel boundary",
+    "mismatches": [],
+    "referenceComplete": false
+  },
+  {
+    "id": "3-2-2",
+    "state": "entry",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-second-door/poki3-second-door-second-native-r3-0-entry.png",
+    "actual": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-2-2-measured-native-start.png",
+    "compared": 441168,
+    "exact": 441168,
+    "agreement": 1.0,
+    "excluded": "HUD, three door shapes and actor with four-pixel boundary",
+    "mismatches": [],
+    "referenceComplete": false
+  },
+  {
+    "id": "3-2-2",
+    "state": "columns-removed",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-second-door/poki3-second-door-second-native-r3-exit-0-entry.png",
+    "actual": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-2-2-measured-native-room-final.png",
+    "compared": 439858,
+    "exact": 439858,
+    "agreement": 1.0,
+    "excluded": "HUD, three door shapes and actor with four-pixel boundary",
+    "mismatches": [],
+    "referenceComplete": false
+  }
+]

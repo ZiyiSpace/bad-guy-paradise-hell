@@ -1,0 +1,2059 @@
+{
+  "scope": "Integrated guide-derived candidate. Native source fidelity and initial spawn remain unverified.",
+  "routes": [
+    {
+      "hz": 30,
+      "won": true,
+      "time": 10.699999999999973,
+      "reset": true,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.7666666666666688,
+          "actors": [
+            {
+              "x": 342,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 414,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 486,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 558,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 1,
+          "time": 2.200000000000002,
+          "actors": [
+            {
+              "x": 264,
+              "y": 43,
+              "ground": false
+            },
+            {
+              "x": 336,
+              "y": 43,
+              "ground": false
+            },
+            {
+              "x": 408,
+              "y": 43,
+              "ground": false
+            },
+            {
+              "x": 480,
+              "y": 43,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 2,
+          "time": 2.2666666666666684,
+          "actors": [
+            {
+              "x": 255.6,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 327.59999999999997,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 399.59999999999997,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 471.59999999999997,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 3,
+          "time": 2.6333333333333337,
+          "actors": [
+            {
+              "x": 189.6,
+              "y": 21,
+              "ground": false
+            },
+            {
+              "x": 261.59999999999997,
+              "y": 21,
+              "ground": false
+            },
+            {
+              "x": 333.59999999999997,
+              "y": 21,
+              "ground": false
+            },
+            {
+              "x": 405.59999999999997,
+              "y": 21,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 4,
+          "time": 2.7333333333333334,
+          "actors": [
+            {
+              "x": 178.79999999999998,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 250.79999999999995,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 322.79999999999995,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 394.79999999999995,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 5,
+          "time": 3.2333333333333316,
+          "actors": [
+            {
+              "x": 88.79999999999998,
+              "y": 45,
+              "ground": false
+            },
+            {
+              "x": 160.79999999999995,
+              "y": 45,
+              "ground": false
+            },
+            {
+              "x": 232.79999999999995,
+              "y": 45,
+              "ground": false
+            },
+            {
+              "x": 304.79999999999995,
+              "y": 45,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 6,
+          "time": 3.5666666666666638,
+          "actors": [
+            {
+              "x": 76.79999999999998,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 148.79999999999995,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 220.79999999999995,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 292.79999999999995,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 7,
+          "time": 3.9666666666666623,
+          "actors": [
+            {
+              "x": 148.79999999999998,
+              "y": 139,
+              "ground": false
+            },
+            {
+              "x": 220.79999999999995,
+              "y": 139,
+              "ground": false
+            },
+            {
+              "x": 292.79999999999995,
+              "y": 139,
+              "ground": false
+            },
+            {
+              "x": 364.79999999999995,
+              "y": 139,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 8,
+          "time": 4.033333333333329,
+          "actors": [
+            {
+              "x": 157.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 229.19999999999996,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 301.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 373.2,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 9,
+          "time": 4.366666666666661,
+          "actors": [
+            {
+              "x": 217.2,
+              "y": 121,
+              "ground": false
+            },
+            {
+              "x": 289.19999999999993,
+              "y": 121,
+              "ground": false
+            },
+            {
+              "x": 361.2,
+              "y": 121,
+              "ground": false
+            },
+            {
+              "x": 433.2,
+              "y": 121,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 10,
+          "time": 4.499999999999994,
+          "actors": [
+            {
+              "x": 229.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 301.19999999999993,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 373.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 445.2,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 11,
+          "time": 4.833333333333326,
+          "actors": [
+            {
+              "x": 289.2,
+              "y": 121,
+              "ground": false
+            },
+            {
+              "x": 361.19999999999993,
+              "y": 121,
+              "ground": false
+            },
+            {
+              "x": 433.2,
+              "y": 121,
+              "ground": false
+            },
+            {
+              "x": 505.2,
+              "y": 121,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 12,
+          "time": 4.966666666666659,
+          "actors": [
+            {
+              "x": 301.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 373.19999999999993,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 445.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 517.2,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 13,
+          "time": 7.166666666666651,
+          "actors": [
+            {
+              "x": 697.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 769.1999999999999,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 841.2,
+              "y": 157,
+              "ground": false
+            },
+            {
+              "x": 913.2,
+              "y": 163,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 14,
+          "time": 7.166666666666651,
+          "actors": [
+            {
+              "x": 697.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 769.1999999999999,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 841.2,
+              "y": 157,
+              "ground": false
+            },
+            {
+              "x": 913.2,
+              "y": 163,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 15,
+          "time": 8.199999999999982,
+          "actors": [
+            {
+              "x": 511.20000000000005,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 583.1999999999999,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 655.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 727.2,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 16,
+          "time": 8.199999999999982,
+          "actors": [
+            {
+              "x": 511.20000000000005,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 583.1999999999999,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 655.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 727.2,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 17,
+          "time": 8.966666666666645,
+          "actors": [
+            {
+              "x": 373.20000000000005,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 445.19999999999993,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 517.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 589.2,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 18,
+          "time": 9.366666666666644,
+          "actors": [
+            {
+              "x": 301.20000000000005,
+              "y": 247,
+              "ground": false
+            },
+            {
+              "x": 373.19999999999993,
+              "y": 247,
+              "ground": false
+            },
+            {
+              "x": 445.20000000000005,
+              "y": 247,
+              "ground": false
+            },
+            {
+              "x": 517.2,
+              "y": 247,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 19,
+          "time": 9.43333333333331,
+          "actors": [
+            {
+              "x": 292.8,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 364.7999999999999,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 436.8,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 508.80000000000007,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 20,
+          "time": 9.766666666666643,
+          "actors": [
+            {
+              "x": 232.8,
+              "y": 229,
+              "ground": false
+            },
+            {
+              "x": 304.7999999999999,
+              "y": 229,
+              "ground": false
+            },
+            {
+              "x": 376.8,
+              "y": 229,
+              "ground": false
+            },
+            {
+              "x": 448.80000000000007,
+              "y": 229,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 21,
+          "time": 9.899999999999975,
+          "actors": [
+            {
+              "x": 220.8,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 292.7999999999999,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 364.8,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 436.80000000000007,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 22,
+          "time": 10.233333333333308,
+          "actors": [
+            {
+              "x": 160.8,
+              "y": 229,
+              "ground": false
+            },
+            {
+              "x": 232.7999999999999,
+              "y": 229,
+              "ground": false
+            },
+            {
+              "x": 304.8,
+              "y": 229,
+              "ground": false
+            },
+            {
+              "x": 376.80000000000007,
+              "y": 229,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 23,
+          "time": 10.36666666666664,
+          "actors": [
+            {
+              "x": 148.8,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 220.7999999999999,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 292.8,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 364.80000000000007,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 24,
+          "time": 10.699999999999973,
+          "actors": [
+            {
+              "x": 88.80000000000001,
+              "y": 229,
+              "ground": false
+            },
+            {
+              "x": 160.7999999999999,
+              "y": 229,
+              "ground": false
+            },
+            {
+              "x": 232.8,
+              "y": 229,
+              "ground": false
+            },
+            {
+              "x": 304.80000000000007,
+              "y": 229,
+              "ground": false
+            }
+          ],
+          "button": true
+        }
+      ]
+    },
+    {
+      "hz": 60,
+      "won": true,
+      "time": 10.483333333333434,
+      "reset": true,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.7666666666666653,
+          "actors": [
+            {
+              "x": 342,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 414,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 486,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 558,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 1,
+          "time": 2.199999999999997,
+          "actors": [
+            {
+              "x": 264,
+              "y": 36.5,
+              "ground": false
+            },
+            {
+              "x": 336,
+              "y": 36.5,
+              "ground": false
+            },
+            {
+              "x": 408,
+              "y": 36.5,
+              "ground": false
+            },
+            {
+              "x": 480,
+              "y": 36.5,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 2,
+          "time": 2.249999999999997,
+          "actors": [
+            {
+              "x": 256.8,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 328.8,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 400.8,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 472.8,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 3,
+          "time": 2.6166666666666623,
+          "actors": [
+            {
+              "x": 190.8,
+              "y": 15.5,
+              "ground": false
+            },
+            {
+              "x": 262.8,
+              "y": 15.5,
+              "ground": false
+            },
+            {
+              "x": 334.8,
+              "y": 15.5,
+              "ground": false
+            },
+            {
+              "x": 406.8,
+              "y": 15.5,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 4,
+          "time": 2.716666666666662,
+          "actors": [
+            {
+              "x": 179.10000000000002,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 251.10000000000005,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 323.1,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 395.1,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 5,
+          "time": 3.21666666666666,
+          "actors": [
+            {
+              "x": 89.10000000000002,
+              "y": 43.5,
+              "ground": false
+            },
+            {
+              "x": 161.10000000000005,
+              "y": 43.5,
+              "ground": false
+            },
+            {
+              "x": 233.10000000000002,
+              "y": 43.5,
+              "ground": false
+            },
+            {
+              "x": 305.1,
+              "y": 43.5,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 6,
+          "time": 3.566666666666659,
+          "actors": [
+            {
+              "x": 75.60000000000002,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 147.60000000000005,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 219.60000000000002,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 291.6,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 7,
+          "time": 3.949999999999991,
+          "actors": [
+            {
+              "x": 144.60000000000002,
+              "y": 147,
+              "ground": false
+            },
+            {
+              "x": 216.60000000000005,
+              "y": 147,
+              "ground": false
+            },
+            {
+              "x": 288.6,
+              "y": 147,
+              "ground": false
+            },
+            {
+              "x": 360.6,
+              "y": 147,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 8,
+          "time": 3.9999999999999907,
+          "actors": [
+            {
+              "x": 151.8,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 223.80000000000004,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 295.8,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 367.8,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 9,
+          "time": 4.3666666666666565,
+          "actors": [
+            {
+              "x": 217.8,
+              "y": 141,
+              "ground": false
+            },
+            {
+              "x": 289.80000000000007,
+              "y": 141,
+              "ground": false
+            },
+            {
+              "x": 361.8,
+              "y": 141,
+              "ground": false
+            },
+            {
+              "x": 433.8,
+              "y": 141,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 10,
+          "time": 4.416666666666656,
+          "actors": [
+            {
+              "x": 225,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 297.00000000000006,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 369,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 441,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 11,
+          "time": 4.766666666666655,
+          "actors": [
+            {
+              "x": 288,
+              "y": 135.5,
+              "ground": false
+            },
+            {
+              "x": 360.00000000000006,
+              "y": 135.5,
+              "ground": false
+            },
+            {
+              "x": 432,
+              "y": 135.5,
+              "ground": false
+            },
+            {
+              "x": 504,
+              "y": 135.5,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 12,
+          "time": 4.816666666666655,
+          "actors": [
+            {
+              "x": 295.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 367.20000000000005,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 439.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 511.2,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 13,
+          "time": 7.04999999999998,
+          "actors": [
+            {
+              "x": 697.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 769.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 841.2,
+              "y": 154,
+              "ground": false
+            },
+            {
+              "x": 913.2,
+              "y": 158.5,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 14,
+          "time": 7.04999999999998,
+          "actors": [
+            {
+              "x": 697.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 769.2,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 841.2,
+              "y": 154,
+              "ground": false
+            },
+            {
+              "x": 913.2,
+              "y": 158.5,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 15,
+          "time": 8.083333333333314,
+          "actors": [
+            {
+              "x": 514.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 586.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 658.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 730.2,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 16,
+          "time": 8.083333333333314,
+          "actors": [
+            {
+              "x": 514.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 586.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 658.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 730.2,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 17,
+          "time": 8.85000000000002,
+          "actors": [
+            {
+              "x": 376.20000000000005,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 448.20000000000005,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 520.2,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 592.2,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 18,
+          "time": 9.250000000000039,
+          "actors": [
+            {
+              "x": 304.20000000000005,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 376.20000000000005,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 448.20000000000005,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 520.2,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 19,
+          "time": 9.300000000000042,
+          "actors": [
+            {
+              "x": 297.00000000000006,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 369.00000000000006,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 441.00000000000006,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 513,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 20,
+          "time": 9.666666666666726,
+          "actors": [
+            {
+              "x": 231.00000000000006,
+              "y": 249,
+              "ground": false
+            },
+            {
+              "x": 303.00000000000006,
+              "y": 249,
+              "ground": false
+            },
+            {
+              "x": 375.00000000000006,
+              "y": 249,
+              "ground": false
+            },
+            {
+              "x": 447,
+              "y": 249,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 21,
+          "time": 9.716666666666729,
+          "actors": [
+            {
+              "x": 223.80000000000007,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 295.80000000000007,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 367.80000000000007,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 439.8,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 22,
+          "time": 10.066666666666746,
+          "actors": [
+            {
+              "x": 160.80000000000007,
+              "y": 243.5,
+              "ground": false
+            },
+            {
+              "x": 232.80000000000007,
+              "y": 243.5,
+              "ground": false
+            },
+            {
+              "x": 304.80000000000007,
+              "y": 243.5,
+              "ground": false
+            },
+            {
+              "x": 376.8,
+              "y": 243.5,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 23,
+          "time": 10.116666666666749,
+          "actors": [
+            {
+              "x": 153.60000000000008,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 225.60000000000008,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 297.6000000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 369.6,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 24,
+          "time": 10.483333333333434,
+          "actors": [
+            {
+              "x": 87.60000000000008,
+              "y": 249,
+              "ground": false
+            },
+            {
+              "x": 159.60000000000008,
+              "y": 249,
+              "ground": false
+            },
+            {
+              "x": 231.60000000000008,
+              "y": 249,
+              "ground": false
+            },
+            {
+              "x": 303.6,
+              "y": 249,
+              "ground": false
+            }
+          ],
+          "button": true
+        }
+      ]
+    },
+    {
+      "hz": 120,
+      "won": true,
+      "time": 10.491666666666712,
+      "reset": true,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.7666666666666628,
+          "actors": [
+            {
+              "x": 342.75,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 414.75,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 486.75,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 558.75,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 1,
+          "time": 2.208333333333328,
+          "actors": [
+            {
+              "x": 263.25,
+              "y": 36.375,
+              "ground": false
+            },
+            {
+              "x": 335.25,
+              "y": 36.375,
+              "ground": false
+            },
+            {
+              "x": 407.25,
+              "y": 36.375,
+              "ground": false
+            },
+            {
+              "x": 479.25,
+              "y": 36.375,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 2,
+          "time": 2.258333333333328,
+          "actors": [
+            {
+              "x": 255.825,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 327.825,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 399.825,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 471.825,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 3,
+          "time": 2.61666666666666,
+          "actors": [
+            {
+              "x": 191.325,
+              "y": 10.75,
+              "ground": false
+            },
+            {
+              "x": 263.325,
+              "y": 10.75,
+              "ground": false
+            },
+            {
+              "x": 335.325,
+              "y": 10.75,
+              "ground": false
+            },
+            {
+              "x": 407.325,
+              "y": 10.75,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 4,
+          "time": 2.724999999999993,
+          "actors": [
+            {
+              "x": 178.64999999999998,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 250.64999999999998,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 322.65,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 394.65,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 5,
+          "time": 3.224999999999991,
+          "actors": [
+            {
+              "x": 88.87499999999997,
+              "y": 43.125,
+              "ground": false
+            },
+            {
+              "x": 160.87499999999997,
+              "y": 43.125,
+              "ground": false
+            },
+            {
+              "x": 232.875,
+              "y": 43.125,
+              "ground": false
+            },
+            {
+              "x": 304.875,
+              "y": 43.125,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 6,
+          "time": 3.5833333333333233,
+          "actors": [
+            {
+              "x": 74.62499999999997,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 146.62499999999997,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 218.625,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 290.625,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 7,
+          "time": 3.9749999999999885,
+          "actors": [
+            {
+              "x": 144.37499999999997,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 216.37499999999997,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 288.375,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 360.375,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 8,
+          "time": 4.02499999999999,
+          "actors": [
+            {
+              "x": 151.79999999999998,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 223.79999999999998,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 295.8,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 367.8,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 9,
+          "time": 4.383333333333341,
+          "actors": [
+            {
+              "x": 216.29999999999998,
+              "y": 142.5,
+              "ground": false
+            },
+            {
+              "x": 288.29999999999995,
+              "y": 142.5,
+              "ground": false
+            },
+            {
+              "x": 360.3,
+              "y": 142.5,
+              "ground": false
+            },
+            {
+              "x": 432.3,
+              "y": 142.5,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 10,
+          "time": 4.433333333333343,
+          "actors": [
+            {
+              "x": 223.725,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 295.72499999999997,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 367.725,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 439.725,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 11,
+          "time": 4.7916666666666945,
+          "actors": [
+            {
+              "x": 288.225,
+              "y": 142.5,
+              "ground": false
+            },
+            {
+              "x": 360.22499999999997,
+              "y": 142.5,
+              "ground": false
+            },
+            {
+              "x": 432.225,
+              "y": 142.5,
+              "ground": false
+            },
+            {
+              "x": 504.225,
+              "y": 142.5,
+              "ground": false
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 12,
+          "time": 4.841666666666697,
+          "actors": [
+            {
+              "x": 295.65000000000003,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 367.65,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 439.65000000000003,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 511.65000000000003,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "button": false
+        },
+        {
+          "phase": 13,
+          "time": 7.066666666666808,
+          "actors": [
+            {
+              "x": 696.1500000000001,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 768.15,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 840.1500000000001,
+              "y": 152.875,
+              "ground": false
+            },
+            {
+              "x": 912.1500000000001,
+              "y": 157.875,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 14,
+          "time": 7.066666666666808,
+          "actors": [
+            {
+              "x": 696.1500000000001,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 768.15,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 840.1500000000001,
+              "y": 152.875,
+              "ground": false
+            },
+            {
+              "x": 912.1500000000001,
+              "y": 157.875,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 15,
+          "time": 8.10000000000018,
+          "actors": [
+            {
+              "x": 514.6500000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 586.65,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 658.6500000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 730.6500000000001,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 16,
+          "time": 8.10000000000018,
+          "actors": [
+            {
+              "x": 514.6500000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 586.65,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 658.6500000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 730.6500000000001,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 17,
+          "time": 8.866666666666804,
+          "actors": [
+            {
+              "x": 376.6500000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 448.65,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 520.6500000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 592.6500000000001,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 18,
+          "time": 9.266666666666781,
+          "actors": [
+            {
+              "x": 304.6500000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 376.65,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 448.6500000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 520.6500000000001,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 19,
+          "time": 9.316666666666778,
+          "actors": [
+            {
+              "x": 297.2250000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 369.22499999999997,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 441.2250000000001,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 513.2250000000001,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 20,
+          "time": 9.675000000000091,
+          "actors": [
+            {
+              "x": 232.72500000000008,
+              "y": 250.5,
+              "ground": false
+            },
+            {
+              "x": 304.72499999999997,
+              "y": 250.5,
+              "ground": false
+            },
+            {
+              "x": 376.7250000000001,
+              "y": 250.5,
+              "ground": false
+            },
+            {
+              "x": 448.72500000000014,
+              "y": 250.5,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 21,
+          "time": 9.725000000000088,
+          "actors": [
+            {
+              "x": 225.30000000000007,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 297.29999999999995,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 369.30000000000007,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 441.3000000000001,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 22,
+          "time": 10.083333333333401,
+          "actors": [
+            {
+              "x": 160.80000000000007,
+              "y": 250.5,
+              "ground": false
+            },
+            {
+              "x": 232.79999999999995,
+              "y": 250.5,
+              "ground": false
+            },
+            {
+              "x": 304.80000000000007,
+              "y": 250.5,
+              "ground": false
+            },
+            {
+              "x": 376.8000000000001,
+              "y": 250.5,
+              "ground": false
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 23,
+          "time": 10.133333333333399,
+          "actors": [
+            {
+              "x": 153.37500000000006,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 225.37499999999994,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 297.37500000000006,
+              "y": 259,
+              "ground": true
+            },
+            {
+              "x": 369.3750000000001,
+              "y": 259,
+              "ground": true
+            }
+          ],
+          "button": true
+        },
+        {
+          "phase": 24,
+          "time": 10.491666666666712,
+          "actors": [
+            {
+              "x": 88.87500000000006,
+              "y": 250.5,
+              "ground": false
+            },
+            {
+              "x": 160.87499999999994,
+              "y": 250.5,
+              "ground": false
+            },
+            {
+              "x": 232.87500000000006,
+              "y": 250.5,
+              "ground": false
+            },
+            {
+              "x": 304.8750000000001,
+              "y": 250.5,
+              "ground": false
+            }
+          ],
+          "button": true
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "missedLowerJumpDies": true,
+    "fullySolidEmbeddedWallBreaksSpacing": true
+  },
+  "pending": "Native source remains covered by advertisement. Initial660+72i spawn and pass-through upper-wall are explicit candidate assumptions; not established source behavior. Native actor collision, spawn, goal rules, trigger boundaries, wheel timing and phone remain unverified."
+}

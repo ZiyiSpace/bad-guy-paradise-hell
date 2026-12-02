@@ -1,0 +1,368 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.3499999999999976,
+          "x": 726.0000000000011,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.441666666666664,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 2,
+          "time": 1.5666666666666635,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 3,
+          "time": 1.6583333333333299,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 4,
+          "time": 1.7833333333333294,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 5,
+          "time": 1.8749999999999958,
+          "x": 726.0000000000011,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 6,
+          "time": 2.2249999999999948,
+          "x": 585.9999999999995,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 7,
+          "time": 2.316666666666661,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 8,
+          "time": 2.4416666666666607,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 9,
+          "time": 2.533333333333327,
+          "x": 585.9999999999995,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 10,
+          "time": 2.858333333333326,
+          "x": 716.000000000001,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 11,
+          "time": 2.949999999999992,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 12,
+          "time": 3.0749999999999917,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 13,
+          "time": 3.166666666666658,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 14,
+          "time": 3.2916666666666576,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 15,
+          "time": 3.466666666666657,
+          "x": 716.000000000001,
+          "y": 439,
+          "ground": "exit-floor"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.3499999999999976,
+          "x": 726.0000000000011,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.441666666666664,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 2,
+          "time": 1.5666666666666635,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 3,
+          "time": 1.6583333333333299,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 4,
+          "time": 1.7833333333333294,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 5,
+          "time": 1.8749999999999958,
+          "x": 726.0000000000011,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 6,
+          "time": 2.2249999999999948,
+          "x": 585.9999999999995,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 7,
+          "time": 2.316666666666661,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 8,
+          "time": 2.4416666666666607,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 9,
+          "time": 2.533333333333327,
+          "x": 585.9999999999995,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 10,
+          "time": 2.858333333333326,
+          "x": 716.000000000001,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 11,
+          "time": 2.949999999999992,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 12,
+          "time": 3.0749999999999917,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 13,
+          "time": 3.166666666666658,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 14,
+          "time": 3.2916666666666576,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 15,
+          "time": 3.466666666666657,
+          "x": 716.000000000001,
+          "y": 439,
+          "ground": "exit-floor"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.3499999999999976,
+          "x": 726.0000000000011,
+          "y": 79,
+          "ground": "upper-floor"
+        },
+        {
+          "phase": 1,
+          "time": 1.441666666666664,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 2,
+          "time": 1.5666666666666635,
+          "x": 726.0000000000011,
+          "y": 115,
+          "ground": "upper-floor-bottom"
+        },
+        {
+          "phase": 3,
+          "time": 1.6583333333333299,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 4,
+          "time": 1.7833333333333294,
+          "x": 726.0000000000011,
+          "y": 151,
+          "ground": "first-shelf"
+        },
+        {
+          "phase": 5,
+          "time": 1.8749999999999958,
+          "x": 726.0000000000011,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 6,
+          "time": 2.2249999999999948,
+          "x": 585.9999999999995,
+          "y": 187,
+          "ground": "first-shelf-bottom"
+        },
+        {
+          "phase": 7,
+          "time": 2.316666666666661,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 8,
+          "time": 2.4416666666666607,
+          "x": 585.9999999999995,
+          "y": 223,
+          "ground": "second-shelf"
+        },
+        {
+          "phase": 9,
+          "time": 2.533333333333327,
+          "x": 585.9999999999995,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 10,
+          "time": 2.858333333333326,
+          "x": 716.000000000001,
+          "y": 259,
+          "ground": "second-shelf-bottom"
+        },
+        {
+          "phase": 11,
+          "time": 2.949999999999992,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 12,
+          "time": 3.0749999999999917,
+          "x": 716.000000000001,
+          "y": 295,
+          "ground": "third-shelf"
+        },
+        {
+          "phase": 13,
+          "time": 3.166666666666658,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 14,
+          "time": 3.2916666666666576,
+          "x": 716.000000000001,
+          "y": 331,
+          "ground": "third-shelf-bottom"
+        },
+        {
+          "phase": 15,
+          "time": 3.466666666666657,
+          "x": 716.000000000001,
+          "y": 439,
+          "ground": "exit-floor"
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "right opening lands on teeth",
+    "held jump drops one surface only",
+    "wrong first safe gap",
+    "neutral stays on spawn bank"
+  ],
+  "referenceComplete": false
+}

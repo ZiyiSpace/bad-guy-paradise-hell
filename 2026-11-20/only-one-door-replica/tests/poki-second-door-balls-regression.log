@@ -1,0 +1,43 @@
+{
+  "checks": [
+    "Current main routes enter all five doors; first stage remains an unverified playable draft",
+    "Input starts the bounce cycle once, and releasing input keeps it running",
+    "Giant circle has constant 450 radius, and direct running dies under it",
+    "Seven-circle direct run hits a low circle; the main route opens exactly one late gap",
+    "Tiny spikes are lethal, three circles move, and the return route catches an airborne door",
+    "Missing the first support by continuously running lands on the bottom spikes",
+    "Five seconds on the first circle follows multiple complete cycles without losing contact",
+    "Main fifth route lands on and jumps from each of five distinct supports",
+    "Reset restores giant visibility, late floor cut and moving support starting phases"
+  ],
+  "count": 9,
+  "results": [
+    {
+      "id": "2-1-1",
+      "time": 4.875000000000032,
+      "status": "won"
+    },
+    {
+      "id": "2-1-2",
+      "time": 3.3416666666666575,
+      "status": "won"
+    },
+    {
+      "id": "2-1-3",
+      "time": 3.249999999999991,
+      "status": "won"
+    },
+    {
+      "id": "2-1-4",
+      "time": 3.3499999999999908,
+      "status": "won"
+    },
+    {
+      "id": "2-1-5",
+      "time": 3.691666666666656,
+      "status": "won"
+    }
+  ],
+  "ready_for_1_to_1": false,
+  "first_stage_fidelity_pending": true
+}

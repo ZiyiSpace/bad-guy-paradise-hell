@@ -1,0 +1,2406 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 16.583333333333034,
+  "phase": 25,
+  "player": {
+    "x": 290.25,
+    "y": 187,
+    "w": 12,
+    "h": 29,
+    "vx": -180,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "beam",
+    "face": -1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 16.524999999999704,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": []
+  },
+  "level": "3-11-4",
+  "scope": "Local eleventh fourth reconstruction. Original native and exact fidelity remain pending.",
+  "crossings": [
+    {
+      "flip": 1,
+      "time": 1.3999999999999975,
+      "player": {
+        "x": 533.25,
+        "y": 227.625,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 1.3416666666666643,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    },
+    {
+      "flip": 2,
+      "time": 5.033333333333373,
+      "player": {
+        "x": 456.75,
+        "y": 211.375,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 4.975000000000037,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    },
+    {
+      "flip": 3,
+      "time": 5.5500000000000655,
+      "player": {
+        "x": 549.75,
+        "y": 231.01041666666666,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 5.491666666666729,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    },
+    {
+      "flip": 4,
+      "time": 8.075000000000182,
+      "player": {
+        "x": 576.75,
+        "y": 211.375,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 8.016666666666852,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    },
+    {
+      "flip": 5,
+      "time": 9.141666666666788,
+      "player": {
+        "x": 384.75,
+        "y": 224.23958333333331,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 9.083333333333458,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    },
+    {
+      "flip": 6,
+      "time": 9.441666666666771,
+      "player": {
+        "x": 330.75,
+        "y": 214.76041666666669,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 9.383333333333441,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    },
+    {
+      "flip": 7,
+      "time": 12.041666666666623,
+      "player": {
+        "x": 473.25,
+        "y": 227.625,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 11.983333333333293,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    },
+    {
+      "flip": 8,
+      "time": 12.38333333333327,
+      "player": {
+        "x": 534.75,
+        "y": 211.375,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 12.32499999999994,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    },
+    {
+      "flip": 9,
+      "time": 12.866666666666577,
+      "player": {
+        "x": 621.75,
+        "y": 220.85416666666666,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 12.808333333333247,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    },
+    {
+      "flip": 10,
+      "time": 15.008333333333121,
+      "player": {
+        "x": 573.75,
+        "y": 218.14583333333334,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 14.949999999999791,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      }
+    }
+  ],
+  "flips": 10,
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.05833333333333333,
+      "player": {
+        "x": 774,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 1,
+      "time": 1.2999999999999978,
+      "player": {
+        "x": 551.25,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.2416666666666647,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 2,
+      "time": 1.3666666666666643,
+      "player": {
+        "x": 539.25,
+        "y": 214.08333333333334,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 1.3083333333333311,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 3,
+      "time": 3.416666666666657,
+      "player": {
+        "x": 170.25,
+        "y": 252,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 3.358333333333324,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 4,
+      "time": 4.933333333333368,
+      "player": {
+        "x": 438.75,
+        "y": 252,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 4.875000000000032,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 5,
+      "time": 5.000000000000038,
+      "player": {
+        "x": 450.75,
+        "y": 224.91666666666666,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 4.941666666666702,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 6,
+      "time": 5.441666666666727,
+      "player": {
+        "x": 530.25,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 5.383333333333391,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 7,
+      "time": 5.508333333333397,
+      "player": {
+        "x": 542.25,
+        "y": 214.08333333333334,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 5.450000000000061,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 8,
+      "time": 6.8750000000001315,
+      "player": {
+        "x": 788.25,
+        "y": 252,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 6.816666666666795,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 9,
+      "time": 7.975000000000186,
+      "player": {
+        "x": 594.75,
+        "y": 252,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 7.91666666666685,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 10,
+      "time": 8.025000000000185,
+      "player": {
+        "x": 585.75,
+        "y": 231.6875,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 7.966666666666852,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 11,
+      "time": 9.050000000000127,
+      "player": {
+        "x": 401.25,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 8.991666666666797,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 12,
+      "time": 9.108333333333457,
+      "player": {
+        "x": 390.75,
+        "y": 210.69791666666666,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 9.050000000000127,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 13,
+      "time": 9.35000000000011,
+      "player": {
+        "x": 347.25,
+        "y": 252,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 9.29166666666678,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 14,
+      "time": 9.400000000000107,
+      "player": {
+        "x": 338.25,
+        "y": 231.6875,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 9.341666666666777,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 840,
+          "y": 216,
+          "alive": false
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 15,
+      "time": 10.333333333333387,
+      "player": {
+        "x": 170.25,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 10.275000000000057,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 834.375,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 840,
+          "y": 252,
+          "alive": false
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 16,
+      "time": 11.94166666666663,
+      "player": {
+        "x": 455.25,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 11.883333333333299,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": true,
+          "at": 11.633333333333313
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 547.875,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 729,
+          "y": 252,
+          "alive": true
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 17,
+      "time": 12.008333333333292,
+      "player": {
+        "x": 467.25,
+        "y": 214.08333333333334,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 11.949999999999962,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": true,
+          "at": 11.633333333333313
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 523.875,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 705,
+          "y": 252,
+          "alive": true
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 18,
+      "time": 12.283333333333276,
+      "player": {
+        "x": 516.75,
+        "y": 252,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 12.224999999999946,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": true,
+          "at": 11.633333333333313
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 424.875,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 606,
+          "y": 252,
+          "alive": true
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 19,
+      "time": 12.34999999999994,
+      "player": {
+        "x": 528.75,
+        "y": 224.91666666666666,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 12.29166666666661,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": true,
+          "at": 11.633333333333313
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 400.875,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 582,
+          "y": 252,
+          "alive": true
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 20,
+      "time": 12.783333333333248,
+      "player": {
+        "x": 606.75,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 12.724999999999918,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": true,
+          "at": 11.633333333333313
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 244.875,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 426,
+          "y": 252,
+          "alive": true
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 21,
+      "time": 12.866666666666577,
+      "player": {
+        "x": 621.75,
+        "y": 220.85416666666666,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 187,
+          "to": 252,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 12.808333333333247,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": true,
+          "at": 11.633333333333313
+        },
+        {
+          "fired": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 214.875,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 396,
+          "y": 252,
+          "alive": true
+        }
+      ],
+      "door": {
+        "x": 642,
+        "y": 180
+      }
+    },
+    {
+      "phase": 22,
+      "time": 13.791666666666524,
+      "player": {
+        "x": 788.25,
+        "y": 252,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 13.733333333333194,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": true,
+          "at": 11.633333333333313
+        },
+        {
+          "fired": true,
+          "at": 13.758333333333193
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 100,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 100,
+          "y": 252,
+          "alive": true
+        }
+      ],
+      "door": {
+        "x": 637.5,
+        "y": 180
+      }
+    },
+    {
+      "phase": 23,
+      "time": 14.924999999999793,
+      "player": {
+        "x": 588.75,
+        "y": 252,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "beam",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 14.866666666666463,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": -1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": true,
+          "at": 11.633333333333313
+        },
+        {
+          "fired": true,
+          "at": 13.758333333333193
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 100,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 100,
+          "y": 252,
+          "alive": true
+        }
+      ],
+      "door": {
+        "x": 484.5,
+        "y": 180
+      }
+    },
+    {
+      "phase": 24,
+      "time": 15.008333333333121,
+      "player": {
+        "x": 573.75,
+        "y": 218.14583333333334,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -406.25,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": {
+          "id": "beam",
+          "from": 252,
+          "to": 187,
+          "elapsed": 0.16,
+          "duration": 0.16
+        },
+        "runT": 14.949999999999791,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "gravity": 1,
+      "events": [
+        {
+          "fired": true,
+          "at": 3.3749999999999907
+        },
+        {
+          "fired": true,
+          "at": 6.8416666666667965
+        },
+        {
+          "fired": true,
+          "at": 8.958333333333465
+        },
+        {
+          "fired": true,
+          "at": 10.291666666666723
+        },
+        {
+          "fired": true,
+          "at": 11.633333333333313
+        },
+        {
+          "fired": true,
+          "at": 13.758333333333193
+        }
+      ],
+      "saws": [
+        {
+          "id": "upper-wheel",
+          "x": 100,
+          "y": 216,
+          "alive": true
+        },
+        {
+          "id": "lower-wheel",
+          "x": 100,
+          "y": 252,
+          "alive": true
+        }
+      ],
+      "door": {
+        "x": 473.25,
+        "y": 180
+      }
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    }
+  ],
+  "images": [
+    {
+      "phase": 0,
+      "file": "3-11-4-native-route-1795830547059-phase-0.png"
+    },
+    {
+      "phase": 1,
+      "file": "3-11-4-native-route-1795830547059-phase-1.png"
+    },
+    {
+      "phase": 2,
+      "file": "3-11-4-native-route-1795830547059-phase-2.png"
+    },
+    {
+      "phase": "cross-1",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-1.png"
+    },
+    {
+      "phase": 3,
+      "file": "3-11-4-native-route-1795830547059-phase-3.png"
+    },
+    {
+      "phase": 4,
+      "file": "3-11-4-native-route-1795830547059-phase-4.png"
+    },
+    {
+      "phase": 5,
+      "file": "3-11-4-native-route-1795830547059-phase-5.png"
+    },
+    {
+      "phase": "cross-2",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-2.png"
+    },
+    {
+      "phase": 6,
+      "file": "3-11-4-native-route-1795830547059-phase-6.png"
+    },
+    {
+      "phase": 7,
+      "file": "3-11-4-native-route-1795830547059-phase-7.png"
+    },
+    {
+      "phase": "cross-3",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-3.png"
+    },
+    {
+      "phase": 8,
+      "file": "3-11-4-native-route-1795830547059-phase-8.png"
+    },
+    {
+      "phase": 9,
+      "file": "3-11-4-native-route-1795830547059-phase-9.png"
+    },
+    {
+      "phase": 10,
+      "file": "3-11-4-native-route-1795830547059-phase-10.png"
+    },
+    {
+      "phase": "cross-4",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-4.png"
+    },
+    {
+      "phase": 11,
+      "file": "3-11-4-native-route-1795830547059-phase-11.png"
+    },
+    {
+      "phase": 12,
+      "file": "3-11-4-native-route-1795830547059-phase-12.png"
+    },
+    {
+      "phase": "cross-5",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-5.png"
+    },
+    {
+      "phase": 13,
+      "file": "3-11-4-native-route-1795830547059-phase-13.png"
+    },
+    {
+      "phase": 14,
+      "file": "3-11-4-native-route-1795830547059-phase-14.png"
+    },
+    {
+      "phase": "cross-6",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-6.png"
+    },
+    {
+      "phase": 15,
+      "file": "3-11-4-native-route-1795830547059-phase-15.png"
+    },
+    {
+      "phase": 16,
+      "file": "3-11-4-native-route-1795830547059-phase-16.png"
+    },
+    {
+      "phase": 17,
+      "file": "3-11-4-native-route-1795830547059-phase-17.png"
+    },
+    {
+      "phase": "cross-7",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-7.png"
+    },
+    {
+      "phase": 18,
+      "file": "3-11-4-native-route-1795830547059-phase-18.png"
+    },
+    {
+      "phase": 19,
+      "file": "3-11-4-native-route-1795830547059-phase-19.png"
+    },
+    {
+      "phase": "cross-8",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-8.png"
+    },
+    {
+      "phase": 20,
+      "file": "3-11-4-native-route-1795830547059-phase-20.png"
+    },
+    {
+      "phase": "cross-9",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-9.png"
+    },
+    {
+      "phase": 21,
+      "file": "3-11-4-native-route-1795830547059-phase-21.png"
+    },
+    {
+      "phase": 22,
+      "file": "3-11-4-native-route-1795830547059-phase-22.png"
+    },
+    {
+      "phase": 23,
+      "file": "3-11-4-native-route-1795830547059-phase-23.png"
+    },
+    {
+      "phase": "cross-10",
+      "file": "3-11-4-native-route-1795830547059-phase-cross-10.png"
+    },
+    {
+      "phase": 24,
+      "file": "3-11-4-native-route-1795830547059-phase-24.png"
+    }
+  ],
+  "method": "Actual local animation loop and trusted native keyboard. No manual runtime steps or world mutation after normal level selection.",
+  "finalImage": "3-11-4-native-route-1795830547059-end.png"
+}

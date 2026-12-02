@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "Five main routes cross their real moving/grounded exits",
+    "Walking off the first footing dies; holding first flip does not auto alternate",
+    "Airborne fresh jump after support grace does not flip or buffer a future flip",
+    "The third floor sinks and the final ceiling stub moves",
+    "Second ceiling narrows; dropping before its last edge loses the post route",
+    "Horizontal launch rotates body and both door/base rise together",
+    "Launching too early or too late misses the rising door",
+    "Left ceiling wrong landing hits teeth; hidden top gap kills straight crossing",
+    "Wall contact opens center/right; correct route avoids both descending teeth",
+    "Wrong lower flip reaches lethal wheel; rightmost ascent goes through new ceiling hole",
+    "Waiting during upper return loses pursuit; dropping over hidden pit misses exit",
+    "Restart restores gravity, body, moving platforms, buttons and pursuit"
+  ],
+  "count": 12,
+  "ready_for_1_to_1": false
+}

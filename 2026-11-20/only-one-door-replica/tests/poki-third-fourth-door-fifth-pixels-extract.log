@@ -1,0 +1,651 @@
+[
+  {
+    "frame": 1,
+    "name": "entry",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-0-entry.png"
+  },
+  {
+    "frame": 1,
+    "name": "terrain-changed",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-1-terrain-changed.png"
+  },
+  {
+    "frame": 8,
+    "name": "frame-8",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-2-frame-8.png"
+  },
+  {
+    "frame": 16,
+    "name": "frame-16",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-3-frame-16.png"
+  },
+  {
+    "frame": 17,
+    "name": "landing-0",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-4-landing-0.png"
+  },
+  {
+    "frame": 24,
+    "name": "frame-24",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-5-frame-24.png"
+  },
+  {
+    "frame": 32,
+    "name": "frame-32",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-6-frame-32.png"
+  },
+  {
+    "frame": 39,
+    "name": "target-0",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-7-target-0.png"
+  },
+  {
+    "frame": 40,
+    "name": "frame-40",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-8-frame-40.png"
+  },
+  {
+    "frame": 48,
+    "name": "frame-48",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-9-frame-48.png"
+  },
+  {
+    "frame": 55,
+    "name": "landing-1",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-10-landing-1.png"
+  },
+  {
+    "frame": 56,
+    "name": "frame-56",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-11-frame-56.png"
+  },
+  {
+    "frame": 64,
+    "name": "frame-64",
+    "floor": 153,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-12-frame-64.png"
+  },
+  {
+    "frame": 64,
+    "name": "terrain-changed",
+    "floor": 153,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-13-terrain-changed.png"
+  },
+  {
+    "frame": 69,
+    "name": "terrain-changed",
+    "floor": 232,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-14-terrain-changed.png"
+  },
+  {
+    "frame": 72,
+    "name": "frame-72",
+    "floor": 277,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-15-frame-72.png"
+  },
+  {
+    "frame": 73,
+    "name": "terrain-changed",
+    "floor": 292,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-16-terrain-changed.png"
+  },
+  {
+    "frame": 75,
+    "name": "terrain-changed",
+    "floor": 326,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-17-terrain-changed.png"
+  },
+  {
+    "frame": 78,
+    "name": "terrain-changed",
+    "floor": 371,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-18-terrain-changed.png"
+  },
+  {
+    "frame": 80,
+    "name": "frame-80",
+    "floor": 401,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-19-frame-80.png"
+  },
+  {
+    "frame": 80,
+    "name": "terrain-changed",
+    "floor": 401,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-20-terrain-changed.png"
+  },
+  {
+    "frame": 82,
+    "name": "target-1",
+    "floor": 430,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-21-target-1.png"
+  },
+  {
+    "frame": 82,
+    "name": "terrain-changed",
+    "floor": 430,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-22-terrain-changed.png"
+  },
+  {
+    "frame": 88,
+    "name": "frame-88",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-23-frame-88.png"
+  },
+  {
+    "frame": 96,
+    "name": "frame-96",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-24-frame-96.png"
+  },
+  {
+    "frame": 104,
+    "name": "frame-104",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-25-frame-104.png"
+  },
+  {
+    "frame": 104,
+    "name": "landing-2",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-26-landing-2.png"
+  },
+  {
+    "frame": 108,
+    "name": "target-2",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-27-target-2.png"
+  },
+  {
+    "frame": 112,
+    "name": "frame-112",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-28-frame-112.png"
+  },
+  {
+    "frame": 120,
+    "name": "frame-120",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-29-frame-120.png"
+  },
+  {
+    "frame": 124,
+    "name": "landing-3",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-30-landing-3.png"
+  },
+  {
+    "frame": 128,
+    "name": "frame-128",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-31-frame-128.png"
+  },
+  {
+    "frame": 133,
+    "name": "target-3",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-32-target-3.png"
+  },
+  {
+    "frame": 136,
+    "name": "frame-136",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-33-frame-136.png"
+  },
+  {
+    "frame": 144,
+    "name": "frame-144",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-34-frame-144.png"
+  },
+  {
+    "frame": 152,
+    "name": "frame-152",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-35-frame-152.png"
+  },
+  {
+    "frame": 155,
+    "name": "landing-4",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-36-landing-4.png"
+  },
+  {
+    "frame": 160,
+    "name": "frame-160",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-37-frame-160.png"
+  },
+  {
+    "frame": 164,
+    "name": "target-4",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-38-target-4.png"
+  },
+  {
+    "frame": 168,
+    "name": "frame-168",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-39-frame-168.png"
+  },
+  {
+    "frame": 176,
+    "name": "frame-176",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-40-frame-176.png"
+  },
+  {
+    "frame": 184,
+    "name": "frame-184",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-41-frame-184.png"
+  },
+  {
+    "frame": 186,
+    "name": "landing-5",
+    "floor": 432,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-42-landing-5.png"
+  },
+  {
+    "frame": 191,
+    "name": "target-5",
+    "floor": 417,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-43-target-5.png"
+  },
+  {
+    "frame": 191,
+    "name": "terrain-changed",
+    "floor": 417,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-44-terrain-changed.png"
+  },
+  {
+    "frame": 192,
+    "name": "frame-192",
+    "floor": 410,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-45-frame-192.png"
+  },
+  {
+    "frame": 194,
+    "name": "terrain-changed",
+    "floor": 395,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-46-terrain-changed.png"
+  },
+  {
+    "frame": 198,
+    "name": "lift-route-entry",
+    "floor": 364,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-47-lift-route-entry.png"
+  },
+  {
+    "frame": 198,
+    "name": "terrain-changed",
+    "floor": 364,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-48-terrain-changed.png"
+  },
+  {
+    "frame": 199,
+    "name": "terrain-changed",
+    "floor": 357,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-49-terrain-changed.png"
+  },
+  {
+    "frame": 200,
+    "name": "frame-200",
+    "floor": 348,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-50-frame-200.png"
+  },
+  {
+    "frame": 200,
+    "name": "terrain-changed",
+    "floor": 348,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-51-terrain-changed.png"
+  },
+  {
+    "frame": 203,
+    "name": "terrain-changed",
+    "floor": 325,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-52-terrain-changed.png"
+  },
+  {
+    "frame": 204,
+    "name": "terrain-changed",
+    "floor": 318,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-53-terrain-changed.png"
+  },
+  {
+    "frame": 208,
+    "name": "frame-208",
+    "floor": 286,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-54-frame-208.png"
+  },
+  {
+    "frame": 208,
+    "name": "terrain-changed",
+    "floor": 286,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-55-terrain-changed.png"
+  },
+  {
+    "frame": 209,
+    "name": "terrain-changed",
+    "floor": 279,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-56-terrain-changed.png"
+  },
+  {
+    "frame": 216,
+    "name": "frame-216",
+    "floor": 224,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-57-frame-216.png"
+  },
+  {
+    "frame": 217,
+    "name": "terrain-changed",
+    "floor": 217,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-58-terrain-changed.png"
+  },
+  {
+    "frame": 218,
+    "name": "terrain-changed",
+    "floor": 209,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-59-terrain-changed.png"
+  },
+  {
+    "frame": 224,
+    "name": "frame-224",
+    "floor": 164,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-60-frame-224.png"
+  },
+  {
+    "frame": 227,
+    "name": "terrain-changed",
+    "floor": 141,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-61-terrain-changed.png"
+  },
+  {
+    "frame": 228,
+    "name": "terrain-changed",
+    "floor": 132,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-62-terrain-changed.png"
+  },
+  {
+    "frame": 232,
+    "name": "frame-232",
+    "floor": 102,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-63-frame-232.png"
+  },
+  {
+    "frame": 232,
+    "name": "terrain-changed",
+    "floor": 102,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-64-terrain-changed.png"
+  },
+  {
+    "frame": 233,
+    "name": "terrain-changed",
+    "floor": 93,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-65-terrain-changed.png"
+  },
+  {
+    "frame": 234,
+    "name": "terrain-changed",
+    "floor": 85,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-66-terrain-changed.png"
+  },
+  {
+    "frame": 236,
+    "name": "terrain-changed",
+    "floor": 72,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-67-terrain-changed.png"
+  },
+  {
+    "frame": 237,
+    "name": "terrain-changed",
+    "floor": 72,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-68-terrain-changed.png"
+  },
+  {
+    "frame": 240,
+    "name": "frame-240",
+    "floor": 72,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-69-frame-240.png"
+  },
+  {
+    "frame": 248,
+    "name": "frame-248",
+    "floor": 72,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-70-frame-248.png"
+  },
+  {
+    "frame": 256,
+    "name": "frame-256",
+    "floor": 72,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-71-frame-256.png"
+  },
+  {
+    "frame": 264,
+    "name": "frame-264",
+    "floor": 72,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-72-frame-264.png"
+  },
+  {
+    "frame": 272,
+    "name": "frame-272",
+    "floor": 72,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-73-frame-272.png"
+  },
+  {
+    "frame": 280,
+    "name": "frame-280",
+    "floor": 79,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-74-frame-280.png"
+  },
+  {
+    "frame": 280,
+    "name": "terrain-changed",
+    "floor": 79,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-75-terrain-changed.png"
+  },
+  {
+    "frame": 281,
+    "name": "terrain-changed",
+    "floor": 87,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-76-terrain-changed.png"
+  },
+  {
+    "frame": 283,
+    "name": "terrain-changed",
+    "floor": 102,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-77-terrain-changed.png"
+  },
+  {
+    "frame": 288,
+    "name": "frame-288",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-78-frame-288.png"
+  },
+  {
+    "frame": 296,
+    "name": "frame-296",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-79-frame-296.png"
+  },
+  {
+    "frame": 297,
+    "name": "lift-returned",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-80-lift-returned.png"
+  },
+  {
+    "frame": 304,
+    "name": "frame-304",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-81-frame-304.png"
+  },
+  {
+    "frame": 312,
+    "name": "frame-312",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-82-frame-312.png"
+  },
+  {
+    "frame": 320,
+    "name": "frame-320",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-83-frame-320.png"
+  },
+  {
+    "frame": 328,
+    "name": "frame-328",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-84-frame-328.png"
+  },
+  {
+    "frame": 332,
+    "name": "terrain-changed",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-85-terrain-changed.png"
+  },
+  {
+    "frame": 333,
+    "name": "terrain-changed",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-86-terrain-changed.png"
+  },
+  {
+    "frame": 333,
+    "name": "exit-absent",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-87-exit-absent.png"
+  },
+  {
+    "frame": 334,
+    "name": "terrain-changed",
+    "floor": 109,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-88-terrain-changed.png"
+  },
+  {
+    "frame": 335,
+    "name": "terrain-changed",
+    "floor": 107,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-89-terrain-changed.png"
+  },
+  {
+    "frame": 336,
+    "name": "frame-336",
+    "floor": 107,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-90-frame-336.png"
+  },
+  {
+    "frame": 336,
+    "name": "terrain-changed",
+    "floor": 107,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-91-terrain-changed.png"
+  },
+  {
+    "frame": 337,
+    "name": "terrain-changed",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-92-terrain-changed.png"
+  },
+  {
+    "frame": 338,
+    "name": "terrain-changed",
+    "floor": 109,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-93-terrain-changed.png"
+  },
+  {
+    "frame": 339,
+    "name": "terrain-changed",
+    "floor": 109,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-94-terrain-changed.png"
+  },
+  {
+    "frame": 340,
+    "name": "terrain-changed",
+    "floor": 109,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-95-terrain-changed.png"
+  },
+  {
+    "frame": 341,
+    "name": "terrain-changed",
+    "floor": 109,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-96-terrain-changed.png"
+  },
+  {
+    "frame": 342,
+    "name": "terrain-changed",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-97-terrain-changed.png"
+  },
+  {
+    "frame": 343,
+    "name": "terrain-changed",
+    "floor": 107,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-98-terrain-changed.png"
+  },
+  {
+    "frame": 344,
+    "name": "frame-344",
+    "floor": 109,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-99-frame-344.png"
+  },
+  {
+    "frame": 344,
+    "name": "terrain-changed",
+    "floor": 109,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-100-terrain-changed.png"
+  },
+  {
+    "frame": 345,
+    "name": "terrain-changed",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-101-terrain-changed.png"
+  },
+  {
+    "frame": 349,
+    "name": "terrain-changed",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-102-terrain-changed.png"
+  },
+  {
+    "frame": 351,
+    "name": "terrain-changed",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-103-terrain-changed.png"
+  },
+  {
+    "frame": 352,
+    "name": "frame-352",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-104-frame-352.png"
+  },
+  {
+    "frame": 352,
+    "name": "terrain-changed",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-105-terrain-changed.png"
+  },
+  {
+    "frame": 360,
+    "name": "frame-360",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-106-frame-360.png"
+  },
+  {
+    "frame": 364,
+    "name": "exit-settled",
+    "floor": 108,
+    "file": "poki3-fourth-door-fifth-native-r4-full-route-107-exit-settled.png"
+  }
+]
+{'output': '/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/outputs/js/part-three-fourth-door-fifth-pixels.js', 'raised': 'poki3-fourth-door-fifth-native-r4-full-route-69-frame-240.png'}

@@ -1,0 +1,50 @@
+[
+  {
+    "name": "initial",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-0-entry.png",
+    "floorX": 858,
+    "floorW": 108,
+    "gap": false,
+    "firstH": 180
+  },
+  {
+    "name": "before-reset",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-23-frame-144.png",
+    "floorX": 552,
+    "floorW": 108,
+    "gap": false,
+    "firstH": 180
+  },
+  {
+    "name": "hold",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-26-frame-180.png",
+    "floorX": 570,
+    "floorW": 108,
+    "gap": false,
+    "firstH": 180
+  },
+  {
+    "name": "gap-open",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-54-stairs-landing-9.png",
+    "floorX": 247,
+    "floorW": 108,
+    "gap": true,
+    "firstH": 180
+  },
+  {
+    "name": "column-shortened",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-57-floor-ready-10.png",
+    "floorX": 210,
+    "floorW": 108,
+    "gap": true,
+    "firstH": 144
+  },
+  {
+    "name": "exit-carry",
+    "source": "poki3-sixth-door-second-native-r4-follow-exit-floor-65-frame-468.png",
+    "floorX": 83,
+    "floorW": 108,
+    "gap": true,
+    "firstH": 144
+  }
+]

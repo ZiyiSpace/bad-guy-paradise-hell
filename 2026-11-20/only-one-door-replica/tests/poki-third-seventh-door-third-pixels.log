@@ -1,0 +1,27 @@
+[
+  {
+    "case": "initial",
+    "compared": 486344,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  },
+  {
+    "case": "closed",
+    "compared": 485656,
+    "different": 2201,
+    "bounds": [
+      0,
+      108,
+      959,
+      431
+    ],
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  }
+]
+Traceback (most recent call last):
+  File "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-third-seventh-door-third-pixels.py", line 29, in <module>
+    assert all(c['different']==0 for c in report),'ceiling or mountain world pixels differ'
+AssertionError: ceiling or mountain world pixels differ

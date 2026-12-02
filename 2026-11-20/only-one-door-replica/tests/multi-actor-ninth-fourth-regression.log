@@ -1,0 +1,559 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "time": 24.44166666666592,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.049999999999999996,
+          "x": 258,
+          "y": 151,
+          "ground": "shelf",
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.3166666666666668,
+          "x": 210.75,
+          "y": 168,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 0.7749999999999997,
+          "x": 196.5,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 1.058333333333332,
+          "x": 246.75,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 3.166666666666658,
+          "x": 261,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 4.35833333333334,
+          "x": 261,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 6.083333333333425,
+          "x": 570.75,
+          "y": 366.38125,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 7.158333333333479,
+          "x": 585,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 8.350000000000167,
+          "x": 585,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 9.141666666666788,
+          "x": 726.75,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 11.599999999999982,
+          "x": 741,
+          "y": 191.49062500000002,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 11,
+          "time": 12.916666666666574,
+          "x": 741,
+          "y": 364.66562499999975,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 12,
+          "time": 13.708333333333195,
+          "x": 599.25,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 13,
+          "time": 15.166666666666446,
+          "x": 585,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 14,
+          "time": 16.358333333333047,
+          "x": 585,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 15,
+          "time": 18.11666666666628,
+          "x": 269.25,
+          "y": 366.015625,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 16,
+          "time": 19.16666666666622,
+          "x": 255,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 17,
+          "time": 20.35833333333282,
+          "x": 255,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 18,
+          "time": 20.608333333332805,
+          "x": 210.75,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 19,
+          "time": 23.608333333332634,
+          "x": 196.5,
+          "y": 191.49062500000002,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 20,
+          "time": 23.924999999999283,
+          "x": 252.75,
+          "y": 115.78750000000002,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 21,
+          "time": 24.44166666666592,
+          "x": 267,
+          "y": 151,
+          "ground": "shelf",
+          "status": "won"
+        }
+      ],
+      "reset": true
+    },
+    {
+      "hz": 60,
+      "time": 24.44166666666592,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.049999999999999996,
+          "x": 258,
+          "y": 151,
+          "ground": "shelf",
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.3166666666666668,
+          "x": 210.75,
+          "y": 168,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 0.7749999999999997,
+          "x": 196.5,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 1.058333333333332,
+          "x": 246.75,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 3.166666666666658,
+          "x": 261,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 4.35833333333334,
+          "x": 261,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 6.083333333333425,
+          "x": 570.75,
+          "y": 366.38125,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 7.158333333333479,
+          "x": 585,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 8.350000000000167,
+          "x": 585,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 9.141666666666788,
+          "x": 726.75,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 11.599999999999982,
+          "x": 741,
+          "y": 191.49062500000002,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 11,
+          "time": 12.916666666666574,
+          "x": 741,
+          "y": 364.66562499999975,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 12,
+          "time": 13.708333333333195,
+          "x": 599.25,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 13,
+          "time": 15.166666666666446,
+          "x": 585,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 14,
+          "time": 16.358333333333047,
+          "x": 585,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 15,
+          "time": 18.11666666666628,
+          "x": 269.25,
+          "y": 366.015625,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 16,
+          "time": 19.16666666666622,
+          "x": 255,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 17,
+          "time": 20.35833333333282,
+          "x": 255,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 18,
+          "time": 20.608333333332805,
+          "x": 210.75,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 19,
+          "time": 23.608333333332634,
+          "x": 196.5,
+          "y": 191.49062500000002,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 20,
+          "time": 23.924999999999283,
+          "x": 252.75,
+          "y": 115.78750000000002,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 21,
+          "time": 24.44166666666592,
+          "x": 267,
+          "y": 151,
+          "ground": "shelf",
+          "status": "won"
+        }
+      ],
+      "reset": true
+    },
+    {
+      "hz": 120,
+      "time": 24.44166666666592,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.049999999999999996,
+          "x": 258,
+          "y": 151,
+          "ground": "shelf",
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.3166666666666668,
+          "x": 210.75,
+          "y": 168,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 0.7749999999999997,
+          "x": 196.5,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 1.058333333333332,
+          "x": 246.75,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 3.166666666666658,
+          "x": 261,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 4.35833333333334,
+          "x": 261,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 6.083333333333425,
+          "x": 570.75,
+          "y": 366.38125,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 7.158333333333479,
+          "x": 585,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 8.350000000000167,
+          "x": 585,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 9.141666666666788,
+          "x": 726.75,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 11.599999999999982,
+          "x": 741,
+          "y": 191.49062500000002,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 11,
+          "time": 12.916666666666574,
+          "x": 741,
+          "y": 364.66562499999975,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 12,
+          "time": 13.708333333333195,
+          "x": 599.25,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 13,
+          "time": 15.166666666666446,
+          "x": 585,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 14,
+          "time": 16.358333333333047,
+          "x": 585,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 15,
+          "time": 18.11666666666628,
+          "x": 269.25,
+          "y": 366.015625,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 16,
+          "time": 19.16666666666622,
+          "x": 255,
+          "y": 274.46875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 17,
+          "time": 20.35833333333282,
+          "x": 255,
+          "y": 362.875,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 18,
+          "time": 20.608333333332805,
+          "x": 210.75,
+          "y": 367,
+          "ground": "floor",
+          "status": "playing"
+        },
+        {
+          "phase": 19,
+          "time": 23.608333333332634,
+          "x": 196.5,
+          "y": 191.49062500000002,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 20,
+          "time": 23.924999999999283,
+          "x": 252.75,
+          "y": 115.78750000000002,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 21,
+          "time": 24.44166666666592,
+          "x": 267,
+          "y": 151,
+          "ground": "shelf",
+          "status": "won"
+        }
+      ],
+      "reset": true
+    }
+  ],
+  "comparisons": [
+    "direct upper approach",
+    "overshoot left gap",
+    "upper return"
+  ],
+  "exactFidelityVerified": false
+}

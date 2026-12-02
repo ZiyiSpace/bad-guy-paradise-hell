@@ -1,0 +1,7 @@
+{ id: '2-3-1', mode: 'main', end: 'won', cause: '', time: 6.433333333333443, landings: [ 'upper-right-right', 'falling-ceiling', 'upper-right-left', 'upper-lift', 'upper-left', 'lower-left', 'lower-right' ] }
+{ id: '2-3-1', mode: 'walk', end: 'dead', cause: 'spike', time: 5.6166666666667355, landings: [ 'upper-right-right', 'falling-ceiling', 'upper-right-left' ] }
+{ id: '2-3-2', mode: 'main', end: 'won', cause: '', time: 8.266666666666838, landings: [ 'floor-left', 'lift-one', 'floor-two', 'lift-two', 'floor-three', 'lift-three', 'floor-four', 'lift-four' ] }
+{ id: '2-3-2', mode: 'walk', end: 'dead', cause: 'fall', time: 4.975000000000037, landings: [ 'floor-left', 'lift-one', 'floor-two', 'lift-two', 'floor-three', 'lift-three', 'floor-four', 'lift-four', 'ceiling-right' ] }
+{ id: '2-3-2', mode: 'no-final-jump', end: 'dead', cause: 'fall', time: 9.608333333333428, landings: [ 'floor-left', 'lift-one', 'floor-two', 'lift-two', 'floor-three', 'lift-three', 'floor-four', 'lift-four', 'ceiling-right' ] }
+{ resets: 5, passed: true }
+

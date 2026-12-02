@@ -1,0 +1,23 @@
+[
+  {
+    "case": "initial",
+    "compared": 486344,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  },
+  {
+    "case": "closed",
+    "compared": 485656,
+    "different": 2201,
+    "bounds": [
+      0,
+      108,
+      959,
+      431
+    ],
+    "excluded": "HUD, door and actor",
+    "exactMotionVerified": false
+  }
+]

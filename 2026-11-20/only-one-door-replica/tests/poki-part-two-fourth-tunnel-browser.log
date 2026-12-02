@@ -1,0 +1,6 @@
+{ mode: 'main', end: 'won', cause: '', time: 4.55833333333335, phase: 12, player: { x: 871.0347222222167, y: 294, w: 12, h: 30, vx: 0, vy: 0, onGround: true, groundId: 'door-base', face: 1, coyote: 0.095, buffer: 0, jumpCut: false, flightGravity: 0, runT: 0, landT: 0, size: 'normal' } }
+{ mode: 'well-walk', end: 'dead', cause: 'spike', time: 1.1083333333333318, phase: 1, player: { x: 198, y: 397.66666666666674, w: 12, h: 30, vx: 0, vy: 950, onGround: false, groundId: null, face: 1, coyote: 0, buffer: 0, jumpCut: false, flightGravity: 0, runT: 1.0499999999999987, landT: 0, size: 'normal' } }
+{ mode: 'shaft-walk', end: 'dead', cause: 'spike', time: 4.066666666666658, phase: 11, player: { x: 875.1180555555499, y: 123.75, w: 12, h: 30, vx: 145.8333333333333, vy: 180, onGround: false, groundId: null, face: 1, coyote: 0, buffer: 0, jumpCut: false, flightGravity: 0, runT: 0, landT: 0, size: 'normal' } }
+{ mode: 'late-release', end: 'playing', cause: '', time: 6.000000000000088, phase: 12, player: { x: 882.7013888888831, y: 114, w: 12, h: 30, vx: 0, vy: 0, onGround: true, groundId: 'shaft-right-wall', face: 1, coyote: 0.095, buffer: 0, jumpCut: false, flightGravity: 0, runT: 0, landT: 0, size: 'normal' } }
+{ resets: 4, passed: true }
+

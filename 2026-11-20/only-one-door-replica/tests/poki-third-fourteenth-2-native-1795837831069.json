@@ -1,0 +1,133 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 13.549999999999871,
+  "phase": 2,
+  "level": "3-14-2",
+  "player": {
+    "x": 627.2782030743624,
+    "y": 163.6294936842314,
+    "w": 12,
+    "h": 24,
+    "vx": 0,
+    "vy": 0,
+    "onGround": false,
+    "groundId": null,
+    "face": 1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 13.549999999999871,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": [],
+    "visualAngle": -11.547444352948451
+  },
+  "events": [
+    {
+      "fired": true,
+      "at": 4.008333333333322
+    },
+    {
+      "fired": true,
+      "at": 8.000000000000187
+    },
+    {
+      "fired": true,
+      "at": 10.500000000000044
+    },
+    {
+      "fired": true,
+      "at": 13.508333333333207
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 8.500000000000158,
+      "player": {
+        "x": 318.11818229564756,
+        "y": 348.00477159121635,
+        "w": 12,
+        "h": 24,
+        "vx": 137.0631926172632,
+        "vy": 240.94079489392698,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 8.500000000000158,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": [],
+        "visualAngle": -8.377611019615193
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": []
+    },
+    {
+      "phase": 1,
+      "time": 10.558333333333374,
+      "player": {
+        "x": 627.2782030743624,
+        "y": 163.6294936842314,
+        "w": 12,
+        "h": 24,
+        "vx": -143.81196724691108,
+        "vy": -236.97447856494932,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 10.558333333333374,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": [],
+        "visualAngle": -11.547444352948451
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": []
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    }
+  ],
+  "method": "Current local browser animation loop and trusted native keyboard. Ordinary level selection; no manual physics steps or world mutation during the route.",
+  "originalNativeEquivalenceVerified": false,
+  "finalImage": "poki-third-fourteenth-2-native-1795837831069.png"
+}

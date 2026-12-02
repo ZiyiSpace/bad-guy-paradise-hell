@@ -1,0 +1,68 @@
+{
+  "method": "Compare original visible floor masks with the current browser render.",
+  "checks": [
+    {
+      "region": [
+        0,
+        108,
+        960,
+        144
+      ],
+      "pixels": 34560,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        0,
+        180,
+        960,
+        216
+      ],
+      "pixels": 34560,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        0,
+        252,
+        960,
+        288
+      ],
+      "pixels": 34560,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        0,
+        324,
+        960,
+        360
+      ],
+      "pixels": 34560,
+      "different_pixels": 0
+    },
+    {
+      "region": [
+        0,
+        432,
+        960,
+        540
+      ],
+      "pixels": 103680,
+      "different_pixels": 0
+    }
+  ],
+  "source_passage": "poki2-thirteenth4-bottom-route-r49.json",
+  "source_successor": "poki2-thirteenth4-successor-r50-1-fifth-entry.png",
+  "unverified": [
+    "Saw trigger/timer distinction and exact motion",
+    "Ceiling teeth",
+    "Invisible support extent",
+    "Rise/reveal timing",
+    "Physics and collision",
+    "Native full route",
+    "Actor/door/HUD",
+    "Phone"
+  ],
+  "ready_for_1_to_1": false
+}

@@ -1,0 +1,1534 @@
+{
+  "scope": "Guide-derived mirrored maze candidate; original native fidelity remains pending.",
+  "routes": [
+    {
+      "hz": 30,
+      "won": true,
+      "time": 9.666666666666643,
+      "reset": true,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.06666666666666667,
+          "actors": [
+            {
+              "x": 444,
+              "y": 79,
+              "ground": true
+            },
+            {
+              "x": 504,
+              "y": 79,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 1,
+          "time": 0.39999999999999997,
+          "actors": [
+            {
+              "x": 384,
+              "y": 79,
+              "ground": true
+            },
+            {
+              "x": 564,
+              "y": 79,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 2,
+          "time": 0.8666666666666666,
+          "actors": [
+            {
+              "x": 300,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 648,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 3,
+          "time": 0.9333333333333332,
+          "actors": [
+            {
+              "x": 291.59999999999997,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 656.4,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 4,
+          "time": 1.466666666666668,
+          "actors": [
+            {
+              "x": 195.59999999999997,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 752.4,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 5,
+          "time": 1.933333333333336,
+          "actors": [
+            {
+              "x": 111.59999999999997,
+              "y": 57,
+              "ground": false
+            },
+            {
+              "x": 836.4,
+              "y": 57,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 6,
+          "time": 2.1333333333333355,
+          "actors": [
+            {
+              "x": 75.59999999999997,
+              "y": 147,
+              "ground": false
+            },
+            {
+              "x": 872.4,
+              "y": 147,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 7,
+          "time": 2.1666666666666687,
+          "actors": [
+            {
+              "x": 70.79999999999997,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 877.1999999999999,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 8,
+          "time": 3.0666666666666655,
+          "actors": [
+            {
+              "x": 232.79999999999995,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 715.1999999999999,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 9,
+          "time": 3.5666666666666638,
+          "actors": [
+            {
+              "x": 318,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 630,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 10,
+          "time": 3.933333333333329,
+          "actors": [
+            {
+              "x": 384,
+              "y": 193,
+              "ground": false
+            },
+            {
+              "x": 564,
+              "y": 193,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 11,
+          "time": 4.033333333333329,
+          "actors": [
+            {
+              "x": 394.8,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 553.2,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 12,
+          "time": 4.599999999999993,
+          "actors": [
+            {
+              "x": 292.8,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 655.2,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 13,
+          "time": 4.999999999999992,
+          "actors": [
+            {
+              "x": 364.8,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 583.2,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 14,
+          "time": 5.666666666666656,
+          "actors": [
+            {
+              "x": 376.8,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 571.2,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 15,
+          "time": 7.333333333333317,
+          "actors": [
+            {
+              "x": 76.80000000000001,
+              "y": 235,
+              "ground": false
+            },
+            {
+              "x": 871.2,
+              "y": 235,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 16,
+          "time": 7.533333333333316,
+          "actors": [
+            {
+              "x": 66,
+              "y": 295,
+              "ground": true
+            },
+            {
+              "x": 882,
+              "y": 295,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 17,
+          "time": 9.266666666666644,
+          "actors": [
+            {
+              "x": 378,
+              "y": 325,
+              "ground": false
+            },
+            {
+              "x": 570,
+              "y": 325,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 18,
+          "time": 9.366666666666644,
+          "actors": [
+            {
+              "x": 378,
+              "y": 366,
+              "ground": false
+            },
+            {
+              "x": 570,
+              "y": 366,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 19,
+          "time": 9.666666666666643,
+          "actors": [
+            {
+              "x": 432,
+              "y": 367,
+              "ground": true
+            },
+            {
+              "x": 516,
+              "y": 367,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "hz": 60,
+      "won": true,
+      "time": 9.616666666666724,
+      "reset": true,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.05,
+          "actors": [
+            {
+              "x": 444,
+              "y": 79,
+              "ground": true
+            },
+            {
+              "x": 504,
+              "y": 79,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 1,
+          "time": 0.3833333333333333,
+          "actors": [
+            {
+              "x": 384,
+              "y": 79,
+              "ground": true
+            },
+            {
+              "x": 564,
+              "y": 79,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 2,
+          "time": 0.850000000000001,
+          "actors": [
+            {
+              "x": 300,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 648,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 3,
+          "time": 0.9000000000000011,
+          "actors": [
+            {
+              "x": 292.8,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 655.2,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 4,
+          "time": 1.4333333333333331,
+          "actors": [
+            {
+              "x": 196.8,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 751.2,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 5,
+          "time": 1.8999999999999981,
+          "actors": [
+            {
+              "x": 112.80000000000001,
+              "y": 50,
+              "ground": false
+            },
+            {
+              "x": 835.2,
+              "y": 50,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 6,
+          "time": 2.0999999999999974,
+          "actors": [
+            {
+              "x": 76.80000000000001,
+              "y": 140,
+              "ground": false
+            },
+            {
+              "x": 871.2,
+              "y": 140,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 7,
+          "time": 2.1333333333333306,
+          "actors": [
+            {
+              "x": 71.7,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 876.3000000000001,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 8,
+          "time": 3.016666666666661,
+          "actors": [
+            {
+              "x": 228.3,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 719.7,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 9,
+          "time": 3.4999999999999925,
+          "actors": [
+            {
+              "x": 315.3,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 632.7,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 10,
+          "time": 3.8833333333333244,
+          "actors": [
+            {
+              "x": 384.3,
+              "y": 184,
+              "ground": false
+            },
+            {
+              "x": 563.7,
+              "y": 184,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 11,
+          "time": 3.983333333333324,
+          "actors": [
+            {
+              "x": 396,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 552,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 12,
+          "time": 4.566666666666656,
+          "actors": [
+            {
+              "x": 292.2,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 655.8,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 13,
+          "time": 4.966666666666654,
+          "actors": [
+            {
+              "x": 361.2,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 586.8,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 14,
+          "time": 5.616666666666652,
+          "actors": [
+            {
+              "x": 374.7,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 573.3,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 15,
+          "time": 7.266666666666646,
+          "actors": [
+            {
+              "x": 77.69999999999999,
+              "y": 230.5,
+              "ground": false
+            },
+            {
+              "x": 870.3,
+              "y": 230.5,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 16,
+          "time": 7.4666666666666455,
+          "actors": [
+            {
+              "x": 66,
+              "y": 295,
+              "ground": true
+            },
+            {
+              "x": 882,
+              "y": 295,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 17,
+          "time": 9.200000000000037,
+          "actors": [
+            {
+              "x": 378,
+              "y": 317.5,
+              "ground": false
+            },
+            {
+              "x": 570,
+              "y": 317.5,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 18,
+          "time": 9.316666666666709,
+          "actors": [
+            {
+              "x": 378,
+              "y": 362.5,
+              "ground": false
+            },
+            {
+              "x": 570,
+              "y": 362.5,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 19,
+          "time": 9.616666666666724,
+          "actors": [
+            {
+              "x": 432,
+              "y": 367,
+              "ground": true
+            },
+            {
+              "x": 516,
+              "y": 367,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "hz": 120,
+      "won": true,
+      "time": 9.683333333333424,
+      "reset": true,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.049999999999999996,
+          "actors": [
+            {
+              "x": 444,
+              "y": 79,
+              "ground": true
+            },
+            {
+              "x": 504,
+              "y": 79,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 1,
+          "time": 0.39166666666666705,
+          "actors": [
+            {
+              "x": 383.25,
+              "y": 79,
+              "ground": true
+            },
+            {
+              "x": 564.75,
+              "y": 79,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 2,
+          "time": 0.8583333333333327,
+          "actors": [
+            {
+              "x": 299.25,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 648.75,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 3,
+          "time": 0.9083333333333325,
+          "actors": [
+            {
+              "x": 291.825,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 656.175,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "events": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 4,
+          "time": 1.4333333333333307,
+          "actors": [
+            {
+              "x": 197.325,
+              "y": 43,
+              "ground": true
+            },
+            {
+              "x": 750.675,
+              "y": 43,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 5,
+          "time": 1.8999999999999957,
+          "actors": [
+            {
+              "x": 113.32499999999999,
+              "y": 46.5,
+              "ground": false
+            },
+            {
+              "x": 834.675,
+              "y": 46.5,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 6,
+          "time": 2.099999999999995,
+          "actors": [
+            {
+              "x": 77.32499999999999,
+              "y": 136.375,
+              "ground": false
+            },
+            {
+              "x": 870.675,
+              "y": 136.375,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 7,
+          "time": 2.1333333333333284,
+          "actors": [
+            {
+              "x": 72.07499999999999,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 875.925,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 8,
+          "time": 3.024999999999992,
+          "actors": [
+            {
+              "x": 228.97499999999997,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 719.0250000000001,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 9,
+          "time": 3.5083333333333235,
+          "actors": [
+            {
+              "x": 315.97499999999997,
+              "y": 151,
+              "ground": true
+            },
+            {
+              "x": 632.0250000000001,
+              "y": 151,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 10,
+          "time": 3.8916666666666555,
+          "actors": [
+            {
+              "x": 384.97499999999997,
+              "y": 179.875,
+              "ground": false
+            },
+            {
+              "x": 563.0250000000001,
+              "y": 179.875,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 11,
+          "time": 3.9999999999999885,
+          "actors": [
+            {
+              "x": 397.65,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 550.3500000000001,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 12,
+          "time": 4.5916666666666845,
+          "actors": [
+            {
+              "x": 292.94999999999993,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 655.0500000000002,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 13,
+          "time": 4.991666666666704,
+          "actors": [
+            {
+              "x": 360.44999999999993,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 587.5500000000002,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "phase": 14,
+          "time": 5.641666666666737,
+          "actors": [
+            {
+              "x": 374.69999999999993,
+              "y": 223,
+              "ground": true
+            },
+            {
+              "x": 573.3000000000002,
+              "y": 223,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 15,
+          "time": 7.300000000000153,
+          "actors": [
+            {
+              "x": 76.94999999999993,
+              "y": 228.625,
+              "ground": false
+            },
+            {
+              "x": 871.0500000000002,
+              "y": 228.625,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 16,
+          "time": 7.508333333333496,
+          "actors": [
+            {
+              "x": 66,
+              "y": 295,
+              "ground": true
+            },
+            {
+              "x": 882,
+              "y": 295,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 17,
+          "time": 9.250000000000115,
+          "actors": [
+            {
+              "x": 378,
+              "y": 314.125,
+              "ground": false
+            },
+            {
+              "x": 570,
+              "y": 314.125,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 18,
+          "time": 9.375000000000108,
+          "actors": [
+            {
+              "x": 378,
+              "y": 360.625,
+              "ground": false
+            },
+            {
+              "x": 570,
+              "y": 360.625,
+              "ground": false
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        {
+          "phase": 19,
+          "time": 9.683333333333424,
+          "actors": [
+            {
+              "x": 432.75,
+              "y": 367,
+              "ground": true
+            },
+            {
+              "x": 515.25,
+              "y": 367,
+              "ground": true
+            }
+          ],
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "noMirroredJumpDies": true,
+    "noFinalJumpCannotWin": true
+  },
+  "pending": "Initial444/504 spawn, concealed right body leaving upper column, input mirroring, wheel controls and trap trigger thresholds are guide candidate assumptions. No native source evidence while preparing advertisement covers the game. Full silhouette/animation, goal behavior and physical phone pending."
+}

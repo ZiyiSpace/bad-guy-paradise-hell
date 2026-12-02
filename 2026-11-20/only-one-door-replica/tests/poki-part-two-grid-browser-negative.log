@@ -1,0 +1,9 @@
+{ id: '2-5-1', mode: 'above-door', end: 'dead', cause: 'crusher', time: 7.65000000000017, phase: 49, x: 222, y: 42 }
+{ id: '2-5-2', mode: 'skip-gap-return', end: 'playing', cause: '', time: 4.008333333333322, phase: 3, x: 294, y: 366 }
+{ id: '2-5-2', mode: 'no-drop-retreat', end: 'dead', cause: 'crush', time: 5.458333333333394, phase: 8, x: 510, y: 222 }
+{ id: '2-5-3', mode: 'center-bait', end: 'dead', cause: 'saw', time: 5.033333333333373, phase: 3, x: 474, y: 366 }
+{ id: '2-5-4', mode: 'start-left', end: 'dead', cause: 'spike', time: 1.5083333333333304, phase: 1, x: 294, y: 294 }
+{ id: '2-5-4', mode: 'late-door', end: 'dead', cause: 'spike', time: 31.508333333332185, phase: 20, x: 778.1538461538462, y: 186 }
+{ id: '2-5-4', mode: 'middle-left-twice', end: 'won', cause: '', time: 11.399999999999993, phase: 19, x: 650.3076923076923, y: 186 }
+{ passed: true, cases: 7, resets: 7 }
+

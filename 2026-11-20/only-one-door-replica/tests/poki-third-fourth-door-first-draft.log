@@ -1,0 +1,561 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.175,
+          "x": 147.99999999999997,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.5250000000000006,
+          "x": 154.38888888888886,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 0.6833333333333333,
+          "x": 217.72222222222237,
+          "y": 229.97222222222223,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 1.033333333333332,
+          "x": 224.11111111111126,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 1.1916666666666649,
+          "x": 287.4444444444445,
+          "y": 229.97222222222223,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 1.5416666666666636,
+          "x": 293.8333333333334,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 1.7333333333333296,
+          "x": 370.49999999999966,
+          "y": 249.41666666666669,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 2.0833333333333286,
+          "x": 376.8888888888886,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 2.1416666666666617,
+          "x": 400.2222222222218,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 2.4916666666666605,
+          "x": 406.6111111111107,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 2.64166666666666,
+          "x": 466.61111111111035,
+          "y": 223,
+          "ground": "moving-bump",
+          "status": "playing"
+        },
+        {
+          "phase": 11,
+          "time": 2.9916666666666587,
+          "x": 472.99999999999926,
+          "y": 223,
+          "ground": "moving-bump",
+          "status": "playing"
+        },
+        {
+          "phase": 12,
+          "time": 3.1583333333333248,
+          "x": 539.6666666666661,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 13,
+          "time": 3.5083333333333235,
+          "x": 546.055555555555,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 14,
+          "time": 3.6666666666666563,
+          "x": 609.388888888889,
+          "y": 223,
+          "ground": "first-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 15,
+          "time": 4.016666666666656,
+          "x": 615.7777777777779,
+          "y": 223,
+          "ground": "first-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 16,
+          "time": 4.133333333333328,
+          "x": 650.0000000000002,
+          "y": 182.16666666666669,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 17,
+          "time": 4.483333333333346,
+          "x": 656.3888888888891,
+          "y": 187,
+          "ground": "second-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 18,
+          "time": 4.600000000000018,
+          "x": 686.0000000000002,
+          "y": 146.16666666666669,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 19,
+          "time": 4.950000000000036,
+          "x": 692.3888888888891,
+          "y": 151,
+          "ground": "third-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 20,
+          "time": 5.308333333333387,
+          "x": 835.7222222222241,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 21,
+          "time": 5.658333333333404,
+          "x": 842.111111111113,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.175,
+          "x": 147.99999999999997,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.5250000000000006,
+          "x": 154.38888888888886,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 0.6833333333333333,
+          "x": 217.72222222222237,
+          "y": 229.97222222222223,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 1.033333333333332,
+          "x": 224.11111111111126,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 1.1916666666666649,
+          "x": 287.4444444444445,
+          "y": 229.97222222222223,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 1.5416666666666636,
+          "x": 293.8333333333334,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 1.7333333333333296,
+          "x": 370.49999999999966,
+          "y": 249.41666666666669,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 2.0833333333333286,
+          "x": 376.8888888888886,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 2.1416666666666617,
+          "x": 400.2222222222218,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 2.4916666666666605,
+          "x": 406.6111111111107,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 2.64166666666666,
+          "x": 466.61111111111035,
+          "y": 223,
+          "ground": "moving-bump",
+          "status": "playing"
+        },
+        {
+          "phase": 11,
+          "time": 2.9916666666666587,
+          "x": 472.99999999999926,
+          "y": 223,
+          "ground": "moving-bump",
+          "status": "playing"
+        },
+        {
+          "phase": 12,
+          "time": 3.1583333333333248,
+          "x": 539.6666666666661,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 13,
+          "time": 3.5083333333333235,
+          "x": 546.055555555555,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 14,
+          "time": 3.6666666666666563,
+          "x": 609.388888888889,
+          "y": 223,
+          "ground": "first-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 15,
+          "time": 4.016666666666656,
+          "x": 615.7777777777779,
+          "y": 223,
+          "ground": "first-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 16,
+          "time": 4.133333333333328,
+          "x": 650.0000000000002,
+          "y": 182.16666666666669,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 17,
+          "time": 4.483333333333346,
+          "x": 656.3888888888891,
+          "y": 187,
+          "ground": "second-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 18,
+          "time": 4.600000000000018,
+          "x": 686.0000000000002,
+          "y": 146.16666666666669,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 19,
+          "time": 4.950000000000036,
+          "x": 692.3888888888891,
+          "y": 151,
+          "ground": "third-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 20,
+          "time": 5.308333333333387,
+          "x": 835.7222222222241,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 21,
+          "time": 5.658333333333404,
+          "x": 842.111111111113,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.175,
+          "x": 147.99999999999997,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.5250000000000006,
+          "x": 154.38888888888886,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 0.6833333333333333,
+          "x": 217.72222222222237,
+          "y": 229.97222222222223,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 1.033333333333332,
+          "x": 224.11111111111126,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 1.1916666666666649,
+          "x": 287.4444444444445,
+          "y": 229.97222222222223,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 1.5416666666666636,
+          "x": 293.8333333333334,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 1.7333333333333296,
+          "x": 370.49999999999966,
+          "y": 249.41666666666669,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 2.0833333333333286,
+          "x": 376.8888888888886,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 2.1416666666666617,
+          "x": 400.2222222222218,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 2.4916666666666605,
+          "x": 406.6111111111107,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 2.64166666666666,
+          "x": 466.61111111111035,
+          "y": 223,
+          "ground": "moving-bump",
+          "status": "playing"
+        },
+        {
+          "phase": 11,
+          "time": 2.9916666666666587,
+          "x": 472.99999999999926,
+          "y": 223,
+          "ground": "moving-bump",
+          "status": "playing"
+        },
+        {
+          "phase": 12,
+          "time": 3.1583333333333248,
+          "x": 539.6666666666661,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 13,
+          "time": 3.5083333333333235,
+          "x": 546.055555555555,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 14,
+          "time": 3.6666666666666563,
+          "x": 609.388888888889,
+          "y": 223,
+          "ground": "first-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 15,
+          "time": 4.016666666666656,
+          "x": 615.7777777777779,
+          "y": 223,
+          "ground": "first-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 16,
+          "time": 4.133333333333328,
+          "x": 650.0000000000002,
+          "y": 182.16666666666669,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 17,
+          "time": 4.483333333333346,
+          "x": 656.3888888888891,
+          "y": 187,
+          "ground": "second-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 18,
+          "time": 4.600000000000018,
+          "x": 686.0000000000002,
+          "y": 146.16666666666669,
+          "ground": null,
+          "status": "playing"
+        },
+        {
+          "phase": 19,
+          "time": 4.950000000000036,
+          "x": 692.3888888888891,
+          "y": 151,
+          "ground": "third-stair",
+          "status": "playing"
+        },
+        {
+          "phase": 20,
+          "time": 5.308333333333387,
+          "x": 835.7222222222241,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        },
+        {
+          "phase": 21,
+          "time": 5.658333333333404,
+          "x": 842.111111111113,
+          "y": 259,
+          "ground": "room-floor",
+          "status": "playing"
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "early teeth safe without jump",
+    "first blank kills",
+    "last visible teeth kill",
+    "ordinary lethal teeth fail source route"
+  ],
+  "comparison": "Terrain-relative invisible floor hazards keep the moving raised bump safe without actor scripting.",
+  "referenceComplete": false
+}

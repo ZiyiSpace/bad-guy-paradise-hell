@@ -1,0 +1,176 @@
+[
+  {
+    "id": "2-6-1",
+    "time": 0,
+    "player": [
+      78,
+      330
+    ],
+    "events": [
+      false
+    ],
+    "bodies": [
+      [
+        "rain-0",
+        93,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-1",
+        165,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-2",
+        237,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-3",
+        309,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-4",
+        381,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-5",
+        453,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-6",
+        525,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-7",
+        597,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-8",
+        669,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-9",
+        741,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "rain-10",
+        813,
+        -36,
+        "waiting",
+        false
+      ]
+    ],
+    "shards": 0,
+    "spawn": [
+      78,
+      330
+    ],
+    "variant": "main"
+  },
+  {
+    "id": "2-6-2",
+    "time": 0,
+    "player": [
+      870,
+      330
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "bodies": [
+      [
+        "first-foot",
+        750,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "first-break",
+        858,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "pit-foot",
+        534,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "pit-travel",
+        714,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "upper-foot",
+        318,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "upper-break",
+        462,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "last-break",
+        174,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "last-foot",
+        174,
+        -36,
+        "waiting",
+        false
+      ]
+    ],
+    "shards": 0,
+    "spawn": [
+      870,
+      330
+    ],
+    "variant": "main"
+  }
+]

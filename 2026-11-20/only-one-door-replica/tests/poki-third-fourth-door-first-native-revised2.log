@@ -1,0 +1,6 @@
+Error: 3-4-1 native browser play failed
+    at eval (eval at <anonymous> (file:////[eval2]:1:205), <anonymous>:111:11)
+    at async file:////[eval2]:1:199
+{ id: '3-4-1', end: 'dead', cause: 'spike', completed: false, trusted: 41, total: 41 }
+
+ego's nodejs process exited with code 1.

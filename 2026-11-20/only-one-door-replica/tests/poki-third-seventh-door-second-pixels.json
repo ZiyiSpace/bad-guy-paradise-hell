@@ -1,0 +1,87 @@
+[
+  {
+    "case": "initial",
+    "compared": 486343,
+    "different": 0,
+    "worldDifferent": 0,
+    "shifts": [
+      0,
+      0
+    ],
+    "bounds": null,
+    "excluded": "HUD, door and actor; fan remains in primary difference count",
+    "exactMotionVerified": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "frame-84",
+    "compared": 484376,
+    "different": 252,
+    "worldDifferent": 252,
+    "shifts": [
+      -18,
+      18
+    ],
+    "bounds": [
+      367,
+      156,
+      809,
+      359
+    ],
+    "excluded": "HUD, door and actor; fan remains in primary difference count",
+    "exactMotionVerified": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "frame-120",
+    "compared": 484373,
+    "different": 480,
+    "worldDifferent": 133,
+    "shifts": [
+      -108,
+      108
+    ],
+    "bounds": [
+      286,
+      156,
+      899,
+      359
+    ],
+    "excluded": "HUD, door and actor; fan remains in primary difference count",
+    "exactMotionVerified": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "frame-156",
+    "compared": 484426,
+    "different": 5238,
+    "worldDifferent": 709,
+    "shifts": [
+      -201,
+      204
+    ],
+    "bounds": [
+      183,
+      156,
+      959,
+      359
+    ],
+    "excluded": "HUD, door and actor; fan remains in primary difference count",
+    "exactMotionVerified": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "sunk",
+    "compared": 484693,
+    "different": 0,
+    "worldDifferent": 0,
+    "shifts": [
+      -216,
+      216
+    ],
+    "bounds": null,
+    "excluded": "HUD, door and actor; fan remains in primary difference count",
+    "exactMotionVerified": false,
+    "referenceComplete": false
+  }
+]

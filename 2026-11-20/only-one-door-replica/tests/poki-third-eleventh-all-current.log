@@ -1,0 +1,135 @@
+{
+  s: 1,
+  hz: 30,
+  status: 'won',
+  t: 17.43333333333336,
+  phase: 14,
+  cause: '',
+  pads: []
+}
+{
+  s: 1,
+  hz: 60,
+  status: 'won',
+  t: 17.41666666666696,
+  phase: 14,
+  cause: '',
+  pads: []
+}
+{
+  s: 1,
+  hz: 120,
+  status: 'won',
+  t: 17.424999999999653,
+  phase: 14,
+  cause: '',
+  pads: []
+}
+{
+  s: 2,
+  hz: 30,
+  status: 'won',
+  t: 17.933333333333383,
+  phase: 42,
+  cause: '',
+  pads: []
+}
+{
+  s: 2,
+  hz: 60,
+  status: 'won',
+  t: 17.900000000000265,
+  phase: 42,
+  cause: '',
+  pads: []
+}
+{
+  s: 2,
+  hz: 120,
+  status: 'won',
+  t: 17.91666666666629,
+  phase: 42,
+  cause: '',
+  pads: []
+}
+{
+  s: 3,
+  hz: 30,
+  status: 'won',
+  t: 11.933333333333302,
+  phase: 7,
+  cause: '',
+  pads: []
+}
+{
+  s: 3,
+  hz: 60,
+  status: 'won',
+  t: 11.850000000000168,
+  phase: 7,
+  cause: '',
+  pads: []
+}
+{
+  s: 3,
+  hz: 120,
+  status: 'won',
+  t: 11.774999999999972,
+  phase: 7,
+  cause: '',
+  pads: []
+}
+{
+  s: 4,
+  hz: 30,
+  status: 'won',
+  t: 16.16666666666663,
+  phase: 25,
+  cause: '',
+  pads: []
+}
+{
+  s: 4,
+  hz: 60,
+  status: 'won',
+  t: 16.300000000000356,
+  phase: 25,
+  cause: '',
+  pads: []
+}
+{
+  s: 4,
+  hz: 120,
+  status: 'won',
+  t: 16.42499999999971,
+  phase: 25,
+  cause: '',
+  pads: []
+}
+{
+  s: 5,
+  hz: 30,
+  status: 'won',
+  t: 25.33333333333375,
+  phase: 33,
+  cause: '',
+  pads: [ 1, 0 ]
+}
+{
+  s: 5,
+  hz: 60,
+  status: 'won',
+  t: 25.299999999999844,
+  phase: 33,
+  cause: '',
+  pads: [ 1, 0 ]
+}
+{
+  s: 5,
+  hz: 120,
+  status: 'won',
+  t: 25.299999999999205,
+  phase: 33,
+  cause: '',
+  pads: [ 1, 0 ]
+}

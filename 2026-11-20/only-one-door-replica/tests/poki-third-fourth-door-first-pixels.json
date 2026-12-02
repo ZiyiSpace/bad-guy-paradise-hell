@@ -1,0 +1,22 @@
+[
+  {
+    "case": "initial",
+    "compared": 491302,
+    "exact": 491302,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus 12px margin",
+    "scope": "fixed floor, all steps, bump before/after movement, safe and lethal visible teeth",
+    "referenceComplete": false
+  },
+  {
+    "case": "bump-shifted",
+    "compared": 491225,
+    "exact": 491225,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus 12px margin",
+    "scope": "fixed floor, all steps, bump before/after movement, safe and lethal visible teeth",
+    "referenceComplete": false
+  }
+]

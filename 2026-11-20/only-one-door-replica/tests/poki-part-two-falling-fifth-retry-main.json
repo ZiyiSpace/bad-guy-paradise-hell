@@ -1,0 +1,253 @@
+[
+  {
+    "id": "2-6-5",
+    "time": 0,
+    "player": [
+      474,
+      78
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "bodies": [
+      [
+        "tracking-0",
+        462,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "side-0",
+        138,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "tracking-1",
+        462,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "side-1",
+        786,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "tracking-2",
+        462,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "side-2",
+        138,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "tracking-3",
+        462,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "side-3",
+        786,
+        -36,
+        "waiting",
+        false
+      ],
+      [
+        "tracking-4",
+        462,
+        -36,
+        "waiting",
+        false
+      ]
+    ],
+    "shards": 0,
+    "spawn": [
+      474,
+      78
+    ],
+    "invert": false,
+    "runSpeed": 200,
+    "sensors": [],
+    "platforms": [
+      {
+        "id": "left-upper-wall",
+        "x": 0,
+        "y": 0,
+        "w": 138,
+        "h": 288
+      },
+      {
+        "id": "left-retreat-wall",
+        "x": 0,
+        "y": 288,
+        "w": 138,
+        "h": 108
+      },
+      {
+        "id": "left-lower-wall",
+        "x": 0,
+        "y": 396,
+        "w": 138,
+        "h": 144
+      },
+      {
+        "id": "right-wall",
+        "x": 822,
+        "y": 0,
+        "w": 138,
+        "h": 540
+      },
+      {
+        "id": "band-0",
+        "x": 138,
+        "y": 36,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-1",
+        "x": 138,
+        "y": 108,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-2",
+        "x": 138,
+        "y": 180,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-3",
+        "x": 138,
+        "y": 252,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-4",
+        "x": 138,
+        "y": 324,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-5",
+        "x": 138,
+        "y": 396,
+        "w": 684,
+        "h": 36
+      }
+    ],
+    "initialPlatforms": [
+      {
+        "id": "left-upper-wall",
+        "x": 0,
+        "y": 0,
+        "w": 138,
+        "h": 288
+      },
+      {
+        "id": "left-retreat-wall",
+        "x": 0,
+        "y": 288,
+        "w": 138,
+        "h": 108
+      },
+      {
+        "id": "left-lower-wall",
+        "x": 0,
+        "y": 396,
+        "w": 138,
+        "h": 144
+      },
+      {
+        "id": "right-wall",
+        "x": 822,
+        "y": 0,
+        "w": 138,
+        "h": 540
+      },
+      {
+        "id": "band-0",
+        "x": 138,
+        "y": 36,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-1",
+        "x": 138,
+        "y": 108,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-2",
+        "x": 138,
+        "y": 180,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-3",
+        "x": 138,
+        "y": 252,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-4",
+        "x": 138,
+        "y": 324,
+        "w": 684,
+        "h": 36
+      },
+      {
+        "id": "band-5",
+        "x": 138,
+        "y": 396,
+        "w": 684,
+        "h": 36
+      }
+    ],
+    "door": [
+      174,
+      360
+    ],
+    "initialDoor": [
+      174,
+      360
+    ],
+    "variant": "main"
+  }
+]

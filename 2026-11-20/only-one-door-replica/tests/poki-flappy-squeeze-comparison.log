@@ -1,0 +1,25 @@
+{
+  "source": "poki-live/twelfth-door-raw/poki12-3-squeezed-return-route.json",
+  "sample_count": 281,
+  "method": "Visible horizontal position and brown spike-band edges by rendered sample; timestep normalized by early 5-pixel displacement.",
+  "candidates": [
+    {
+      "name": "immediate-slow-half-squeeze",
+      "slowdown_delay": 0,
+      "squeeze_speed": 16,
+      "horizontal_rmse": 47.75144674628184,
+      "top_band_rmse": 38.829220387124515,
+      "bottom_band_rmse": 38.829220387124515
+    },
+    {
+      "name": "delayed-slow-measured-squeeze",
+      "slowdown_delay": 0.4,
+      "squeeze_speed": 32,
+      "horizontal_rmse": 23.8887973482829,
+      "top_band_rmse": 0.3682796399998706,
+      "bottom_band_rmse": 0.3682796399998695
+    }
+  ],
+  "selected": "delayed-slow-measured-squeeze",
+  "caveat": "Sampler sometimes stalls. Delay, rates, caps and timestep are reconstruction choices, not verified source constants."
+}

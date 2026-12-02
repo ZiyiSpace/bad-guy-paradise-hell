@@ -1,0 +1,10 @@
+{
+  "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-second/poki3-second-continuous-r19-0-entry.png",
+  "actual": "3-1-2-measured-pixel-round2.png",
+  "compared": 436543,
+  "exact": 436543,
+  "agreement": 1.0,
+  "excluded": "HUD, actor, door and moving stars",
+  "mismatches": [],
+  "referenceComplete": false
+}

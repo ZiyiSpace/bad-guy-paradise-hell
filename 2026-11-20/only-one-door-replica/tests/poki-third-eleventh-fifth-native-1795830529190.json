@@ -1,0 +1,2975 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 25.499999999999194,
+  "phase": 33,
+  "player": {
+    "x": 708.75,
+    "y": 223,
+    "w": 12,
+    "h": 29,
+    "vx": 180,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "floor",
+    "face": 1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 8.366666666666832,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": []
+  },
+  "level": "3-11-5",
+  "scope": "Local eleventh fifth reconstruction; native original exact fidelity remains pending.",
+  "springMinY": 85.08333333333329,
+  "bounces": [
+    {
+      "id": "blade-spring",
+      "count": 1
+    },
+    {
+      "id": "door-spring",
+      "count": 0
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.05833333333333333,
+      "player": {
+        "x": 180,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 1,
+      "time": 1.441666666666664,
+      "player": {
+        "x": 428.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.3833333333333309,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 2,
+      "time": 1.9416666666666622,
+      "player": {
+        "x": 518.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.883333333333329,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 3,
+      "time": 3.5833333333333233,
+      "player": {
+        "x": 810,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 3.52499999999999,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 4,
+      "time": 4.541666666666682,
+      "player": {
+        "x": 638.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 4.483333333333346,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 5,
+      "time": 5.025000000000039,
+      "player": {
+        "x": 551.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 4.966666666666703,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 6,
+      "time": 5.8833333333334155,
+      "player": {
+        "x": 396.75,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 5.825000000000079,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 7,
+      "time": 6.375000000000107,
+      "player": {
+        "x": 308.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 6.31666666666677,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 8,
+      "time": 7.258333333333484,
+      "player": {
+        "x": 149.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 7.200000000000148,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 9,
+      "time": 7.841666666666846,
+      "player": {
+        "x": 249.75,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 7.78333333333351,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 10,
+      "time": 8.350000000000167,
+      "player": {
+        "x": 341.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 8.291666666666837,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 11,
+      "time": 9.033333333333461,
+      "player": {
+        "x": 464.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 8.975000000000131,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 12,
+      "time": 9.516666666666767,
+      "player": {
+        "x": 551.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 9.458333333333437,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 13,
+      "time": 10.98333333333335,
+      "player": {
+        "x": 810,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 10.92500000000002,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 14,
+      "time": 11.808333333333303,
+      "player": {
+        "x": 662.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 11.749999999999973,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 15,
+      "time": 12.316666666666608,
+      "player": {
+        "x": 570.75,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 12.258333333333278,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 16,
+      "time": 13.416666666666545,
+      "player": {
+        "x": 372.75,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 13.358333333333215,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 17,
+      "time": 13.933333333333183,
+      "player": {
+        "x": 279.75,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 13.874999999999853,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 18,
+      "time": 14.674999999999807,
+      "player": {
+        "x": 146.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 14.616666666666477,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 19,
+      "time": 15.866666666666406,
+      "player": {
+        "x": 356.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 15.808333333333076,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 20,
+      "time": 16.174999999999724,
+      "player": {
+        "x": 408.75,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-block",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 16.116666666666394,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 21,
+      "time": 16.241666666666386,
+      "player": {
+        "x": 411.59999999999997,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "left-block",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.03333333333333333,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 22,
+      "time": 16.666666666666362,
+      "player": {
+        "x": 483.59999999999997,
+        "y": 183.8125,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 367.5,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.4583333333333339,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 23,
+      "time": 16.724999999999692,
+      "player": {
+        "x": 487.94999999999993,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": -126,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "middle-block",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.025,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 24,
+      "time": 17.108333333333004,
+      "player": {
+        "x": 553.8,
+        "y": 169.75,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 292.5,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.40833333333333377,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 25,
+      "time": 17.183333333333,
+      "player": {
+        "x": 552.6749999999998,
+        "y": 187,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "right-block",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.049999999999999996,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 26,
+      "time": 18.64166666666625,
+      "player": {
+        "x": 810,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 1.5083333333333304,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": true,
+          "at": 18.61666666666625
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 27,
+      "time": 20.283333333332823,
+      "player": {
+        "x": 515.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 3.1499999999999915,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": true,
+          "at": 18.61666666666625
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 28,
+      "time": 20.658333333332802,
+      "player": {
+        "x": 447.75,
+        "y": 203.3125,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 277.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 3.52499999999999,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": true,
+          "at": 18.61666666666625
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 0
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 29,
+      "time": 20.76666666666613,
+      "player": {
+        "x": 428.25,
+        "y": 206.95833333333331,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": -670,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": true,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 3.633333333333323,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": true,
+          "at": 18.61666666666625
+        },
+        {
+          "fired": false
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 1
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 30,
+      "time": 22.34166666666604,
+      "player": {
+        "x": 144.75,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 5.208333333333382,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": true,
+          "at": 18.61666666666625
+        },
+        {
+          "fired": true,
+          "at": 22.324999999999374
+        },
+        {
+          "fired": false
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 1
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 31,
+      "time": 24.983333333332556,
+      "player": {
+        "x": 615.75,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 7.85000000000018,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": true,
+          "at": 18.61666666666625
+        },
+        {
+          "fired": true,
+          "at": 22.324999999999374
+        },
+        {
+          "fired": true,
+          "at": 24.87499999999923
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 1
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    },
+    {
+      "phase": 32,
+      "time": 25.49166666666586,
+      "player": {
+        "x": 707.25,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 8.3583333333335,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        {
+          "fired": true,
+          "at": 3.5416666666666567
+        },
+        {
+          "fired": true,
+          "at": 4.800000000000028
+        },
+        {
+          "fired": true,
+          "at": 7.266666666666818
+        },
+        {
+          "fired": true,
+          "at": 8.700000000000147
+        },
+        {
+          "fired": true,
+          "at": 10.933333333333353
+        },
+        {
+          "fired": true,
+          "at": 12.166666666666616
+        },
+        {
+          "fired": true,
+          "at": 14.666666666666474
+        },
+        {
+          "fired": true,
+          "at": 18.61666666666625
+        },
+        {
+          "fired": true,
+          "at": 22.324999999999374
+        },
+        {
+          "fired": true,
+          "at": 24.87499999999923
+        }
+      ],
+      "bounces": [
+        {
+          "id": "blade-spring",
+          "count": 1
+        },
+        {
+          "id": "door-spring",
+          "count": 0
+        }
+      ],
+      "door": {
+        "x": 714,
+        "y": 216
+      }
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    }
+  ],
+  "images": [
+    {
+      "phase": 0,
+      "file": "3-11-5-native-route-1795830529190-phase-0.png"
+    },
+    {
+      "phase": 1,
+      "file": "3-11-5-native-route-1795830529190-phase-1.png"
+    },
+    {
+      "phase": 2,
+      "file": "3-11-5-native-route-1795830529190-phase-2.png"
+    },
+    {
+      "phase": 3,
+      "file": "3-11-5-native-route-1795830529190-phase-3.png"
+    },
+    {
+      "phase": 4,
+      "file": "3-11-5-native-route-1795830529190-phase-4.png"
+    },
+    {
+      "phase": 5,
+      "file": "3-11-5-native-route-1795830529190-phase-5.png"
+    },
+    {
+      "phase": 6,
+      "file": "3-11-5-native-route-1795830529190-phase-6.png"
+    },
+    {
+      "phase": 7,
+      "file": "3-11-5-native-route-1795830529190-phase-7.png"
+    },
+    {
+      "phase": 8,
+      "file": "3-11-5-native-route-1795830529190-phase-8.png"
+    },
+    {
+      "phase": 9,
+      "file": "3-11-5-native-route-1795830529190-phase-9.png"
+    },
+    {
+      "phase": 10,
+      "file": "3-11-5-native-route-1795830529190-phase-10.png"
+    },
+    {
+      "phase": 11,
+      "file": "3-11-5-native-route-1795830529190-phase-11.png"
+    },
+    {
+      "phase": 12,
+      "file": "3-11-5-native-route-1795830529190-phase-12.png"
+    },
+    {
+      "phase": 13,
+      "file": "3-11-5-native-route-1795830529190-phase-13.png"
+    },
+    {
+      "phase": 14,
+      "file": "3-11-5-native-route-1795830529190-phase-14.png"
+    },
+    {
+      "phase": 15,
+      "file": "3-11-5-native-route-1795830529190-phase-15.png"
+    },
+    {
+      "phase": 16,
+      "file": "3-11-5-native-route-1795830529190-phase-16.png"
+    },
+    {
+      "phase": 17,
+      "file": "3-11-5-native-route-1795830529190-phase-17.png"
+    },
+    {
+      "phase": 18,
+      "file": "3-11-5-native-route-1795830529190-phase-18.png"
+    },
+    {
+      "phase": 19,
+      "file": "3-11-5-native-route-1795830529190-phase-19.png"
+    },
+    {
+      "phase": 20,
+      "file": "3-11-5-native-route-1795830529190-phase-20.png"
+    },
+    {
+      "phase": 21,
+      "file": "3-11-5-native-route-1795830529190-phase-21.png"
+    },
+    {
+      "phase": 22,
+      "file": "3-11-5-native-route-1795830529190-phase-22.png"
+    },
+    {
+      "phase": 23,
+      "file": "3-11-5-native-route-1795830529190-phase-23.png"
+    },
+    {
+      "phase": 24,
+      "file": "3-11-5-native-route-1795830529190-phase-24.png"
+    },
+    {
+      "phase": 25,
+      "file": "3-11-5-native-route-1795830529190-phase-25.png"
+    },
+    {
+      "phase": 26,
+      "file": "3-11-5-native-route-1795830529190-phase-26.png"
+    },
+    {
+      "phase": 27,
+      "file": "3-11-5-native-route-1795830529190-phase-27.png"
+    },
+    {
+      "phase": 28,
+      "file": "3-11-5-native-route-1795830529190-phase-28.png"
+    },
+    {
+      "phase": 29,
+      "file": "3-11-5-native-route-1795830529190-phase-29.png"
+    },
+    {
+      "phase": "spring-apex",
+      "file": "3-11-5-native-route-1795830529190-phase-spring-apex.png"
+    },
+    {
+      "phase": 30,
+      "file": "3-11-5-native-route-1795830529190-phase-30.png"
+    },
+    {
+      "phase": 31,
+      "file": "3-11-5-native-route-1795830529190-phase-31.png"
+    },
+    {
+      "phase": 32,
+      "file": "3-11-5-native-route-1795830529190-phase-32.png"
+    }
+  ],
+  "method": "Actual local animation loop and trusted native keyboard. No manual runtime steps or world mutation after normal level selection.",
+  "finalImage": "3-11-5-native-route-1795830529190-end.png"
+}

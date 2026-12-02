@@ -1,0 +1,97 @@
+[
+  {
+    "case": "initial",
+    "compared": 487029,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "middle-low",
+    "compared": 485327,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "right-before-shrink",
+    "compared": 485210,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "right-shrunk",
+    "compared": 485280,
+    "different": 70,
+    "bounds": [
+      320,
+      279,
+      639,
+      326
+    ],
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "return-high",
+    "compared": 485249,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "return-left",
+    "compared": 485179,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "left-lifting",
+    "compared": 485285,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "top-first",
+    "compared": 485249,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "top-second-shrink",
+    "compared": 485296,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  },
+  {
+    "case": "top-small",
+    "compared": 485303,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, door sprite, actor plus12px margin",
+    "timingExact": false,
+    "referenceComplete": false
+  }
+]

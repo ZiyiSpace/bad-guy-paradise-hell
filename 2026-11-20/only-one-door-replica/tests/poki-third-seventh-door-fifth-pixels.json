@@ -1,0 +1,25 @@
+[
+  {
+    "case": "initial",
+    "offset": 0,
+    "compared": 485898,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, both door positions and actor; moving ceiling included",
+    "exactMotionVerified": false
+  },
+  {
+    "case": "closing",
+    "offset": 64,
+    "compared": 484156,
+    "different": 1517,
+    "bounds": [
+      87,
+      216,
+      873,
+      339
+    ],
+    "excluded": "HUD, both door positions and actor; moving ceiling included",
+    "exactMotionVerified": false
+  }
+]

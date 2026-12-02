@@ -1,0 +1,221 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "time": 12.133333333333285,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.06666666666666667,
+          "x": 104.66666666666663,
+          "y": 122,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 30
+        },
+        {
+          "phase": 1,
+          "time": 4.950000000000036,
+          "x": 411.05555555555554,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 330
+        },
+        {
+          "phase": 2,
+          "time": 5.000000000000038,
+          "x": 401.22222222222223,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 336
+        },
+        {
+          "phase": 3,
+          "time": 6.658333333333454,
+          "x": 399.22222222222223,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 354
+        },
+        {
+          "phase": 4,
+          "time": 8.466666666666827,
+          "x": 654.9444444444443,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 570
+        },
+        {
+          "phase": 5,
+          "time": 10.191666666666729,
+          "x": 654.9444444444443,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 570
+        },
+        {
+          "phase": 6,
+          "time": 11.99999999999996,
+          "x": 762.9444444444443,
+          "y": 115,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 678
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "time": 12.133333333333285,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.06666666666666667,
+          "x": 104.66666666666663,
+          "y": 122,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 30
+        },
+        {
+          "phase": 1,
+          "time": 4.950000000000036,
+          "x": 411.05555555555554,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 330
+        },
+        {
+          "phase": 2,
+          "time": 5.000000000000038,
+          "x": 401.22222222222223,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 336
+        },
+        {
+          "phase": 3,
+          "time": 6.658333333333454,
+          "x": 399.22222222222223,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 354
+        },
+        {
+          "phase": 4,
+          "time": 8.466666666666827,
+          "x": 654.9444444444443,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 570
+        },
+        {
+          "phase": 5,
+          "time": 10.191666666666729,
+          "x": 654.9444444444443,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 570
+        },
+        {
+          "phase": 6,
+          "time": 11.99999999999996,
+          "x": 762.9444444444443,
+          "y": 115,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 678
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "time": 12.133333333333285,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.06666666666666667,
+          "x": 104.66666666666663,
+          "y": 122,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 30
+        },
+        {
+          "phase": 1,
+          "time": 4.950000000000036,
+          "x": 411.05555555555554,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 330
+        },
+        {
+          "phase": 2,
+          "time": 5.000000000000038,
+          "x": 401.22222222222223,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 336
+        },
+        {
+          "phase": 3,
+          "time": 6.658333333333454,
+          "x": 399.22222222222223,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 354
+        },
+        {
+          "phase": 4,
+          "time": 8.466666666666827,
+          "x": 654.9444444444443,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 570
+        },
+        {
+          "phase": 5,
+          "time": 10.191666666666729,
+          "x": 654.9444444444443,
+          "y": 223,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 570
+        },
+        {
+          "phase": 6,
+          "time": 11.99999999999996,
+          "x": 762.9444444444443,
+          "y": 115,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 678
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "comparisons": [
+    "passive front vs middle clearance",
+    "center ride vs right pad",
+    "early exit walk vs complete vertical lift"
+  ],
+  "source": "r4 native133/133trusted, victory demon and fifth entry",
+  "referenceComplete": false
+}

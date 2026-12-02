@@ -1,0 +1,31 @@
+{
+  "result": [
+    {
+      "hz": 30,
+      "status": "won",
+      "phase": 15,
+      "jumps": 4,
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "phase": 15,
+      "jumps": 4,
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "phase": 15,
+      "jumps": 4,
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "shaft fall",
+    "right false door",
+    "left false door"
+  ],
+  "referenceComplete": false
+}

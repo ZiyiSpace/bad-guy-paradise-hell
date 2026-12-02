@@ -1,0 +1,13 @@
+{
+  "player": 78,
+  "block": [
+    266,
+    216
+  ],
+  "events": [
+    false,
+    false,
+    false
+  ],
+  "hole": 282
+}

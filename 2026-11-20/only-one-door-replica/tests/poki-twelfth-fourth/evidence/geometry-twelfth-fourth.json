@@ -1,0 +1,17 @@
+{
+  "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/twelfth-fourth/poki2-twelfth4-native-return-dive-r13-0-entry.png",
+  "local": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/poki-twelfth-fourth/evidence/2-12-4-initial-corridor-browser-main.png",
+  "method": "Frozen original and current browser solid masks, below HUD; actor excluded.",
+  "compared_pixels": 455850,
+  "different_pixels": 0,
+  "bounding_box": null,
+  "excluded": [
+    [
+      30,
+      150,
+      75,
+      66
+    ]
+  ],
+  "ready_for_1_to_1": false
+}

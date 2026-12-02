@@ -1,0 +1,6 @@
+{ id: '1-8-1', end: 'won', completed: true, entries: [ 'first-entry', 'second-entry', 'bottom-entry' ] }
+{ id: '1-8-2', end: 'won', completed: true, entries: [ 'moving-entry', 'moving-entry', 'last-entry' ] }
+{ id: '1-8-3', end: 'won', completed: true, entries: [ 'upper-entry', 'last-entry' ] }
+{ id: '1-8-4', end: 'won', completed: true, entries: [ 'repeated-entry', 'repeated-entry', 'repeated-entry', 'repeated-entry', 'repeated-entry', 'repeated-entry', 'return-entry' ] }
+{ id: '1-8-5', end: 'won', completed: true, entries: [ 'start-entry', 'right-entry', 'left-entry', 'last-left-entry', 'final-entry' ] }
+

@@ -1,0 +1,33 @@
+{
+  "method": "Compare visible source floor pixels and head-bump evidence with the running browser.",
+  "floor_compared_pixels": 34560,
+  "floor_different_pixels": 0,
+  "revealed_local_tiles": [
+    {
+      "id": "concealed-ceiling-318",
+      "x": 318,
+      "y": 288,
+      "w": 36,
+      "h": 36,
+      "solid": true,
+      "concealed": false,
+      "revealOnHead": true
+    }
+  ],
+  "source_revealed_tile_example": {
+    "x": 318,
+    "y": 288,
+    "w": 36,
+    "h": 36,
+    "recording": "poki2-thirteenth3-312-jump-r39"
+  },
+  "source_successor": "poki2-thirteenth3-successor-r44-1-fourth-entry.png",
+  "remaining": [
+    "Complete concealed ceiling layout and reveal condition",
+    "Early-jump exceptions",
+    "Exact motion, collision and HUD",
+    "Native full route",
+    "Phone"
+  ],
+  "ready_for_1_to_1": false
+}

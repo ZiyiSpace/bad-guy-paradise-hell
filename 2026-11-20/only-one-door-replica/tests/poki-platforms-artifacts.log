@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/verify_artifacts.py", line 22, in <module>
+    assert all(x["spec_status"] == "video_partial" for x in levels)
+AssertionError

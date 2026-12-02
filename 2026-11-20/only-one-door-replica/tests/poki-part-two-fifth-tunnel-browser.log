@@ -1,0 +1,6 @@
+{ mode: 'main', end: 'won', cause: '', time: 27.199999999999097, phase: 12 }
+{ mode: 'early-center', end: 'dead', cause: 'fall', time: 4.141666666666662, phase: 1 }
+{ mode: 'wall-ride', end: 'dead', cause: 'spike', time: 9.016666666666795, phase: 1 }
+{ mode: 'no-refuge-jump', end: 'dead', cause: 'saw', time: 20.058333333332836, phase: 7 }
+{ resets: 4, passed: true }
+

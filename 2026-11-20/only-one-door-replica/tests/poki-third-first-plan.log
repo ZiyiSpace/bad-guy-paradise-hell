@@ -1,0 +1,37 @@
+{ depth: 0, states: 6, best: { lane: 0, x: 183.6111111111112, y: 79 } }
+{
+  depth: 20,
+  states: 180,
+  best: { lane: 1, x: 705.0555555555542, y: 223 }
+}
+{
+  depth: 40,
+  states: 180,
+  best: { lane: 2, x: 288.94444444444457, y: 367 }
+}
+{
+  status: 'won',
+  time: 5.333333333333388,
+  phases: 19,
+  route: [
+    { run: 'right', for: 0.7 },
+    { run: 'right', jump: true, for: 0.1 },
+    { run: 'right', for: 0.2 },
+    { run: 'right', jump: true, for: 0.2 },
+    { run: 'right', for: 0.1 },
+    { run: 'right', jump: true, for: 0.3 },
+    { run: 'right', for: 0.1 },
+    { run: 'left', for: 0.4 },
+    { run: 'left', jump: true, for: 0.1 },
+    { run: 'left', for: 1 },
+    { run: 'left', jump: true, for: 0.2 },
+    { run: 'left', for: 0.2 },
+    { run: 'right', for: 0.2 },
+    { run: 'right', jump: true, for: 0.2 },
+    { run: 'right', for: 0.1 },
+    { run: 'right', jump: true, for: 0.3 },
+    { run: 'right', for: 0.2 },
+    { run: 'right', jump: true, for: 0.1 },
+    { run: 'right', for: 0.7 }
+  ]
+}

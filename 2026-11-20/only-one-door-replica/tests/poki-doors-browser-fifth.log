@@ -1,0 +1,2 @@
+{ id: '1-10-5', end: 'won', completed: true, stationaryPlayer: true, images: { start: '1-10-5-door-start.png', jump: '1-10-5-door-jump.png', cleared: '1-10-5-door-cleared.png' } }
+

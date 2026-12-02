@@ -1,0 +1,23 @@
+[
+  {
+    "stage": 1,
+    "sourceTime": 1404,
+    "solidIoU": 0.9380664804863541,
+    "differentPixels": 12286,
+    "scope": "Initial static solids only; actor, door, UI and timing excluded."
+  },
+  {
+    "stage": 2,
+    "sourceTime": 1430,
+    "solidIoU": 0.9507529563299031,
+    "differentPixels": 3594,
+    "scope": "Initial static solids only; actor, door, UI and timing excluded."
+  },
+  {
+    "stage": 3,
+    "sourceTime": 1464,
+    "solidIoU": 0.7853635547731833,
+    "differentPixels": 61940,
+    "scope": "Initial static solids only; actor, door, UI and timing excluded."
+  }
+]

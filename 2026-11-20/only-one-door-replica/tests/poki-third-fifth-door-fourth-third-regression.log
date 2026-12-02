@@ -1,0 +1,1491 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "time": 5.600000000000068,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.016666666666666666,
+          "x": 863.3333333333333,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 893,
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.06666666666666667,
+          "x": 858,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 893,
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 0.19999999999999998,
+          "x": 831.333333333333,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 888,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 0.24999999999999997,
+          "x": 824.9444444444441,
+          "y": 259,
+          "ground": "stair-17",
+          "chaser": 882,
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 0.3833333333333337,
+          "x": 795.333333333333,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 866,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 0.43333333333333385,
+          "x": 788.9444444444441,
+          "y": 223,
+          "ground": "stair-16",
+          "chaser": 860,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 0.5666666666666671,
+          "x": 759.333333333333,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 844,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 0.6166666666666669,
+          "x": 752.9444444444441,
+          "y": 187,
+          "ground": "stair-15",
+          "chaser": 838,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 0.8249999999999995,
+          "x": 693.3333333333327,
+          "y": 154.33333333333331,
+          "ground": null,
+          "chaser": 813,
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 0.9333333333333325,
+          "x": 686.9444444444438,
+          "y": 223,
+          "ground": "stair-13",
+          "chaser": 800,
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 1.0499999999999987,
+          "x": 733.611111111111,
+          "y": 234.66666666666666,
+          "ground": null,
+          "chaser": 786,
+          "status": "playing"
+        },
+        {
+          "phase": 11,
+          "time": 1.1333333333333317,
+          "x": 738,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 776,
+          "status": "playing"
+        },
+        {
+          "phase": 12,
+          "time": 1.358333333333331,
+          "x": 647.999999999999,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 749,
+          "status": "playing"
+        },
+        {
+          "phase": 13,
+          "time": 1.4083333333333308,
+          "x": 642,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 743,
+          "status": "playing"
+        },
+        {
+          "phase": 14,
+          "time": 1.5416666666666636,
+          "x": 615.333333333333,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 727,
+          "status": "playing"
+        },
+        {
+          "phase": 15,
+          "time": 1.5916666666666635,
+          "x": 608.9444444444441,
+          "y": 259,
+          "ground": "bottom-column-2",
+          "chaser": 721,
+          "status": "playing"
+        },
+        {
+          "phase": 16,
+          "time": 1.7249999999999963,
+          "x": 579.333333333333,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 705,
+          "status": "playing"
+        },
+        {
+          "phase": 17,
+          "time": 1.7749999999999961,
+          "x": 572.9444444444441,
+          "y": 223,
+          "ground": "stair-11",
+          "chaser": 699,
+          "status": "playing"
+        },
+        {
+          "phase": 18,
+          "time": 1.908333333333329,
+          "x": 543.333333333333,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 683,
+          "status": "playing"
+        },
+        {
+          "phase": 19,
+          "time": 1.9583333333333288,
+          "x": 536.9444444444441,
+          "y": 187,
+          "ground": "stair-10",
+          "chaser": 677,
+          "status": "playing"
+        },
+        {
+          "phase": 20,
+          "time": 2.0749999999999953,
+          "x": 513.9999999999998,
+          "y": 146.16666666666669,
+          "ground": null,
+          "chaser": 663,
+          "status": "playing"
+        },
+        {
+          "phase": 21,
+          "time": 2.124999999999995,
+          "x": 507.61111111111086,
+          "y": 151,
+          "ground": "stair-9",
+          "chaser": 657,
+          "status": "playing"
+        },
+        {
+          "phase": 22,
+          "time": 2.3333333333333277,
+          "x": 441.33333333333366,
+          "y": 118.33333333333334,
+          "ground": null,
+          "chaser": 632,
+          "status": "playing"
+        },
+        {
+          "phase": 23,
+          "time": 2.4416666666666607,
+          "x": 434.94444444444474,
+          "y": 187,
+          "ground": "stair-7",
+          "chaser": 619,
+          "status": "playing"
+        },
+        {
+          "phase": 24,
+          "time": 2.558333333333327,
+          "x": 481.61111111111114,
+          "y": 198.66666666666666,
+          "ground": null,
+          "chaser": 605,
+          "status": "playing"
+        },
+        {
+          "phase": 25,
+          "time": 2.6083333333333267,
+          "x": 486,
+          "y": 223,
+          "ground": "stair-8",
+          "chaser": 599,
+          "status": "playing"
+        },
+        {
+          "phase": 26,
+          "time": 2.6916666666666598,
+          "x": 519.3333333333333,
+          "y": 238.55555555555554,
+          "ground": null,
+          "chaser": 589,
+          "status": "playing"
+        },
+        {
+          "phase": 27,
+          "time": 2.7666666666666595,
+          "x": 522,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 580,
+          "status": "playing"
+        },
+        {
+          "phase": 28,
+          "time": 2.999999999999992,
+          "x": 428.6666666666671,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 552,
+          "status": "playing"
+        },
+        {
+          "phase": 29,
+          "time": 3.049999999999992,
+          "x": 426,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 546,
+          "status": "playing"
+        },
+        {
+          "phase": 30,
+          "time": 3.1833333333333247,
+          "x": 399.3333333333335,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 530,
+          "status": "playing"
+        },
+        {
+          "phase": 31,
+          "time": 3.2333333333333245,
+          "x": 392.94444444444457,
+          "y": 259,
+          "ground": "bottom-column-1",
+          "chaser": 524,
+          "status": "playing"
+        },
+        {
+          "phase": 32,
+          "time": 3.3666666666666574,
+          "x": 363.3333333333335,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 508,
+          "status": "playing"
+        },
+        {
+          "phase": 33,
+          "time": 3.416666666666657,
+          "x": 356.94444444444457,
+          "y": 223,
+          "ground": "stair-6",
+          "chaser": 502,
+          "status": "playing"
+        },
+        {
+          "phase": 34,
+          "time": 3.54999999999999,
+          "x": 327.3333333333335,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 486,
+          "status": "playing"
+        },
+        {
+          "phase": 35,
+          "time": 3.59999999999999,
+          "x": 320.94444444444457,
+          "y": 187,
+          "ground": "stair-5",
+          "chaser": 480,
+          "status": "playing"
+        },
+        {
+          "phase": 36,
+          "time": 3.716666666666656,
+          "x": 298.0000000000001,
+          "y": 146.16666666666669,
+          "ground": null,
+          "chaser": 466,
+          "status": "playing"
+        },
+        {
+          "phase": 37,
+          "time": 3.766666666666656,
+          "x": 291.6111111111112,
+          "y": 151,
+          "ground": "stair-4",
+          "chaser": 460,
+          "status": "playing"
+        },
+        {
+          "phase": 38,
+          "time": 3.9749999999999885,
+          "x": 225.33333333333337,
+          "y": 118.33333333333334,
+          "ground": null,
+          "chaser": 435,
+          "status": "playing"
+        },
+        {
+          "phase": 39,
+          "time": 4.083333333333326,
+          "x": 218.94444444444449,
+          "y": 187,
+          "ground": "stair-2",
+          "chaser": 422,
+          "status": "playing"
+        },
+        {
+          "phase": 40,
+          "time": 4.199999999999998,
+          "x": 265.6111111111112,
+          "y": 198.66666666666666,
+          "ground": null,
+          "chaser": 408,
+          "status": "playing"
+        },
+        {
+          "phase": 41,
+          "time": 4.250000000000001,
+          "x": 270,
+          "y": 223,
+          "ground": "stair-3",
+          "chaser": 402,
+          "status": "playing"
+        },
+        {
+          "phase": 42,
+          "time": 4.333333333333338,
+          "x": 303.33333333333314,
+          "y": 238.55555555555554,
+          "ground": null,
+          "chaser": 392,
+          "status": "playing"
+        },
+        {
+          "phase": 43,
+          "time": 4.408333333333342,
+          "x": 306,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 383,
+          "status": "playing"
+        },
+        {
+          "phase": 44,
+          "time": 4.641666666666687,
+          "x": 212.66666666666683,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 355,
+          "status": "playing"
+        },
+        {
+          "phase": 45,
+          "time": 4.6916666666666895,
+          "x": 210,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 349,
+          "status": "playing"
+        },
+        {
+          "phase": 46,
+          "time": 4.8250000000000295,
+          "x": 183.33333333333326,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 333,
+          "status": "playing"
+        },
+        {
+          "phase": 47,
+          "time": 4.875000000000032,
+          "x": 176.94444444444437,
+          "y": 259,
+          "ground": "bottom-column-0",
+          "chaser": 327,
+          "status": "playing"
+        },
+        {
+          "phase": 48,
+          "time": 5.008333333333372,
+          "x": 147.33333333333326,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 311,
+          "status": "playing"
+        },
+        {
+          "phase": 49,
+          "time": 5.058333333333374,
+          "x": 140.94444444444437,
+          "y": 223,
+          "ground": "stair-1",
+          "chaser": 305,
+          "status": "playing"
+        },
+        {
+          "phase": 50,
+          "time": 5.191666666666714,
+          "x": 111.33333333333334,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 289,
+          "status": "playing"
+        },
+        {
+          "phase": 51,
+          "time": 5.241666666666717,
+          "x": 104.94444444444446,
+          "y": 187,
+          "ground": "stair-0",
+          "chaser": 283,
+          "status": "playing"
+        },
+        {
+          "phase": 52,
+          "time": 5.300000000000053,
+          "x": 81.61111111111116,
+          "y": 190.33333333333331,
+          "ground": null,
+          "chaser": 276,
+          "status": "playing"
+        },
+        {
+          "phase": 53,
+          "time": 5.450000000000061,
+          "x": 75.22222222222227,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 258,
+          "status": "playing"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "time": 5.600000000000068,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.016666666666666666,
+          "x": 863.3333333333333,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 893,
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.06666666666666667,
+          "x": 858,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 893,
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 0.19999999999999998,
+          "x": 831.333333333333,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 888,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 0.24999999999999997,
+          "x": 824.9444444444441,
+          "y": 259,
+          "ground": "stair-17",
+          "chaser": 882,
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 0.3833333333333337,
+          "x": 795.333333333333,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 866,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 0.43333333333333385,
+          "x": 788.9444444444441,
+          "y": 223,
+          "ground": "stair-16",
+          "chaser": 860,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 0.5666666666666671,
+          "x": 759.333333333333,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 844,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 0.6166666666666669,
+          "x": 752.9444444444441,
+          "y": 187,
+          "ground": "stair-15",
+          "chaser": 838,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 0.8249999999999995,
+          "x": 693.3333333333327,
+          "y": 154.33333333333331,
+          "ground": null,
+          "chaser": 813,
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 0.9333333333333325,
+          "x": 686.9444444444438,
+          "y": 223,
+          "ground": "stair-13",
+          "chaser": 800,
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 1.0499999999999987,
+          "x": 733.611111111111,
+          "y": 234.66666666666666,
+          "ground": null,
+          "chaser": 786,
+          "status": "playing"
+        },
+        {
+          "phase": 11,
+          "time": 1.1333333333333317,
+          "x": 738,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 776,
+          "status": "playing"
+        },
+        {
+          "phase": 12,
+          "time": 1.358333333333331,
+          "x": 647.999999999999,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 749,
+          "status": "playing"
+        },
+        {
+          "phase": 13,
+          "time": 1.4083333333333308,
+          "x": 642,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 743,
+          "status": "playing"
+        },
+        {
+          "phase": 14,
+          "time": 1.5416666666666636,
+          "x": 615.333333333333,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 727,
+          "status": "playing"
+        },
+        {
+          "phase": 15,
+          "time": 1.5916666666666635,
+          "x": 608.9444444444441,
+          "y": 259,
+          "ground": "bottom-column-2",
+          "chaser": 721,
+          "status": "playing"
+        },
+        {
+          "phase": 16,
+          "time": 1.7249999999999963,
+          "x": 579.333333333333,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 705,
+          "status": "playing"
+        },
+        {
+          "phase": 17,
+          "time": 1.7749999999999961,
+          "x": 572.9444444444441,
+          "y": 223,
+          "ground": "stair-11",
+          "chaser": 699,
+          "status": "playing"
+        },
+        {
+          "phase": 18,
+          "time": 1.908333333333329,
+          "x": 543.333333333333,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 683,
+          "status": "playing"
+        },
+        {
+          "phase": 19,
+          "time": 1.9583333333333288,
+          "x": 536.9444444444441,
+          "y": 187,
+          "ground": "stair-10",
+          "chaser": 677,
+          "status": "playing"
+        },
+        {
+          "phase": 20,
+          "time": 2.0749999999999953,
+          "x": 513.9999999999998,
+          "y": 146.16666666666669,
+          "ground": null,
+          "chaser": 663,
+          "status": "playing"
+        },
+        {
+          "phase": 21,
+          "time": 2.124999999999995,
+          "x": 507.61111111111086,
+          "y": 151,
+          "ground": "stair-9",
+          "chaser": 657,
+          "status": "playing"
+        },
+        {
+          "phase": 22,
+          "time": 2.3333333333333277,
+          "x": 441.33333333333366,
+          "y": 118.33333333333334,
+          "ground": null,
+          "chaser": 632,
+          "status": "playing"
+        },
+        {
+          "phase": 23,
+          "time": 2.4416666666666607,
+          "x": 434.94444444444474,
+          "y": 187,
+          "ground": "stair-7",
+          "chaser": 619,
+          "status": "playing"
+        },
+        {
+          "phase": 24,
+          "time": 2.558333333333327,
+          "x": 481.61111111111114,
+          "y": 198.66666666666666,
+          "ground": null,
+          "chaser": 605,
+          "status": "playing"
+        },
+        {
+          "phase": 25,
+          "time": 2.6083333333333267,
+          "x": 486,
+          "y": 223,
+          "ground": "stair-8",
+          "chaser": 599,
+          "status": "playing"
+        },
+        {
+          "phase": 26,
+          "time": 2.6916666666666598,
+          "x": 519.3333333333333,
+          "y": 238.55555555555554,
+          "ground": null,
+          "chaser": 589,
+          "status": "playing"
+        },
+        {
+          "phase": 27,
+          "time": 2.7666666666666595,
+          "x": 522,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 580,
+          "status": "playing"
+        },
+        {
+          "phase": 28,
+          "time": 2.999999999999992,
+          "x": 428.6666666666671,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 552,
+          "status": "playing"
+        },
+        {
+          "phase": 29,
+          "time": 3.049999999999992,
+          "x": 426,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 546,
+          "status": "playing"
+        },
+        {
+          "phase": 30,
+          "time": 3.1833333333333247,
+          "x": 399.3333333333335,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 530,
+          "status": "playing"
+        },
+        {
+          "phase": 31,
+          "time": 3.2333333333333245,
+          "x": 392.94444444444457,
+          "y": 259,
+          "ground": "bottom-column-1",
+          "chaser": 524,
+          "status": "playing"
+        },
+        {
+          "phase": 32,
+          "time": 3.3666666666666574,
+          "x": 363.3333333333335,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 508,
+          "status": "playing"
+        },
+        {
+          "phase": 33,
+          "time": 3.416666666666657,
+          "x": 356.94444444444457,
+          "y": 223,
+          "ground": "stair-6",
+          "chaser": 502,
+          "status": "playing"
+        },
+        {
+          "phase": 34,
+          "time": 3.54999999999999,
+          "x": 327.3333333333335,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 486,
+          "status": "playing"
+        },
+        {
+          "phase": 35,
+          "time": 3.59999999999999,
+          "x": 320.94444444444457,
+          "y": 187,
+          "ground": "stair-5",
+          "chaser": 480,
+          "status": "playing"
+        },
+        {
+          "phase": 36,
+          "time": 3.716666666666656,
+          "x": 298.0000000000001,
+          "y": 146.16666666666669,
+          "ground": null,
+          "chaser": 466,
+          "status": "playing"
+        },
+        {
+          "phase": 37,
+          "time": 3.766666666666656,
+          "x": 291.6111111111112,
+          "y": 151,
+          "ground": "stair-4",
+          "chaser": 460,
+          "status": "playing"
+        },
+        {
+          "phase": 38,
+          "time": 3.9749999999999885,
+          "x": 225.33333333333337,
+          "y": 118.33333333333334,
+          "ground": null,
+          "chaser": 435,
+          "status": "playing"
+        },
+        {
+          "phase": 39,
+          "time": 4.083333333333326,
+          "x": 218.94444444444449,
+          "y": 187,
+          "ground": "stair-2",
+          "chaser": 422,
+          "status": "playing"
+        },
+        {
+          "phase": 40,
+          "time": 4.199999999999998,
+          "x": 265.6111111111112,
+          "y": 198.66666666666666,
+          "ground": null,
+          "chaser": 408,
+          "status": "playing"
+        },
+        {
+          "phase": 41,
+          "time": 4.250000000000001,
+          "x": 270,
+          "y": 223,
+          "ground": "stair-3",
+          "chaser": 402,
+          "status": "playing"
+        },
+        {
+          "phase": 42,
+          "time": 4.333333333333338,
+          "x": 303.33333333333314,
+          "y": 238.55555555555554,
+          "ground": null,
+          "chaser": 392,
+          "status": "playing"
+        },
+        {
+          "phase": 43,
+          "time": 4.408333333333342,
+          "x": 306,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 383,
+          "status": "playing"
+        },
+        {
+          "phase": 44,
+          "time": 4.641666666666687,
+          "x": 212.66666666666683,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 355,
+          "status": "playing"
+        },
+        {
+          "phase": 45,
+          "time": 4.6916666666666895,
+          "x": 210,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 349,
+          "status": "playing"
+        },
+        {
+          "phase": 46,
+          "time": 4.8250000000000295,
+          "x": 183.33333333333326,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 333,
+          "status": "playing"
+        },
+        {
+          "phase": 47,
+          "time": 4.875000000000032,
+          "x": 176.94444444444437,
+          "y": 259,
+          "ground": "bottom-column-0",
+          "chaser": 327,
+          "status": "playing"
+        },
+        {
+          "phase": 48,
+          "time": 5.008333333333372,
+          "x": 147.33333333333326,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 311,
+          "status": "playing"
+        },
+        {
+          "phase": 49,
+          "time": 5.058333333333374,
+          "x": 140.94444444444437,
+          "y": 223,
+          "ground": "stair-1",
+          "chaser": 305,
+          "status": "playing"
+        },
+        {
+          "phase": 50,
+          "time": 5.191666666666714,
+          "x": 111.33333333333334,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 289,
+          "status": "playing"
+        },
+        {
+          "phase": 51,
+          "time": 5.241666666666717,
+          "x": 104.94444444444446,
+          "y": 187,
+          "ground": "stair-0",
+          "chaser": 283,
+          "status": "playing"
+        },
+        {
+          "phase": 52,
+          "time": 5.300000000000053,
+          "x": 81.61111111111116,
+          "y": 190.33333333333331,
+          "ground": null,
+          "chaser": 276,
+          "status": "playing"
+        },
+        {
+          "phase": 53,
+          "time": 5.450000000000061,
+          "x": 75.22222222222227,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 258,
+          "status": "playing"
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "time": 5.600000000000068,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.016666666666666666,
+          "x": 863.3333333333333,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 893,
+          "status": "playing"
+        },
+        {
+          "phase": 1,
+          "time": 0.06666666666666667,
+          "x": 858,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 893,
+          "status": "playing"
+        },
+        {
+          "phase": 2,
+          "time": 0.19999999999999998,
+          "x": 831.333333333333,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 888,
+          "status": "playing"
+        },
+        {
+          "phase": 3,
+          "time": 0.24999999999999997,
+          "x": 824.9444444444441,
+          "y": 259,
+          "ground": "stair-17",
+          "chaser": 882,
+          "status": "playing"
+        },
+        {
+          "phase": 4,
+          "time": 0.3833333333333337,
+          "x": 795.333333333333,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 866,
+          "status": "playing"
+        },
+        {
+          "phase": 5,
+          "time": 0.43333333333333385,
+          "x": 788.9444444444441,
+          "y": 223,
+          "ground": "stair-16",
+          "chaser": 860,
+          "status": "playing"
+        },
+        {
+          "phase": 6,
+          "time": 0.5666666666666671,
+          "x": 759.333333333333,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 844,
+          "status": "playing"
+        },
+        {
+          "phase": 7,
+          "time": 0.6166666666666669,
+          "x": 752.9444444444441,
+          "y": 187,
+          "ground": "stair-15",
+          "chaser": 838,
+          "status": "playing"
+        },
+        {
+          "phase": 8,
+          "time": 0.8249999999999995,
+          "x": 693.3333333333327,
+          "y": 154.33333333333331,
+          "ground": null,
+          "chaser": 813,
+          "status": "playing"
+        },
+        {
+          "phase": 9,
+          "time": 0.9333333333333325,
+          "x": 686.9444444444438,
+          "y": 223,
+          "ground": "stair-13",
+          "chaser": 800,
+          "status": "playing"
+        },
+        {
+          "phase": 10,
+          "time": 1.0499999999999987,
+          "x": 733.611111111111,
+          "y": 234.66666666666666,
+          "ground": null,
+          "chaser": 786,
+          "status": "playing"
+        },
+        {
+          "phase": 11,
+          "time": 1.1333333333333317,
+          "x": 738,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 776,
+          "status": "playing"
+        },
+        {
+          "phase": 12,
+          "time": 1.358333333333331,
+          "x": 647.999999999999,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 749,
+          "status": "playing"
+        },
+        {
+          "phase": 13,
+          "time": 1.4083333333333308,
+          "x": 642,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 743,
+          "status": "playing"
+        },
+        {
+          "phase": 14,
+          "time": 1.5416666666666636,
+          "x": 615.333333333333,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 727,
+          "status": "playing"
+        },
+        {
+          "phase": 15,
+          "time": 1.5916666666666635,
+          "x": 608.9444444444441,
+          "y": 259,
+          "ground": "bottom-column-2",
+          "chaser": 721,
+          "status": "playing"
+        },
+        {
+          "phase": 16,
+          "time": 1.7249999999999963,
+          "x": 579.333333333333,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 705,
+          "status": "playing"
+        },
+        {
+          "phase": 17,
+          "time": 1.7749999999999961,
+          "x": 572.9444444444441,
+          "y": 223,
+          "ground": "stair-11",
+          "chaser": 699,
+          "status": "playing"
+        },
+        {
+          "phase": 18,
+          "time": 1.908333333333329,
+          "x": 543.333333333333,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 683,
+          "status": "playing"
+        },
+        {
+          "phase": 19,
+          "time": 1.9583333333333288,
+          "x": 536.9444444444441,
+          "y": 187,
+          "ground": "stair-10",
+          "chaser": 677,
+          "status": "playing"
+        },
+        {
+          "phase": 20,
+          "time": 2.0749999999999953,
+          "x": 513.9999999999998,
+          "y": 146.16666666666669,
+          "ground": null,
+          "chaser": 663,
+          "status": "playing"
+        },
+        {
+          "phase": 21,
+          "time": 2.124999999999995,
+          "x": 507.61111111111086,
+          "y": 151,
+          "ground": "stair-9",
+          "chaser": 657,
+          "status": "playing"
+        },
+        {
+          "phase": 22,
+          "time": 2.3333333333333277,
+          "x": 441.33333333333366,
+          "y": 118.33333333333334,
+          "ground": null,
+          "chaser": 632,
+          "status": "playing"
+        },
+        {
+          "phase": 23,
+          "time": 2.4416666666666607,
+          "x": 434.94444444444474,
+          "y": 187,
+          "ground": "stair-7",
+          "chaser": 619,
+          "status": "playing"
+        },
+        {
+          "phase": 24,
+          "time": 2.558333333333327,
+          "x": 481.61111111111114,
+          "y": 198.66666666666666,
+          "ground": null,
+          "chaser": 605,
+          "status": "playing"
+        },
+        {
+          "phase": 25,
+          "time": 2.6083333333333267,
+          "x": 486,
+          "y": 223,
+          "ground": "stair-8",
+          "chaser": 599,
+          "status": "playing"
+        },
+        {
+          "phase": 26,
+          "time": 2.6916666666666598,
+          "x": 519.3333333333333,
+          "y": 238.55555555555554,
+          "ground": null,
+          "chaser": 589,
+          "status": "playing"
+        },
+        {
+          "phase": 27,
+          "time": 2.7666666666666595,
+          "x": 522,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 580,
+          "status": "playing"
+        },
+        {
+          "phase": 28,
+          "time": 2.999999999999992,
+          "x": 428.6666666666671,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 552,
+          "status": "playing"
+        },
+        {
+          "phase": 29,
+          "time": 3.049999999999992,
+          "x": 426,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 546,
+          "status": "playing"
+        },
+        {
+          "phase": 30,
+          "time": 3.1833333333333247,
+          "x": 399.3333333333335,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 530,
+          "status": "playing"
+        },
+        {
+          "phase": 31,
+          "time": 3.2333333333333245,
+          "x": 392.94444444444457,
+          "y": 259,
+          "ground": "bottom-column-1",
+          "chaser": 524,
+          "status": "playing"
+        },
+        {
+          "phase": 32,
+          "time": 3.3666666666666574,
+          "x": 363.3333333333335,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 508,
+          "status": "playing"
+        },
+        {
+          "phase": 33,
+          "time": 3.416666666666657,
+          "x": 356.94444444444457,
+          "y": 223,
+          "ground": "stair-6",
+          "chaser": 502,
+          "status": "playing"
+        },
+        {
+          "phase": 34,
+          "time": 3.54999999999999,
+          "x": 327.3333333333335,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 486,
+          "status": "playing"
+        },
+        {
+          "phase": 35,
+          "time": 3.59999999999999,
+          "x": 320.94444444444457,
+          "y": 187,
+          "ground": "stair-5",
+          "chaser": 480,
+          "status": "playing"
+        },
+        {
+          "phase": 36,
+          "time": 3.716666666666656,
+          "x": 298.0000000000001,
+          "y": 146.16666666666669,
+          "ground": null,
+          "chaser": 466,
+          "status": "playing"
+        },
+        {
+          "phase": 37,
+          "time": 3.766666666666656,
+          "x": 291.6111111111112,
+          "y": 151,
+          "ground": "stair-4",
+          "chaser": 460,
+          "status": "playing"
+        },
+        {
+          "phase": 38,
+          "time": 3.9749999999999885,
+          "x": 225.33333333333337,
+          "y": 118.33333333333334,
+          "ground": null,
+          "chaser": 435,
+          "status": "playing"
+        },
+        {
+          "phase": 39,
+          "time": 4.083333333333326,
+          "x": 218.94444444444449,
+          "y": 187,
+          "ground": "stair-2",
+          "chaser": 422,
+          "status": "playing"
+        },
+        {
+          "phase": 40,
+          "time": 4.199999999999998,
+          "x": 265.6111111111112,
+          "y": 198.66666666666666,
+          "ground": null,
+          "chaser": 408,
+          "status": "playing"
+        },
+        {
+          "phase": 41,
+          "time": 4.250000000000001,
+          "x": 270,
+          "y": 223,
+          "ground": "stair-3",
+          "chaser": 402,
+          "status": "playing"
+        },
+        {
+          "phase": 42,
+          "time": 4.333333333333338,
+          "x": 303.33333333333314,
+          "y": 238.55555555555554,
+          "ground": null,
+          "chaser": 392,
+          "status": "playing"
+        },
+        {
+          "phase": 43,
+          "time": 4.408333333333342,
+          "x": 306,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 383,
+          "status": "playing"
+        },
+        {
+          "phase": 44,
+          "time": 4.641666666666687,
+          "x": 212.66666666666683,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 355,
+          "status": "playing"
+        },
+        {
+          "phase": 45,
+          "time": 4.6916666666666895,
+          "x": 210,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 349,
+          "status": "playing"
+        },
+        {
+          "phase": 46,
+          "time": 4.8250000000000295,
+          "x": 183.33333333333326,
+          "y": 257.22222222222223,
+          "ground": null,
+          "chaser": 333,
+          "status": "playing"
+        },
+        {
+          "phase": 47,
+          "time": 4.875000000000032,
+          "x": 176.94444444444437,
+          "y": 259,
+          "ground": "bottom-column-0",
+          "chaser": 327,
+          "status": "playing"
+        },
+        {
+          "phase": 48,
+          "time": 5.008333333333372,
+          "x": 147.33333333333326,
+          "y": 221.22222222222223,
+          "ground": null,
+          "chaser": 311,
+          "status": "playing"
+        },
+        {
+          "phase": 49,
+          "time": 5.058333333333374,
+          "x": 140.94444444444437,
+          "y": 223,
+          "ground": "stair-1",
+          "chaser": 305,
+          "status": "playing"
+        },
+        {
+          "phase": 50,
+          "time": 5.191666666666714,
+          "x": 111.33333333333334,
+          "y": 185.22222222222223,
+          "ground": null,
+          "chaser": 289,
+          "status": "playing"
+        },
+        {
+          "phase": 51,
+          "time": 5.241666666666717,
+          "x": 104.94444444444446,
+          "y": 187,
+          "ground": "stair-0",
+          "chaser": 283,
+          "status": "playing"
+        },
+        {
+          "phase": 52,
+          "time": 5.300000000000053,
+          "x": 81.61111111111116,
+          "y": 190.33333333333331,
+          "ground": null,
+          "chaser": 276,
+          "status": "playing"
+        },
+        {
+          "phase": 53,
+          "time": 5.450000000000061,
+          "x": 75.22222222222227,
+          "y": 295,
+          "ground": "floor",
+          "chaser": 258,
+          "status": "playing"
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "direct leftward route",
+    "visual base made solid",
+    "missing revealed step"
+  ],
+  "comparison": "a trapped actor survives with a stationary wall and dies with the pursuing wall",
+  "source": "native r13,96/96 trusted keys and victory demon",
+  "referenceComplete": false
+}

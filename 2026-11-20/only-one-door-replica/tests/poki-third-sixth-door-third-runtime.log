@@ -1,0 +1,410 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "time": 5.7500000000000755,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.10833333333333332,
+          "x": 103.33333333333329,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 0
+        },
+        {
+          "phase": 1,
+          "time": 1.5749999999999968,
+          "x": 241.66666666666663,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 145
+        },
+        {
+          "phase": 2,
+          "time": 1.9749999999999954,
+          "x": 276.6111111111111,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 193
+        },
+        {
+          "phase": 3,
+          "time": 2.208333333333328,
+          "x": 304.6111111111111,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 221
+        },
+        {
+          "phase": 4,
+          "time": 2.308333333333328,
+          "x": 315.33333333333326,
+          "y": 253.33333333333334,
+          "ground": null,
+          "status": "playing",
+          "floor": 233
+        },
+        {
+          "phase": 5,
+          "time": 2.4166666666666607,
+          "x": 321.7222222222222,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 246
+        },
+        {
+          "phase": 6,
+          "time": 2.6333333333333266,
+          "x": 430.2222222222218,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 272
+        },
+        {
+          "phase": 7,
+          "time": 4.550000000000016,
+          "x": 637.1666666666663,
+          "y": 295,
+          "ground": "right-pad",
+          "status": "playing",
+          "floor": 502
+        },
+        {
+          "phase": 8,
+          "time": 5.225000000000049,
+          "x": 718.1666666666663,
+          "y": 295,
+          "ground": "right-pad",
+          "status": "playing",
+          "floor": 583
+        },
+        {
+          "phase": 9,
+          "time": 5.325000000000054,
+          "x": 719.1666666666663,
+          "y": 253.33333333333334,
+          "ground": null,
+          "status": "playing",
+          "floor": 595
+        },
+        {
+          "phase": 10,
+          "time": 5.375000000000057,
+          "x": 725.1666666666663,
+          "y": 259,
+          "ground": "rear-bump",
+          "status": "playing",
+          "floor": 601
+        },
+        {
+          "phase": 11,
+          "time": 5.500000000000063,
+          "x": 815.1666666666663,
+          "y": 259,
+          "ground": "rear-bump",
+          "status": "playing",
+          "floor": 616
+        },
+        {
+          "phase": 12,
+          "time": 5.658333333333404,
+          "x": 884.5000000000003,
+          "y": 229.97222222222223,
+          "ground": null,
+          "status": "playing",
+          "floor": 635
+        },
+        {
+          "phase": 13,
+          "time": 5.7500000000000755,
+          "x": 890.8888888888893,
+          "y": 295,
+          "ground": "exit-column",
+          "status": "won",
+          "floor": 646
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "time": 5.7500000000000755,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.10833333333333332,
+          "x": 103.33333333333329,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 0
+        },
+        {
+          "phase": 1,
+          "time": 1.5749999999999968,
+          "x": 241.66666666666663,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 145
+        },
+        {
+          "phase": 2,
+          "time": 1.9749999999999954,
+          "x": 276.6111111111111,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 193
+        },
+        {
+          "phase": 3,
+          "time": 2.208333333333328,
+          "x": 304.6111111111111,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 221
+        },
+        {
+          "phase": 4,
+          "time": 2.308333333333328,
+          "x": 315.33333333333326,
+          "y": 253.33333333333334,
+          "ground": null,
+          "status": "playing",
+          "floor": 233
+        },
+        {
+          "phase": 5,
+          "time": 2.4166666666666607,
+          "x": 321.7222222222222,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 246
+        },
+        {
+          "phase": 6,
+          "time": 2.6333333333333266,
+          "x": 430.2222222222218,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 272
+        },
+        {
+          "phase": 7,
+          "time": 4.550000000000016,
+          "x": 637.1666666666663,
+          "y": 295,
+          "ground": "right-pad",
+          "status": "playing",
+          "floor": 502
+        },
+        {
+          "phase": 8,
+          "time": 5.225000000000049,
+          "x": 718.1666666666663,
+          "y": 295,
+          "ground": "right-pad",
+          "status": "playing",
+          "floor": 583
+        },
+        {
+          "phase": 9,
+          "time": 5.325000000000054,
+          "x": 719.1666666666663,
+          "y": 253.33333333333334,
+          "ground": null,
+          "status": "playing",
+          "floor": 595
+        },
+        {
+          "phase": 10,
+          "time": 5.375000000000057,
+          "x": 725.1666666666663,
+          "y": 259,
+          "ground": "rear-bump",
+          "status": "playing",
+          "floor": 601
+        },
+        {
+          "phase": 11,
+          "time": 5.500000000000063,
+          "x": 815.1666666666663,
+          "y": 259,
+          "ground": "rear-bump",
+          "status": "playing",
+          "floor": 616
+        },
+        {
+          "phase": 12,
+          "time": 5.658333333333404,
+          "x": 884.5000000000003,
+          "y": 229.97222222222223,
+          "ground": null,
+          "status": "playing",
+          "floor": 635
+        },
+        {
+          "phase": 13,
+          "time": 5.7500000000000755,
+          "x": 890.8888888888893,
+          "y": 295,
+          "ground": "exit-column",
+          "status": "won",
+          "floor": 646
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "time": 5.7500000000000755,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 0.10833333333333332,
+          "x": 103.33333333333329,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 0
+        },
+        {
+          "phase": 1,
+          "time": 1.5749999999999968,
+          "x": 241.66666666666663,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 145
+        },
+        {
+          "phase": 2,
+          "time": 1.9749999999999954,
+          "x": 276.6111111111111,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 193
+        },
+        {
+          "phase": 3,
+          "time": 2.208333333333328,
+          "x": 304.6111111111111,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 221
+        },
+        {
+          "phase": 4,
+          "time": 2.308333333333328,
+          "x": 315.33333333333326,
+          "y": 253.33333333333334,
+          "ground": null,
+          "status": "playing",
+          "floor": 233
+        },
+        {
+          "phase": 5,
+          "time": 2.4166666666666607,
+          "x": 321.7222222222222,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 246
+        },
+        {
+          "phase": 6,
+          "time": 2.6333333333333266,
+          "x": 430.2222222222218,
+          "y": 295,
+          "ground": "moving-floor",
+          "status": "playing",
+          "floor": 272
+        },
+        {
+          "phase": 7,
+          "time": 4.550000000000016,
+          "x": 637.1666666666663,
+          "y": 295,
+          "ground": "right-pad",
+          "status": "playing",
+          "floor": 502
+        },
+        {
+          "phase": 8,
+          "time": 5.225000000000049,
+          "x": 718.1666666666663,
+          "y": 295,
+          "ground": "right-pad",
+          "status": "playing",
+          "floor": 583
+        },
+        {
+          "phase": 9,
+          "time": 5.325000000000054,
+          "x": 719.1666666666663,
+          "y": 253.33333333333334,
+          "ground": null,
+          "status": "playing",
+          "floor": 595
+        },
+        {
+          "phase": 10,
+          "time": 5.375000000000057,
+          "x": 725.1666666666663,
+          "y": 259,
+          "ground": "rear-bump",
+          "status": "playing",
+          "floor": 601
+        },
+        {
+          "phase": 11,
+          "time": 5.500000000000063,
+          "x": 815.1666666666663,
+          "y": 259,
+          "ground": "rear-bump",
+          "status": "playing",
+          "floor": 616
+        },
+        {
+          "phase": 12,
+          "time": 5.658333333333404,
+          "x": 884.5000000000003,
+          "y": 229.97222222222223,
+          "ground": null,
+          "status": "playing",
+          "floor": 635
+        },
+        {
+          "phase": 13,
+          "time": 5.7500000000000755,
+          "x": 890.8888888888893,
+          "y": 295,
+          "ground": "exit-column",
+          "status": "won",
+          "floor": 646
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "comparisons": [
+    "passive rider vs front-block jump",
+    "center ride vs right pad",
+    "remain on carrier vs final exit jump"
+  ],
+  "source": "r6 native27/27trusted keys, victory demon and fourth entry",
+  "referenceComplete": false
+}

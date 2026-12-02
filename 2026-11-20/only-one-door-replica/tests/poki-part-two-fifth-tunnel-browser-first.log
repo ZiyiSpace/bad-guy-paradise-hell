@@ -1,0 +1,6 @@
+Error: Fifth tunnel early-center route failed
+    at file:///Users/bytedance/Desktop/card%20sum/card1/2026-11-20/only-one-door-replica/tests/poki-part-two-fifth-tunnel-browser.mjs:67:9
+{ mode: 'main', end: 'won', cause: '', time: 27.29999999999909, phase: 12 }
+{ mode: 'early-center', end: 'dead', cause: 'saw', time: 19.89166666666618, phase: 2 }
+
+ego's nodejs process exited with code 1.

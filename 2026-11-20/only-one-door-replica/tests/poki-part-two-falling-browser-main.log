@@ -1,0 +1,4 @@
+{ id: '2-6-1', variant: 'main', end: 'won', cause: '', time: 12.341666666666606, phase: 3, x: 852.3055555555501, y: 330 }
+{ id: '2-6-2', variant: 'main', end: 'won', cause: '', time: 19.31666666666621, phase: 31, x: 58.58333333333337, y: 114 }
+{ passed: true, mode: 'main', cases: 2, resets: 2 }
+

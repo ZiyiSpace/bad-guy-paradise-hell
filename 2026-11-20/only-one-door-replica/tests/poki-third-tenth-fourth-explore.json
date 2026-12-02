@@ -1,0 +1,3132 @@
+[
+  {
+    "lookAhead": 0.08,
+    "end": "won",
+    "time": 12.541666666666595,
+    "cause": "",
+    "deathActor": null,
+    "actors": [
+      {
+        "x": 95.25,
+        "y": 295,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "bottom-floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.541666666666595,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      {
+        "x": 386.33333333333076,
+        "y": 295,
+        "w": 12,
+        "h": 29,
+        "vx": -115,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "bottom-floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.541666666666595,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 115,
+          "airSpeed": 115,
+          "jumpSpeed": 565,
+          "maxRise": 630,
+          "maxFall": 200
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 279.375,
+        "y": 295,
+        "w": 12,
+        "h": 29,
+        "vx": -135,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "bottom-floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.541666666666595,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 135,
+          "airSpeed": 135,
+          "jumpSpeed": 630,
+          "maxRise": 675
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 66.75,
+        "y": 228.25000000000003,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 40,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.541666666666595,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "jumpSpeed": 500,
+          "maxRise": 540,
+          "maxFall": 90
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 30,
+        "y": 252.25,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 120,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.541666666666595,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 270,
+          "airSpeed": 270
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 30,
+        "y": 252.25,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 120,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.541666666666595,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 360,
+          "airSpeed": 360
+        },
+        "entryPassThrough": []
+      }
+    ],
+    "trace": [
+      {
+        "time": 0.5000000000000007,
+        "actors": [
+          {
+            "x": 167.25,
+            "y": 71.25,
+            "ground": false
+          },
+          {
+            "x": 135.2916666666665,
+            "y": 47.08333333333338,
+            "ground": false
+          },
+          {
+            "x": 145.125,
+            "y": 36.25,
+            "ground": false
+          },
+          {
+            "x": 167.25,
+            "y": 57.9166666666666,
+            "ground": false
+          },
+          {
+            "x": 210.75,
+            "y": 71.25,
+            "ground": false
+          },
+          {
+            "x": 244.5,
+            "y": 71.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 0.9999999999999989,
+        "actors": [
+          {
+            "x": 246.75,
+            "y": 68.5,
+            "ground": false
+          },
+          {
+            "x": 192.79166666666706,
+            "y": 88.9583333333334,
+            "ground": false
+          },
+          {
+            "x": 212.625,
+            "y": 95.5,
+            "ground": false
+          },
+          {
+            "x": 257.25,
+            "y": 79,
+            "ground": true
+          },
+          {
+            "x": 345.75,
+            "y": 34.375,
+            "ground": false
+          },
+          {
+            "x": 424.5,
+            "y": 68.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.4999999999999971,
+        "actors": [
+          {
+            "x": 336.75,
+            "y": 70.5,
+            "ground": false
+          },
+          {
+            "x": 250.29166666666762,
+            "y": 54.04166666666666,
+            "ground": false
+          },
+          {
+            "x": 280.125,
+            "y": 79,
+            "ground": true
+          },
+          {
+            "x": 347.25,
+            "y": 64.125,
+            "ground": false
+          },
+          {
+            "x": 480.75,
+            "y": 72.25,
+            "ground": false
+          },
+          {
+            "x": 604.5,
+            "y": 69,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.9999999999999953,
+        "actors": [
+          {
+            "x": 426.75,
+            "y": 69,
+            "ground": false
+          },
+          {
+            "x": 307.79166666666663,
+            "y": 44.25,
+            "ground": false
+          },
+          {
+            "x": 347.625,
+            "y": 28.75,
+            "ground": false
+          },
+          {
+            "x": 437.25,
+            "y": 109.125,
+            "ground": false
+          },
+          {
+            "x": 609.75,
+            "y": 69,
+            "ground": false
+          },
+          {
+            "x": 784.5,
+            "y": 69,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 2.499999999999994,
+        "actors": [
+          {
+            "x": 516.75,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 365.2916666666655,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 415.125,
+            "y": 106.75,
+            "ground": false
+          },
+          {
+            "x": 527.25,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 744.75,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 918,
+            "y": 219.625,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 2.999999999999992,
+        "actors": [
+          {
+            "x": 606.75,
+            "y": 79,
+            "ground": true
+          },
+          {
+            "x": 422.79166666666436,
+            "y": 32.50000000000004,
+            "ground": false
+          },
+          {
+            "x": 482.625,
+            "y": 8.125,
+            "ground": false
+          },
+          {
+            "x": 617.25,
+            "y": 54.49999999999998,
+            "ground": false
+          },
+          {
+            "x": 879.75,
+            "y": 86.875,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 256,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 3.4999999999999902,
+        "actors": [
+          {
+            "x": 696.75,
+            "y": 70.5,
+            "ground": false
+          },
+          {
+            "x": 480.2916666666632,
+            "y": 110.41666666666667,
+            "ground": false
+          },
+          {
+            "x": 550.125,
+            "y": 109.875,
+            "ground": false
+          },
+          {
+            "x": 707.25,
+            "y": 99.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 291.625,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 262.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 3.9999999999999885,
+        "actors": [
+          {
+            "x": 786.75,
+            "y": 91.5,
+            "ground": false
+          },
+          {
+            "x": 537.7916666666636,
+            "y": 57.29166666666667,
+            "ground": false
+          },
+          {
+            "x": 617.625,
+            "y": 54.625,
+            "ground": false
+          },
+          {
+            "x": 797.25,
+            "y": 96.04166666666664,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 279.375,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 271.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 4.500000000000013,
+        "actors": [
+          {
+            "x": 876.75,
+            "y": 102.25,
+            "ground": false
+          },
+          {
+            "x": 595.2916666666658,
+            "y": 37.9166666666667,
+            "ground": false
+          },
+          {
+            "x": 685.125,
+            "y": 39,
+            "ground": false
+          },
+          {
+            "x": 887.25,
+            "y": 69.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 269.125,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 282.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 5.000000000000038,
+        "actors": [
+          {
+            "x": 918,
+            "y": 274,
+            "ground": false
+          },
+          {
+            "x": 652.7916666666681,
+            "y": 36.375,
+            "ground": false
+          },
+          {
+            "x": 752.625,
+            "y": 91.75,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 114.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 260.875,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 295,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 5.500000000000063,
+        "actors": [
+          {
+            "x": 918,
+            "y": 264.75,
+            "ground": false
+          },
+          {
+            "x": 710.2916666666704,
+            "y": 81.83333333333337,
+            "ground": false
+          },
+          {
+            "x": 820.125,
+            "y": 44.875,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 159.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 254.625,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 285.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 6.000000000000088,
+        "actors": [
+          {
+            "x": 918,
+            "y": 257.5,
+            "ground": false
+          },
+          {
+            "x": 767.7916666666727,
+            "y": 68.95833333333334,
+            "ground": false
+          },
+          {
+            "x": 887.625,
+            "y": 84.25,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 204.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 250.375,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 274,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 6.500000000000113,
+        "actors": [
+          {
+            "x": 918,
+            "y": 252.25,
+            "ground": false
+          },
+          {
+            "x": 825.2916666666749,
+            "y": 37.9166666666667,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 280,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 249.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 248.125,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 264.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 7.000000000000138,
+        "actors": [
+          {
+            "x": 918,
+            "y": 249,
+            "ground": false
+          },
+          {
+            "x": 882.7916666666772,
+            "y": 97.29166666666676,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 216.25,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 294.5,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 247.875,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 257.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 7.5000000000001625,
+        "actors": [
+          {
+            "x": 918,
+            "y": 247.75,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 197.29166666666646,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 188.625,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 245.00000000000006,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 249.625,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 252.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 8.000000000000187,
+        "actors": [
+          {
+            "x": 884.25,
+            "y": 248.5,
+            "ground": false
+          },
+          {
+            "x": 896.1666666666658,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 892.5,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 884.25,
+            "y": 290.00000000000006,
+            "ground": false
+          },
+          {
+            "x": 868.5,
+            "y": 253.375,
+            "ground": false
+          },
+          {
+            "x": 853.5,
+            "y": 249,
+            "ground": false
+          }
+        ],
+        "reversed": 7.808333333333511
+      },
+      {
+        "time": 8.500000000000158,
+        "actors": [
+          {
+            "x": 794.25,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 838.6666666666636,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 825,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 794.25,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 733.5,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 673.5,
+            "y": 295,
+            "ground": true
+          }
+        ],
+        "reversed": 7.808333333333511
+      },
+      {
+        "time": 9.00000000000013,
+        "actors": [
+          {
+            "x": 704.25,
+            "y": 285.25,
+            "ground": false
+          },
+          {
+            "x": 781.1666666666613,
+            "y": 281.62500000000006,
+            "ground": false
+          },
+          {
+            "x": 757.5,
+            "y": 280,
+            "ground": false
+          },
+          {
+            "x": 704.25,
+            "y": 283.24999999999994,
+            "ground": false
+          },
+          {
+            "x": 598.5,
+            "y": 285.25,
+            "ground": false
+          },
+          {
+            "x": 493.5,
+            "y": 285.25,
+            "ground": false
+          }
+        ],
+        "reversed": 7.808333333333511
+      },
+      {
+        "time": 9.500000000000101,
+        "actors": [
+          {
+            "x": 614.25,
+            "y": 274,
+            "ground": false
+          },
+          {
+            "x": 723.666666666659,
+            "y": 240.62499999999966,
+            "ground": false
+          },
+          {
+            "x": 690,
+            "y": 216.25,
+            "ground": false
+          },
+          {
+            "x": 614.25,
+            "y": 248.00000000000006,
+            "ground": false
+          },
+          {
+            "x": 463.5,
+            "y": 274,
+            "ground": false
+          },
+          {
+            "x": 322.5,
+            "y": 274,
+            "ground": false
+          }
+        ],
+        "reversed": 7.808333333333511
+      },
+      {
+        "time": 10.000000000000073,
+        "actors": [
+          {
+            "x": 524.25,
+            "y": 264.75,
+            "ground": false
+          },
+          {
+            "x": 666.1666666666567,
+            "y": 251.45833333333348,
+            "ground": false
+          },
+          {
+            "x": 622.5,
+            "y": 245.5,
+            "ground": false
+          },
+          {
+            "x": 524.25,
+            "y": 293.00000000000006,
+            "ground": false
+          },
+          {
+            "x": 347.25,
+            "y": 264.75,
+            "ground": false
+          },
+          {
+            "x": 142.5,
+            "y": 264.75,
+            "ground": false
+          }
+        ],
+        "reversed": 7.808333333333511
+      },
+      {
+        "time": 10.500000000000044,
+        "actors": [
+          {
+            "x": 462,
+            "y": 257.5,
+            "ground": false
+          },
+          {
+            "x": 621.1249999999992,
+            "y": 253.95833333333292,
+            "ground": false
+          },
+          {
+            "x": 555,
+            "y": 234.625,
+            "ground": false
+          },
+          {
+            "x": 434.25,
+            "y": 243.50000000000006,
+            "ground": false
+          },
+          {
+            "x": 212.25,
+            "y": 257.5,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 257.5,
+            "ground": false
+          }
+        ],
+        "reversed": 7.808333333333511
+      },
+      {
+        "time": 11.000000000000016,
+        "actors": [
+          {
+            "x": 372.75,
+            "y": 221.875,
+            "ground": false
+          },
+          {
+            "x": 563.6249999999969,
+            "y": 229.29166666666674,
+            "ground": false
+          },
+          {
+            "x": 487.5,
+            "y": 253,
+            "ground": false
+          },
+          {
+            "x": 344.25,
+            "y": 288.50000000000006,
+            "ground": false
+          },
+          {
+            "x": 77.25,
+            "y": 252.25,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 252.25,
+            "ground": false
+          }
+        ],
+        "reversed": 7.808333333333511
+      },
+      {
+        "time": 11.499999999999988,
+        "actors": [
+          {
+            "x": 282.75,
+            "y": 257.5,
+            "ground": false
+          },
+          {
+            "x": 506.12499999999505,
+            "y": 267.29166666666634,
+            "ground": false
+          },
+          {
+            "x": 420,
+            "y": 190,
+            "ground": false
+          },
+          {
+            "x": 254.25,
+            "y": 236.75000000000006,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 249,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 249,
+            "ground": false
+          }
+        ],
+        "reversed": 7.808333333333511
+      },
+      {
+        "time": 11.99999999999996,
+        "actors": [
+          {
+            "x": 192.75,
+            "y": 279.375,
+            "ground": false
+          },
+          {
+            "x": 448.6249999999962,
+            "y": 208.74999999999991,
+            "ground": false
+          },
+          {
+            "x": 352.5,
+            "y": 211.125,
+            "ground": false
+          },
+          {
+            "x": 164.25,
+            "y": 281.75000000000006,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 247.75,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 247.75,
+            "ground": false
+          }
+        ],
+        "reversed": 7.808333333333511
+      },
+      {
+        "time": 12.49999999999993,
+        "actors": [
+          {
+            "x": 102.75,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 391.1249999999973,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 285,
+            "y": 283,
+            "ground": false
+          },
+          {
+            "x": 74.25,
+            "y": 227.83333333333331,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 248.5,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 248.5,
+            "ground": false
+          }
+        ],
+        "reversed": 7.808333333333511
+      }
+    ]
+  },
+  {
+    "lookAhead": 0.12,
+    "end": "dead",
+    "time": 12.416666666666602,
+    "cause": "spike",
+    "deathActor": 3,
+    "actors": [
+      {
+        "x": 105.75,
+        "y": 295,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "bottom-floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.416666666666602,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      {
+        "x": 393.04166666666396,
+        "y": 185.20833333333312,
+        "w": 12,
+        "h": 29,
+        "vx": -115,
+        "vy": -220,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.416666666666602,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 115,
+          "airSpeed": 115,
+          "jumpSpeed": 565,
+          "maxRise": 630,
+          "maxFall": 200
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 291.75,
+        "y": 228,
+        "w": 12,
+        "h": 29,
+        "vx": -135,
+        "vy": 375,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.416666666666602,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 135,
+          "airSpeed": 135,
+          "jumpSpeed": 630,
+          "maxRise": 675
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 138,
+        "y": 325.25000000000006,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 90,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.416666666666602,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "jumpSpeed": 500,
+          "maxRise": 540,
+          "maxFall": 90
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 30,
+        "y": 247.75,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.40833333333327,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 270,
+          "airSpeed": 270
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 30,
+        "y": 247.75,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 12.40833333333327,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 360,
+          "airSpeed": 360
+        },
+        "entryPassThrough": []
+      }
+    ],
+    "trace": [
+      {
+        "time": 0.5000000000000007,
+        "actors": [
+          {
+            "x": 167.25,
+            "y": 68.5,
+            "ground": false
+          },
+          {
+            "x": 135.2916666666665,
+            "y": 39.500000000000036,
+            "ground": false
+          },
+          {
+            "x": 145.125,
+            "y": 26.5,
+            "ground": false
+          },
+          {
+            "x": 167.25,
+            "y": 52.49999999999994,
+            "ground": false
+          },
+          {
+            "x": 210.75,
+            "y": 68.5,
+            "ground": false
+          },
+          {
+            "x": 253.5,
+            "y": 68.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 0.9999999999999989,
+        "actors": [
+          {
+            "x": 252.75,
+            "y": 67.75,
+            "ground": false
+          },
+          {
+            "x": 192.79166666666706,
+            "y": 95.62500000000009,
+            "ground": false
+          },
+          {
+            "x": 212.625,
+            "y": 110.5,
+            "ground": false
+          },
+          {
+            "x": 257.25,
+            "y": 79,
+            "ground": true
+          },
+          {
+            "x": 345.75,
+            "y": 31.875,
+            "ground": false
+          },
+          {
+            "x": 433.5,
+            "y": 67.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.4999999999999971,
+        "actors": [
+          {
+            "x": 342.75,
+            "y": 83.25,
+            "ground": false
+          },
+          {
+            "x": 250.29166666666762,
+            "y": 60.708333333333314,
+            "ground": false
+          },
+          {
+            "x": 280.125,
+            "y": 79,
+            "ground": true
+          },
+          {
+            "x": 347.25,
+            "y": 67.125,
+            "ground": false
+          },
+          {
+            "x": 480.75,
+            "y": 69,
+            "ground": false
+          },
+          {
+            "x": 613.5,
+            "y": 68.125,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.9999999999999953,
+        "actors": [
+          {
+            "x": 432.75,
+            "y": 67.75,
+            "ground": false
+          },
+          {
+            "x": 307.79166666666663,
+            "y": 52.37499999999999,
+            "ground": false
+          },
+          {
+            "x": 347.625,
+            "y": 20.5,
+            "ground": false
+          },
+          {
+            "x": 437.25,
+            "y": 112.125,
+            "ground": false
+          },
+          {
+            "x": 615.75,
+            "y": 67.75,
+            "ground": false
+          },
+          {
+            "x": 793.5,
+            "y": 67.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 2.499999999999994,
+        "actors": [
+          {
+            "x": 522.75,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 365.2916666666655,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 415.125,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 527.25,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 750.75,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 918,
+            "y": 234.625,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 2.999999999999992,
+        "actors": [
+          {
+            "x": 612.75,
+            "y": 79,
+            "ground": true
+          },
+          {
+            "x": 422.79166666666436,
+            "y": 37.4166666666667,
+            "ground": false
+          },
+          {
+            "x": 482.625,
+            "y": 10.875,
+            "ground": false
+          },
+          {
+            "x": 617.25,
+            "y": 57.49999999999998,
+            "ground": false
+          },
+          {
+            "x": 885.75,
+            "y": 96.625,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 262.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 3.4999999999999902,
+        "actors": [
+          {
+            "x": 702.75,
+            "y": 83.25,
+            "ground": false
+          },
+          {
+            "x": 480.2916666666632,
+            "y": 93.33333333333336,
+            "ground": false
+          },
+          {
+            "x": 550.125,
+            "y": 90.625,
+            "ground": false
+          },
+          {
+            "x": 707.25,
+            "y": 102.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 279.375,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 271.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 3.9999999999999885,
+        "actors": [
+          {
+            "x": 792.75,
+            "y": 102.25,
+            "ground": false
+          },
+          {
+            "x": 537.7916666666636,
+            "y": 63.95833333333333,
+            "ground": false
+          },
+          {
+            "x": 617.625,
+            "y": 37.375,
+            "ground": false
+          },
+          {
+            "x": 797.25,
+            "y": 83.12499999999996,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 269.125,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 282.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 4.500000000000013,
+        "actors": [
+          {
+            "x": 882.75,
+            "y": 115,
+            "ground": false
+          },
+          {
+            "x": 595.2916666666658,
+            "y": 36.375,
+            "ground": false
+          },
+          {
+            "x": 685.125,
+            "y": 28.75,
+            "ground": false
+          },
+          {
+            "x": 887.25,
+            "y": 72.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 260.875,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 295,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 5.000000000000038,
+        "actors": [
+          {
+            "x": 918,
+            "y": 264.75,
+            "ground": false
+          },
+          {
+            "x": 652.7916666666681,
+            "y": 38.625,
+            "ground": false
+          },
+          {
+            "x": 752.625,
+            "y": 106.75,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 117.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 254.625,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 285.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 5.500000000000063,
+        "actors": [
+          {
+            "x": 918,
+            "y": 257.5,
+            "ground": false
+          },
+          {
+            "x": 710.2916666666704,
+            "y": 68.25000000000006,
+            "ground": false
+          },
+          {
+            "x": 820.125,
+            "y": 33.625,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 162.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 250.375,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 274,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 6.000000000000088,
+        "actors": [
+          {
+            "x": 918,
+            "y": 252.25,
+            "ground": false
+          },
+          {
+            "x": 767.7916666666727,
+            "y": 75.62500000000003,
+            "ground": false
+          },
+          {
+            "x": 887.625,
+            "y": 99.25,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 207.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 248.125,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 264.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 6.500000000000113,
+        "actors": [
+          {
+            "x": 918,
+            "y": 249,
+            "ground": false
+          },
+          {
+            "x": 825.2916666666749,
+            "y": 32.83333333333336,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 261.75,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 252.49999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 247.875,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 257.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 7.000000000000138,
+        "actors": [
+          {
+            "x": 918,
+            "y": 247.75,
+            "ground": false
+          },
+          {
+            "x": 882.7916666666772,
+            "y": 103.95833333333344,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 228,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 283.24999999999994,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 249.625,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 252.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 7.5000000000001625,
+        "actors": [
+          {
+            "x": 918,
+            "y": 248.5,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 203.9583333333331,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 187.375,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 248.00000000000006,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 253.375,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 249,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 8.000000000000187,
+        "actors": [
+          {
+            "x": 878.25,
+            "y": 251.25,
+            "ground": false
+          },
+          {
+            "x": 892.3333333333323,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 888,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 878.25,
+            "y": 293.00000000000006,
+            "ground": false
+          },
+          {
+            "x": 859.5,
+            "y": 259.125,
+            "ground": false
+          },
+          {
+            "x": 841.5,
+            "y": 247.75,
+            "ground": false
+          }
+        ],
+        "reversed": 7.775000000000176
+      },
+      {
+        "time": 8.500000000000158,
+        "actors": [
+          {
+            "x": 788.25,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 834.8333333333301,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 820.5,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 788.25,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 724.5,
+            "y": 295,
+            "ground": true
+          },
+          {
+            "x": 661.5,
+            "y": 295,
+            "ground": true
+          }
+        ],
+        "reversed": 7.775000000000176
+      },
+      {
+        "time": 9.00000000000013,
+        "actors": [
+          {
+            "x": 698.25,
+            "y": 264.75,
+            "ground": false
+          },
+          {
+            "x": 777.3333333333278,
+            "y": 251.45833333333348,
+            "ground": false
+          },
+          {
+            "x": 753,
+            "y": 245.5,
+            "ground": false
+          },
+          {
+            "x": 698.25,
+            "y": 257.41666666666646,
+            "ground": false
+          },
+          {
+            "x": 589.5,
+            "y": 264.75,
+            "ground": false
+          },
+          {
+            "x": 481.5,
+            "y": 264.75,
+            "ground": false
+          }
+        ],
+        "reversed": 7.775000000000176
+      },
+      {
+        "time": 9.500000000000101,
+        "actors": [
+          {
+            "x": 608.25,
+            "y": 257.5,
+            "ground": false
+          },
+          {
+            "x": 719.8333333333255,
+            "y": 253.95833333333292,
+            "ground": false
+          },
+          {
+            "x": 685.5,
+            "y": 241.75,
+            "ground": false
+          },
+          {
+            "x": 608.25,
+            "y": 254.00000000000006,
+            "ground": false
+          },
+          {
+            "x": 462,
+            "y": 257.5,
+            "ground": false
+          },
+          {
+            "x": 301.5,
+            "y": 257.5,
+            "ground": false
+          }
+        ],
+        "reversed": 7.775000000000176
+      },
+      {
+        "time": 10.000000000000073,
+        "actors": [
+          {
+            "x": 518.25,
+            "y": 252.25,
+            "ground": false
+          },
+          {
+            "x": 662.3333333333233,
+            "y": 229.29166666666674,
+            "ground": false
+          },
+          {
+            "x": 618,
+            "y": 219,
+            "ground": false
+          },
+          {
+            "x": 518.25,
+            "y": 276.0416666666666,
+            "ground": false
+          },
+          {
+            "x": 329.25,
+            "y": 252.25,
+            "ground": false
+          },
+          {
+            "x": 121.5,
+            "y": 252.25,
+            "ground": false
+          }
+        ],
+        "reversed": 7.775000000000176
+      },
+      {
+        "time": 10.500000000000044,
+        "actors": [
+          {
+            "x": 450.75,
+            "y": 249,
+            "ground": false
+          },
+          {
+            "x": 613.4583333333322,
+            "y": 267.29166666666634,
+            "ground": false
+          },
+          {
+            "x": 550.5,
+            "y": 211.125,
+            "ground": false
+          },
+          {
+            "x": 428.25,
+            "y": 249.50000000000006,
+            "ground": false
+          },
+          {
+            "x": 194.25,
+            "y": 249,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 249,
+            "ground": false
+          }
+        ],
+        "reversed": 7.775000000000176
+      },
+      {
+        "time": 11.000000000000016,
+        "actors": [
+          {
+            "x": 360.75,
+            "y": 217.375,
+            "ground": false
+          },
+          {
+            "x": 555.95833333333,
+            "y": 215.125,
+            "ground": false
+          },
+          {
+            "x": 483,
+            "y": 283,
+            "ground": false
+          },
+          {
+            "x": 338.25,
+            "y": 294.50000000000006,
+            "ground": false
+          },
+          {
+            "x": 59.25,
+            "y": 247.75,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 247.75,
+            "ground": false
+          }
+        ],
+        "reversed": 7.775000000000176
+      },
+      {
+        "time": 11.499999999999988,
+        "actors": [
+          {
+            "x": 270.75,
+            "y": 249,
+            "ground": false
+          },
+          {
+            "x": 498.45833333332854,
+            "y": 280.62499999999983,
+            "ground": false
+          },
+          {
+            "x": 415.5,
+            "y": 200.5,
+            "ground": false
+          },
+          {
+            "x": 248.25,
+            "y": 242.75000000000006,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 248.5,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 248.5,
+            "ground": false
+          }
+        ],
+        "reversed": 7.775000000000176
+      },
+      {
+        "time": 11.99999999999996,
+        "actors": [
+          {
+            "x": 180.75,
+            "y": 254.625,
+            "ground": false
+          },
+          {
+            "x": 440.9583333333297,
+            "y": 215.9999999999998,
+            "ground": false
+          },
+          {
+            "x": 348,
+            "y": 224.875,
+            "ground": false
+          },
+          {
+            "x": 158.25,
+            "y": 287.75000000000006,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 251.25,
+            "ground": false
+          },
+          {
+            "x": 30,
+            "y": 251.25,
+            "ground": false
+          }
+        ],
+        "reversed": 7.775000000000176
+      }
+    ]
+  },
+  {
+    "lookAhead": 0.16,
+    "end": "dead",
+    "time": 3.8583333333333223,
+    "cause": "saw",
+    "deathActor": 2,
+    "actors": [
+      {
+        "x": 771.75,
+        "y": 70.375,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 90,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 3.8583333333333223,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      {
+        "x": 521.4999999999962,
+        "y": 43.95833333333336,
+        "w": 12,
+        "h": 29,
+        "vx": 115,
+        "vy": 200,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 3.8583333333333223,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 115,
+          "airSpeed": 115,
+          "jumpSpeed": 565,
+          "maxRise": 630,
+          "maxFall": 200
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 594,
+        "y": 101.625,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 450,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": true,
+        "flightGravity": 0,
+        "runT": 3.8583333333333223,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 135,
+          "airSpeed": 135,
+          "jumpSpeed": 630,
+          "maxRise": 675
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 770.25,
+        "y": 48.12499999999996,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": -50,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 3.849999999999989,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "jumpSpeed": 500,
+          "maxRise": 540,
+          "maxFall": 90
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 918,
+        "y": 285.25,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 360,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 3.849999999999989,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 270,
+          "airSpeed": 270
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 918,
+        "y": 249.625,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 75,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 3.849999999999989,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 360,
+          "airSpeed": 360
+        },
+        "entryPassThrough": []
+      }
+    ],
+    "trace": [
+      {
+        "time": 0.5000000000000007,
+        "actors": [
+          {
+            "x": 167.25,
+            "y": 67.875,
+            "ground": false
+          },
+          {
+            "x": 135.2916666666665,
+            "y": 32.83333333333336,
+            "ground": false
+          },
+          {
+            "x": 145.125,
+            "y": 17.125,
+            "ground": false
+          },
+          {
+            "x": 167.25,
+            "y": 48.54166666666662,
+            "ground": false
+          },
+          {
+            "x": 210.75,
+            "y": 67.875,
+            "ground": false
+          },
+          {
+            "x": 253.5,
+            "y": 67.875,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 0.9999999999999989,
+        "actors": [
+          {
+            "x": 257.25,
+            "y": 69.625,
+            "ground": false
+          },
+          {
+            "x": 192.79166666666706,
+            "y": 103.95833333333344,
+            "ground": false
+          },
+          {
+            "x": 212.625,
+            "y": 100,
+            "ground": false
+          },
+          {
+            "x": 257.25,
+            "y": 67.24999999999999,
+            "ground": false
+          },
+          {
+            "x": 345.75,
+            "y": 47.375,
+            "ground": false
+          },
+          {
+            "x": 433.5,
+            "y": 69.625,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.4999999999999971,
+        "actors": [
+          {
+            "x": 347.25,
+            "y": 101.625,
+            "ground": false
+          },
+          {
+            "x": 250.29166666666762,
+            "y": 69.04166666666666,
+            "ground": false
+          },
+          {
+            "x": 280.125,
+            "y": 79,
+            "ground": true
+          },
+          {
+            "x": 347.25,
+            "y": 70.875,
+            "ground": false
+          },
+          {
+            "x": 480.75,
+            "y": 71.25,
+            "ground": false
+          },
+          {
+            "x": 613.5,
+            "y": 71.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.9999999999999953,
+        "actors": [
+          {
+            "x": 437.25,
+            "y": 76,
+            "ground": false
+          },
+          {
+            "x": 307.79166666666663,
+            "y": 72.375,
+            "ground": false
+          },
+          {
+            "x": 347.625,
+            "y": 10,
+            "ground": false
+          },
+          {
+            "x": 437.25,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 615.75,
+            "y": 76,
+            "ground": false
+          },
+          {
+            "x": 793.5,
+            "y": 67.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 2.499999999999994,
+        "actors": [
+          {
+            "x": 527.25,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 365.2916666666655,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 415.125,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 527.25,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 750.75,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 918,
+            "y": 234.625,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 2.999999999999992,
+        "actors": [
+          {
+            "x": 617.25,
+            "y": 79,
+            "ground": true
+          },
+          {
+            "x": 422.79166666666436,
+            "y": 45.62500000000002,
+            "ground": false
+          },
+          {
+            "x": 482.625,
+            "y": 17.125,
+            "ground": false
+          },
+          {
+            "x": 617.25,
+            "y": 61.24999999999998,
+            "ground": false
+          },
+          {
+            "x": 885.75,
+            "y": 111.625,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 262.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 3.4999999999999902,
+        "actors": [
+          {
+            "x": 707.25,
+            "y": 83.25,
+            "ground": false
+          },
+          {
+            "x": 480.2916666666632,
+            "y": 74.79166666666671,
+            "ground": false
+          },
+          {
+            "x": 550.125,
+            "y": 69.375,
+            "ground": false
+          },
+          {
+            "x": 707.25,
+            "y": 106.24999999999997,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 266.875,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 271.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      }
+    ]
+  },
+  {
+    "lookAhead": 0.2,
+    "end": "dead",
+    "time": 2.9333333333333256,
+    "cause": "saw",
+    "deathActor": 0,
+    "actors": [
+      {
+        "x": 594,
+        "y": 102.25,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 345,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.9333333333333256,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      {
+        "x": 414.1666666666645,
+        "y": 38.958333333333364,
+        "w": 12,
+        "h": 29,
+        "vx": 115,
+        "vy": 185,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.9249999999999923,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 115,
+          "airSpeed": 115,
+          "jumpSpeed": 565,
+          "maxRise": 630,
+          "maxFall": 200
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 472.5,
+        "y": 7.75,
+        "w": 12,
+        "h": 29,
+        "vx": 135,
+        "vy": 30,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.9249999999999923,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 135,
+          "airSpeed": 135,
+          "jumpSpeed": 630,
+          "maxRise": 675
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 515.25,
+        "y": 58.24999999999998,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 90,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.9249999999999923,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "jumpSpeed": 500,
+          "maxRise": 540,
+          "maxFall": 90
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 803.25,
+        "y": 94,
+        "w": 12,
+        "h": 29,
+        "vx": 270,
+        "vy": 300,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.9249999999999923,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 270,
+          "airSpeed": 270
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 918,
+        "y": 247.875,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": -30,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.9249999999999923,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 360,
+          "airSpeed": 360
+        },
+        "entryPassThrough": []
+      }
+    ],
+    "trace": [
+      {
+        "time": 0.5000000000000007,
+        "actors": [
+          {
+            "x": 167.25,
+            "y": 70.375,
+            "ground": false
+          },
+          {
+            "x": 135.2916666666665,
+            "y": 29.291666666666696,
+            "ground": false
+          },
+          {
+            "x": 145.125,
+            "y": 10.875,
+            "ground": false
+          },
+          {
+            "x": 167.25,
+            "y": 47.7083333333333,
+            "ground": false
+          },
+          {
+            "x": 210.75,
+            "y": 70.375,
+            "ground": false
+          },
+          {
+            "x": 253.5,
+            "y": 70.375,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 0.9999999999999989,
+        "actors": [
+          {
+            "x": 257.25,
+            "y": 74.625,
+            "ground": false
+          },
+          {
+            "x": 192.79166666666706,
+            "y": 112.2916666666668,
+            "ground": false
+          },
+          {
+            "x": 212.625,
+            "y": 77.5,
+            "ground": false
+          },
+          {
+            "x": 234,
+            "y": 91.24999999999997,
+            "ground": false
+          },
+          {
+            "x": 283.5,
+            "y": 74.625,
+            "ground": false
+          },
+          {
+            "x": 433.5,
+            "y": 67.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.4999999999999971,
+        "actors": [
+          {
+            "x": 347.25,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 250.29166666666762,
+            "y": 77.37500000000001,
+            "ground": false
+          },
+          {
+            "x": 280.125,
+            "y": 44.25,
+            "ground": false
+          },
+          {
+            "x": 258.75,
+            "y": 49.083333333333286,
+            "ground": false
+          },
+          {
+            "x": 418.5,
+            "y": 68.5,
+            "ground": false
+          },
+          {
+            "x": 613.5,
+            "y": 68.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.9999999999999953,
+        "actors": [
+          {
+            "x": 437.25,
+            "y": 72.25,
+            "ground": false
+          },
+          {
+            "x": 307.79166666666663,
+            "y": 38.625,
+            "ground": false
+          },
+          {
+            "x": 347.625,
+            "y": 39,
+            "ground": false
+          },
+          {
+            "x": 348.75,
+            "y": 86.74999999999997,
+            "ground": false
+          },
+          {
+            "x": 553.5,
+            "y": 72.25,
+            "ground": false
+          },
+          {
+            "x": 793.5,
+            "y": 72.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 2.499999999999994,
+        "actors": [
+          {
+            "x": 527.25,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 365.2916666666655,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 415.125,
+            "y": 91.75,
+            "ground": false
+          },
+          {
+            "x": 438.75,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 688.5,
+            "y": 107.875,
+            "ground": false
+          },
+          {
+            "x": 918,
+            "y": 204.625,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      }
+    ]
+  },
+  {
+    "lookAhead": 0.25,
+    "end": "dead",
+    "time": 2.1666666666666616,
+    "cause": "saw",
+    "deathActor": 4,
+    "actors": [
+      {
+        "x": 467.25,
+        "y": 102.25,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 345,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.1666666666666616,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      {
+        "x": 326.9583333333329,
+        "y": 92.37500000000006,
+        "w": 12,
+        "h": 29,
+        "vx": 115,
+        "vy": 200,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": true,
+        "flightGravity": 0,
+        "runT": 2.1666666666666616,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 115,
+          "airSpeed": 115,
+          "jumpSpeed": 565,
+          "maxRise": 630,
+          "maxFall": 200
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 370.125,
+        "y": 13,
+        "w": 12,
+        "h": 29,
+        "vx": 135,
+        "vy": 135,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.1666666666666616,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 135,
+          "airSpeed": 135,
+          "jumpSpeed": 630,
+          "maxRise": 675
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 387.75,
+        "y": 106.24999999999997,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 90,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.1666666666666616,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "jumpSpeed": 500,
+          "maxRise": 540,
+          "maxFall": 90
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 594,
+        "y": 102.25,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 345,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.1666666666666616,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 270,
+          "airSpeed": 270
+        },
+        "entryPassThrough": []
+      },
+      {
+        "x": 850.5,
+        "y": 89.125,
+        "w": 12,
+        "h": 29,
+        "vx": 360,
+        "vy": 270,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "runT": 2.1583333333333283,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {
+          "runSpeed": 360,
+          "airSpeed": 360
+        },
+        "entryPassThrough": []
+      }
+    ],
+    "trace": [
+      {
+        "time": 0.5000000000000007,
+        "actors": [
+          {
+            "x": 167.25,
+            "y": 77.5,
+            "ground": false
+          },
+          {
+            "x": 135.2916666666665,
+            "y": 29.166666666666703,
+            "ground": false
+          },
+          {
+            "x": 145.125,
+            "y": 7.5,
+            "ground": false
+          },
+          {
+            "x": 167.25,
+            "y": 50.74999999999998,
+            "ground": false
+          },
+          {
+            "x": 210.75,
+            "y": 77.5,
+            "ground": false
+          },
+          {
+            "x": 253.5,
+            "y": 77.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 0.9999999999999989,
+        "actors": [
+          {
+            "x": 257.25,
+            "y": 69.25,
+            "ground": false
+          },
+          {
+            "x": 192.79166666666706,
+            "y": 97.41666666666669,
+            "ground": false
+          },
+          {
+            "x": 212.625,
+            "y": 54.625,
+            "ground": false
+          },
+          {
+            "x": 234,
+            "y": 95.74999999999997,
+            "ground": false
+          },
+          {
+            "x": 297,
+            "y": 84.75,
+            "ground": false
+          },
+          {
+            "x": 433.5,
+            "y": 52.25,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.4999999999999971,
+        "actors": [
+          {
+            "x": 347.25,
+            "y": 115,
+            "ground": true
+          },
+          {
+            "x": 250.29166666666762,
+            "y": 79,
+            "ground": true
+          },
+          {
+            "x": 280.125,
+            "y": 55.125,
+            "ground": false
+          },
+          {
+            "x": 267.75,
+            "y": 47.7083333333333,
+            "ground": false
+          },
+          {
+            "x": 432,
+            "y": 77.5,
+            "ground": false
+          },
+          {
+            "x": 613.5,
+            "y": 77.5,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      },
+      {
+        "time": 1.9999999999999953,
+        "actors": [
+          {
+            "x": 437.25,
+            "y": 68.5,
+            "ground": false
+          },
+          {
+            "x": 307.79166666666663,
+            "y": 59.04166666666665,
+            "ground": false
+          },
+          {
+            "x": 347.625,
+            "y": 14.25,
+            "ground": false
+          },
+          {
+            "x": 357.75,
+            "y": 91.24999999999997,
+            "ground": false
+          },
+          {
+            "x": 567,
+            "y": 68.5,
+            "ground": false
+          },
+          {
+            "x": 793.5,
+            "y": 67.75,
+            "ground": false
+          }
+        ],
+        "reversed": null
+      }
+    ]
+  }
+]

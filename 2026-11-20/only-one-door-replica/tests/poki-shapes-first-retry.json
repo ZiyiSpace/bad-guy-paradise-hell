@@ -1,0 +1,50 @@
+{
+  "spawn": 114,
+  "platforms": [
+    {
+      "id": "left-wall",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "right-wall",
+      "x": 894,
+      "y": 0
+    },
+    {
+      "id": "ceiling",
+      "x": 66,
+      "y": 0
+    },
+    {
+      "id": "left-base",
+      "x": 66,
+      "y": 360
+    },
+    {
+      "id": "right-base",
+      "x": 786,
+      "y": 360
+    },
+    {
+      "id": "ferry-left",
+      "x": 174,
+      "y": 360
+    },
+    {
+      "id": "ferry-middle",
+      "x": 210,
+      "y": 360
+    },
+    {
+      "id": "ferry-right",
+      "x": 246,
+      "y": 360
+    }
+  ],
+  "events": [
+    false,
+    false,
+    false
+  ]
+}

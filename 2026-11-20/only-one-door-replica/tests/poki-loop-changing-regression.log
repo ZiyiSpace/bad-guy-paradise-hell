@@ -1,0 +1,19 @@
+{
+  "count": 13,
+  "checks": [
+    "Five observed main routes enter their exits",
+    "First lower blind run hits its revealed spike",
+    "Turning late after the spring does not reach the upper return",
+    "Skipping the last door jump hits the third concealed spike",
+    "Center landing is lethal; the side columns are necessary for the observed route",
+    "The three descending saws catch an unbroken ride",
+    "Steering into the door underside before rising misses the exit",
+    "Upper retreat succeeds but a delayed retreat loses to the saw",
+    "The middle center button alone never opens the second left exit",
+    "Fourth-stage button order is right left right right; waiting never removes the giant saw",
+    "Five separate platforms are boarded in source order, with no raft changing into a lift",
+    "Early apparent-door jump and early final-raft hop both fail",
+    "Restart restores physics, pits, platforms, widths and hidden buttons"
+  ],
+  "ready_for_1_to_1": false
+}

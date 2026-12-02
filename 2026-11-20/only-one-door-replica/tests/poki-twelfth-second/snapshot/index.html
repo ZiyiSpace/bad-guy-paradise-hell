@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0b0e">
+  <title>只有一道门 · 复刻切片</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header id="hud">
+      <div class="hud-left">
+        <div class="level-id" id="level-id">1-1-1</div>
+        <div class="level-meta">
+          <span id="level-name">第 1 道门</span>
+          <span class="sep">/</span>
+          <span id="progress">0 / 0</span>
+        </div>
+      </div>
+      <div class="hud-right">
+        <div class="badge" id="invert-badge">操控反转</div>
+        <div class="death" title="本关累计死亡次数">
+          <span id="death-count">0</span>
+          <span class="death-label">死亡</span>
+        </div>
+        <button class="hud-btn" id="btn-restart" aria-label="重开本关">重开 <kbd>R</kbd></button>
+        <button class="hud-btn" id="btn-menu" aria-label="打开选关">选关</button>
+        <button class="hud-btn icon" id="btn-mute" aria-label="开关音效" title="音效">
+          <span id="mute-icon">♪</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="stage-wrap">
+      <div id="stage">
+        <canvas id="game" width="960" height="540" tabindex="0" aria-label="游戏画面：左右移动并跳向发光的门"></canvas>
+
+        <div id="caption" class="caption" aria-live="polite">
+          <span class="cap-door" id="cap-door"></span>
+          <span class="cap-name" id="cap-name"></span>
+          <span class="cap-hint" id="cap-hint"></span>
+        </div>
+
+        <div id="touch" class="touch" aria-hidden="true">
+          <div class="touch-pad">
+            <button class="touch-btn" data-key="left" aria-label="向左">◀</button>
+            <button class="touch-btn" data-key="right" aria-label="向右">▶</button>
+          </div>
+          <button class="touch-btn jump" data-key="jump" aria-label="跳跃">跳</button>
+        </div>
+
+        <div id="menu" class="overlay hidden">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <div class="eyebrow">关卡选择</div>
+                <h2>选关</h2>
+              </div>
+              <button class="icon-btn" id="btn-close-menu" aria-label="关闭选关">×</button>
+            </div>
+            <div id="level-groups" class="level-groups"></div>
+            <div class="panel-foot">
+              <span id="menu-stats"></span>
+              <div class="panel-actions">
+                <button class="ghost-btn" id="btn-reset-progress">重置进度</button>
+                <button class="primary-btn" id="btn-close-menu-2">继续</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="ending" class="overlay hidden">
+          <div class="panel ending-panel">
+            <div class="eyebrow">通关</div>
+            <h2>你穿过了所有的门。</h2>
+            <p id="ending-stats"></p>
+            <p class="ending-note">门后没有别的房间，只有下一道门。</p>
+            <div class="panel-actions center">
+              <button class="ghost-btn" id="btn-ending-menu">选关</button>
+              <button class="primary-btn" id="btn-again">再走一遍</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer id="footer">
+      <div class="hint"><span class="hint-dot"></span><span id="hint">走到门前。</span></div>
+      <div class="controls-tip">
+        <span><kbd>←</kbd><kbd>→</kbd> / <kbd>A</kbd><kbd>D</kbd> 移动</span>
+        <span><kbd>空格</kbd> / <kbd>W</kbd> 跳跃</span>
+        <span><kbd>R</kbd> 重开</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/finale.js"></script>
+  <script src="js/balls.js"></script>
+  <script src="js/shapes.js"></script>
+  <script src="js/part-two-shapes.js"></script>
+  <script src="js/part-two-tunnels.js"></script>
+  <script src="js/part-two-rotations.js"></script>
+  <script src="js/part-two-grid-geometry.js"></script>
+  <script src="js/part-two-grid.js"></script>
+  <script src="js/part-two-falling.js"></script>
+  <script src="js/part-two-projectile-pixels.js"></script>
+  <script src="js/part-two-projectiles.js"></script>
+  <script src="js/projectiles.js"></script>
+  <script src="js/part-two-bounce-pixels.js"></script>
+  <script src="js/part-two-bounces.js"></script>
+  <script src="js/part-two-stair-pixels.js"></script>
+  <script src="js/part-two-stairs.js"></script>
+  <script src="js/part-two-inverted.js"></script>
+  <script src="js/part-two-corridors.js"></script>
+  <script src="js/part-two-jetpacks.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

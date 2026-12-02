@@ -1,0 +1,132 @@
+{
+  "status": "won",
+  "cause": "",
+  "phase": 4,
+  "time": 3.1166666666666583,
+  "player": {
+    "x": 859.6944444444479,
+    "y": 328.69444444444787,
+    "w": 12,
+    "h": 29,
+    "vx": -400,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "mountain-right-1",
+    "face": -1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 0.20833333333333331,
+    "landT": 0,
+    "size": "normal"
+  },
+  "trace": [
+    {
+      "phase": 0,
+      "time": 1.9666666666666621,
+      "x": 547.0277777777802,
+      "y": 198.27777777778022,
+      "status": "playing",
+      "balls": [
+        {
+          "x": 588,
+          "y": 360,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "time": 2.2499999999999947,
+      "x": 656.1944444444476,
+      "y": 201.55555555555236,
+      "status": "playing",
+      "balls": [
+        {
+          "x": 588,
+          "y": 360,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "time": 2.858333333333326,
+      "x": 891.7777777777803,
+      "y": 283.27777777778033,
+      "status": "playing",
+      "balls": [
+        {
+          "x": 588,
+          "y": 360,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "time": 2.9083333333333257,
+      "x": 898.1666666666692,
+      "y": 304.66666666666924,
+      "status": "playing",
+      "balls": [
+        {
+          "x": 588,
+          "y": 360,
+          "alive": true
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "fired": true,
+      "time": 1.2583333333333313
+    },
+    {
+      "fired": true,
+      "time": 2.6499999999999932
+    },
+    {
+      "fired": false
+    }
+  ]
+}
+{
+  "status": "dead",
+  "cause": "saw",
+  "phase": 0,
+  "time": 2.0249999999999955,
+  "player": {
+    "x": 561.6111111111138,
+    "y": 221.61111111111381,
+    "w": 12,
+    "h": 29,
+    "vx": 400,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "mountain-left-1",
+    "face": 1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 2.0249999999999955,
+    "landT": 0,
+    "size": "normal"
+  },
+  "trace": [],
+  "events": [
+    {
+      "fired": true,
+      "time": 1.2583333333333313
+    },
+    {
+      "fired": false
+    },
+    {
+      "fired": false
+    }
+  ]
+}

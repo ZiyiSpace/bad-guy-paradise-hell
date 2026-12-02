@@ -1,0 +1,73 @@
+{
+  "method": "Source visible PNG masks and measured actor positions versus current native browser frames.",
+  "checks": [
+    {
+      "phase": 1,
+      "source_and_browser_actor": [
+        438,
+        78
+      ],
+      "browser_block": [
+        426,
+        108
+      ],
+      "companion": {
+        "id": "upper-pusher",
+        "x": 390,
+        "y": 72,
+        "w": 36,
+        "h": 36,
+        "alive": true
+      }
+    },
+    {
+      "phase": 3,
+      "source_and_browser_actor": [
+        618,
+        78
+      ],
+      "browser_block": [
+        606,
+        108
+      ],
+      "companion": {
+        "id": "upper-pusher",
+        "x": 570,
+        "y": 72,
+        "w": 36,
+        "h": 36,
+        "alive": true
+      }
+    }
+  ],
+  "moving_block_masks": [
+    {
+      "name": "upper-companion-grown",
+      "solid_mask_differences": 0,
+      "pixels_compared": 98496,
+      "actor_exclusion": [
+        426,
+        72,
+        36,
+        36
+      ],
+      "source": "poki2-fifth5-top-pusher-15-before-right.png",
+      "browser": "2-5-5-grid-browser-main-phase-1.png"
+    },
+    {
+      "name": "stopped-door-column",
+      "solid_mask_differences": 0,
+      "pixels_compared": 98496,
+      "actor_exclusion": [
+        606,
+        72,
+        36,
+        36
+      ],
+      "source": "poki2-fifth5-top-pusher-33-door-result.png",
+      "browser": "2-5-5-grid-browser-main-phase-3.png"
+    }
+  ],
+  "remaining": "Moving/running/falling silhouettes and rates differ or remain uncalibrated; stop positions and block masks do not certify exact 1:1.",
+  "ready_for_1_to_1": false
+}

@@ -1,0 +1,234 @@
+[
+  {
+    "name": "initial",
+    "source": "poki3-seventh-door-first-source-entry-0-entry.png",
+    "circles": []
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 60,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-11-frame-60.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 724,
+        "y": 74,
+        "pixels": 4124,
+        "bounds": [
+          688,
+          38,
+          760,
+          110
+        ]
+      }
+    ],
+    "name": "frame-60"
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 102,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-18-frame-102.png",
+    "player": {
+      "x": 459,
+      "y": 222,
+      "w": 12,
+      "h": 30
+    },
+    "circles": [
+      {
+        "x": 770,
+        "y": 113,
+        "pixels": 4124,
+        "bounds": [
+          734,
+          77,
+          806,
+          149
+        ]
+      },
+      {
+        "x": 478.5,
+        "y": 172,
+        "pixels": 4113,
+        "bounds": [
+          443,
+          136,
+          514,
+          209
+        ]
+      }
+    ],
+    "name": "frame-102"
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 144,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-26-frame-144.png",
+    "player": {
+      "x": 729,
+      "y": 138,
+      "w": 15,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 553,
+        "y": 173,
+        "pixels": 4112,
+        "bounds": [
+          517,
+          137,
+          589,
+          209
+        ]
+      },
+      {
+        "x": 74,
+        "y": 305,
+        "pixels": 4124,
+        "bounds": [
+          38,
+          269,
+          110,
+          341
+        ]
+      }
+    ],
+    "name": "frame-144"
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 162,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-31-frame-162.png",
+    "player": {
+      "x": 717,
+      "y": 141,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 216.5,
+        "y": 292,
+        "pixels": 4142,
+        "bounds": [
+          180,
+          256,
+          253,
+          329
+        ]
+      },
+      {
+        "x": 783.5,
+        "y": 108,
+        "pixels": 4094,
+        "bounds": [
+          748,
+          72,
+          819,
+          144
+        ]
+      },
+      {
+        "x": 401,
+        "y": 172,
+        "pixels": 4120,
+        "bounds": [
+          365,
+          136,
+          437,
+          208
+        ]
+      }
+    ],
+    "name": "frame-162"
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 180,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-35-frame-180.png",
+    "player": {
+      "x": 636,
+      "y": 171,
+      "w": 9,
+      "h": 27
+    },
+    "circles": [
+      {
+        "x": 239,
+        "y": 266,
+        "pixels": 4107,
+        "bounds": [
+          203,
+          230,
+          275,
+          302
+        ]
+      },
+      {
+        "x": 446,
+        "y": 108,
+        "pixels": 4120,
+        "bounds": [
+          410,
+          72,
+          482,
+          144
+        ]
+      },
+      {
+        "x": 354,
+        "y": 250,
+        "pixels": 4121,
+        "bounds": [
+          318,
+          214,
+          390,
+          287
+        ]
+      }
+    ],
+    "name": "frame-180"
+  },
+  {
+    "route": "r6-early-retreat",
+    "frame": 216,
+    "source": "poki3-seventh-door-first-native-r6-early-retreat-42-frame-216.png",
+    "player": {
+      "x": 648,
+      "y": 162,
+      "w": 21,
+      "h": 24
+    },
+    "circles": [
+      {
+        "x": 568,
+        "y": 186,
+        "pixels": 4078,
+        "bounds": [
+          532,
+          150,
+          604,
+          222
+        ]
+      },
+      {
+        "x": 225,
+        "y": 292,
+        "pixels": 4071,
+        "bounds": [
+          189,
+          256,
+          261,
+          328
+        ]
+      }
+    ],
+    "name": "frame-216"
+  }
+]

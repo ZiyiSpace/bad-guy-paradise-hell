@@ -1,0 +1,31 @@
+{
+  "method": "Same platform and horizontal speed; normal jump inputs in local runtime; source y(x) sampled without wall-clock assumptions",
+  "candidates": [
+    {
+      "name": "previous",
+      "jumpSpeed": 565,
+      "gravity": 3200,
+      "rmse_visible_y_without_sprite": 18.17169215820826,
+      "peak_physical_y": 211.45833333333334,
+      "airborne_horizontal_travel": 140.00000000000023
+    },
+    {
+      "name": "horizontal-trajectory-fit",
+      "jumpSpeed": 857.7121841778995,
+      "gravity": 8569.118707817537,
+      "rmse_visible_y_without_sprite": 4.249190689046038,
+      "peak_physical_y": 219.64484124955504,
+      "airborne_horizontal_travel": 79.99999999999955
+    },
+    {
+      "name": "fit-with-discrete-step",
+      "jumpSpeed": 893.4168454604726,
+      "gravity": 8569.118707817537,
+      "rmse_visible_y_without_sprite": 1.1483305983720904,
+      "peak_physical_y": 216.07437512129772,
+      "airborne_horizontal_travel": 83.33333333333292
+    }
+  ],
+  "selected": "fit-with-discrete-step",
+  "caveat": "Source bounding pixels have animated sprite offsets; this improves travel and envelope, not exact original physics."
+}

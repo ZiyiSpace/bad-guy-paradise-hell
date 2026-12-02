@@ -1,0 +1,10 @@
+{
+  "result": {
+    "id": "1-5-1",
+    "status": "playing",
+    "time": 0.11666666666666665,
+    "x": 407.6111111111111,
+    "completed": true
+  },
+  "method": "Native ArrowLeft input on a fresh runtime; actual requestAnimationFrame loop without a step wrapper"
+}

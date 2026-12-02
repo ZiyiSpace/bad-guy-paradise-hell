@@ -1,0 +1,9 @@
+{
+  "source": "poki2-twelfth3-native-around-r3-0-entry.png",
+  "local": "2-12-3-initial-corridor-browser-main.png",
+  "method": "Visible source and browser canvas solid pixel masks; excludes HUD, actor, door and top teeth.",
+  "compared_pixels": 431610,
+  "different_pixels": 0,
+  "bounding_box": null,
+  "ready_for_1_to_1": false
+}

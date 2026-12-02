@@ -1,0 +1,791 @@
+{
+  "results": [
+    {
+      "hz": 30,
+      "status": "won",
+      "time": 6.78333333333346,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.1749999999999983,
+          "x": 692.0000000000007,
+          "y": 403,
+          "ground": "bottom-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 1,
+          "time": 1.2583333333333313,
+          "x": 698.3888888888896,
+          "y": 403,
+          "ground": "bottom-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 2,
+          "time": 1.3416666666666643,
+          "x": 708.6666666666667,
+          "y": 362.72222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 3,
+          "time": 1.3999999999999975,
+          "x": 715.0555555555557,
+          "y": 367,
+          "ground": "bottom-right-stub",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 4,
+          "time": 1.549999999999997,
+          "x": 655.055555555555,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 5,
+          "time": 1.5999999999999968,
+          "x": 648.6666666666661,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 6,
+          "time": 2.56666666666666,
+          "x": 261.9999999999993,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 7,
+          "time": 2.6499999999999932,
+          "x": 255.6111111111104,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 8,
+          "time": 2.7333333333333263,
+          "x": 239.33333333333331,
+          "y": 290.72222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 9,
+          "time": 2.7916666666666594,
+          "x": 232.94444444444443,
+          "y": 295,
+          "ground": "fourth-left-stub",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 10,
+          "time": 2.9249999999999923,
+          "x": 286.27777777777766,
+          "y": 257.22222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 11,
+          "time": 2.974999999999992,
+          "x": 292.6666666666666,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 12,
+          "time": 3.7749999999999893,
+          "x": 612.6666666666665,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 13,
+          "time": 3.8583333333333223,
+          "x": 619.0555555555554,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 14,
+          "time": 3.9249999999999887,
+          "x": 592.3888888888885,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 15,
+          "time": 4.008333333333322,
+          "x": 585.9999999999995,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 16,
+          "time": 4.275000000000002,
+          "x": 692.6666666666674,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 17,
+          "time": 4.366666666666673,
+          "x": 712.0000000000001,
+          "y": 217.75,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 18,
+          "time": 4.416666666666676,
+          "x": 718.388888888889,
+          "y": 223,
+          "ground": "third-right-stub",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 19,
+          "time": 4.566666666666683,
+          "x": 658.3888888888883,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 20,
+          "time": 4.616666666666686,
+          "x": 651.9999999999994,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 21,
+          "time": 5.383333333333391,
+          "x": 345.3333333333322,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 22,
+          "time": 5.800000000000078,
+          "x": 370,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 334
+        },
+        {
+          "phase": 23,
+          "time": 5.825000000000079,
+          "x": 382,
+          "y": 169.08333333333334,
+          "ground": null,
+          "status": "playing",
+          "block": 346
+        },
+        {
+          "phase": 24,
+          "time": 5.858333333333414,
+          "x": 398,
+          "y": 152.97222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 362
+        },
+        {
+          "phase": 25,
+          "time": 5.941666666666752,
+          "x": 402,
+          "y": 151,
+          "ground": "moving-upper-block",
+          "status": "playing",
+          "block": 390
+        },
+        {
+          "phase": 26,
+          "time": 6.075000000000092,
+          "x": 440.6666666666665,
+          "y": 113.22222222222221,
+          "ground": null,
+          "status": "playing",
+          "block": 390
+        },
+        {
+          "phase": 27,
+          "time": 6.125000000000094,
+          "x": 447.05555555555543,
+          "y": 115,
+          "ground": "top-floor",
+          "status": "playing",
+          "block": 390
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 60,
+      "status": "won",
+      "time": 6.78333333333346,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.1749999999999983,
+          "x": 692.0000000000007,
+          "y": 403,
+          "ground": "bottom-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 1,
+          "time": 1.2583333333333313,
+          "x": 698.3888888888896,
+          "y": 403,
+          "ground": "bottom-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 2,
+          "time": 1.3416666666666643,
+          "x": 708.6666666666667,
+          "y": 362.72222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 3,
+          "time": 1.3999999999999975,
+          "x": 715.0555555555557,
+          "y": 367,
+          "ground": "bottom-right-stub",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 4,
+          "time": 1.549999999999997,
+          "x": 655.055555555555,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 5,
+          "time": 1.5999999999999968,
+          "x": 648.6666666666661,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 6,
+          "time": 2.56666666666666,
+          "x": 261.9999999999993,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 7,
+          "time": 2.6499999999999932,
+          "x": 255.6111111111104,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 8,
+          "time": 2.7333333333333263,
+          "x": 239.33333333333331,
+          "y": 290.72222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 9,
+          "time": 2.7916666666666594,
+          "x": 232.94444444444443,
+          "y": 295,
+          "ground": "fourth-left-stub",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 10,
+          "time": 2.9249999999999923,
+          "x": 286.27777777777766,
+          "y": 257.22222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 11,
+          "time": 2.974999999999992,
+          "x": 292.6666666666666,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 12,
+          "time": 3.7749999999999893,
+          "x": 612.6666666666665,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 13,
+          "time": 3.8583333333333223,
+          "x": 619.0555555555554,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 14,
+          "time": 3.9249999999999887,
+          "x": 592.3888888888885,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 15,
+          "time": 4.008333333333322,
+          "x": 585.9999999999995,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 16,
+          "time": 4.275000000000002,
+          "x": 692.6666666666674,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 17,
+          "time": 4.366666666666673,
+          "x": 712.0000000000001,
+          "y": 217.75,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 18,
+          "time": 4.416666666666676,
+          "x": 718.388888888889,
+          "y": 223,
+          "ground": "third-right-stub",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 19,
+          "time": 4.566666666666683,
+          "x": 658.3888888888883,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 20,
+          "time": 4.616666666666686,
+          "x": 651.9999999999994,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 21,
+          "time": 5.383333333333391,
+          "x": 345.3333333333322,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 22,
+          "time": 5.800000000000078,
+          "x": 370,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 334
+        },
+        {
+          "phase": 23,
+          "time": 5.825000000000079,
+          "x": 382,
+          "y": 169.08333333333334,
+          "ground": null,
+          "status": "playing",
+          "block": 346
+        },
+        {
+          "phase": 24,
+          "time": 5.858333333333414,
+          "x": 398,
+          "y": 152.97222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 362
+        },
+        {
+          "phase": 25,
+          "time": 5.941666666666752,
+          "x": 402,
+          "y": 151,
+          "ground": "moving-upper-block",
+          "status": "playing",
+          "block": 390
+        },
+        {
+          "phase": 26,
+          "time": 6.075000000000092,
+          "x": 440.6666666666665,
+          "y": 113.22222222222221,
+          "ground": null,
+          "status": "playing",
+          "block": 390
+        },
+        {
+          "phase": 27,
+          "time": 6.125000000000094,
+          "x": 447.05555555555543,
+          "y": 115,
+          "ground": "top-floor",
+          "status": "playing",
+          "block": 390
+        }
+      ],
+      "reset": "passed"
+    },
+    {
+      "hz": 120,
+      "status": "won",
+      "time": 6.78333333333346,
+      "trace": [
+        {
+          "phase": 0,
+          "time": 1.1749999999999983,
+          "x": 692.0000000000007,
+          "y": 403,
+          "ground": "bottom-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 1,
+          "time": 1.2583333333333313,
+          "x": 698.3888888888896,
+          "y": 403,
+          "ground": "bottom-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 2,
+          "time": 1.3416666666666643,
+          "x": 708.6666666666667,
+          "y": 362.72222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 3,
+          "time": 1.3999999999999975,
+          "x": 715.0555555555557,
+          "y": 367,
+          "ground": "bottom-right-stub",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 4,
+          "time": 1.549999999999997,
+          "x": 655.055555555555,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 5,
+          "time": 1.5999999999999968,
+          "x": 648.6666666666661,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 6,
+          "time": 2.56666666666666,
+          "x": 261.9999999999993,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 7,
+          "time": 2.6499999999999932,
+          "x": 255.6111111111104,
+          "y": 331,
+          "ground": "fourth-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 8,
+          "time": 2.7333333333333263,
+          "x": 239.33333333333331,
+          "y": 290.72222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 9,
+          "time": 2.7916666666666594,
+          "x": 232.94444444444443,
+          "y": 295,
+          "ground": "fourth-left-stub",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 10,
+          "time": 2.9249999999999923,
+          "x": 286.27777777777766,
+          "y": 257.22222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 11,
+          "time": 2.974999999999992,
+          "x": 292.6666666666666,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 12,
+          "time": 3.7749999999999893,
+          "x": 612.6666666666665,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 13,
+          "time": 3.8583333333333223,
+          "x": 619.0555555555554,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 14,
+          "time": 3.9249999999999887,
+          "x": 592.3888888888885,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 15,
+          "time": 4.008333333333322,
+          "x": 585.9999999999995,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 16,
+          "time": 4.275000000000002,
+          "x": 692.6666666666674,
+          "y": 259,
+          "ground": "third-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 17,
+          "time": 4.366666666666673,
+          "x": 712.0000000000001,
+          "y": 217.75,
+          "ground": null,
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 18,
+          "time": 4.416666666666676,
+          "x": 718.388888888889,
+          "y": 223,
+          "ground": "third-right-stub",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 19,
+          "time": 4.566666666666683,
+          "x": 658.3888888888883,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 20,
+          "time": 4.616666666666686,
+          "x": 651.9999999999994,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 21,
+          "time": 5.383333333333391,
+          "x": 345.3333333333322,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 210
+        },
+        {
+          "phase": 22,
+          "time": 5.800000000000078,
+          "x": 370,
+          "y": 187,
+          "ground": "second-floor",
+          "status": "playing",
+          "block": 334
+        },
+        {
+          "phase": 23,
+          "time": 5.825000000000079,
+          "x": 382,
+          "y": 169.08333333333334,
+          "ground": null,
+          "status": "playing",
+          "block": 346
+        },
+        {
+          "phase": 24,
+          "time": 5.858333333333414,
+          "x": 398,
+          "y": 152.97222222222223,
+          "ground": null,
+          "status": "playing",
+          "block": 362
+        },
+        {
+          "phase": 25,
+          "time": 5.941666666666752,
+          "x": 402,
+          "y": 151,
+          "ground": "moving-upper-block",
+          "status": "playing",
+          "block": 390
+        },
+        {
+          "phase": 26,
+          "time": 6.075000000000092,
+          "x": 440.6666666666665,
+          "y": 113.22222222222221,
+          "ground": null,
+          "status": "playing",
+          "block": 390
+        },
+        {
+          "phase": 27,
+          "time": 6.125000000000094,
+          "x": 447.05555555555543,
+          "y": 115,
+          "ground": "top-floor",
+          "status": "playing",
+          "block": 390
+        }
+      ],
+      "reset": "passed"
+    }
+  ],
+  "negatives": [
+    "slow upper arrival",
+    "no middle backtrack",
+    "static block comparison",
+    "old side collision fails source route"
+  ],
+  "referenceComplete": false
+}

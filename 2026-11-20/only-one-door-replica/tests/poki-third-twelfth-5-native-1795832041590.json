@@ -1,0 +1,1966 @@
+{
+  "end": "won",
+  "cause": "",
+  "time": 36.041666666665265,
+  "phase": 14,
+  "level": "3-12-5",
+  "player": {
+    "x": 95.25,
+    "y": 347.875,
+    "w": 12,
+    "h": 29,
+    "vx": -180,
+    "vy": 315,
+    "onGround": false,
+    "groundId": null,
+    "face": -1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "surfaceTransit": null,
+    "runT": 12.79166666666658,
+    "landT": 0,
+    "size": "normal",
+    "inputDirection": 1,
+    "physics": {},
+    "entryPassThrough": []
+  },
+  "events": [
+    {
+      "fired": true,
+      "at": 11.258333333333335
+    },
+    {
+      "fired": true,
+      "at": 18.38333333333293
+    },
+    {
+      "fired": true,
+      "at": 23.24166666666599
+    },
+    {
+      "fired": true,
+      "at": 26.316666666665814
+    },
+    {
+      "fired": true,
+      "at": 31.333333333332195
+    }
+  ],
+  "trace": [
+    {
+      "phase": 0,
+      "time": 0.075,
+      "player": {
+        "x": 714,
+        "y": 82,
+        "w": 12,
+        "h": 29,
+        "vx": 0,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "top-floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 218.10000000000005,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 822,
+          "y": 216,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "slow-companion",
+          "x": 138,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 966,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "time": 11.04166666666668,
+      "player": {
+        "x": 52.04999999998449,
+        "y": 125.875,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 390,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 10.966666666666685,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 822,
+          "y": 216,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "slow-companion",
+          "x": 138,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 966,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "time": 11.283333333333333,
+      "player": {
+        "x": 48.37499999998449,
+        "y": 223,
+        "w": 12,
+        "h": 29,
+        "vx": -108,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "middle-floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 819.3000000000001,
+          "y": 216,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "slow-companion",
+          "x": 138,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 966,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "time": 18.391666666666264,
+      "player": {
+        "x": 65.25,
+        "y": 210.5833333333327,
+        "w": 12,
+        "h": 29,
+        "vx": -90,
+        "vy": 450,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0.03333333333333333,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 138,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 966,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "time": 23.016666666666,
+      "player": {
+        "x": 895.5,
+        "y": 266.875,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 390,
+        "onGround": false,
+        "groundId": null,
+        "face": 1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 4.6583333333333545,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 138,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 966,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "phase": 5,
+      "time": 23.24999999999932,
+      "player": {
+        "x": 900.75,
+        "y": 367,
+        "w": 12,
+        "h": 29,
+        "vx": 144,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 0,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 138.45,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 966,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "phase": 6,
+      "time": 26.174999999999155,
+      "player": {
+        "x": 377.85000000000014,
+        "y": 367,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 2.9249999999999923,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 296.399999999996,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 966,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "phase": 7,
+      "time": 26.68333333333246,
+      "player": {
+        "x": 286.35000000000014,
+        "y": 347.2000000000005,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "rising-bar",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 3.433333333333324,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 323.8499999999953,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 930,
+          "y": 470.625,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 8,
+      "time": 27.29999999999909,
+      "player": {
+        "x": 175.35000000000014,
+        "y": 319,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "rising-bar",
+        "face": -1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 4.049999999999991,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 357.14999999999446,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 880.5000000000013,
+          "y": 748.125,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 9,
+      "time": 28.51666666666569,
+      "player": {
+        "x": 389.85000000000014,
+        "y": 319,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "rising-bar",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 5.266666666666718,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 422.8499999999928,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 749.1000000000046,
+          "y": 1295.625,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 10,
+      "time": 29.008333333332327,
+      "player": {
+        "x": 478.35000000000014,
+        "y": 319,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "rising-bar",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 5.758333333333409,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 449.39999999999213,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 696.0000000000059,
+          "y": 1516.875,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 11,
+      "time": 31.37499999999886,
+      "player": {
+        "x": 904.3500000000001,
+        "y": 367,
+        "w": 12,
+        "h": 29,
+        "vx": 180,
+        "vy": 0,
+        "onGround": true,
+        "groundId": "floor",
+        "face": 1,
+        "coyote": 0.095,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 8.12500000000018,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 577.1999999999971,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 444.90000000001226,
+          "y": 2563.125,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "phase": 12,
+      "time": 31.891666666665497,
+      "player": {
+        "x": 842.25,
+        "y": 315.3333333333345,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 357.5,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 8.641666666666817,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 605.0999999999999,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 444.90000000001226,
+          "y": 2563.125,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "phase": 13,
+      "time": 35.96666666666527,
+      "player": {
+        "x": 108.75,
+        "y": 328.75,
+        "w": 12,
+        "h": 29,
+        "vx": -180,
+        "vy": 180,
+        "onGround": false,
+        "groundId": null,
+        "face": -1,
+        "coyote": 0,
+        "buffer": 0,
+        "jumpCut": false,
+        "flightGravity": 0,
+        "surfaceTransit": null,
+        "runT": 12.716666666666585,
+        "landT": 0,
+        "size": "normal",
+        "inputDirection": 1,
+        "physics": {},
+        "entryPassThrough": []
+      },
+      "events": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "blocks": [
+        {
+          "id": "top-companion",
+          "x": 966,
+          "y": 75,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "middle-companion",
+          "x": 30,
+          "y": 204.04166666666603,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        },
+        {
+          "id": "slow-companion",
+          "x": 825.1500000000221,
+          "y": 360,
+          "w": 36,
+          "h": 36,
+          "alive": true
+        },
+        {
+          "id": "fast-companion",
+          "x": 444.90000000001226,
+          "y": 2563.125,
+          "w": 36,
+          "h": 36,
+          "alive": false
+        }
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowRight",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "ArrowLeft",
+      "trusted": true
+    },
+    {
+      "type": "keydown",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "Space",
+      "trusted": true
+    },
+    {
+      "type": "keyup",
+      "code": "ArrowLeft",
+      "trusted": true
+    }
+  ],
+  "method": "Current local browser animation loop and trusted native keyboard. Ordinary level selection; no manual physics steps or world mutation during the route.",
+  "originalNativeEquivalenceVerified": false,
+  "finalImage": "poki-third-twelfth-5-native-1795832041590.png"
+}

@@ -1,0 +1,10 @@
+{
+  "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-third/poki3-third-continuous-r3-0-entry.png",
+  "actual": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-1-3-measured-native-start.png",
+  "compared": 429836,
+  "exact": 429836,
+  "agreement": 1.0,
+  "excluded": "HUD, actor, doorway and moving star shapes",
+  "mismatches": [],
+  "referenceComplete": false
+}

@@ -1,0 +1,6 @@
+Error: page.waitForFunction timed out after 5000ms on page p5; last URL was "http://127.0.0.1:8774/?poki-reference=1"; last title was "只有一道门 · 复刻切片".
+    at waitForFunctionTimeoutError (file:////[eval1]:21177:12)
+    at file:////[eval1]:20189:19
+    at async file:////[eval1]:17798:28
+
+ego's nodejs process exited with code 1.

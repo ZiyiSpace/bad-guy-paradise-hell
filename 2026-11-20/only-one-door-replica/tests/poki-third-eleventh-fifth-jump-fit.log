@@ -1,0 +1,27 @@
+{
+  hz: 30,
+  status: 'won',
+  time: 25.33333333333375,
+  cause: '',
+  phase: 33,
+  x: 714,
+  y: 223
+}
+{
+  hz: 60,
+  status: 'won',
+  time: 25.266666666666513,
+  cause: '',
+  phase: 33,
+  x: 711,
+  y: 223
+}
+{
+  hz: 120,
+  status: 'won',
+  time: 25.266666666665873,
+  cause: '',
+  phase: 33,
+  x: 708.75,
+  y: 223
+}

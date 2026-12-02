@@ -1,0 +1,630 @@
+{
+  "method": "Native ArrowUp/ArrowRight/release/R on current browser animation.",
+  "before": {
+    "time": 0,
+    "status": "playing",
+    "player": {
+      "x": 42,
+      "y": 186,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 0,
+      "y": 180,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 0,
+        "to": 0,
+        "target": 0,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "physics": {
+      "runSpeed": 180,
+      "jumpSpeed": 225,
+      "gravity": 900,
+      "maxFall": 225,
+      "maxRise": 225,
+      "acceleration": 10800,
+      "friction": 10800,
+      "airFriction": 360
+    },
+    "projectiles": [],
+    "sensors": [
+      {
+        "id": "island-top-first",
+        "hidden": false,
+        "fired": false
+      },
+      {
+        "id": "island-right-second",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-left-decoy",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-bottom-fourth",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-right-fifth",
+        "hidden": true,
+        "fired": false
+      }
+    ],
+    "keyEvents": []
+  },
+  "idle": {
+    "time": 0.483333333333334,
+    "status": "playing",
+    "player": {
+      "x": 42,
+      "y": 186,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "left-ledge",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 0,
+      "y": 180,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 0,
+        "to": 0,
+        "target": 0,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "physics": {
+      "runSpeed": 180,
+      "jumpSpeed": 225,
+      "gravity": 900,
+      "maxFall": 225,
+      "maxRise": 225,
+      "acceleration": 10800,
+      "friction": 10800,
+      "airFriction": 360
+    },
+    "projectiles": [],
+    "sensors": [
+      {
+        "id": "island-top-first",
+        "hidden": false,
+        "fired": false
+      },
+      {
+        "id": "island-right-second",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-left-decoy",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-bottom-fourth",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-right-fifth",
+        "hidden": true,
+        "fired": false
+      }
+    ],
+    "keyEvents": []
+  },
+  "thrust": {
+    "time": 1.4999999999999971,
+    "status": "playing",
+    "player": {
+      "x": 42,
+      "y": 36,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": true,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 0,
+      "y": 180,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 0,
+        "to": 0,
+        "target": 0,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": true
+    },
+    "physics": {
+      "runSpeed": 180,
+      "jumpSpeed": 225,
+      "gravity": 900,
+      "maxFall": 225,
+      "maxRise": 225,
+      "acceleration": 10800,
+      "friction": 10800,
+      "airFriction": 360
+    },
+    "projectiles": [],
+    "sensors": [
+      {
+        "id": "island-top-first",
+        "hidden": false,
+        "fired": false
+      },
+      {
+        "id": "island-right-second",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-left-decoy",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-bottom-fourth",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-right-fifth",
+        "hidden": true,
+        "fired": false
+      }
+    ],
+    "keyEvents": [
+      {
+        "type": "keydown",
+        "code": "ArrowUp",
+        "trusted": true
+      }
+    ]
+  },
+  "moved": {
+    "time": 2.341666666666661,
+    "status": "playing",
+    "player": {
+      "x": 192.75,
+      "y": 36,
+      "w": 12,
+      "h": 30,
+      "vx": 180,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": true,
+      "flightGravity": 0,
+      "runT": 0.8416666666666661,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 0,
+      "y": 180,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 0,
+        "to": 0,
+        "target": 0,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": true
+    },
+    "physics": {
+      "runSpeed": 180,
+      "jumpSpeed": 225,
+      "gravity": 900,
+      "maxFall": 225,
+      "maxRise": 225,
+      "acceleration": 10800,
+      "friction": 10800,
+      "airFriction": 360
+    },
+    "projectiles": [],
+    "sensors": [
+      {
+        "id": "island-top-first",
+        "hidden": false,
+        "fired": false
+      },
+      {
+        "id": "island-right-second",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-left-decoy",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-bottom-fourth",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-right-fifth",
+        "hidden": true,
+        "fired": false
+      }
+    ],
+    "keyEvents": [
+      {
+        "type": "keydown",
+        "code": "ArrowUp",
+        "trusted": true
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowRight",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowRight",
+        "trusted": true
+      }
+    ]
+  },
+  "released": {
+    "time": 3.658333333333323,
+    "status": "playing",
+    "player": {
+      "x": 237,
+      "y": 305.0625,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 225,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": true,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 0,
+      "y": 180,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 0,
+        "to": 0,
+        "target": 0,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "physics": {
+      "runSpeed": 180,
+      "jumpSpeed": 225,
+      "gravity": 900,
+      "maxFall": 225,
+      "maxRise": 225,
+      "acceleration": 10800,
+      "friction": 10800,
+      "airFriction": 360
+    },
+    "projectiles": [],
+    "sensors": [
+      {
+        "id": "island-top-first",
+        "hidden": false,
+        "fired": false
+      },
+      {
+        "id": "island-right-second",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-left-decoy",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-bottom-fourth",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-right-fifth",
+        "hidden": true,
+        "fired": false
+      }
+    ],
+    "keyEvents": [
+      {
+        "type": "keydown",
+        "code": "ArrowUp",
+        "trusted": true
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowRight",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowRight",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowUp",
+        "trusted": true
+      }
+    ]
+  },
+  "reset": {
+    "time": 0,
+    "status": "playing",
+    "player": {
+      "x": 42,
+      "y": 186,
+      "w": 12,
+      "h": 30,
+      "vx": 0,
+      "vy": 0,
+      "onGround": false,
+      "groundId": null,
+      "face": 1,
+      "coyote": 0,
+      "buffer": 0,
+      "jumpCut": false,
+      "flightGravity": 0,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "door": {
+      "id": "door",
+      "x": 0,
+      "y": 180,
+      "w": 36,
+      "h": 36,
+      "hidden": true,
+      "locked": false,
+      "alpha": 0,
+      "openT": 0,
+      "flee": null,
+      "motion": {
+        "axis": "x",
+        "speed": 140,
+        "origin": 0,
+        "to": 0,
+        "target": 0,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0
+      },
+      "parallelMotion": null
+    },
+    "input": {
+      "left": false,
+      "right": false,
+      "jump": false
+    },
+    "physics": {
+      "runSpeed": 180,
+      "jumpSpeed": 225,
+      "gravity": 900,
+      "maxFall": 225,
+      "maxRise": 225,
+      "acceleration": 10800,
+      "friction": 10800,
+      "airFriction": 360
+    },
+    "projectiles": [],
+    "sensors": [
+      {
+        "id": "island-top-first",
+        "hidden": false,
+        "fired": false
+      },
+      {
+        "id": "island-right-second",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-left-decoy",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-bottom-fourth",
+        "hidden": true,
+        "fired": false
+      },
+      {
+        "id": "island-right-fifth",
+        "hidden": true,
+        "fired": false
+      }
+    ],
+    "keyEvents": [
+      {
+        "type": "keydown",
+        "code": "ArrowUp",
+        "trusted": true
+      },
+      {
+        "type": "keydown",
+        "code": "ArrowRight",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowRight",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "ArrowUp",
+        "trusted": true
+      },
+      {
+        "type": "keydown",
+        "code": "KeyR",
+        "trusted": true
+      },
+      {
+        "type": "keyup",
+        "code": "KeyR",
+        "trusted": true
+      }
+    ]
+  },
+  "ready_for_1_to_1": false
+}

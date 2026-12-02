@@ -1,0 +1,60 @@
+{
+  rates: [
+    { hz: 30, time: 16.16666666666663 },
+    { hz: 60, time: 16.300000000000356 },
+    { hz: 120, time: 16.42499999999971 }
+  ],
+  negative: [
+    {
+      omitted: 2,
+      status: 'dead',
+      cause: 'spike',
+      time: 1.6833333333333322
+    },
+    {
+      omitted: 5,
+      status: 'dead',
+      cause: 'spike',
+      time: 5.033333333333321
+    },
+    {
+      omitted: 7,
+      status: 'dead',
+      cause: 'spike',
+      time: 6.033333333333317
+    },
+    { omitted: 10, status: 'dead', cause: 'spike', time: 8.45 },
+    {
+      omitted: 12,
+      status: 'dead',
+      cause: 'spike',
+      time: 9.450000000000049
+    },
+    {
+      omitted: 14,
+      status: 'dead',
+      cause: 'spike',
+      time: 9.450000000000049
+    },
+    {
+      omitted: 17,
+      status: 'dead',
+      cause: 'saw',
+      time: 11.96666666666684
+    },
+    {
+      omitted: 19,
+      status: 'dead',
+      cause: 'saw',
+      time: 12.30000000000019
+    },
+    {
+      omitted: 24,
+      status: 'playing',
+      cause: '',
+      time: 55.016666666664825
+    }
+  ],
+  thirdWaveWidths: [ 180, 180 ],
+  reset: 'passed'
+}

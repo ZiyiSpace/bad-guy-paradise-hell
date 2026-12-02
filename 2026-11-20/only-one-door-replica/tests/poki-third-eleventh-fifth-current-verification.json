@@ -1,0 +1,122 @@
+{
+  "scope": "Local route and visible guide comparisons; original native exact fidelity remains pending.",
+  "rates": [
+    {
+      "hz": 30,
+      "time": 25.33333333333375,
+      "normalMinimum": 181,
+      "springMinimum": 90.66666666666669,
+      "blocksPassed": [
+        "left-block",
+        "middle-block",
+        "right-block"
+      ]
+    },
+    {
+      "hz": 60,
+      "time": 25.266666666666513,
+      "normalMinimum": 180.75,
+      "springMinimum": 90.0833333333333,
+      "blocksPassed": [
+        "left-block",
+        "middle-block",
+        "right-block"
+      ]
+    },
+    {
+      "hz": 120,
+      "time": 25.266666666665873,
+      "normalMinimum": 180.75,
+      "springMinimum": 89.81250000000007,
+      "blocksPassed": [
+        "left-block",
+        "middle-block",
+        "right-block"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "omitted": 2,
+      "status": "dead",
+      "cause": "spike",
+      "time": 1.649999999999999
+    },
+    {
+      "omitted": 5,
+      "status": "dead",
+      "cause": "spike",
+      "time": 4.799999999999988
+    },
+    {
+      "omitted": 7,
+      "status": "dead",
+      "cause": "spike",
+      "time": 6.133333333333317
+    },
+    {
+      "omitted": 10,
+      "status": "dead",
+      "cause": "spike",
+      "time": 8.016666666666644
+    },
+    {
+      "omitted": 12,
+      "status": "dead",
+      "cause": "spike",
+      "time": 9.183333333333369
+    },
+    {
+      "omitted": 15,
+      "status": "dead",
+      "cause": "saw",
+      "time": 11.883333333333503
+    },
+    {
+      "omitted": 17,
+      "status": "dead",
+      "cause": "saw",
+      "time": 13.483333333333583
+    },
+    {
+      "omitted": 20,
+      "status": "playing",
+      "cause": "",
+      "time": 55.016666666664825
+    },
+    {
+      "omitted": 22,
+      "status": "dead",
+      "cause": "spike",
+      "time": 16.350000000000353
+    },
+    {
+      "omitted": 24,
+      "status": "dead",
+      "cause": "spike",
+      "time": 16.83333333333366
+    }
+  ],
+  "alternateSpringEntries": [
+    {
+      "omitted": 28,
+      "status": "won",
+      "bounces": [
+        1,
+        0
+      ],
+      "originalInputEquivalence": "unverified"
+    },
+    {
+      "omitted": 32,
+      "status": "won",
+      "bounces": [
+        1,
+        1
+      ],
+      "originalInputEquivalence": "unverified"
+    }
+  ],
+  "reset": "passed",
+  "riseCapCounterexample": "saw death"
+}

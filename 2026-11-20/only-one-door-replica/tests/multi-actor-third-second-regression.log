@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "dt": 0.03333333333333333,
+      "status": "won",
+      "cause": "",
+      "time": 6.058333333333424,
+      "x": 780.3055555555584,
+      "y": 295,
+      "ladder": true,
+      "bottom": true,
+      "block": true
+    },
+    {
+      "dt": 0.016666666666666666,
+      "status": "won",
+      "cause": "",
+      "time": 6.058333333333424,
+      "x": 780.3055555555584,
+      "y": 295,
+      "ladder": true,
+      "bottom": true,
+      "block": true
+    },
+    {
+      "dt": 0.008333333333333333,
+      "status": "won",
+      "cause": "",
+      "time": 6.058333333333424,
+      "x": 780.3055555555584,
+      "y": 295,
+      "ladder": true,
+      "bottom": true,
+      "block": true
+    }
+  ],
+  "negative": "saw",
+  "reset": "passed",
+  "referenceComplete": false
+}

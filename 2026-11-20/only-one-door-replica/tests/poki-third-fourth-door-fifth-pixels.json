@@ -1,0 +1,35 @@
+[
+  {
+    "case": "initial",
+    "source": "poki3-fourth-door-fifth-native-r4-full-route-0-entry.png",
+    "compared": 491704,
+    "exact": 491704,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "all walls, ceiling, pit sides, floor heights, bottom and overhead spike silhouettes",
+    "referenceComplete": false
+  },
+  {
+    "case": "bottom",
+    "source": "poki3-fourth-door-fifth-native-r4-full-route-26-landing-2.png",
+    "compared": 491192,
+    "exact": 491192,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "all walls, ceiling, pit sides, floor heights, bottom and overhead spike silhouettes",
+    "referenceComplete": false
+  },
+  {
+    "case": "raised",
+    "source": "poki3-fourth-door-fifth-native-r4-full-route-69-frame-240.png",
+    "compared": 491024,
+    "exact": 491024,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus12px margin",
+    "scope": "all walls, ceiling, pit sides, floor heights, bottom and overhead spike silhouettes",
+    "referenceComplete": false
+  }
+]

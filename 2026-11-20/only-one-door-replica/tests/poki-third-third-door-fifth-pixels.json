@@ -1,0 +1,22 @@
+[
+  {
+    "case": "initial",
+    "compared": 476814,
+    "exact": 476814,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, moving doorway region, actor plus 12px margin, rotating wheel silhouette",
+    "scope": "fixed walls, boards, button, column barbs and visible lower teeth",
+    "referenceComplete": false
+  },
+  {
+    "case": "lift-at-top",
+    "compared": 464595,
+    "exact": 464595,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, moving doorway region, actor plus 12px margin, rotating wheel silhouette",
+    "scope": "fixed walls, boards, button, column barbs and visible lower teeth",
+    "referenceComplete": false
+  }
+]

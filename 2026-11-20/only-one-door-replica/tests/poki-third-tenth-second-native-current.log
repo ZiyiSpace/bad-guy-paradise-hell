@@ -1,0 +1,3 @@
+{ end: 'won', cause: '', phase: 25, time: 10.566666666666707, player: { x: 82.19999999999997, y: 259, w: 12, h: 29, vx: -126, vy: 0, onGround: true, groundId: 'bottom-floor', face: -1, coyote: 0.095, buffer: 0, jumpCut: false, flightGravity: 0, runT: 0, landT: 0, size: 'normal', inputDirection: 1 }, audit: 44, allTrusted: true, finalImage: '3-10-2-native-route-1795824850074-end.png' }
+{ fourPhysicalActors: true, fourVisibleActors: true, nativeLocalWon: true, originalSolutionVerified: false, exactFidelityVerified: false }
+

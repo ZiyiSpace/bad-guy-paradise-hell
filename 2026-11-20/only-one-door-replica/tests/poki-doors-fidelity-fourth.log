@@ -1,0 +1,52 @@
+{
+  "id": "1-10-4",
+  "status": "won",
+  "checks": [
+    "carrier-waits-for-first-top-contact",
+    "no-jump-auto-bounce-then-stationary-player-misses-moving-top",
+    "second-bounce-cannot-reach-distant-right-bank",
+    "following-old-door-through-collapse-fails-locally",
+    "six-auto-bounces-and-final-right-run-win-without-jump",
+    "retry-restores-carrier-and-hidden-right-exit"
+  ],
+  "bounces": [
+    {
+      "time": 0.7583333333333331,
+      "x": 282,
+      "playerX": 298.19444444444457,
+      "y": 331
+    },
+    {
+      "time": 1.274999999999998,
+      "x": 367.3999999999986,
+      "playerX": 372.50000000000034,
+      "y": 331
+    },
+    {
+      "time": 1.7916666666666627,
+      "x": 454.1999999999972,
+      "playerX": 459.3055555555561,
+      "y": 331
+    },
+    {
+      "time": 2.308333333333328,
+      "x": 540.9999999999958,
+      "playerX": 547.5000000000014,
+      "y": 331
+    },
+    {
+      "time": 2.8249999999999926,
+      "x": 627.7999999999944,
+      "playerX": 632.9166666666696,
+      "y": 331
+    },
+    {
+      "time": 3.3416666666666575,
+      "x": 714.599999999993,
+      "playerX": 719.7222222222267,
+      "y": 331
+    }
+  ],
+  "highestFoot": 229.11111111111114,
+  "ready_for_1_to_1": false
+}

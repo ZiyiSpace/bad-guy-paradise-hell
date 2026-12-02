@@ -1,0 +1,83 @@
+{
+  "carried": {
+    "player": {
+      "x": 780.0000000000002,
+      "y": 331,
+      "w": 12,
+      "h": 29,
+      "vx": 0,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "tongue",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "runT": 0,
+      "landT": 0,
+      "size": "normal"
+    },
+    "tongue": {
+      "id": "tongue",
+      "x": 750,
+      "y": 360,
+      "w": 108,
+      "h": 36,
+      "kind": "bridge",
+      "solid": true,
+      "alive": true,
+      "crumble": false,
+      "touchCrumble": 0,
+      "blink": null,
+      "armed": false,
+      "crumbleTimer": 0,
+      "falling": false,
+      "fallVy": 0,
+      "alpha": 1,
+      "shake": 0,
+      "dx": 0,
+      "dy": 0,
+      "fadeTo": 1,
+      "motion": {
+        "axis": "x",
+        "speed": 120,
+        "origin": 174,
+        "to": 750,
+        "target": 750,
+        "pingpong": false,
+        "loop": false,
+        "endWait": 0,
+        "wait": 0,
+        "active": false,
+        "delay": 0,
+        "acceleration": 0,
+        "maxSpeed": null
+      }
+    },
+    "status": "playing",
+    "wrappedStep": false
+  },
+  "result": {
+    "id": "1-6-1",
+    "status": "won",
+    "completed": true,
+    "player": {
+      "x": 816.9444444444451,
+      "y": 331,
+      "w": 12,
+      "h": 29,
+      "vx": 400,
+      "vy": 0,
+      "onGround": true,
+      "groundId": "tongue",
+      "face": 1,
+      "coyote": 0.095,
+      "buffer": 0,
+      "jumpCut": false,
+      "runT": 0.10833333333333332,
+      "landT": 0,
+      "size": "normal"
+    }
+  },
+  "method": "Native ArrowRight via browser keyboard, unmodified application runtime step and actual animation loop"
+}

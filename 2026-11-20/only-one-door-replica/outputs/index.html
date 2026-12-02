@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1b2440">
+  <meta name="description" content="坏蛋乐园：地狱模式 Alpha。使用方向键或 A、D 移动，空格或 W 跳跃，R 重开。">
+  <title>坏蛋乐园 · 地狱模式 Alpha</title>
+  <style>
+    #boot-screen { position:fixed;inset:0;z-index:100;background:#fff8e9;color:#273452;display:flex;align-items:center;justify-content:center;text-align:center;font:16px system-ui;padding:24px; }
+    #boot-screen.hidden { display:none; }
+    #boot-screen h1 { margin:0 0 12px;font-size:30px; }
+    #boot-screen p { line-height:1.7;color:#776854; }
+    #boot-retry { padding:12px 24px;border:1px solid #c19454;border-radius:12px;background:#e4bf83;color:#202b46;font:inherit; }
+  </style>
+  <script>
+    (function () {
+      var done = false, failedStyle = false, slow;
+      function notice(text) {
+        var el = document.getElementById('boot-message');
+        if (el) el.textContent = text;
+        var retry = document.getElementById('boot-retry');
+        if (retry) retry.hidden = false;
+      }
+      window.OODBoot = {
+        ready: function () {
+          if (failedStyle) { notice('界面资源未能加载，请检查网络后重新加载。'); return; }
+          done = true; clearTimeout(slow);
+          document.getElementById('boot-screen').classList.add('hidden');
+        }
+      };
+      addEventListener('error', function (e) {
+        if (e.target && e.target.tagName === 'LINK' && e.target.rel === 'stylesheet') {
+          failedStyle = true;
+          notice('界面资源未能加载，请检查网络后重新加载。');
+        }
+        if (!done && (e.message || (e.target && e.target.tagName === 'SCRIPT')))
+          notice('游戏资源未能加载，请检查网络后重试。若在聊天应用内打开，也可以用系统浏览器打开原链接。');
+      }, true);
+      addEventListener('DOMContentLoaded', function () {
+        document.getElementById('boot-retry').onclick = function () { location.reload(); };
+      });
+      slow = setTimeout(function () {
+        if (!done) notice('加载比平时慢一些。你可以继续等待，或检查网络后重试。');
+      }, 12000);
+      if (matchMedia('(pointer: coarse)').matches ||
+          /Android|iPhone|iPad|iPod/.test(navigator.userAgent))
+        document.documentElement.classList.add('touch-device');
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-screen="home">
+  <section id="v2-shell" aria-label="坏蛋乐园">
+    <nav class="v2-nav"><button id="v2-back">返回首页</button><span>坏蛋乐园</span><button id="v2-settings">设置</button></nav>
+    <div id="v2-content"></div>
+  </section>
+  <div id="boot-screen" role="status" aria-live="polite">
+    <div><h1>坏蛋乐园</h1><p id="boot-message">正在准备关卡…</p><button id="boot-retry" hidden>重新加载</button></div>
+  </div>
+  <div id="app">
+    <header id="hud">
+      <div class="mobile-status mobile-only" aria-label="当前关卡状态">
+        <span class="mobile-status-level">关卡 <strong id="mobile-level-id">1-1-1</strong></span>
+        <span class="mobile-status-divider" aria-hidden="true"></span>
+        <span class="mobile-status-deaths">死亡 <strong id="mobile-death-count">0</strong></span>
+      </div>
+      <div class="hud-left">
+        <div class="level-id" id="level-id">1-1-1</div>
+        <span id="mobile-save-warning" class="mobile-only save-warning hidden" role="status">未保存</span>
+        <div class="level-meta">
+          <span id="level-name">第 1 道门</span>
+          <span class="sep">/</span>
+          <span id="progress">0 / 0</span>
+        </div>
+      </div>
+      <div class="hud-right">
+        <div class="badge" id="invert-badge">操控反转</div>
+        <div class="death" title="本关累计死亡次数">
+          <span id="death-count">0</span>
+          <span class="death-label">死亡</span>
+        </div>
+        <button class="hud-btn" id="btn-restart" aria-label="重开本关" title="重开本关">
+          <svg class="mobile-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          <span class="desktop-action-label">重开 <kbd>R</kbd></span>
+        </button>
+        <button class="hud-btn" id="btn-camera" aria-label="切换全景与近景">全景</button>
+        <button class="hud-btn" id="btn-menu" aria-label="打开选关">选关</button>
+        <button class="hud-btn" id="btn-ranking" aria-label="打开排行榜">排行榜</button>
+        <button class="hud-btn icon" id="btn-mute" aria-label="开关音效" title="音效">
+          <span id="mute-icon">♪</span>
+        </button>
+        <button class="hud-btn mobile-only" id="btn-fullscreen" aria-label="全屏游戏" title="全屏">
+          <svg class="mobile-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"/></svg>
+        </button>
+        <button class="hud-btn mobile-only" id="btn-mobile-menu" aria-label="暂停与菜单" title="暂停">
+          <svg class="mobile-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="stage-wrap">
+      <div id="stage">
+        <canvas id="game" width="960" height="540" tabindex="0" aria-label="游戏画面：左右移动并跳向发光的门"></canvas>
+
+        <div id="caption" class="caption" aria-live="polite">
+          <span class="cap-door" id="cap-door"></span>
+          <span class="cap-name" id="cap-name"></span>
+          <span class="cap-hint" id="cap-hint"></span>
+        </div>
+
+        <div id="menu" class="overlay hidden">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <div class="eyebrow">关卡选择</div>
+                <h2>选关</h2>
+              </div>
+              <button class="icon-btn" id="btn-close-menu" aria-label="关闭选关">×</button>
+            </div>
+            <div id="level-groups" class="level-groups"></div>
+            <div class="panel-foot">
+              <span id="menu-stats"></span>
+              <div class="panel-actions">
+                <button class="ghost-btn" id="btn-reset-progress">重置进度</button>
+                <button class="primary-btn" id="btn-close-menu-2">继续</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="ending" class="overlay hidden">
+          <div class="panel ending-panel">
+            <div class="eyebrow">通关</div>
+            <h2>你穿过了所有的门。</h2>
+            <p id="ending-stats"></p>
+            <p class="ending-note">门后没有别的房间，只有下一道门。</p>
+            <div class="panel-actions center">
+              <button class="ghost-btn" id="btn-ending-menu">选关</button>
+              <button class="primary-btn" id="btn-again">再走一遍</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="touch" class="touch" aria-label="触屏控制：左手移动，右手跳跃">
+        <div class="touch-pad">
+          <button class="touch-btn" data-key="left" aria-label="向左"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5 7 12l7 7"/></svg></button>
+          <button class="touch-btn" data-key="right" aria-label="向右"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button>
+        </div>
+        <button class="touch-btn jump" data-key="jump" aria-label="跳跃"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 11 7-7 7 7M12 4v16"/></svg><span>跳跃</span></button>
+      </div>
+    </main>
+
+    <footer id="footer">
+      <div class="hint"><span class="hint-dot"></span><span id="hint">走到门前。</span></div>
+      <div class="controls-tip">
+        <span><kbd>←</kbd><kbd>→</kbd> / <kbd>A</kbd><kbd>D</kbd> 移动</span>
+        <span><kbd>空格</kbd> / <kbd>W</kbd> 跳跃</span>
+        <span><kbd>R</kbd> 重开</span>
+      </div>
+    </footer>
+    <div class="player-bar">
+      <button class="player-link" id="btn-player" aria-label="管理本机玩家和存档"><span id="player-name">本机玩家</span><span class="player-link-note">玩家与存档 ↗</span></button>
+      <span class="challenge-hud" id="challenge-hud">首次操作开始计时</span>
+      <span class="save-status" id="save-status" role="status" aria-live="polite"></span>
+    </div>
+  </div>
+
+  <div id="rotate-screen" class="rotate-screen hidden" role="dialog" aria-modal="true" aria-labelledby="rotate-title">
+    <div class="rotate-card">
+      <div class="rotate-brand">坏蛋乐园 <span>奇诡机械童话</span></div>
+      <svg class="rotate-icon" viewBox="0 0 120 100" aria-hidden="true"><rect x="21" y="31" width="78" height="44" rx="8"/><path d="M89 20A40 40 0 0 0 34 15M34 15h15M34 15l1 15"/><circle cx="90" cy="53" r="2"/></svg>
+      <h2 id="rotate-title">把手机横过来</h2>
+      <p>左手控制方向，右手跳跃。<br>横屏后即可继续游戏。</p>
+      <button class="primary-btn" id="btn-landscape">横屏开始</button>
+      <button class="ghost-btn" id="btn-rotate-home">返回首页</button>
+      <p class="rotate-help" id="rotate-help">若画面没有转向，请关闭手机的方向锁定，再横放手机。</p>
+    </div>
+  </div>
+  <div id="mobile-menu" class="feature-overlay mobile-pause hidden" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title">
+    <div class="panel mobile-pause-panel">
+      <div class="panel-head">
+        <div><div class="eyebrow">坏蛋乐园</div><h2 id="mobile-menu-title">休息一下</h2></div>
+        <button class="icon-btn" id="btn-close-mobile-menu" aria-label="关闭暂停菜单">×</button>
+      </div>
+      <div class="mobile-menu-body">
+        <div class="mobile-session">
+          <strong id="mobile-level"></strong>
+          <p id="mobile-progress"></p>
+          <p id="mobile-challenge"></p>
+          <p id="mobile-save"></p>
+          <button class="primary-btn" id="btn-mobile-continue">继续游戏 <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="mobile-menu-actions">
+          <button class="ghost-btn" id="btn-mobile-levels">选择关卡 <span>›</span></button>
+          <button class="ghost-btn" id="btn-mobile-ranking">排行榜 <span>›</span></button>
+          <button class="ghost-btn" id="btn-mobile-player">玩家与存档 <span>›</span></button>
+          <button class="ghost-btn" id="btn-mobile-mute">音效 <span id="mobile-mute-state"></span></button>
+          <label class="touch-size-label" for="touch-size">操作按钮 <output id="touch-size-value">标准</output></label>
+          <input id="touch-size" type="range" min="56" max="76" step="4" value="64" aria-label="操作按钮大小">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="mobile-notice" class="mobile-notice hidden" role="status" aria-live="polite"></div>
+
+  <div id="player-dialog" class="feature-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="player-title">
+    <div class="panel feature-panel">
+      <div class="panel-head">
+        <div><div class="eyebrow">本机存档</div><h2 id="player-title">玩家与存档</h2></div>
+        <button class="icon-btn" id="btn-close-player" aria-label="关闭玩家与存档">×</button>
+      </div>
+      <p class="feature-note">进度自动保存在当前浏览器。再次打开同一网址即可继续；换电脑或浏览器时，可通过存档文件带走进度和玩家身份。备份文件请自己保管。</p>
+      <div class="identity-card">
+        <strong id="profile-name"></strong>
+        <code id="profile-id"></code>
+        <span id="profile-progress"></span>
+      </div>
+      <form id="rename-form" class="inline-form">
+        <label for="rename-name">当前昵称</label>
+        <input id="rename-name" maxlength="24" autocomplete="off" required placeholder="1–24 个字符">
+        <button class="ghost-btn" type="submit">保存昵称</button>
+      </form>
+      <div class="feature-section">
+        <h3>这台设备上的玩家</h3>
+        <div id="profile-list" class="profile-list"></div>
+        <form id="create-form" class="inline-form">
+          <label for="create-name">新玩家</label>
+          <input id="create-name" maxlength="24" autocomplete="off" required placeholder="输入昵称，创建独立进度">
+          <button class="primary-btn" type="submit">创建玩家</button>
+        </form>
+      </div>
+      <div class="feature-section">
+        <h3>备份与迁移</h3>
+        <div class="panel-actions">
+          <button class="ghost-btn" id="btn-export">导出当前存档</button>
+          <label class="ghost-btn file-label" for="import-file">选择存档文件</label>
+          <input type="file" id="import-file" accept=".json,application/json" class="file-input">
+        </div>
+        <div id="import-preview" class="import-preview hidden">
+          <p id="import-summary"></p>
+          <div class="panel-actions">
+            <button class="primary-btn" id="btn-import-confirm">确认导入</button>
+            <button class="ghost-btn" id="btn-import-cancel">取消</button>
+          </div>
+        </div>
+        <p class="feature-note">ID 随存档保留，昵称可以重复。同一个 ID 导入会合并进度和最佳成绩。ID 用于区分本机玩家，无需密码。支持不超过 2 MB 的存档文件。</p>
+      </div>
+      <p id="player-message" class="feature-message" role="status" aria-live="polite"></p>
+      <p class="feature-note" id="player-storage-note"></p>
+    </div>
+  </div>
+  <div id="ranking-dialog" class="feature-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="ranking-title">
+    <div class="panel feature-panel ranking-panel">
+      <div class="panel-head">
+        <div><div class="eyebrow">地狱模式 · 本机成绩</div><h2 id="ranking-title">排行榜</h2></div>
+        <button class="icon-btn" id="btn-close-ranking" aria-label="关闭排行榜">×</button>
+      </div>
+      <div class="ranking-toolbar">
+        <label for="ranking-scope">范围</label>
+        <select id="ranking-scope"><option value="public" disabled>公网榜 · 尚未开放</option><option value="local" selected>本机榜 · 此浏览器</option></select>
+        <label for="ranking-level">关卡</label>
+        <select id="ranking-level"></select>
+        <div class="ranking-tabs" role="tablist" aria-label="排序方式">
+          <button id="tab-deaths" role="tab" aria-selected="true" aria-controls="ranking-results" class="selected">死亡次数</button>
+          <button id="tab-time" role="tab" aria-selected="false" aria-controls="ranking-results">通关时间</button>
+        </div>
+      </div>
+      <div class="ranking-sync"><span id="ranking-sync-status" role="status" aria-live="polite"></span><button class="ghost-btn" id="btn-ranking-refresh">刷新 / 重试同步</button></div>
+      <div id="my-best" class="my-best"></div>
+      <div id="ranking-results" role="tabpanel" aria-labelledby="tab-deaths">
+        <div class="table-wrap">
+          <table class="ranking-table">
+            <thead><tr><th scope="col">名次</th><th scope="col">玩家</th><th scope="col">死亡</th><th scope="col">时间</th></tr></thead>
+            <tbody id="ranking-rows"></tbody>
+          </table>
+        </div>
+        <p id="ranking-empty" class="empty-state">本关还没有通关成绩。完成一次挑战后，成绩会出现在这里。</p>
+        <p id="ranking-mine" class="feature-note"></p>
+      </div>
+      <p class="feature-note">从首次移动或跳跃到进入门的瞬间计时；死亡、重试、暂停和切换窗口的时间都计入。主动重开计一次失败。换关、换玩家或刷新会结束未完成的挑战。</p>
+      <p class="feature-note">两项榜单分别保存最佳的一次完整通关。同分再按另一项排序，两项都相同则并列。公网只保存昵称、玩家 ID 和最佳通关成绩；关卡进度保存在本机。本机榜包含此浏览器中创建或导入的玩家。</p>
+    </div>
+  </div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/mobile-ui.js"></script>
+  <script src="js/finale.js"></script>
+  <script src="js/balls.js"></script>
+  <script src="js/shapes.js"></script>
+  <script src="js/part-two-shapes.js"></script>
+  <script src="js/part-two-tunnels.js"></script>
+  <script src="js/part-two-rotations.js"></script>
+  <script src="js/part-two-grid-geometry.js"></script>
+  <script src="js/part-two-grid.js"></script>
+  <script src="js/part-two-falling.js"></script>
+  <script src="js/part-two-projectile-pixels.js"></script>
+  <script src="js/part-two-projectiles.js"></script>
+  <script src="js/projectiles.js"></script>
+  <script src="js/part-two-bounce-pixels.js"></script>
+  <script src="js/part-two-bounces.js"></script>
+  <script src="js/part-two-stair-pixels.js"></script>
+  <script src="js/part-two-stairs.js"></script>
+  <script src="js/part-two-inverted.js"></script>
+  <script src="js/part-two-corridors.js"></script>
+  <script src="js/part-two-jetpacks.js"></script>
+  <script src="js/part-two-teeth.js"></script>
+  <script src="js/part-two-finale-pixels.js"></script>
+  <script src="js/part-two-finale.js"></script>
+  <script src="js/part-three-finale-pixels.js"></script>
+  <script src="js/part-three-finale.js"></script>
+  <script src="js/part-three-tenth.js"></script>
+  <script src="js/part-three-eleventh.js"></script>
+  <script src="js/part-three-twelfth.js"></script>
+  <script src="js/part-three-thirteenth-geometry.js"></script>
+  <script src="js/part-three-thirteenth.js"></script>
+  <script src="js/part-three-fourteenth-geometry.js"></script>
+  <script src="js/part-three-fourteenth.js"></script>
+  <script src="js/part-three-fifteenth-geometry.js"></script>
+  <script src="js/part-three-fifteenth.js"></script>
+  <script src="js/part-three-sixteenth.js"></script>
+  <script src="js/part-three-ninth-first-pixels.js"></script>
+  <script src="js/part-three-ninth-second-pixels.js"></script>
+  <script src="js/part-three-ninth-third-pixels.js"></script>
+  <script src="js/part-three-ninth-fourth-pixels.js"></script>
+  <script src="js/part-three-ninth-fifth-pixels.js"></script>
+  <script src="js/part-three-third-door-pixels.js"></script>
+  <script src="js/part-three-fourth-door-pixels.js"></script>
+  <script src="js/part-three-fourth-door-second-pixels.js"></script>
+  <script src="js/part-three-sixth-door-fifth-pixels.js"></script>
+  <script src="js/part-three-seventh-door-first-pixels.js"></script>
+  <script src="js/part-three-seventh-door-second-pixels.js"></script>
+  <script src="js/part-three-seventh-door-third-pixels.js"></script>
+  <script src="js/part-three-seventh-door-fourth-pixels.js"></script>
+  <script src="js/part-three-seventh-door-fifth-pixels.js"></script>
+  <script src="js/part-three-fourth-door-third-pixels.js"></script>
+  <script src="js/part-three-fourth-door-fourth-pixels.js"></script>
+  <script src="js/part-three-fourth-door-fifth-pixels.js"></script>
+  <script src="js/part-two-finale-ending-pixels.js"></script>
+  <script src="js/part-two-finale-return-pixels.js"></script>
+  <script src="js/part-two-finale-ending.js"></script>
+  <script src="js/open-scenery.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/mainline-ending-pixels.js"></script>
+  <script src="js/mainline-ending-scenery.js"></script>
+  <script src="js/reference-hud-pixels.js"></script>
+  <script src="js/clockwork-art.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/pilot-hd.js"></script>
+  <script src="js/player-store.js"></script>
+  <script src="js/shared-board.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

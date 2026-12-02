@@ -1,0 +1,344 @@
+[
+  {
+    "id": "2-4-1",
+    "time": 0,
+    "player": [
+      186,
+      330
+    ],
+    "rotors": [
+      [
+        "sweeping-wall",
+        12,
+        198,
+        252,
+        2400,
+        0,
+        true
+      ]
+    ],
+    "platforms": [
+      [
+        "floor",
+        0,
+        360,
+        822,
+        72,
+        true
+      ],
+      [
+        "right-wall",
+        822,
+        0,
+        138,
+        540,
+        true
+      ]
+    ],
+    "door": [
+      750,
+      324,
+      true
+    ],
+    "events": [
+      false,
+      false
+    ],
+    "mode": "main"
+  },
+  {
+    "id": "2-4-1",
+    "time": 0,
+    "player": [
+      186,
+      330
+    ],
+    "rotors": [
+      [
+        "sweeping-wall",
+        12,
+        198,
+        252,
+        2400,
+        0,
+        true
+      ]
+    ],
+    "platforms": [
+      [
+        "floor",
+        0,
+        360,
+        822,
+        72,
+        true
+      ],
+      [
+        "right-wall",
+        822,
+        0,
+        138,
+        540,
+        true
+      ]
+    ],
+    "door": [
+      750,
+      324,
+      true
+    ],
+    "events": [
+      false,
+      false
+    ],
+    "mode": "straight"
+  },
+  {
+    "id": "2-4-1",
+    "time": 0,
+    "player": [
+      186,
+      330
+    ],
+    "rotors": [
+      [
+        "sweeping-wall",
+        12,
+        198,
+        252,
+        2400,
+        0,
+        true
+      ]
+    ],
+    "platforms": [
+      [
+        "floor",
+        0,
+        360,
+        822,
+        72,
+        true
+      ],
+      [
+        "right-wall",
+        822,
+        0,
+        138,
+        540,
+        true
+      ]
+    ],
+    "door": [
+      750,
+      324,
+      true
+    ],
+    "events": [
+      false,
+      false
+    ],
+    "mode": "late-fold"
+  },
+  {
+    "id": "2-4-2",
+    "time": 0,
+    "player": [
+      42,
+      330
+    ],
+    "rotors": [
+      [
+        "board-1",
+        228,
+        378,
+        252,
+        36,
+        0,
+        true
+      ],
+      [
+        "board-2",
+        480,
+        378,
+        252,
+        36,
+        0,
+        true
+      ],
+      [
+        "board-3",
+        732,
+        378,
+        252,
+        36,
+        0,
+        true
+      ]
+    ],
+    "platforms": [
+      [
+        "start-floor",
+        0,
+        360,
+        102,
+        36,
+        true
+      ],
+      [
+        "door-floor",
+        858,
+        360,
+        102,
+        36,
+        true
+      ]
+    ],
+    "door": [
+      894,
+      324,
+      false
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "mode": "main"
+  },
+  {
+    "id": "2-4-2",
+    "time": 0,
+    "player": [
+      42,
+      330
+    ],
+    "rotors": [
+      [
+        "board-1",
+        228,
+        378,
+        252,
+        36,
+        0,
+        true
+      ],
+      [
+        "board-2",
+        480,
+        378,
+        252,
+        36,
+        0,
+        true
+      ],
+      [
+        "board-3",
+        732,
+        378,
+        252,
+        36,
+        0,
+        true
+      ]
+    ],
+    "platforms": [
+      [
+        "start-floor",
+        0,
+        360,
+        102,
+        36,
+        true
+      ],
+      [
+        "door-floor",
+        858,
+        360,
+        102,
+        36,
+        true
+      ]
+    ],
+    "door": [
+      894,
+      324,
+      false
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "mode": "straight"
+  },
+  {
+    "id": "2-4-2",
+    "time": 0,
+    "player": [
+      42,
+      330
+    ],
+    "rotors": [
+      [
+        "board-1",
+        228,
+        378,
+        252,
+        36,
+        0,
+        true
+      ],
+      [
+        "board-2",
+        480,
+        378,
+        252,
+        36,
+        0,
+        true
+      ],
+      [
+        "board-3",
+        732,
+        378,
+        252,
+        36,
+        0,
+        true
+      ]
+    ],
+    "platforms": [
+      [
+        "start-floor",
+        0,
+        360,
+        102,
+        36,
+        true
+      ],
+      [
+        "door-floor",
+        858,
+        360,
+        102,
+        36,
+        true
+      ]
+    ],
+    "door": [
+      894,
+      324,
+      false
+    ],
+    "events": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "mode": "no-third-hop"
+  }
+]

@@ -1,0 +1,320 @@
+{
+  "method": "Current frame-rate routes, unsafe controls, reset, miniature exit boundary, and previous room regression.",
+  "routes": [
+    {
+      "id": "3-15-1",
+      "fps": 30,
+      "status": "won",
+      "time": 17.29999999999966,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-15-1",
+      "fps": 60,
+      "status": "won",
+      "time": 17.29999999999966,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-15-1",
+      "fps": 120,
+      "status": "won",
+      "time": 17.308333333332993,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-15-2",
+      "fps": 30,
+      "status": "won",
+      "time": 11.541666666666652,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-15-2",
+      "fps": 60,
+      "status": "won",
+      "time": 11.541666666666652,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-15-2",
+      "fps": 120,
+      "status": "won",
+      "time": 11.541666666666652,
+      "phase": 2,
+      "cause": ""
+    },
+    {
+      "id": "3-15-3",
+      "fps": 30,
+      "status": "won",
+      "time": 12.066666666666622,
+      "phase": 5,
+      "cause": ""
+    },
+    {
+      "id": "3-15-3",
+      "fps": 60,
+      "status": "won",
+      "time": 11.99999999999996,
+      "phase": 5,
+      "cause": ""
+    },
+    {
+      "id": "3-15-3",
+      "fps": 120,
+      "status": "won",
+      "time": 12.016666666666625,
+      "phase": 5,
+      "cause": ""
+    },
+    {
+      "id": "3-15-4",
+      "fps": 30,
+      "status": "won",
+      "time": 40.80833333333166,
+      "phase": 9,
+      "cause": ""
+    },
+    {
+      "id": "3-15-4",
+      "fps": 60,
+      "status": "won",
+      "time": 40.766666666664996,
+      "phase": 9,
+      "cause": ""
+    },
+    {
+      "id": "3-15-4",
+      "fps": 120,
+      "status": "won",
+      "time": 40.72499999999833,
+      "phase": 9,
+      "cause": ""
+    },
+    {
+      "id": "3-15-5",
+      "fps": 30,
+      "status": "won",
+      "time": 12.32499999999994,
+      "phase": 3,
+      "cause": ""
+    },
+    {
+      "id": "3-15-5",
+      "fps": 60,
+      "status": "won",
+      "time": 12.32499999999994,
+      "phase": 3,
+      "cause": ""
+    },
+    {
+      "id": "3-15-5",
+      "fps": 120,
+      "status": "won",
+      "time": 12.32499999999994,
+      "phase": 3,
+      "cause": ""
+    }
+  ],
+  "negative": [
+    {
+      "id": "3-15-1",
+      "status": "dead",
+      "time": 2.9583333333333255,
+      "cause": "fall"
+    },
+    {
+      "id": "3-15-2",
+      "status": "dead",
+      "time": 2.866666666666659,
+      "cause": "spike"
+    },
+    {
+      "id": "3-15-3",
+      "status": "playing",
+      "time": 70.00000000000178,
+      "cause": ""
+    },
+    {
+      "id": "3-15-4",
+      "status": "dead",
+      "time": 6.191666666666764,
+      "cause": "spike"
+    },
+    {
+      "id": "3-15-5",
+      "status": "dead",
+      "time": 19.999999999999506,
+      "cause": "fall"
+    }
+  ],
+  "regressions": [
+    {
+      "id": "3-10-1",
+      "status": "won",
+      "time": 9.683333333333394,
+      "cause": ""
+    },
+    {
+      "id": "3-10-2",
+      "status": "won",
+      "time": 10.516666666666769,
+      "cause": ""
+    },
+    {
+      "id": "3-10-3",
+      "status": "won",
+      "time": 9.883333333333404,
+      "cause": ""
+    },
+    {
+      "id": "3-10-4",
+      "status": "won",
+      "time": 12.216666666666853,
+      "cause": ""
+    },
+    {
+      "id": "3-10-5",
+      "status": "won",
+      "time": 7.349999999999979,
+      "cause": ""
+    },
+    {
+      "id": "3-11-1",
+      "status": "won",
+      "time": 17.41666666666696,
+      "cause": ""
+    },
+    {
+      "id": "3-11-2",
+      "status": "won",
+      "time": 17.900000000000265,
+      "cause": ""
+    },
+    {
+      "id": "3-11-3",
+      "status": "won",
+      "time": 11.850000000000168,
+      "cause": ""
+    },
+    {
+      "id": "3-11-4",
+      "status": "won",
+      "time": 16.300000000000356,
+      "cause": ""
+    },
+    {
+      "id": "3-11-5",
+      "status": "won",
+      "time": 25.266666666666513,
+      "cause": ""
+    },
+    {
+      "id": "3-12-1",
+      "status": "won",
+      "time": 11.533333333333319,
+      "cause": ""
+    },
+    {
+      "id": "3-12-2",
+      "status": "won",
+      "time": 9.733333333333421,
+      "cause": ""
+    },
+    {
+      "id": "3-12-3",
+      "status": "won",
+      "time": 3.9166666666666554,
+      "cause": ""
+    },
+    {
+      "id": "3-12-4",
+      "status": "won",
+      "time": 30.216666666665592,
+      "cause": ""
+    },
+    {
+      "id": "3-12-5",
+      "status": "won",
+      "time": 35.93333333333194,
+      "cause": ""
+    },
+    {
+      "id": "3-13-1",
+      "status": "won",
+      "time": 19.63333333333286,
+      "cause": ""
+    },
+    {
+      "id": "3-13-2",
+      "status": "won",
+      "time": 14.716666666666471,
+      "cause": ""
+    },
+    {
+      "id": "3-13-3",
+      "status": "won",
+      "time": 18.041666666666284,
+      "cause": ""
+    },
+    {
+      "id": "3-13-4",
+      "status": "won",
+      "time": 11.783333333333305,
+      "cause": ""
+    },
+    {
+      "id": "3-13-5",
+      "status": "won",
+      "time": 19.799999999999518,
+      "cause": ""
+    },
+    {
+      "id": "3-14-1",
+      "status": "won",
+      "time": 21.508333333332754,
+      "cause": ""
+    },
+    {
+      "id": "3-14-2",
+      "status": "won",
+      "time": 13.549999999999871,
+      "cause": ""
+    },
+    {
+      "id": "3-14-3",
+      "status": "won",
+      "time": 13.774999999999858,
+      "cause": ""
+    },
+    {
+      "id": "3-14-4",
+      "status": "won",
+      "time": 12.891666666666575,
+      "cause": ""
+    },
+    {
+      "id": "3-14-5",
+      "status": "won",
+      "time": 13.45833333333321,
+      "cause": ""
+    }
+  ],
+  "miniatureDoor": {
+    "scaledEntryPass": true,
+    "resetRestoresOriginalDoor": true
+  },
+  "files": {
+    "core.js": "cb66b2e8456431a3c6265cfe93b82939e84fe866bc56928a186d95aed13d0d60",
+    "render.js": "2692629d1a7e84f09446f46d408c623e8d26a610d116da9af2261fd09835d27a",
+    "levels.js": "18e2bfba5d4b373b8742479de0a39e864b1dabca637eecb134d2d13f40adf017",
+    "part-three-fifteenth.js": "a331c7962743782ec8c4bcca896407fcaa0c3fbd9fd961e23bcd20f76bff6100",
+    "part-three-fifteenth-geometry.js": "e7368fede86ccafd73f6919c6ef03dadf2a82c557fab3f8ab977d23047df1e4b"
+  }
+}

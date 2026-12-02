@@ -1,0 +1,24 @@
+[
+  {
+    "id": "3-1-4",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-fourth/poki3-fourth-continuous-r13-0-entry.png",
+    "actual": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-1-4-measured-native-start.png",
+    "compared": 429395,
+    "exact": 429395,
+    "agreement": 1.0,
+    "excluded": "HUD, actor, doorway, star shapes and a four-pixel boundary around them",
+    "mismatches": [],
+    "referenceComplete": false
+  },
+  {
+    "id": "3-1-5",
+    "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-fifth/poki3-fifth-native-r2-0-entry.png",
+    "actual": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-1-5-measured-native-start.png",
+    "compared": 420599,
+    "exact": 420599,
+    "agreement": 1.0,
+    "excluded": "HUD, actor, doorway, star shapes and a four-pixel boundary around them",
+    "mismatches": [],
+    "referenceComplete": false
+  }
+]

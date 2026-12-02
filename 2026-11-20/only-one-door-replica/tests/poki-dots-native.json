@@ -1,0 +1,23 @@
+{
+  "id": "1-4-1",
+  "status": "won",
+  "collected": 11,
+  "remaining": [
+    {
+      "id": "bait-0",
+      "x": 618,
+      "y": 300
+    },
+    {
+      "id": "bait-1",
+      "x": 618,
+      "y": 336
+    },
+    {
+      "id": "bait-2",
+      "x": 618,
+      "y": 372
+    }
+  ],
+  "completed": true
+}

@@ -1,0 +1,31 @@
+{
+  scope: 'Integrated guide-derived candidate. Native source fidelity and initial spawn remain unverified.',
+  routes: [
+    {
+      hz: 30,
+      won: true,
+      time: 10.699999999999973,
+      reset: true,
+      trace: [Array]
+    },
+    {
+      hz: 60,
+      won: true,
+      time: 10.483333333333434,
+      reset: true,
+      trace: [Array]
+    },
+    {
+      hz: 120,
+      won: true,
+      time: 10.491666666666712,
+      reset: true,
+      trace: [Array]
+    }
+  ],
+  comparison: {
+    missedLowerJumpDies: true,
+    fullySolidEmbeddedWallBreaksSpacing: true
+  },
+  pending: 'Native source remains covered by advertisement. Initial660+72i spawn and pass-through upper-wall are explicit candidate assumptions; not established source behavior. Native actor collision, spawn, goal rules, trigger boundaries, wheel timing and phone remain unverified.'
+}

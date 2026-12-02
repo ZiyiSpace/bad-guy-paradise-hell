@@ -1,0 +1,133 @@
+{
+  "proj": true,
+  "status": "dead",
+  "cause": "saw",
+  "phase": 0,
+  "time": 2.3749999999999942,
+  "player": {
+    "x": 532.4444444444449,
+    "y": 244.9444444444449,
+    "w": 12,
+    "h": 29,
+    "vx": 400,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "mountain-left-1",
+    "face": 1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 2.3749999999999942,
+    "landT": 0,
+    "size": "normal"
+  },
+  "trace": []
+}
+{
+  "proj": true,
+  "status": "dead",
+  "cause": "saw",
+  "phase": 0,
+  "time": 2.3749999999999942,
+  "player": {
+    "x": 532.4444444444449,
+    "y": 244.9444444444449,
+    "w": 12,
+    "h": 29,
+    "vx": 400,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "mountain-left-1",
+    "face": 1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 2.3749999999999942,
+    "landT": 0,
+    "size": "normal"
+  },
+  "trace": []
+}
+{
+  "proj": false,
+  "status": "won",
+  "cause": "",
+  "phase": 2,
+  "time": 1.9666666666666621,
+  "player": {
+    "x": 883.2777777777802,
+    "y": 330.7777777777802,
+    "w": 12,
+    "h": 29,
+    "vx": 400,
+    "vy": 0,
+    "onGround": true,
+    "groundId": "mountain-right-1",
+    "face": 1,
+    "coyote": 0.095,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 1.9666666666666621,
+    "landT": 0,
+    "size": "normal"
+  },
+  "trace": [
+    {
+      "phase": 0,
+      "time": 1.2916666666666645,
+      "x": 547.0277777777771,
+      "y": 133.27777777777715,
+      "status": "playing",
+      "balls": [
+        {
+          "x": 588,
+          "y": 360,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "time": 1.549999999999997,
+      "x": 654.1111111111117,
+      "y": 134.88888888888835,
+      "status": "playing",
+      "balls": [
+        {
+          "x": 588,
+          "y": 360,
+          "alive": true
+        }
+      ]
+    }
+  ]
+}
+{
+  "proj": false,
+  "status": "dead",
+  "cause": "fall",
+  "phase": 0,
+  "time": 2.2416666666666614,
+  "player": {
+    "x": 6.944444444444444,
+    "y": 606.333333333336,
+    "w": 12,
+    "h": 29,
+    "vx": 333.3333333333333,
+    "vy": 1900,
+    "onGround": false,
+    "groundId": null,
+    "face": 1,
+    "coyote": 0,
+    "buffer": 0,
+    "jumpCut": false,
+    "flightGravity": 0,
+    "runT": 2.2416666666666614,
+    "landT": 0,
+    "size": "normal"
+  },
+  "trace": []
+}

@@ -1,0 +1,3 @@
+{ id: '2-13-2', variant: 'main', end: 'won', cause: '', phase: 11, x: 95.25, y: 258, time: 6.758333333333459, successor: undefined }
+{ passed: true, cases: 1 }
+

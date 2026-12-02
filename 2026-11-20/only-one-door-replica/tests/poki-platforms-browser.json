@@ -1,0 +1,3507 @@
+{
+  "results": [
+    {
+      "id": "1-6-1",
+      "phase": 2,
+      "elapsed": 0.08333333333333333,
+      "trace": [
+        {
+          "phase": 0,
+          "x": 216.6111111111113,
+          "y": 331,
+          "time": 0.4666666666666673,
+          "groundId": "tongue",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "tongue",
+              "x": 183,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "x": 790.0000000000002,
+          "y": 331,
+          "time": 5.191666666666714,
+          "groundId": "tongue",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "tongue",
+              "x": 750,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        }
+      ],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    },
+    {
+      "id": "1-6-2",
+      "phase": 9,
+      "elapsed": 0.09166666666666666,
+      "trace": [
+        {
+          "phase": 0,
+          "x": 797.0555555555552,
+          "y": 331,
+          "time": 0.20833333333333331,
+          "groundId": "train-3",
+          "train": {
+            "active": true,
+            "offset": -10,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "train-0",
+              "x": 236,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-1",
+              "x": 416,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-2",
+              "x": 596,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-3",
+              "x": 776,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "x": 332.6666666666663,
+          "y": 331,
+          "time": 4.02499999999999,
+          "groundId": "train-3",
+          "train": {
+            "active": true,
+            "offset": -468,
+            "direction": 1,
+            "reversedAt": 4.02499999999999
+          },
+          "platforms": [
+            {
+              "id": "train-0",
+              "x": 498,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-1",
+              "x": 678,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-2",
+              "x": 858,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-3",
+              "x": 318,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "x": 256.72222222222223,
+          "y": 285.51388888888886,
+          "time": 4.233333333333333,
+          "groundId": null,
+          "train": {
+            "active": true,
+            "offset": -443,
+            "direction": 1,
+            "reversedAt": 4.02499999999999
+          },
+          "platforms": [
+            {
+              "id": "train-0",
+              "x": 523,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-1",
+              "x": 703,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-2",
+              "x": 883,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-3",
+              "x": 343,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 3,
+          "x": 251.33333333333334,
+          "y": 331,
+          "time": 4.383333333333341,
+          "groundId": "train-2",
+          "train": {
+            "active": true,
+            "offset": -425,
+            "direction": 1,
+            "reversedAt": 4.02499999999999
+          },
+          "platforms": [
+            {
+              "id": "train-0",
+              "x": 541,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-1",
+              "x": 721,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-2",
+              "x": 181,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-3",
+              "x": 361,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 4,
+          "x": 256.33333333333337,
+          "y": 331,
+          "time": 4.42500000000001,
+          "groundId": "train-2",
+          "train": {
+            "active": true,
+            "offset": -420,
+            "direction": 1,
+            "reversedAt": 4.02499999999999
+          },
+          "platforms": [
+            {
+              "id": "train-0",
+              "x": 546,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-1",
+              "x": 726,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-2",
+              "x": 186,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-3",
+              "x": 366,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 5,
+          "x": 256.6388888888889,
+          "y": 331,
+          "time": 4.433333333333343,
+          "groundId": "train-2",
+          "train": {
+            "active": true,
+            "offset": -419,
+            "direction": 1,
+            "reversedAt": 4.02499999999999
+          },
+          "platforms": [
+            {
+              "id": "train-0",
+              "x": 547,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-1",
+              "x": 727,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-2",
+              "x": 187,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-3",
+              "x": 367,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 6,
+          "x": 168.05555555555532,
+          "y": 289.3888888888889,
+          "time": 4.666666666666688,
+          "groundId": null,
+          "train": {
+            "active": true,
+            "offset": -391,
+            "direction": 1,
+            "reversedAt": 4.02499999999999
+          },
+          "platforms": [
+            {
+              "id": "train-0",
+              "x": 575,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-1",
+              "x": 755,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-2",
+              "x": 215,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "train-3",
+              "x": 395,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 7,
+          "x": 161.66666666666643,
+          "y": 331,
+          "time": 4.7916666666666945,
+          "groundId": "p4",
+          "train": {
+            "active": true,
+            "offset": -376,
+            "direction": 1,
+            "reversedAt": 4.02499999999999
+          },
+          "platforms": [
+            {
+              "id": "train-0",
+              "x": 590,
+              "y": 360,
+              "w": 104.99999999999996,
+              "solid": true
+            },
+            {
+              "id": "train-1",
+              "x": 770,
+              "y": 360,
+              "w": 104.99999999999996,
+              "solid": true
+            },
+            {
+              "id": "train-2",
+              "x": 230,
+              "y": 360,
+              "w": 104.99999999999996,
+              "solid": true
+            },
+            {
+              "id": "train-3",
+              "x": 410,
+              "y": 360,
+              "w": 104.99999999999996,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 8,
+          "x": 161.66666666666643,
+          "y": 331,
+          "time": 4.850000000000031,
+          "groundId": "p4",
+          "train": {
+            "active": true,
+            "offset": -369,
+            "direction": 1,
+            "reversedAt": 4.02499999999999
+          },
+          "platforms": [
+            {
+              "id": "train-0",
+              "x": 597,
+              "y": 360,
+              "w": 103.59999999999994,
+              "solid": true
+            },
+            {
+              "id": "train-1",
+              "x": 777,
+              "y": 360,
+              "w": 103.59999999999994,
+              "solid": true
+            },
+            {
+              "id": "train-2",
+              "x": 237,
+              "y": 360,
+              "w": 103.59999999999994,
+              "solid": true
+            },
+            {
+              "id": "train-3",
+              "x": 417,
+              "y": 360,
+              "w": 103.59999999999994,
+              "solid": true
+            }
+          ]
+        }
+      ],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    },
+    {
+      "id": "1-6-3",
+      "phase": 19,
+      "elapsed": 0.13333333333333333,
+      "trace": [
+        {
+          "phase": 0,
+          "x": 329.9444444444441,
+          "y": 223,
+          "time": 0.43333333333333385,
+          "groundId": "p4",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 606,
+              "y": 396,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-2",
+              "x": 246,
+              "y": 360,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-3",
+              "x": 606,
+              "y": 324,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "x": 466.61111111111,
+          "y": 221.29166666666669,
+          "time": 0.7749999999999997,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 606,
+              "y": 396,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-2",
+              "x": 246,
+              "y": 360,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-3",
+              "x": 606,
+              "y": 324,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "x": 472.9999999999989,
+          "y": 403,
+          "time": 0.9833333333333323,
+          "groundId": "stack-base",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 606,
+              "y": 396,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-2",
+              "x": 246,
+              "y": 360,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-3",
+              "x": 606,
+              "y": 324,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 3,
+          "x": 472.9999999999989,
+          "y": 403,
+          "time": 1.8583333333333292,
+          "groundId": "stack-base",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 526,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 246,
+              "y": 360,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-3",
+              "x": 606,
+              "y": 324,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 4,
+          "x": 455.4999999999989,
+          "y": 367,
+          "time": 2.174999999999995,
+          "groundId": "stack-1",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 431,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 246,
+              "y": 360,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-3",
+              "x": 606,
+              "y": 324,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 5,
+          "x": 450.4999999999989,
+          "y": 367,
+          "time": 2.233333333333328,
+          "groundId": "stack-1",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 256,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 606,
+              "y": 324,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 6,
+          "x": 450.4999999999989,
+          "y": 367,
+          "time": 2.4666666666666606,
+          "groundId": "stack-1",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 326,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 606,
+              "y": 324,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 7,
+          "x": 479,
+          "y": 331,
+          "time": 2.783333333333326,
+          "groundId": "stack-2",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 421,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 606,
+              "y": 324,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 8,
+          "x": 484,
+          "y": 331,
+          "time": 2.8416666666666592,
+          "groundId": "stack-2",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 606,
+              "y": 324,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 9,
+          "x": 484,
+          "y": 331,
+          "time": 3.3749999999999907,
+          "groundId": "stack-2",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 526,
+              "y": 324,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 10,
+          "x": 466.5,
+          "y": 295,
+          "time": 3.691666666666656,
+          "groundId": "stack-3",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 431,
+              "y": 324,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 11,
+          "x": 461.5,
+          "y": 295,
+          "time": 3.7499999999999893,
+          "groundId": "stack-3",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 426,
+              "y": 324,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 246,
+              "y": 288,
+              "w": 108,
+              "solid": false
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 12,
+          "x": 461.5,
+          "y": 295,
+          "time": 4.283333333333336,
+          "groundId": "stack-3",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 426,
+              "y": 324,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 326,
+              "y": 288,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 13,
+          "x": 479,
+          "y": 259,
+          "time": 4.600000000000018,
+          "groundId": "stack-4",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 426,
+              "y": 324,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 421,
+              "y": 288,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 14,
+          "x": 484,
+          "y": 259,
+          "time": 4.6583333333333545,
+          "groundId": "stack-4",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 426,
+              "y": 324,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 426,
+              "y": 288,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-5",
+              "x": 606,
+              "y": 252,
+              "w": 108,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 15,
+          "x": 484,
+          "y": 259,
+          "time": 5.183333333333381,
+          "groundId": "stack-4",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 426,
+              "y": 324,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 426,
+              "y": 288,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-5",
+              "x": 526,
+              "y": 252,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 16,
+          "x": 520.1111111111111,
+          "y": 212.04166666666666,
+          "time": 5.375000000000057,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 426,
+              "y": 324,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 426,
+              "y": 288,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-5",
+              "x": 468.5,
+              "y": 252,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 17,
+          "x": 526.5,
+          "y": 223,
+          "time": 5.441666666666727,
+          "groundId": "stack-5",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 432,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 396,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 360,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 426,
+              "y": 324,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 426,
+              "y": 288,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-5",
+              "x": 448.5,
+              "y": 252,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 18,
+          "x": 657.6111111111127,
+          "y": 223,
+          "time": 5.791666666666744,
+          "groundId": "p5",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stack-base",
+              "x": 426,
+              "y": 480,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-1",
+              "x": 426,
+              "y": 444,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-2",
+              "x": 426,
+              "y": 408,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-3",
+              "x": 426,
+              "y": 372,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-4",
+              "x": 426,
+              "y": 336,
+              "w": 108,
+              "solid": true
+            },
+            {
+              "id": "stack-5",
+              "x": 426,
+              "y": 300,
+              "w": 108,
+              "solid": true
+            }
+          ]
+        }
+      ],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    },
+    {
+      "id": "1-6-4",
+      "phase": 17,
+      "elapsed": 0.16666666666666666,
+      "trace": [
+        {
+          "phase": 0,
+          "x": 260.94444444444474,
+          "y": 223,
+          "time": 1.441666666666664,
+          "groundId": "p4",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "x": 267.33333333333366,
+          "y": 223,
+          "time": 2.0833333333333286,
+          "groundId": "p4",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 36.6,
+              "solid": true
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "x": 324.2777777777778,
+          "y": 175.76388888888889,
+          "time": 2.2416666666666614,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 3,
+          "x": 330.66666666666674,
+          "y": 223,
+          "time": 2.424999999999994,
+          "groundId": "return-0",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 4,
+          "x": 330.66666666666674,
+          "y": 223,
+          "time": 2.7916666666666594,
+          "groundId": "return-0",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 36.6,
+              "solid": true
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 5,
+          "x": 394.27777777777754,
+          "y": 175.45833333333334,
+          "time": 2.966666666666659,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 6,
+          "x": 400.66666666666646,
+          "y": 223,
+          "time": 3.141666666666658,
+          "groundId": "return-1",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 7,
+          "x": 400.66666666666646,
+          "y": 223,
+          "time": 3.5083333333333235,
+          "groundId": "return-1",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 36.6,
+              "solid": true
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 8,
+          "x": 467.6111111111106,
+          "y": 175.63888888888889,
+          "time": 3.691666666666656,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 9,
+          "x": 473.9999999999995,
+          "y": 223,
+          "time": 3.8583333333333223,
+          "groundId": "return-2",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 10,
+          "x": 473.9999999999995,
+          "y": 223,
+          "time": 4.216666666666666,
+          "groundId": "return-2",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 36.6,
+              "solid": true
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 11,
+          "x": 540.9444444444441,
+          "y": 175.63888888888889,
+          "time": 4.400000000000008,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 12,
+          "x": 547.333333333333,
+          "y": 223,
+          "time": 4.566666666666683,
+          "groundId": "return-3",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36,
+              "solid": false
+            }
+          ]
+        },
+        {
+          "phase": 13,
+          "x": 547.333333333333,
+          "y": 223,
+          "time": 4.9250000000000345,
+          "groundId": "return-3",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 36.6,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 14,
+          "x": 610.9444444444449,
+          "y": 175.45833333333334,
+          "time": 5.100000000000043,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 15,
+          "x": 617.3333333333338,
+          "y": 223,
+          "time": 5.275000000000052,
+          "groundId": "return-4",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 16,
+          "x": 714.2777777777794,
+          "y": 187.26388888888889,
+          "time": 5.533333333333398,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "return-0",
+              "x": 318,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-1",
+              "x": 390,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-2",
+              "x": 462,
+              "y": 252,
+              "w": 40,
+              "solid": false
+            },
+            {
+              "id": "return-3",
+              "x": 534,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            },
+            {
+              "id": "return-4",
+              "x": 606,
+              "y": 252,
+              "w": 40,
+              "solid": true
+            }
+          ]
+        }
+      ],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    },
+    {
+      "id": "1-6-5",
+      "phase": 17,
+      "elapsed": 0,
+      "trace": [
+        {
+          "phase": 0,
+          "x": 266.61111111111114,
+          "y": 403,
+          "time": 0.275,
+          "groundId": "p4",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 396,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 360,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 324,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "x": 306.9444444444443,
+          "y": 356.66666666666663,
+          "time": 0.47500000000000064,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 396,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 360,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 324,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "x": 313.3333333333332,
+          "y": 367,
+          "time": 0.5333333333333339,
+          "groundId": "stair-0",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 396,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 360,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 324,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 3,
+          "x": 378.9444444444443,
+          "y": 320.66666666666663,
+          "time": 0.7333333333333332,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 396,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 360,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 324,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 4,
+          "x": 385.3333333333332,
+          "y": 331,
+          "time": 0.7916666666666663,
+          "groundId": "stair-1",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 396,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 360,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 324,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 5,
+          "x": 450.9444444444443,
+          "y": 284.66666666666663,
+          "time": 0.9916666666666656,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 430.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 360,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 324,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 6,
+          "x": 457.3333333333332,
+          "y": 295,
+          "time": 1.0499999999999987,
+          "groundId": "stair-2",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 441,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 360,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 324,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 7,
+          "x": 522.9444444444445,
+          "y": 248.66666666666666,
+          "time": 1.249999999999998,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 477,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 394.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 324,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 8,
+          "x": 529.3333333333334,
+          "y": 259,
+          "time": 1.3083333333333311,
+          "groundId": "stair-3",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 487.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 405,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 324,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 9,
+          "x": 594.9444444444449,
+          "y": 212.66666666666666,
+          "time": 1.5083333333333304,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 523.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 441,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 358.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 10,
+          "x": 601.3333333333338,
+          "y": 223,
+          "time": 1.5666666666666635,
+          "groundId": "stair-4",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 534,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 451.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 369,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 288,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 11,
+          "x": 666.9444444444449,
+          "y": 176.66666666666666,
+          "time": 1.7666666666666628,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 570,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 487.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 405,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 322.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 12,
+          "x": 673.3333333333338,
+          "y": 187,
+          "time": 1.824999999999996,
+          "groundId": "stair-5",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 580.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 498,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 415.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 333,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 252,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 216,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 180,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 13,
+          "x": 673.3333333333338,
+          "y": 115.00000000000068,
+          "time": 2.3333333333333277,
+          "groundId": "stair-5",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 650,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 589.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 507,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 424.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 342,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 144.00000000000068,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 270,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 14,
+          "x": 690.2777777777785,
+          "y": 115,
+          "time": 2.391666666666661,
+          "groundId": "stair-5",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 650,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 600,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 517.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 435,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 352.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 144,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 280.5,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 15,
+          "x": 806.9444444444465,
+          "y": 90.20833333333336,
+          "time": 2.6833333333333265,
+          "groundId": null,
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 650,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 650,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 570,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 487.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 405,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 144,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 333,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        },
+        {
+          "phase": 16,
+          "x": 813.3333333333354,
+          "y": 115,
+          "time": 2.7416666666666596,
+          "groundId": "exit-floor",
+          "train": {
+            "active": false,
+            "offset": 0,
+            "direction": -1,
+            "reversedAt": null
+          },
+          "platforms": [
+            {
+              "id": "stair-0",
+              "x": 282,
+              "y": 650,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-1",
+              "x": 354,
+              "y": 650,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-2",
+              "x": 426,
+              "y": 580.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-3",
+              "x": 498,
+              "y": 498,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-4",
+              "x": 570,
+              "y": 415.5,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-5",
+              "x": 642,
+              "y": 144,
+              "w": 72,
+              "solid": true
+            },
+            {
+              "id": "stair-6",
+              "x": 714,
+              "y": 343.5,
+              "w": 72,
+              "solid": true
+            }
+          ]
+        }
+      ],
+      "end": "won",
+      "cause": "",
+      "completed": true
+    }
+  ],
+  "method": "Visible Chromium; actual application loop with DOM keyboard input; wrapper records steps without manual stepping"
+}

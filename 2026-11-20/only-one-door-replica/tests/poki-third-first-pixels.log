@@ -1,0 +1,11 @@
+{
+  "method": "Original screenshot versus actual browser render; fixed room pixels only.",
+  "source": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-reverse/research/poki-live/third-first/source-entry.png",
+  "current": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/tests/3-1-1-measured-start.png",
+  "compared_pixels": 329130,
+  "different_pixels": 0,
+  "terrain_agreement_current": 1.0,
+  "terrain_agreement_before_flat_floor": 0.5626287485188224,
+  "first_differences": [],
+  "full_visual_fidelity": false
+}

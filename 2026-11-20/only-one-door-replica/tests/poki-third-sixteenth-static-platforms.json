@@ -1,0 +1,534 @@
+[
+  {
+    "id": "3-16-1",
+    "platforms": [
+      {
+        "id": "left-wall",
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 540
+      },
+      {
+        "id": "right-wall",
+        "x": 930,
+        "y": 0,
+        "w": 30,
+        "h": 540
+      },
+      {
+        "id": "low-step-0",
+        "x": 0,
+        "y": 288,
+        "w": 66,
+        "h": 252
+      },
+      {
+        "id": "low-step-1",
+        "x": 0,
+        "y": 324,
+        "w": 102,
+        "h": 216
+      },
+      {
+        "id": "low-floor",
+        "x": 0,
+        "y": 360,
+        "w": 678,
+        "h": 180
+      },
+      {
+        "id": "low-floor-step",
+        "x": 678,
+        "y": 396,
+        "w": 36,
+        "h": 144
+      },
+      {
+        "id": "bottom",
+        "x": 714,
+        "y": 432,
+        "w": 216,
+        "h": 108
+      },
+      {
+        "id": "middle-board",
+        "x": 102,
+        "y": 252,
+        "w": 720,
+        "h": 36
+      },
+      {
+        "id": "middle-tip",
+        "x": 750,
+        "y": 216,
+        "w": 72,
+        "h": 36
+      },
+      {
+        "id": "upper-board-left",
+        "x": 102,
+        "y": 147,
+        "w": 246,
+        "h": 36
+      },
+      {
+        "id": "upper-board-middle",
+        "x": 348,
+        "y": 147,
+        "w": 72,
+        "h": 36
+      },
+      {
+        "id": "upper-board-gap",
+        "x": 420,
+        "y": 147,
+        "w": 72,
+        "h": 36
+      },
+      {
+        "id": "upper-board-right",
+        "x": 492,
+        "y": 147,
+        "w": 258,
+        "h": 36
+      },
+      {
+        "id": "upper-right-step",
+        "x": 822,
+        "y": 147,
+        "w": 108,
+        "h": 36
+      },
+      {
+        "id": "left-high-step",
+        "x": 0,
+        "y": 76,
+        "w": 66,
+        "h": 72
+      },
+      {
+        "id": "left-top-step",
+        "x": 0,
+        "y": 112,
+        "w": 102,
+        "h": 36
+      },
+      {
+        "id": "roof-left",
+        "x": 102,
+        "y": 40,
+        "w": 36,
+        "h": 36
+      },
+      {
+        "id": "roof-main",
+        "x": 138,
+        "y": 40,
+        "w": 648,
+        "h": 72
+      },
+      {
+        "id": "roof-gap",
+        "x": 786,
+        "y": 40,
+        "w": 72,
+        "h": 72
+      },
+      {
+        "id": "door-floor",
+        "x": 858,
+        "y": 112,
+        "w": 72,
+        "h": 36
+      }
+    ]
+  },
+  {
+    "id": "3-16-2",
+    "platforms": [
+      {
+        "id": "left-wall",
+        "x": 0,
+        "y": -432,
+        "w": 30,
+        "h": 972
+      },
+      {
+        "id": "right-wall",
+        "x": 930,
+        "y": -432,
+        "w": 30,
+        "h": 972
+      },
+      {
+        "id": "floor",
+        "x": 138,
+        "y": 432,
+        "w": 792,
+        "h": 108
+      },
+      {
+        "id": "left-floor-step-0",
+        "x": 0,
+        "y": 324,
+        "w": 66,
+        "h": 216
+      },
+      {
+        "id": "left-floor-step-1",
+        "x": 0,
+        "y": 360,
+        "w": 102,
+        "h": 180
+      },
+      {
+        "id": "left-floor-step-2",
+        "x": 0,
+        "y": 396,
+        "w": 138,
+        "h": 144
+      },
+      {
+        "id": "first-board",
+        "x": 102,
+        "y": 288,
+        "w": 792,
+        "h": 36
+      },
+      {
+        "id": "second-board",
+        "x": 138,
+        "y": 0,
+        "w": 720,
+        "h": 36,
+        "alive": false
+      },
+      {
+        "id": "second-right-step",
+        "x": 858,
+        "y": -36,
+        "w": 36,
+        "h": 72,
+        "alive": false
+      },
+      {
+        "id": "third-board-left",
+        "x": 138,
+        "y": -108,
+        "w": 324,
+        "h": 36,
+        "alive": false
+      },
+      {
+        "id": "third-board-gap",
+        "x": 462,
+        "y": -108,
+        "w": 36,
+        "h": 36,
+        "alive": false
+      },
+      {
+        "id": "third-board-right",
+        "x": 498,
+        "y": -108,
+        "w": 360,
+        "h": 36,
+        "alive": false
+      },
+      {
+        "id": "top-board",
+        "x": 138,
+        "y": -288,
+        "w": 792,
+        "h": 72,
+        "alive": false
+      },
+      {
+        "id": "second-pillar",
+        "x": 666,
+        "y": 36,
+        "w": 36,
+        "h": 72,
+        "alive": false
+      },
+      {
+        "id": "third-pillar",
+        "x": 498,
+        "y": -180,
+        "w": 36,
+        "h": 72,
+        "alive": false
+      },
+      {
+        "id": "top-pillar",
+        "x": 570,
+        "y": -360,
+        "w": 36,
+        "h": 72,
+        "alive": false
+      },
+      {
+        "id": "right-ladder-0",
+        "x": 894,
+        "y": 396,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "right-ladder-1",
+        "x": 894,
+        "y": 360,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "right-ladder-2",
+        "x": 894,
+        "y": 324,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "right-ladder-3",
+        "x": 894,
+        "y": 288,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "left-ladder-0",
+        "x": 102,
+        "y": -180,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch",
+        "alive": false
+      },
+      {
+        "id": "left-ladder-1",
+        "x": 102,
+        "y": -216,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch",
+        "alive": false
+      },
+      {
+        "id": "left-ladder-2",
+        "x": 102,
+        "y": -252,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch",
+        "alive": false
+      },
+      {
+        "id": "left-ladder-3",
+        "x": 102,
+        "y": -288,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch",
+        "alive": false
+      }
+    ]
+  },
+  {
+    "id": "3-16-3",
+    "platforms": [
+      {
+        "id": "left-wall",
+        "x": 0,
+        "y": -720,
+        "w": 282,
+        "h": 1260
+      },
+      {
+        "id": "right-wall",
+        "x": 678,
+        "y": -720,
+        "w": 282,
+        "h": 1260
+      },
+      {
+        "id": "floor",
+        "x": 282,
+        "y": 432,
+        "w": 396,
+        "h": 108
+      },
+      {
+        "id": "lower-right-square",
+        "x": 498,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "oneWay": true
+      },
+      {
+        "id": "lower-left-square",
+        "x": 390,
+        "y": 216,
+        "w": 36,
+        "h": 36,
+        "oneWay": true
+      },
+      {
+        "id": "middle-left-square",
+        "x": 426,
+        "y": -72,
+        "w": 36,
+        "h": 36,
+        "oneWay": true
+      },
+      {
+        "id": "middle-right-square",
+        "x": 570,
+        "y": -108,
+        "w": 36,
+        "h": 36,
+        "oneWay": true
+      },
+      {
+        "id": "right-wall-square",
+        "x": 642,
+        "y": 0,
+        "w": 36,
+        "h": 36,
+        "oneWay": true
+      },
+      {
+        "id": "left-wall-square",
+        "x": 282,
+        "y": -144,
+        "w": 36,
+        "h": 36,
+        "oneWay": true
+      },
+      {
+        "id": "upper-left-square",
+        "x": 390,
+        "y": -324,
+        "w": 36,
+        "h": 36,
+        "oneWay": true
+      },
+      {
+        "id": "upper-right-square",
+        "x": 534,
+        "y": -324,
+        "w": 36,
+        "h": 36,
+        "oneWay": true
+      },
+      {
+        "id": "upper-right-wall-square",
+        "x": 642,
+        "y": -360,
+        "w": 36,
+        "h": 36,
+        "oneWay": true
+      },
+      {
+        "id": "door-base",
+        "x": 462,
+        "y": -564,
+        "w": 72,
+        "h": 36
+      },
+      {
+        "id": "door-side",
+        "x": 498,
+        "y": -720,
+        "w": 36,
+        "h": 156
+      },
+      {
+        "id": "lower-hatch-0",
+        "x": 282,
+        "y": 108,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "lower-hatch-1",
+        "x": 390,
+        "y": 108,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "lower-hatch-2",
+        "x": 498,
+        "y": 108,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "lower-hatch-3",
+        "x": 606,
+        "y": 108,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "left-wall-hatch",
+        "x": 282,
+        "y": -288,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "upper-left-hatch",
+        "x": 354,
+        "y": -504,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "upper-right-hatch",
+        "x": 570,
+        "y": -504,
+        "w": 36,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch"
+      },
+      {
+        "id": "center-hatch",
+        "x": 426,
+        "y": -396,
+        "w": 72,
+        "h": 4,
+        "oneWay": true,
+        "kind": "hatch",
+        "alive": false
+      }
+    ]
+  }
+]

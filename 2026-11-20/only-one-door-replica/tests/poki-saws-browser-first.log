@@ -1,0 +1,8 @@
+Error: 1-11-4 browser route failed
+    at file:////[eval2]:69:56
+{ id: '1-11-1', end: 'won', cause: '', completed: true, images: { start: '1-11-1-saws-start.png', 'event-0': '1-11-1-saws-event-0.png' } }
+{ id: '1-11-2', end: 'won', cause: '', completed: true, images: { start: '1-11-2-saws-start.png', 'event-0': '1-11-2-saws-event-0.png', 'event-1': '1-11-2-saws-event-1.png', 'event-2': '1-11-2-saws-event-2.png', 'event-3': '1-11-2-saws-event-3.png' } }
+{ id: '1-11-3', end: 'won', cause: '', completed: true, images: { start: '1-11-3-saws-start.png', 'event-0': '1-11-3-saws-event-0.png', 'event-1': '1-11-3-saws-event-1.png' } }
+{ id: '1-11-4', end: 'won', cause: '', completed: false, images: { start: '1-11-4-saws-start.png', 'event-0': '1-11-4-saws-event-0.png', 'event-1': '1-11-4-saws-event-1.png', 'event-2': '1-11-4-saws-event-2.png', 'event-3': '1-11-4-saws-event-3.png' } }
+
+ego's nodejs process exited with code 1.

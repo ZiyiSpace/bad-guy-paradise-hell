@@ -1,0 +1,8 @@
+{ id: '2-6-4', variant: 'fourth-straight', end: 'dead', cause: 'falling-body', time: 3.799999999999989, phase: 0, x: 886.8499999999804, y: 366 }
+{ id: '2-6-4', variant: 'fourth-idle', end: 'playing', cause: '', time: 8.000000000000187, phase: 1, x: 798.3333333333308, y: 366 }
+{ id: '2-6-4', variant: 'fourth-wrong-direction', end: 'dead', cause: 'falling-body', time: 3.799999999999989, phase: 3, x: 861.2499999999804, y: 366 }
+{ id: '2-6-4', variant: 'fourth-early-cross', end: 'dead', cause: 'shard', time: 9.558333333333431, phase: 10, x: 587.7055555555586, y: 366 }
+{ id: '2-6-4', variant: 'fourth-no-boost', end: 'dead', cause: 'falling-body', time: 14.166666666666503, phase: 12, x: 576.1555555555595, y: 366 }
+{ id: '2-6-4', variant: 'fourth-no-jump', end: 'dead', cause: 'falling-body', time: 15.166666666666446, phase: 15, x: 138, y: 366 }
+{ passed: true, mode: 'negative', cases: 6, resets: 6 }
+

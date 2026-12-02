@@ -1,0 +1,8 @@
+{ id: '2-2-3', mode: 'main', end: 'won', cause: '', landings: [ 'bottom-support', 'bottom-cap', 'small-square', 'lower-lip', 'lower-cap', 'right-wall-step', 'upper-lip', 'upper-cap', 'middle-lip', 'middle-cap', 'left-cap', 'left-door-floor' ], escaped: false }
+{ id: '2-2-3', mode: 'walk', end: 'playing', cause: '', landings: [ 'bottom-support' ], escaped: false }
+{ id: '2-2-3', mode: 'shortcut', end: 'dead', cause: 'fall', landings: [ 'bottom-support', 'bottom-cap' ], escaped: false }
+{ id: '2-2-4', mode: 'main', end: 'won', cause: '', landings: [ 'upper-base-0', 'upper-base-1', 'upper-base-2', 'right-upper-shelf', 'falling-block-0', 'left-floor', 'falling-block-1', 'falling-block-2' ], escaped: true }
+{ id: '2-2-4', mode: 'walk', end: 'dead', cause: 'spike', landings: [ 'upper-base-0', 'falling-block-0' ], escaped: false }
+{ id: '2-2-4', mode: 'shortcut', end: 'dead', cause: 'fall', landings: [ 'upper-base-0', 'left-floor' ], escaped: true }
+{ resets: 2 }
+

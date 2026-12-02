@@ -1,0 +1,18 @@
+{
+  "method": "Palette grouping, connected components and jagged edge contours from displayed video; runtime motion is a spatial slowdown hypothesis fitted against independent times, not original input equivalence.",
+  "sources": [
+    {
+      "path": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/second-finale-post-door-confirmed/guide-1502.png",
+      "sha256": "676a69d5f7853a3f98467ca995be42622e88c4652c258548bbbe1c09d508eb90"
+    },
+    {
+      "path": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/second-finale-post-door-confirmed/guide-1501.png",
+      "sha256": "692ade1f07cdb730726a2f4bd97fb83bd36767e1d48ab81dda18fa5e5783e369"
+    },
+    {
+      "path": "/Users/bytedance/.trae-cn/task-checkpoints/only-one-door-calibration-20261128/second-finale-post-door-dense/guide-1501.1833.png",
+      "sha256": "4558e76363c96554603f0dc6ef0753fa5c033e2ad9f54269e4a64b07a51c1e50"
+    }
+  ],
+  "output": "/Users/bytedance/Desktop/card sum/card1/2026-11-20/only-one-door-replica/outputs/js/part-two-finale-ending-pixels.js"
+}

@@ -1,0 +1,21 @@
+{
+  "count": 15,
+  "checks": [
+    "All five measured routes reach their exits",
+    "The first door changes sides; successful return uses both wrap axes",
+    "Continuing into the former door support hits its revealed spikes",
+    "Direct continuous left movement in the second cage hits a saw",
+    "Second row rises before sliding; the successful fall passes between its teeth",
+    "Third cage blocks the immediate right route",
+    "Third safe-platform detour opens the cage and raises the other traps",
+    "Continuing left underneath the third door hits the wide lower trap",
+    "Maze presses all four buttons and opens four bounded column gaps",
+    "A long pause in the first gap approach loses to the bottom saw wave",
+    "Upper hatch traversal lands on each lower line before its upper line",
+    "Direct second-corridor left traversal loses to its revealed saw",
+    "Waiting until the rear saw reaches seventy loses the final hatch race",
+    "Turning at 682 misses the giant trigger; direct top-door return meets the giant",
+    "Restart restores doors, wraps, hatch supports, gaps and inactive saws"
+  ],
+  "ready_for_1_to_1": false
+}

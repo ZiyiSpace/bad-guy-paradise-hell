@@ -1,0 +1,22 @@
+[
+  {
+    "case": "initial",
+    "compared": 491442,
+    "exact": 491442,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus 12px margin",
+    "scope": "five boards, four stubs, button, closed middle pit, open top pit, upper block and visible spike wave",
+    "referenceComplete": false
+  },
+  {
+    "case": "upper-block-arrived",
+    "compared": 489653,
+    "exact": 489653,
+    "different": 0,
+    "bounds": null,
+    "excluded": "HUD, doorway sprite, actor plus 12px margin",
+    "scope": "five boards, four stubs, button, closed middle pit, open top pit, upper block and visible spike wave",
+    "referenceComplete": false
+  }
+]
