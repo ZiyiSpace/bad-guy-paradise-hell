@@ -32,13 +32,48 @@
       if (!portraitWasPaused && menu.classList.contains('hidden')) callbacks.resume();
     }
   }
-  function setSize(size) {
-    size = Math.min(88, Math.max(56, Number(size) || 64));
-    root.style.setProperty('--touch-size', size + 'px');
-    $('touch-size').value = size;
-    $('touch-size-value').textContent = size < 64 ? '小' : size > 64 ? '大' : '标准';
-    window.dispatchEvent(new Event('resize'));
+  // BEGIN THUMB LAYOUT PREFS
+  var TOUCH_LAYOUT_KEY = 'ood-hell-touch-layout-v2';
+  var TOUCH_DEFAULT = {size:72, inset:6, lift:11};
+  function bounded(value, fallback, min, max, step) {
+    if (value === null || value === undefined || value === '' || !Number.isFinite(Number(value))) return fallback;
+    return Math.max(min, Math.min(max, Math.round(Number(value) / step) * step));
   }
+  function normalizeLayout(p) {
+    p = p && typeof p === 'object' ? p : {};
+    return {size:bounded(p.size,72,56,100,4), inset:bounded(p.inset,6,2,12,.5), lift:bounded(p.lift,11,5,22,1)};
+  }
+  var layout = normalizeLayout();
+  function setLayout(p, persist) {
+    layout = normalizeLayout(Object.assign({},layout,p));
+    root.style.setProperty('--touch-size', layout.size+'px');
+    root.style.setProperty('--touch-inset', layout.inset+'vw');
+    var heightUnit=window.CSS&&CSS.supports('height','100dvh')?'dvh':'vh';
+    root.style.setProperty('--touch-lift', layout.lift+heightUnit);
+    $('touch-size').value = layout.size;
+    $('touch-size-value').textContent = layout.size+'px';
+    if(persist)try{localStorage.setItem(TOUCH_LAYOUT_KEY,JSON.stringify(layout));}catch(e){}
+    return Object.assign({},layout);
+  }
+  function setSize(size) { return setLayout({size:size},true); }
+  function mountTouchSettings(parent) {
+    var panel=document.createElement('section'); panel.className='touch-layout-settings';
+    var title=document.createElement('h2');title.textContent='触控布局';
+    var hint=document.createElement('p');hint.textContent='双手横握，拇指自然落在操作区。左右可连续滑动，右手独立跳跃；小屏幕自动限制最大尺寸。';
+    panel.append(title,hint);
+    var controls=[];
+    [['size','按钮大小',56,100,4,'px'],['inset','向屏幕内侧移动',2,12,.5,'%'],['lift','向上抬高',5,22,1,'%']].forEach(function(spec){
+      var label=document.createElement('label'),name=document.createElement('span'),out=document.createElement('output'),slider=document.createElement('input');
+      name.textContent=spec[1];slider.type='range';slider.min=spec[2];slider.max=spec[3];slider.step=spec[4];slider.dataset.touchPref=spec[0];slider.setAttribute('aria-label',spec[1]);
+      function refresh(){slider.value=layout[spec[0]];out.textContent=layout[spec[0]]+spec[5];}
+      slider.addEventListener('input',function(){var p={};p[spec[0]]=Number(slider.value);setLayout(p,true);refresh();});
+      controls.push(refresh);refresh();label.append(name,out,slider);panel.appendChild(label);
+    });
+    var reset=document.createElement('button');reset.type='button';reset.textContent='恢复推荐布局';
+    reset.addEventListener('click',function(){setLayout(TOUCH_DEFAULT,true);controls.forEach(function(fn){fn();});});
+    panel.appendChild(reset);parent.appendChild(panel);
+  }
+  // END THUMB LAYOUT PREFS
   function refreshMenu() {
     $('mobile-level').textContent = '关卡 ' + $('level-id').textContent;
     $('mobile-progress').textContent = '已通过 ' + $('progress').textContent;
@@ -100,7 +135,6 @@
   $('btn-mobile-mute').addEventListener('click', function () { callbacks.toggleMute(); refreshMenu(); });
   $('touch-size').addEventListener('input', function () {
     setSize(this.value);
-    try { localStorage.setItem('ood-hell-touch-size-v1', this.value); } catch (e) { /* Session setting still works. */ }
   });
   document.addEventListener('keydown', function (e) {
     if (!menu.classList.contains('hidden')) {
@@ -122,8 +156,17 @@
   window.OODMobile = {
     isTouch: isTouch,
     refresh: orientation,
+    mountTouchSettings: mountTouchSettings,
+    getTouchLayout: function(){return Object.assign({},layout);},
     attach: function (handlers) { callbacks = handlers; orientation(); }
   };
-  try { setSize(localStorage.getItem('ood-hell-touch-size-v1')); } catch (e) { setSize(64); }
+  try {
+    var previous=localStorage.getItem(TOUCH_LAYOUT_KEY);
+    if(previous) setLayout(normalizeLayout(JSON.parse(previous)),false);
+    else {
+      var oldSize=localStorage.getItem('ood-hell-touch-size-v1');
+      setLayout(oldSize===null?TOUCH_DEFAULT:{size:oldSize},false);
+    }
+  } catch(e){setLayout(TOUCH_DEFAULT,false);}
   orientation();
 })();

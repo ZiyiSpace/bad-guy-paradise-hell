@@ -1,0 +1,10 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const src=fs.readFileSync(path.join(__dirname,'../2026-11-20/only-one-door-replica/outputs/js/game.js'),'utf8');
+const helper=src.split('// BEGIN THUMB ROCKER\n')[1].split('// END THUMB ROCKER')[0];
+const direction=Function(helper+'\nreturn rockerDirection;')();
+const r={left:48,right:192,top:268,bottom:340,height:72};
+const cases=[[80,300,null,'left'],[156,300,null,'right'],[120,300,'left','left'],[124,300,'left','right'],[118,300,'right','right'],[116,300,'right','left'],[30,300,'left','left'],[206,300,'right','right'],[260,300,'right',null],[120,230,'right',null],[120,300,null,'right']];
+for(const [x,y,prev,expected] of cases)assert.equal(direction(r,x,y,prev),expected);
+assert.ok(src.includes('rockerDirection(pad.getBoundingClientRect(), x, y, touchPointers.get(id))'));
+console.log('Thumb rocker seam, hysteresis, drift and exit: '+cases.length+'/'+cases.length);

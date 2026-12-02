@@ -214,11 +214,7 @@
       content.appendChild(action(musicEnabled ? '音乐 · 开启' : '音乐 · 关闭', function () { audio.setMusic(!musicEnabled); showScreen('settings'); }));
       content.appendChild(action(save.muted ? '音效 · 关闭' : '音效 · 开启', function () { toggleMute(); showScreen('settings'); }));
       content.appendChild(action('玩家与存档', function () { openFeature('player-dialog'); }));
-      var label = document.createElement('label'); label.textContent = '触控按钮大小';
-      var slider = document.createElement('input'); slider.type = 'range'; slider.min = 56; slider.max = 88;
-      slider.value = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--touch-size')) || 64;
-      slider.oninput = function () { document.documentElement.style.setProperty('--touch-size', slider.value + 'px'); try { storage.setItem('ood-hell-touch-size-v1', slider.value); } catch(e) {} };
-      label.appendChild(slider); content.appendChild(label);
+      window.OODMobile.mountTouchSettings(content);
     }
     if (window.OODMobile) window.OODMobile.refresh();
     var first = content.querySelector('button:not(:disabled)');
@@ -1156,12 +1152,25 @@
     syncInput();
   }
 
+  // BEGIN THUMB ROCKER
+  // Keep a digital left/right mapping: no analog acceleration or jump changes.
+  // A captured thumb can glide over the seam and slightly past the visual pad.
+  function rockerDirection(rect, x, y, previous) {
+    var tolerance = Math.max(14, Math.min(24, rect.height * .32));
+    if (x < rect.left - tolerance || x > rect.right + tolerance ||
+        y < rect.top - tolerance || y > rect.bottom + tolerance) return null;
+    var midpoint = (rect.left + rect.right) / 2;
+    if (Math.abs(x - midpoint) <= 3 && (previous === 'left' || previous === 'right')) return previous;
+    return x < midpoint ? 'left' : 'right';
+  }
+  // END THUMB ROCKER
   function setupTouch() {
+    var pad = document.querySelector('#touch .touch-pad');
     document.querySelectorAll('.touch-btn').forEach(function (btn) {
       var key = btn.getAttribute('data-key');
       function down(e, touchId) {
         e.preventDefault();
-        if (state.paused || state.ending || !state.rt) return;
+        if (screenState !== 'playing' || state.paused || state.ending || !state.rt) return;
         if (state.rt.status === 'dead' && !state.rt.level.retryOnInput) return;
         audio.unlock();
         if (!state.postFinale && state.rt.status === 'playing') { challenge.start(); markPlayed(); }
@@ -1179,9 +1188,7 @@
       }
       function slide(id, x, y) {
         if (key === 'jump' || !touchPointers.has(id)) return;
-        var target = document.elementFromPoint(x, y);
-        var direction = target && target.closest('.touch-pad [data-key]');
-        var next = direction ? direction.dataset.key : null;
+        var next = rockerDirection(pad.getBoundingClientRect(), x, y, touchPointers.get(id));
         if (touchPointers.get(id) !== next) {
           touchPointers.set(id, next);
           syncInput();
