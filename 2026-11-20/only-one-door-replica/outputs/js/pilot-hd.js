@@ -9,7 +9,15 @@ if(knight) knight.src='assets/v22/user-knight-actions.webp';
 var reduced=typeof matchMedia==='function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 var visual=new WeakMap(), patterns=new WeakMap(), sceneCaches=new WeakMap(), stoneTile=null;
 function clamp(x,a,b){return Math.max(a,Math.min(b,x));}
-function eligible(rt){return !!(rt&&rt.level&&/^1-1-[1-5]$/.test(rt.level.id)&&!rt.portalTransit&&rt.gravityAxis!=='x'&&rt.gravityDir!==-1);}
+function eligible(rt){
+ if(!(rt&&rt.level&&/^1-1-[1-5]$/.test(rt.level.id)&&!rt.portalTransit&&rt.gravityAxis!=='x'&&rt.gravityDir!==-1))return false;
+ var l=rt.level;
+ if((l.spikes||[]).some(function(s){return (s.dir&&s.dir!=='up'&&s.dir!=='down')||s.collisionPixels||s.visible===false;})||
+    (l.saws||[]).some(function(s){return s.bladeVertices||s.bladeContours||s.star||s.support||s.push;})||
+    ['blocks','crushers','pickups','pads','portals','ramps','fallingBodies','projectileEmitters','rotors','fakeDoors','sensors'].some(function(k){return (l[k]||[]).length>0;})||
+    l.projectiles||l.platformTrain||l.gravityFlip)return false;
+ return true;
+}
 function rng(n){n=Math.sin(n*127.1+311.7)*43758.5453;return n-Math.floor(n);}
 function grad(c,x,y,X,Y,stops){var g=c.createLinearGradient(x,y,X,Y);stops.forEach(function(s){g.addColorStop(s[0],s[1]);});return g;}
 function path(c,d,fill,stroke,w){var p=new Path2D(d);if(fill){c.fillStyle=fill;c.fill(p);}if(stroke){c.strokeStyle=stroke;c.lineWidth=w||1;c.lineJoin='round';c.lineCap='round';c.stroke(p);} }
@@ -191,6 +199,39 @@ function deathFeedback(c,rt,view){
  }
  c.restore();
 }
+// BEGIN PILOT HAZARDS
+// The original five-room pilot predates spikes and saws. Paint live runtime
+// hazards after terrain and before actor/death effects; never reveal hidden traps.
+function drawPilotHazards(c,rt){
+ for(var s of rt.spikes||[]){
+  if(s.visible===false||s.rise<=.01)continue;
+  var h=s.h*s.rise, n=Math.max(1,Math.round(s.w/12)), w=s.w/n;
+  var base=s.dir==='down'?s.y-s.h+h:s.y+s.h;
+  var tip=base+(s.dir==='down'?h:-h);
+  c.save();
+  c.fillStyle='#253149';c.strokeStyle='#f0c98d';c.lineWidth=.8;c.lineJoin='round';
+  for(var i=0;i<n;i++){
+   var x=s.x+i*w;c.beginPath();c.moveTo(x,base);c.lineTo(x+w/2,tip);c.lineTo(x+w,base);c.closePath();c.fill();c.stroke();
+  }
+  c.restore();
+ }
+ for(var saw of rt.saws||[]){
+  if(!saw.alive||saw.r<=0)continue;
+  c.save();c.translate(saw.x,saw.y);c.rotate(saw.spin||0);
+  var r=saw.r,teeth=12;c.beginPath();
+  for(var j=0;j<teeth*4;j++){
+   var a=j*Math.PI*2/(teeth*4),d=r*(j%4===0||j%4===3?.78:1);
+   if(j===0)c.moveTo(Math.cos(a)*d,Math.sin(a)*d);else c.lineTo(Math.cos(a)*d,Math.sin(a)*d);
+  }
+  c.closePath();c.fillStyle='#263149';c.fill();c.strokeStyle='#e6bc7f';c.lineWidth=1.1;c.stroke();
+  c.beginPath();c.arc(0,0,r*.65,0,Math.PI*2);c.fillStyle='#b67a43';c.fill();c.stroke();
+  c.beginPath();c.arc(0,0,r*.42,0,Math.PI*2);c.fillStyle='#495772';c.fill();
+  for(var k=0;k<6;k++){var angle=k*Math.PI/3;c.beginPath();c.arc(Math.cos(angle)*r*.51,Math.sin(angle)*r*.51,Math.max(.8,r*.055),0,Math.PI*2);c.fillStyle='#f8d89e';c.fill();}
+  c.beginPath();c.arc(0,0,r*.19,0,Math.PI*2);c.fillStyle='#f2c378';c.fill();c.stroke();c.restore();
+ }
+}
+// END PILOT HAZARDS
+
 function doorLight(c,d,rt){
  if(!d||d.hidden||d.alpha===0)return;
  var x=d.x+d.w/2,y=d.y+d.h;
@@ -231,7 +272,7 @@ function doorLight(c,d,rt){
  }
  function draw(c,rt,view,width,height,ratio,sx,sy){
  c.save();c.setTransform(1,0,0,1,0,0);drawScene(c,rt,view,width,height);
- worldTransform(c,view);doorLight(c,rt.door,rt);portal(c,rt.door,rt);actor(c,rt.player,rt);
+ worldTransform(c,view);drawPilotHazards(c,rt);doorLight(c,rt.door,rt);portal(c,rt.door,rt);actor(c,rt.player,rt);
  deathFeedback(c,rt,view);
  (rt.particles||[]).forEach(function(p){c.save();c.globalAlpha=clamp(p.life/p.max,0,1);ellipse(c,p.x,p.y,p.r||1,p.r||1,p.color||'#ffe9b3');c.restore();});c.restore();
  c.save();c.setTransform(ratio,0,0,ratio,0,0);var mid=width/ratio/2,top=12;
