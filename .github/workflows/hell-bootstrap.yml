@@ -1,0 +1,71 @@
+name: Import and verify isolated Hell baseline
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/hell-bootstrap.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hell-bootstrap
+  cancel-in-progress: false
+jobs:
+  baseline:
+    if: github.repository == 'ZiyiSpace/bad-guy-paradise-hell'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SOURCE_SHA: 16f15a4effeabb0b5f54e6f1f21f5288940605dc
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Import pinned public source, excluding classic server and deployment configuration
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "ZiyiSpace/bad-guy-paradise-hell"
+          test ! -e package.json
+          src="$RUNNER_TEMP/hell-source"
+          git init "$src"
+          git -C "$src" fetch --depth=1 https://github.com/ZiyiSpace/bad-guy-paradise.git "$SOURCE_SHA"
+          test "$(git -C "$src" rev-parse FETCH_HEAD)" = "$SOURCE_SHA"
+          base=2026-11-20/only-one-door-replica
+          git -C "$src" archive FETCH_HEAD .gitignore .trae package.json scripts docs/v4 "$base/outputs" "$base/scripts" "$base/tests" | tar -x -C "$GITHUB_WORKSPACE"
+          test ! -e "$base/server"
+          test ! -e .github/workflows/door-production.yml
+          test -f "$base/outputs/assets/v22/user-knight-actions.webp"
+          ! grep -E 'door\.ziyi\.pp\.ua|OOD_SHARED_ENDPOINT|window\.fetch' "$base/outputs/js/game.js" "$base/outputs/js/shared-board.js"
+          grep -F "ood-hell-player-store-v2" "$base/outputs/js/player-store.js"
+          grep -F "connect-src 'none'" "$base/outputs/_headers"
+      - name: Verify all 222 baseline routes and rendering regression
+        run: |
+          npm test
+          node scripts/verify-v32-hd.cjs
+          node scripts/verify-stack-occlusion.cjs
+      - name: Build isolated static artifact
+        run: |
+          npm run build -- "$RUNNER_TEMP/hell-release"
+          node --check "$RUNNER_TEMP/hell-release"/js/app-*.js
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const m=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/hell-release-manifest.json','utf8'));
+          if(m.cloudLeaderboard!==false)throw Error('Public board must be disabled');
+          JS
+      - name: Commit verified source only to the Hell repository
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- .gitignore .trae package.json scripts docs/v4 2026-11-20/only-one-door-replica
+          git commit -m "Import verified V4.0.0 isolated baseline"
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hell-v4.0.0-baseline
+          path: |
+            ${{ runner.temp }}/hell-release
+            ${{ runner.temp }}/hell-release-manifest.json
+          retention-days: 14
+          if-no-files-found: error
