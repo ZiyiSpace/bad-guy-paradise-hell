@@ -20,7 +20,7 @@
   var playerStore = window.OODPlayerStore.createStore({
     storage: storage, crypto: window.crypto,
     levelIds: LEVELS.map(function (lv) { return lv.id; }),
-    scoreVersion: 'hell-alpha-score-v1'
+    scoreVersion: 'hell-alpha-first-five-score-v1'
   });
   function persist() {
     var stored = playerStore.save(save);
@@ -124,12 +124,12 @@
       var word1 = document.createElement('span'); word1.textContent='坏蛋';
       var word2 = document.createElement('span'); word2.textContent='乐园';
       title.replaceChildren(word1,word2);
-      var tagline = document.createElement('p'); tagline.className='home-tagline'; tagline.textContent='地狱模式 · 钟楼不再演了。';
+      var tagline = document.createElement('p'); tagline.className='home-tagline'; tagline.textContent='地狱模式 Alpha · 钟楼不再演了。';
       brand.append(sigil,title,tagline);
       var actions=document.createElement('div'); actions.className='home-actions';
       var detail=document.createElement('div'); detail.className='home-journey';
       var detailLabel=document.createElement('span'); detailLabel.textContent=returning?'冒险进度':'新的冒险';
-      var detailValue=document.createElement('strong'); detailValue.textContent=returning?completedCount()+' / '+LEVELS.length:LEVELS.length+' 道挑战 · 基线';
+      var detailValue=document.createElement('strong'); detailValue.textContent=returning?completedCount()+' / '+LEVELS.length:'5 道原创挑战 · 217 道基线';
       detail.append(detailLabel,detailValue);
       var progress=document.createElement('div'); progress.className='home-progress';
       if(returning){progress.setAttribute('role','progressbar');progress.setAttribute('aria-label','关卡完成进度');progress.setAttribute('aria-valuemin','0');progress.setAttribute('aria-valuemax',String(LEVELS.length));progress.setAttribute('aria-valuenow',String(completedCount()));var fill=document.createElement('span');fill.style.width=(100*completedCount()/LEVELS.length)+'%';progress.appendChild(fill);}

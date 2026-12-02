@@ -1,0 +1,36 @@
+name: Verify Hell first-five Alpha
+on:
+  push:
+    branches: ['alpha/first-five']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'ZiyiSpace/bad-guy-paradise-hell'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify 222 routes and original first-five replay probes
+        run: |
+          npm test
+          node scripts/verify-v32-hd.cjs
+          node scripts/verify-stack-occlusion.cjs
+      - name: Build isolated Alpha
+        run: |
+          npm run build -- "$RUNNER_TEMP/hell-alpha"
+          node --check "$RUNNER_TEMP/hell-alpha"/js/app-*.js
+          ! grep -E 'door\.ziyi\.pp\.ua|OOD_SHARED_ENDPOINT' "$RUNNER_TEMP/hell-alpha"/js/app-*.js
+          grep -F "connect-src 'none'" "$RUNNER_TEMP/hell-alpha/_headers"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hell-v4.0.1-first-five-alpha
+          path: |
+            ${{ runner.temp }}/hell-alpha
+            ${{ runner.temp }}/hell-alpha-manifest.json
+          retention-days: 14
+          if-no-files-found: error

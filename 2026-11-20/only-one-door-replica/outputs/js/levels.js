@@ -6983,6 +6983,921 @@
     require('./part-three-sixteenth.js') : root.replacePartThreeSixteenth;
   replacePartThreeSixteenth(LEVELS);
 
+  // HELL ALPHA FIRST FIVE: original deterministic levels, scoped to this repository.
+  var hellAlphaFirstFive = [
+    {
+      "id": "1-1-1",
+      "chapter": 1,
+      "doorNo": 1,
+      "stage": 1,
+      "name": "欢迎来到安全乐园",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 880,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "hell-floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pits": [
+        {
+          "id": "first",
+          "x": 310,
+          "w": 92,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        },
+        {
+          "id": "second",
+          "x": 515,
+          "w": 90,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        }
+      ],
+      "spikes": [
+        {
+          "id": "landing-bait",
+          "x": 470,
+          "y": 344,
+          "w": 22,
+          "h": 16,
+          "hidden": true
+        },
+        {
+          "id": "last",
+          "x": 738,
+          "y": 344,
+          "w": 32,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 265
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "first"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 415
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "second"
+              ]
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "landing-bait"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 650
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "last"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 254
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 449
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 690
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "两次地面欺骗、落脚诱刺、门前伏击"
+    },
+    {
+      "id": "1-1-2",
+      "chapter": 1,
+      "doorNo": 1,
+      "stage": 2,
+      "name": "跳啊，你继续跳",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 870,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "hell-floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pits": [
+        {
+          "id": "late-pit",
+          "x": 592,
+          "w": 72,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        }
+      ],
+      "spikes": [
+        {
+          "id": "bait",
+          "x": 340,
+          "y": 344,
+          "w": 32,
+          "h": 16,
+          "hidden": false
+        },
+        {
+          "id": "early-ceiling",
+          "x": 270,
+          "y": 235,
+          "w": 90,
+          "h": 46,
+          "dir": "down",
+          "hidden": true
+        },
+        {
+          "id": "late-spike",
+          "x": 733,
+          "y": 344,
+          "w": 28,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 215,
+            "xLt": 305,
+            "inputPressed": "jump"
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "early-ceiling"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 405
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "late-pit"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 680
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "late-spike"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 315
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 530
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 707
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "看见刺过早起跳触发顶刺，后段连续变招"
+    },
+    {
+      "id": "1-1-3",
+      "chapter": 1,
+      "doorNo": 1,
+      "stage": 3,
+      "name": "地板长腿了",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 880,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "hell-floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pits": [
+        {
+          "id": "sliding",
+          "x": 420,
+          "w": 90,
+          "y": 360,
+          "open": true,
+          "depthSpeed": 2200
+        },
+        {
+          "id": "landing",
+          "x": 560,
+          "w": 80,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        }
+      ],
+      "spikes": [
+        {
+          "id": "third-spike",
+          "x": 755,
+          "y": 344,
+          "w": 30,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 250
+          },
+          "actions": [
+            {
+              "type": "pitMorph",
+              "ids": [
+                "sliding"
+              ],
+              "left": 315,
+              "right": 405,
+              "speed": 520
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 435
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "landing"
+              ]
+            },
+            {
+              "type": "pitMorph",
+              "ids": [
+                "landing"
+              ],
+              "left": 522,
+              "right": 640,
+              "speed": 420
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 700
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "third-spike"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 283
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 490
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 713
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "可见深坑向左追来，落脚后第二坑向左扩张"
+    },
+    {
+      "id": "1-1-4",
+      "chapter": 1,
+      "doorNo": 1,
+      "stage": 4,
+      "name": "谁让你回头的",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 145,
+        "y": 331
+      },
+      "door": {
+        "x": 875,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "hell-floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pits": [
+        {
+          "id": "ambush",
+          "x": 370,
+          "w": 84,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        },
+        {
+          "id": "last-gap",
+          "x": 710,
+          "w": 90,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        }
+      ],
+      "spikes": [
+        {
+          "id": "middle",
+          "x": 550,
+          "y": 344,
+          "w": 30,
+          "h": 16,
+          "hidden": false
+        }
+      ],
+      "saws": [
+        {
+          "id": "pursuer",
+          "x": 65,
+          "y": 335,
+          "r": 24,
+          "alive": false,
+          "round": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 190
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "pursuer"
+              ]
+            },
+            {
+              "type": "move",
+              "ids": [
+                "pursuer"
+              ],
+              "to": 950,
+              "speed": 335
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 310
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "ambush"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 460
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "middle"
+              ],
+              "to": 535,
+              "speed": 180
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 590
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "last-gap"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 300
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 496
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 675
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "身后齿轮追击，中间尖刺移动，末段开坑"
+    },
+    {
+      "id": "1-1-5",
+      "chapter": 1,
+      "doorNo": 1,
+      "stage": 5,
+      "name": "恭喜通关，才怪",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 140,
+        "y": 331
+      },
+      "door": {
+        "x": 850,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "hell-floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pits": [
+        {
+          "id": "outbound",
+          "x": 410,
+          "w": 92,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        },
+        {
+          "id": "return",
+          "x": 665,
+          "w": 95,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        }
+      ],
+      "spikes": [
+        {
+          "id": "out-spike",
+          "x": 620,
+          "y": 344,
+          "w": 26,
+          "h": 16,
+          "hidden": true
+        },
+        {
+          "id": "return-spike",
+          "x": 285,
+          "y": 344,
+          "w": 26,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 355
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "outbound"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 560
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "out-spike"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 815
+          },
+          "actions": [
+            {
+              "type": "doorLock"
+            },
+            {
+              "type": "doorMove",
+              "to": 85,
+              "speed": 1200
+            },
+            {
+              "type": "toast",
+              "text": "恭喜！……骗你的。",
+              "duration": 0.9
+            },
+            {
+              "type": "pitOpen",
+              "ids": [
+                "return"
+              ]
+            },
+            {
+              "type": "spikeDown",
+              "ids": [
+                "out-spike"
+              ]
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "return-spike"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "elapsed": 0.8
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "pitMorph",
+              "ids": [
+                "outbound"
+              ],
+              "bottom": 360
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 380
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 580
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 825
+        },
+        {
+          "for": 0.08
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 789
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 330
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0
+        }
+      ],
+      "hellDesign": "假出口撤离、回程新陷阱与旧路线恢复"
+    }
+  ];
+  hellAlphaFirstFive.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;
