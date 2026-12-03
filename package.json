@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "node .trae/environments/scripts/run-only-one-door.mjs",
-    "test": "node scripts/verify-routes.cjs && node scripts/verify-hell-first-five.cjs && node scripts/verify-pilot-hazards.cjs && node scripts/verify-thumb-rocker.cjs && node scripts/verify-first-room-forgiveness.cjs && node scripts/verify-near-spike-timing.cjs && node scripts/verify-hell-second-five.cjs && node scripts/verify-hell-third-fourth.cjs && node scripts/verify-hell-fifth-sixth.cjs",
+    "test": "node scripts/verify-routes.cjs && node scripts/verify-hell-first-five.cjs && node scripts/verify-pilot-hazards.cjs && node scripts/verify-thumb-rocker.cjs && node scripts/verify-first-room-forgiveness.cjs && node scripts/verify-near-spike-timing.cjs && node scripts/verify-hell-second-five.cjs && node scripts/verify-hell-third-fourth.cjs && node scripts/verify-hell-fifth-sixth.cjs && node scripts/verify-v41-quality.cjs",
     "build": "node scripts/build.mjs"
   },
   "repository": {

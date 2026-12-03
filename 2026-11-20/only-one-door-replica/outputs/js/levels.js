@@ -7188,7 +7188,7 @@
         "y": 331
       },
       "door": {
-        "x": 870,
+        "x": 895,
         "y": 324,
         "w": 36,
         "h": 36
@@ -7233,7 +7233,7 @@
         },
         {
           "id": "late-spike",
-          "x": 733,
+          "x": 763,
           "y": 344,
           "w": 28,
           "h": 16,
@@ -7271,7 +7271,7 @@
         },
         {
           "when": {
-            "x": 713
+            "x": 743
           },
           "actions": [
             {
@@ -7287,7 +7287,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 315
+          "untilX": 305
         },
         {
           "run": "right",
@@ -7309,7 +7309,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 707
+          "untilX": 730
         },
         {
           "run": "right",
@@ -7323,7 +7323,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "看见刺过早起跳触发顶刺，后段连续变招"
+      "hellDesign": "提前起跳触发顶刺；越过中段坑后留出落地恢复空间，最后一刺保持近身触发"
     },
     {
       "id": "1-1-3",
@@ -7557,7 +7557,7 @@
           "id": "middle",
           "x": 550,
           "y": 344,
-          "w": 30,
+          "w": 18,
           "h": 16,
           "hidden": false
         }
@@ -7640,7 +7640,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 300
+          "untilX": 290
         },
         {
           "run": "right",
@@ -7651,7 +7651,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 496
+          "untilX": 490
         },
         {
           "run": "right",
@@ -7676,7 +7676,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "身后齿轮追击，中间尖刺移动，末段开坑"
+      "hellDesign": "身后齿轮追击，中间窄刺移动，末段开坑；保持追击节奏而非像素级起跳"
     },
     {
       "id": "1-1-5",
@@ -8309,25 +8309,25 @@
         },
         {
           "id": "needle-1",
-          "x": 326,
+          "x": 308,
           "y": 360,
-          "w": 55,
+          "w": 91,
           "h": 22,
           "kind": "ledge"
         },
         {
           "id": "needle-2",
-          "x": 503,
+          "x": 485,
           "y": 360,
-          "w": 58,
+          "w": 94,
           "h": 22,
           "kind": "ledge"
         },
         {
           "id": "needle-3",
-          "x": 675,
+          "x": 657,
           "y": 360,
-          "w": 65,
+          "w": 101,
           "h": 22,
           "kind": "ledge"
         },
@@ -8343,7 +8343,7 @@
       "spikes": [
         {
           "id": "start-edge",
-          "x": 188,
+          "x": 198,
           "y": 344,
           "w": 16,
           "h": 16,
@@ -8377,7 +8377,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 171
+          "untilX": 151
         },
         {
           "run": "right",
@@ -8388,7 +8388,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 349
+          "untilX": 339
         },
         {
           "run": "right",
@@ -8399,7 +8399,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 545
+          "untilX": 535
         },
         {
           "run": "right",
@@ -8424,7 +8424,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "连续狭窄落脚点，掌握长按与松开跳跃；末段近身刺"
+      "hellDesign": "连续落脚点留出操作缓冲；控制跳跃节奏，末段近身刺"
     },
     {
       "id": "1-2-4",
@@ -11046,9 +11046,9 @@
         {
           "id": "shutter",
           "x": 370,
-          "y": 270,
+          "y": 0,
           "w": 42,
-          "h": 90,
+          "h": 360,
           "kind": "ledge"
         }
       ],
@@ -11074,12 +11074,12 @@
                 "shutter"
               ],
               "axis": "y",
-              "to": 250,
+              "to": -12,
               "speed": 600
             },
             {
               "type": "toast",
-              "text": "别急，等一下",
+              "text": "别急，松开按键",
               "duration": 1.1
             }
           ]
@@ -11087,7 +11087,10 @@
         {
           "when": {
             "afterEvent": 0,
-            "elapsed": 0.5
+            "x": 265,
+            "xLt": 350,
+            "groundId": "floor",
+            "idleFor": 0.35
           },
           "actions": [
             {
@@ -11096,7 +11099,7 @@
                 "shutter"
               ],
               "axis": "y",
-              "to": 200,
+              "to": -72,
               "speed": 600
             }
           ]
@@ -11146,11 +11149,16 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 260,
+          "untilX": 282,
           "observeInvert": true
         },
         {
-          "for": 0.66
+          "untilEntity": {
+            "id": "shutter",
+            "axis": "y",
+            "compare": "lte",
+            "to": -70
+          }
         },
         {
           "run": "right",
@@ -11172,7 +11180,7 @@
           "observeInvert": true
         }
       ],
-      "hellDesign": "等待闸门抬升，途中突然方向反转"
+      "hellDesign": "闸门只在地面停稳并松开所有按键后抬升；途中方向反转"
     },
     {
       "id": "1-5-4",

@@ -1186,6 +1186,17 @@
         ok = ok && !!(prerequisite && prerequisite.fired);
         if (w.elapsed !== undefined) ok = ok && this.time - prerequisite.firedAt >= w.elapsed;
       }
+      // Opt-in continuous neutral input. Reset on any input, movement or zone exit.
+      if (w.idleFor !== undefined) {
+        var neutral = !input || !(input.left || input.right || input.jump);
+        if (!ok || !neutral || !p.onGround || Math.abs(p.vx) > 10) {
+          e.idleSince = undefined;
+          ok = false;
+        } else {
+          if (e.idleSince === undefined) e.idleSince = this.time;
+          ok = this.time - e.idleSince + 1e-9 >= w.idleFor;
+        }
+      }
       if (ok) {
         e.fired = true;
         e.firedAt = this.time;
