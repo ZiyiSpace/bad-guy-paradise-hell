@@ -10609,6 +10609,1834 @@
   ];
   hellAlphaThirdFourthDoors.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
+  // Original Hell doors five and six: deceptive input and living platforms.
+  var hellAlphaFifthSixthDoors = [
+    {
+      "id": "1-5-1",
+      "chapter": 1,
+      "doorNo": 5,
+      "stage": 1,
+      "name": "左右是个谎言",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pits": [
+        {
+          "id": "first",
+          "x": 335,
+          "w": 70,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        },
+        {
+          "id": "second",
+          "x": 645,
+          "w": 65,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        }
+      ],
+      "spikes": [
+        {
+          "id": "last",
+          "x": 820,
+          "y": 344,
+          "w": 25,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 205
+          },
+          "actions": [
+            {
+              "type": "invert",
+              "on": true
+            },
+            {
+              "type": "toast",
+              "text": "左右键交换了！",
+              "duration": 1.1
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 290
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "first"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 510
+          },
+          "actions": [
+            {
+              "type": "invert",
+              "on": false
+            },
+            {
+              "type": "toast",
+              "text": "恢复正常",
+              "duration": 1.1
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 600
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "second"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 800
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "last"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 280,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 590,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 772,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "在两个陷阱之间切换方向键，玩家需识别并纠正"
+    },
+    {
+      "id": "1-5-2",
+      "chapter": 1,
+      "doorNo": 5,
+      "stage": 2,
+      "name": "别乱按跳跃",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pits": [
+        {
+          "id": "real-gap",
+          "x": 410,
+          "w": 75,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        },
+        {
+          "id": "final-gap",
+          "x": 760,
+          "w": 55,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        }
+      ],
+      "spikes": [
+        {
+          "id": "ceiling",
+          "x": 250,
+          "y": 235,
+          "w": 130,
+          "h": 46,
+          "dir": "down",
+          "hidden": true
+        },
+        {
+          "id": "lower",
+          "x": 595,
+          "y": 344,
+          "w": 22,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 210,
+            "xLt": 340,
+            "inputPressed": "jump"
+          },
+          "actions": [
+            {
+              "type": "invert",
+              "on": true
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "ceiling"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "你确定要跳？",
+              "duration": 1.1
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 360
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "real-gap"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 575
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "lower"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 720
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "final-gap"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 355,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 550,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 746,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "过早起跳导致反向与顶刺；正确路线绕过行为陷阱"
+    },
+    {
+      "id": "1-5-3",
+      "chapter": 1,
+      "doorNo": 5,
+      "stage": 3,
+      "name": "松手才是答案",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "shutter",
+          "x": 370,
+          "y": 270,
+          "w": 42,
+          "h": 90,
+          "kind": "ledge"
+        }
+      ],
+      "spikes": [
+        {
+          "id": "late",
+          "x": 670,
+          "y": 344,
+          "w": 32,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 265
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "shutter"
+              ],
+              "axis": "y",
+              "to": 250,
+              "speed": 600
+            },
+            {
+              "type": "toast",
+              "text": "别急，等一下",
+              "duration": 1.1
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "elapsed": 0.5
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "shutter"
+              ],
+              "axis": "y",
+              "to": 200,
+              "speed": 600
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 510
+          },
+          "actions": [
+            {
+              "type": "invert",
+              "on": true
+            },
+            {
+              "type": "toast",
+              "text": "反方向",
+              "duration": 1.1
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 745
+          },
+          "actions": [
+            {
+              "type": "invert",
+              "on": false
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 650
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "late"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 260,
+          "observeInvert": true
+        },
+        {
+          "for": 0.66
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 620,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "等待闸门抬升，途中突然方向反转"
+    },
+    {
+      "id": "1-5-4",
+      "chapter": 1,
+      "doorNo": 5,
+      "stage": 4,
+      "name": "请相信说明书",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "hidden-brick",
+          "x": 330,
+          "y": 270,
+          "w": 52,
+          "h": 20,
+          "kind": "ledge",
+          "concealed": true,
+          "revealOnHead": true
+        }
+      ],
+      "pits": [
+        {
+          "id": "bait-gap",
+          "x": 425,
+          "w": 66,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        },
+        {
+          "id": "later-gap",
+          "x": 805,
+          "w": 48,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        }
+      ],
+      "spikes": [
+        {
+          "id": "needle",
+          "x": 600,
+          "y": 344,
+          "w": 25,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 185
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "按跳跃试试看",
+              "duration": 1.1
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 375
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "bait-gap"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 580
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "needle"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 762
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "later-gap"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 375,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 565,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 760,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "故意诱导过早起跳撞隐藏砖，随后近身双坑和暗刺"
+    },
+    {
+      "id": "1-5-5",
+      "chapter": 1,
+      "doorNo": 5,
+      "stage": 5,
+      "name": "门说往回走",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 850,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pits": [
+        {
+          "id": "first",
+          "x": 400,
+          "w": 70,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        },
+        {
+          "id": "return-gap",
+          "x": 655,
+          "w": 75,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2200
+        }
+      ],
+      "spikes": [
+        {
+          "id": "out",
+          "x": 590,
+          "y": 344,
+          "w": 25,
+          "h": 16,
+          "hidden": true
+        },
+        {
+          "id": "return",
+          "x": 240,
+          "y": 344,
+          "w": 25,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 350
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "first"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 570
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "out"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 815
+          },
+          "actions": [
+            {
+              "type": "doorLock"
+            },
+            {
+              "type": "doorMove",
+              "to": 85,
+              "speed": 1200
+            },
+            {
+              "type": "invert",
+              "on": true
+            },
+            {
+              "type": "toast",
+              "text": "返回起点，左右互换",
+              "duration": 1.1
+            },
+            {
+              "type": "pitOpen",
+              "ids": [
+                "return-gap"
+              ]
+            },
+            {
+              "type": "spikeDown",
+              "ids": [
+                "out"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "elapsed": 0.65
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "pitMorph",
+              "ids": [
+                "first"
+              ],
+              "bottom": 360
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "xLt": 285
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "return"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "xLt": 160
+          },
+          "actions": [
+            {
+              "type": "invert",
+              "on": false
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 355,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 545,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 825,
+          "observeInvert": true
+        },
+        {
+          "for": 0.08
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 785,
+          "observeInvert": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 300,
+          "observeInvert": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "假终点逃走、反向回程、近身回程伏击"
+    },
+    {
+      "id": "1-6-1",
+      "chapter": 1,
+      "doorNo": 6,
+      "stage": 1,
+      "name": "站稳了再说",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 210,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "moving-a",
+          "x": 330,
+          "y": 360,
+          "w": 85,
+          "h": 22,
+          "kind": "ledge",
+          "motion": {
+            "axis": "x",
+            "to": 375,
+            "speed": 85,
+            "pingpong": true,
+            "auto": true
+          }
+        },
+        {
+          "id": "moving-b",
+          "x": 520,
+          "y": 360,
+          "w": 75,
+          "h": 22,
+          "kind": "ledge",
+          "motion": {
+            "axis": "x",
+            "to": 550,
+            "speed": 70,
+            "pingpong": true,
+            "auto": true
+          }
+        },
+        {
+          "id": "end",
+          "x": 735,
+          "y": 360,
+          "w": 225,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 190,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 390,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 570,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "双活动平台与落点修正"
+    },
+    {
+      "id": "1-6-2",
+      "chapter": 1,
+      "doorNo": 6,
+      "stage": 2,
+      "name": "落脚台逃跑了",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 220,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "runner",
+          "x": 345,
+          "y": 360,
+          "w": 86,
+          "h": 22,
+          "kind": "ledge"
+        },
+        {
+          "id": "narrow",
+          "x": 535,
+          "y": 360,
+          "w": 92,
+          "h": 22,
+          "kind": "ledge"
+        },
+        {
+          "id": "end",
+          "x": 745,
+          "y": 360,
+          "w": 215,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 170
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "runner"
+              ],
+              "axis": "x",
+              "to": 380,
+              "speed": 110
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "runner"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "runner"
+              ],
+              "axis": "x",
+              "to": 355,
+              "speed": 180
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "runner"
+          },
+          "actions": [
+            {
+              "type": "platformResize",
+              "ids": [
+                "narrow"
+              ],
+              "to": 72,
+              "centered": true,
+              "speed": 90
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 205,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 396,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 582,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "第一次起跳时平台逃离，踩上又退回，下一块收窄"
+    },
+    {
+      "id": "1-6-3",
+      "chapter": 1,
+      "doorNo": 6,
+      "stage": 3,
+      "name": "搭错电梯",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 234,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 235,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "lift",
+          "x": 330,
+          "y": 360,
+          "w": 110,
+          "h": 22,
+          "kind": "ledge"
+        },
+        {
+          "id": "upper",
+          "x": 500,
+          "y": 270,
+          "w": 145,
+          "h": 22,
+          "kind": "ledge"
+        },
+        {
+          "id": "end",
+          "x": 730,
+          "y": 270,
+          "w": 230,
+          "h": 270,
+          "kind": "floor"
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "groundId": "lift"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "lift"
+              ],
+              "axis": "y",
+              "to": 270,
+              "speed": 150
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "upper"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "lift"
+              ],
+              "axis": "y",
+              "to": 360,
+              "speed": 250
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 190,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "for": 0.66
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 400,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 608,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "站上电梯才抬升，跳往上层，旧电梯下沉"
+    },
+    {
+      "id": "1-6-4",
+      "chapter": 1,
+      "doorNo": 6,
+      "stage": 4,
+      "name": "别在这儿过夜",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 215,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "crack",
+          "x": 330,
+          "y": 360,
+          "w": 75,
+          "h": 22,
+          "kind": "ledge",
+          "touchCrumble": 0.24
+        },
+        {
+          "id": "slide",
+          "x": 510,
+          "y": 360,
+          "w": 90,
+          "h": 22,
+          "kind": "ledge",
+          "motion": {
+            "axis": "x",
+            "to": 560,
+            "speed": 100,
+            "pingpong": true,
+            "auto": true
+          }
+        },
+        {
+          "id": "last",
+          "x": 700,
+          "y": 360,
+          "w": 90,
+          "h": 22,
+          "kind": "ledge",
+          "touchCrumble": 0.2
+        },
+        {
+          "id": "end",
+          "x": 858,
+          "y": 360,
+          "w": 102,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 180,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 365,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 555,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 751,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "踩后坍塌和移动平台组合，必须在落脚时迅速决策"
+    },
+    {
+      "id": "1-6-5",
+      "chapter": 1,
+      "doorNo": 6,
+      "stage": 5,
+      "name": "钟楼大搬家",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "fifth-sixth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 220,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "first",
+          "x": 330,
+          "y": 360,
+          "w": 100,
+          "h": 22,
+          "kind": "ledge"
+        },
+        {
+          "id": "second",
+          "x": 510,
+          "y": 360,
+          "w": 106,
+          "h": 22,
+          "kind": "ledge"
+        },
+        {
+          "id": "third",
+          "x": 695,
+          "y": 360,
+          "w": 100,
+          "h": 22,
+          "kind": "ledge"
+        },
+        {
+          "id": "end",
+          "x": 850,
+          "y": 360,
+          "w": 110,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 185
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "first"
+              ],
+              "axis": "x",
+              "to": 350,
+              "speed": 120
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "first"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "second"
+              ],
+              "axis": "x",
+              "to": 530,
+              "speed": 140
+            },
+            {
+              "type": "platformResize",
+              "ids": [
+                "second"
+              ],
+              "to": 88,
+              "centered": true,
+              "speed": 100
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "second"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "third"
+              ],
+              "axis": "x",
+              "to": 710,
+              "speed": 110
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "third"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "first"
+              ],
+              "axis": "x",
+              "to": 100,
+              "speed": 200
+            },
+            {
+              "type": "toast",
+              "text": "后路没了！",
+              "duration": 1.1
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 200,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 390,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 585,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 776,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true,
+          "observeInvert": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999,
+          "observeInvert": true
+        }
+      ],
+      "hellDesign": "每次落脚重排下一块平台，末尾撤走回程路线"
+    }
+  ];
+  hellAlphaFifthSixthDoors.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;

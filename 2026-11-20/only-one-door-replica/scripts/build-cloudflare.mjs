@@ -82,7 +82,7 @@ for (const row of segments) {
   }
 }
 const manifest = {
-  version: 'v4.0.2-alpha.2-third-fourth-doors', source, destination, bundleName, styleName,
+  version: 'v4.0.2-alpha.3-fifth-sixth-doors', source, destination, bundleName, styleName,
   sourceFiles, segments, published, scriptOrder: scripts,
   unchangedSourceBytesInBundle: true, localLeaderboard: true,
   cloudLeaderboard: false, cloudProgress: false, fullFrameFidelityVerified: false, phoneVerified: false

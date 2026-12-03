@@ -1006,7 +1006,26 @@
         }
       }
       for (var pickup of rt.pickups) {
-        if (pickup.kind !== 'dot' || pickup.used || pickup.hidden) continue;
+        if (pickup.used || pickup.hidden) continue;
+        if (pickup.kind === 'key') {
+          // Draw the key inside its existing pickup bounds. The renderer
+          // must not make a required collision-only pickup invisible.
+          ctx.save();
+          ctx.translate(pickup.x + pickup.w / 2, pickup.y + pickup.h / 2);
+          ctx.scale(pickup.w / 20, pickup.h / 20);
+          ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+          ctx.strokeStyle = '#392b31'; ctx.lineWidth = 4.5;
+          ctx.beginPath(); ctx.arc(-4, -3, 3.8, 0, Math.PI * 2); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(-1, 0); ctx.lineTo(6, 7);
+          ctx.moveTo(3, 4); ctx.lineTo(6, 1); ctx.moveTo(5, 6); ctx.lineTo(8, 3); ctx.stroke();
+          ctx.strokeStyle = '#ffd17b'; ctx.lineWidth = 2.6;
+          ctx.beginPath(); ctx.arc(-4, -3, 3.8, 0, Math.PI * 2); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(-1, 0); ctx.lineTo(6, 7);
+          ctx.moveTo(3, 4); ctx.lineTo(6, 1); ctx.moveTo(5, 6); ctx.lineTo(8, 3); ctx.stroke();
+          ctx.restore(); ctx.fillStyle = referenceColors.solid;
+          continue;
+        }
+        if (pickup.kind !== 'dot') continue;
         var pickupPixels = rt.level.referencePickupPixels &&
           rt.level.referencePickupPixels[pickup.kind];
         if (pickupPixels) {

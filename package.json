@@ -1,14 +1,14 @@
 {
   "name": "bad-guy-paradise-hell",
-  "version": "4.0.2-alpha.2",
-  "description": "坏蛋乐园地狱模式：前二十关原创实验，其余202关为基线",
+  "version": "4.0.2-alpha.3",
+  "description": "坏蛋乐园地狱模式：前30关原创实验，其余192关为基线",
   "private": true,
   "engines": {
     "node": ">=18"
   },
   "scripts": {
     "start": "node .trae/environments/scripts/run-only-one-door.mjs",
-    "test": "node scripts/verify-routes.cjs && node scripts/verify-hell-first-five.cjs && node scripts/verify-pilot-hazards.cjs && node scripts/verify-thumb-rocker.cjs && node scripts/verify-first-room-forgiveness.cjs && node scripts/verify-near-spike-timing.cjs && node scripts/verify-hell-second-five.cjs && node scripts/verify-hell-third-fourth.cjs",
+    "test": "node scripts/verify-routes.cjs && node scripts/verify-hell-first-five.cjs && node scripts/verify-pilot-hazards.cjs && node scripts/verify-thumb-rocker.cjs && node scripts/verify-first-room-forgiveness.cjs && node scripts/verify-near-spike-timing.cjs && node scripts/verify-hell-second-five.cjs && node scripts/verify-hell-third-fourth.cjs && node scripts/verify-hell-fifth-sixth.cjs",
     "build": "node scripts/build.mjs"
   },
   "repository": {
