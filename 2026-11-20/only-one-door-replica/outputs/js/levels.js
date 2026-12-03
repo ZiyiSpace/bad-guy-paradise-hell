@@ -8776,6 +8776,1839 @@
   ];
   hellAlphaSecondFive.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
+  // Original Hell doors three and four: living architecture and deceitful clock seeds.
+  var hellAlphaThirdFourthDoors = [
+    {
+      "id": "1-3-1",
+      "chapter": 1,
+      "doorNo": 3,
+      "stage": 1,
+      "name": "台阶拒绝你",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "wall-one",
+          "x": 300,
+          "y": 360,
+          "w": 36,
+          "h": 60,
+          "kind": "ledge"
+        },
+        {
+          "id": "wall-two",
+          "x": 560,
+          "y": 360,
+          "w": 40,
+          "h": 60,
+          "kind": "ledge"
+        }
+      ],
+      "spikes": [
+        {
+          "id": "exit-teeth",
+          "x": 780,
+          "y": 344,
+          "w": 30,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 258
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "wall-one"
+              ],
+              "axis": "y",
+              "to": 306,
+              "speed": 650
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 480,
+            "xLt": 530,
+            "inputPressed": "jump"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "wall-two"
+              ],
+              "axis": "y",
+              "to": 270,
+              "speed": 780
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 535
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "wall-two"
+              ],
+              "axis": "y",
+              "to": 318,
+              "speed": 600
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 760
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "exit-teeth"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 260
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 531
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 730
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "地面凸柱突起，过早跳使下个柱升高，末段近身伏击"
+    },
+    {
+      "id": "1-3-2",
+      "chapter": 1,
+      "doorNo": 3,
+      "stage": 2,
+      "name": "落脚点不欢迎你",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 205,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "crumb-1",
+          "x": 322,
+          "y": 360,
+          "w": 68,
+          "h": 22,
+          "kind": "ledge",
+          "touchCrumble": 0.22
+        },
+        {
+          "id": "crumb-2",
+          "x": 495,
+          "y": 360,
+          "w": 70,
+          "h": 22,
+          "kind": "ledge",
+          "touchCrumble": 0.2
+        },
+        {
+          "id": "crumb-3",
+          "x": 665,
+          "y": 360,
+          "w": 82,
+          "h": 22,
+          "kind": "ledge",
+          "touchCrumble": 0.25
+        },
+        {
+          "id": "finish",
+          "x": 837,
+          "y": 360,
+          "w": 123,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "groundId": "crumb-1"
+          },
+          "actions": [
+            {
+              "type": "platformResize",
+              "ids": [
+                "crumb-2"
+              ],
+              "to": 54,
+              "centered": true,
+              "speed": 100
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "crumb-2"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "crumb-3"
+              ],
+              "axis": "x",
+              "to": 669,
+              "speed": 90
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 165
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 350
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 544
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 730
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "连续踩踏后坍塌，下一块落脚台变窄或移动"
+    },
+    {
+      "id": "1-3-3",
+      "chapter": 1,
+      "doorNo": 3,
+      "stage": 3,
+      "name": "钟楼夹心饼干",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 925,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "first-roof",
+          "x": 310,
+          "y": 180,
+          "w": 132,
+          "h": 54,
+          "kind": "ledge"
+        },
+        {
+          "id": "second-roof",
+          "x": 610,
+          "y": 180,
+          "w": 126,
+          "h": 54,
+          "kind": "ledge"
+        }
+      ],
+      "spikes": [
+        {
+          "id": "roof-first",
+          "x": 310,
+          "y": 234,
+          "w": 132,
+          "h": 20,
+          "hidden": true,
+          "dir": "down"
+        },
+        {
+          "id": "roof-second",
+          "x": 610,
+          "y": 234,
+          "w": 126,
+          "h": 20,
+          "hidden": true,
+          "dir": "down"
+        },
+        {
+          "id": "floor-trap",
+          "x": 810,
+          "y": 344,
+          "w": 24,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 264
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "first-roof"
+              ],
+              "axis": "y",
+              "to": 270,
+              "speed": 600
+            },
+            {
+              "type": "move",
+              "ids": [
+                "roof-first"
+              ],
+              "axis": "y",
+              "to": 324,
+              "speed": 600
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "roof-first"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 540
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "second-roof"
+              ],
+              "axis": "y",
+              "to": 270,
+              "speed": 650
+            },
+            {
+              "type": "move",
+              "ids": [
+                "roof-second"
+              ],
+              "axis": "y",
+              "to": 324,
+              "speed": 650
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "roof-second"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 1,
+            "elapsed": 0.4
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "second-roof"
+              ],
+              "axis": "y",
+              "to": 180,
+              "speed": 650
+            },
+            {
+              "type": "move",
+              "ids": [
+                "roof-second"
+              ],
+              "axis": "y",
+              "to": 234,
+              "speed": 650
+            },
+            {
+              "type": "spikeDown",
+              "ids": [
+                "roof-second"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 790
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "floor-trap"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "elapsed": 0.42
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "first-roof"
+              ],
+              "axis": "y",
+              "to": 180,
+              "speed": 650
+            },
+            {
+              "type": "move",
+              "ids": [
+                "roof-first"
+              ],
+              "axis": "y",
+              "to": 234,
+              "speed": 650
+            },
+            {
+              "type": "spikeDown",
+              "ids": [
+                "roof-first"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 260
+        },
+        {
+          "for": 0.64
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 540
+        },
+        {
+          "for": 0.65
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 767
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "两段下压顶刺，先等再钻，错误节奏被夹"
+    },
+    {
+      "id": "1-3-4",
+      "chapter": 1,
+      "doorNo": 3,
+      "stage": 4,
+      "name": "齿轮下班了",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "saws": [
+        {
+          "id": "decoration",
+          "x": 390,
+          "y": 104,
+          "r": 24
+        },
+        {
+          "id": "counterweight",
+          "x": 590,
+          "y": 430,
+          "r": 24,
+          "alive": false
+        },
+        {
+          "id": "last",
+          "x": 830,
+          "y": 335,
+          "r": 22,
+          "alive": false
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 315
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "decoration"
+              ],
+              "axis": "y",
+              "to": 335,
+              "speed": 900
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 505
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "counterweight"
+              ]
+            },
+            {
+              "type": "move",
+              "ids": [
+                "counterweight"
+              ],
+              "axis": "y",
+              "to": 100,
+              "speed": 740
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 755
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "last"
+              ]
+            },
+            {
+              "type": "move",
+              "ids": [
+                "last"
+              ],
+              "axis": "x",
+              "to": 755,
+              "speed": 130
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 311
+        },
+        {
+          "for": 0.35
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 510
+        },
+        {
+          "for": 0.52
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 746
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "背景齿轮砸下，地下配重反向飞出，第三组横向追击"
+    },
+    {
+      "id": "1-3-5",
+      "chapter": 1,
+      "doorNo": 3,
+      "stage": 5,
+      "name": "钟楼开始生气",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "gate",
+          "x": 420,
+          "y": 360,
+          "w": 36,
+          "h": 72,
+          "kind": "ledge"
+        }
+      ],
+      "saws": [
+        {
+          "id": "chase",
+          "x": 78,
+          "y": 335,
+          "r": 23,
+          "alive": false
+        },
+        {
+          "id": "end-gear",
+          "x": 870,
+          "y": 335,
+          "r": 23,
+          "alive": false
+        }
+      ],
+      "spikes": [
+        {
+          "id": "needle",
+          "x": 635,
+          "y": 344,
+          "w": 25,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 170
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "chase"
+              ]
+            },
+            {
+              "type": "move",
+              "ids": [
+                "chase"
+              ],
+              "axis": "x",
+              "to": 990,
+              "speed": 265
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 355
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "gate"
+              ],
+              "axis": "y",
+              "to": 310,
+              "speed": 720
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 615
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "needle"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 783
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "end-gear"
+              ]
+            },
+            {
+              "type": "move",
+              "ids": [
+                "end-gear"
+              ],
+              "axis": "x",
+              "to": 815,
+              "speed": 95
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 855
+          },
+          "actions": [
+            {
+              "type": "doorMove",
+              "to": 925,
+              "speed": 900
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 365
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 593
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 780
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "追赶齿轮，升起墙，近身针刺和门前逃跑，第一场组合考试"
+    },
+    {
+      "id": "1-4-1",
+      "chapter": 1,
+      "doorNo": 4,
+      "stage": 1,
+      "name": "不要捡便宜",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "bait-a",
+          "x": 320,
+          "y": 331,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        },
+        {
+          "id": "bait-b",
+          "x": 550,
+          "y": 331,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        },
+        {
+          "id": "bait-c",
+          "x": 780,
+          "y": 331,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 290
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "bait-a"
+              ],
+              "axis": "x",
+              "to": 270,
+              "speed": 190
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 490
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "bait-b"
+              ],
+              "axis": "x",
+              "to": 475,
+              "speed": 240
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 730
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "bait-c"
+              ],
+              "axis": "y",
+              "to": 255,
+              "speed": 500
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 250
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 470
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 725
+        },
+        {
+          "for": 0.25
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "金色诱饵迎面滑来，最后一个违反重力上升"
+    },
+    {
+      "id": "1-4-2",
+      "chapter": 1,
+      "doorNo": 4,
+      "stage": 2,
+      "name": "钥匙的代价",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "real-key",
+          "x": 340,
+          "y": 332,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "key",
+          "trap": false,
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        },
+        {
+          "id": "fake-key",
+          "x": 610,
+          "y": 332,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        },
+        {
+          "id": "fake-air",
+          "x": 744,
+          "y": 260,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        }
+      ],
+      "spikes": [
+        {
+          "id": "key-teeth",
+          "x": 405,
+          "y": 344,
+          "w": 30,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "pickupsCollected": true,
+            "x": 385
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "key-teeth"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 362
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 548
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "真钥匙开门却激活旁边地刺，假钥匙与空中诱饵是陷阱"
+    },
+    {
+      "id": "1-4-3",
+      "chapter": 1,
+      "doorNo": 4,
+      "stage": 3,
+      "name": "奖励自己长腿",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "runaway",
+          "x": 360,
+          "y": 331,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        },
+        {
+          "id": "returning",
+          "x": 650,
+          "y": 331,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 230
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "runaway"
+              ],
+              "axis": "x",
+              "to": 490,
+              "speed": 210
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 425
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "runaway"
+              ],
+              "axis": "x",
+              "to": 400,
+              "speed": 220
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 590
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "returning"
+              ],
+              "axis": "x",
+              "to": 760,
+              "speed": 250
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 695
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "returning"
+              ],
+              "axis": "x",
+              "to": 630,
+              "speed": 310
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 335
+        },
+        {
+          "for": 0.34
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 645
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "道具先逃跑再反向扑人，后半段重新出现反转"
+    },
+    {
+      "id": "1-4-4",
+      "chapter": 1,
+      "doorNo": 4,
+      "stage": 4,
+      "name": "天上不会掉馅饼",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "falling",
+          "x": 300,
+          "y": 110,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        },
+        {
+          "id": "rising",
+          "x": 505,
+          "y": 397,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        },
+        {
+          "id": "horizontal",
+          "x": 800,
+          "y": 270,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 235
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "falling"
+              ],
+              "axis": "y",
+              "to": 335,
+              "speed": 680
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 450
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "rising"
+              ],
+              "axis": "y",
+              "to": 190,
+              "speed": 520
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 670
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "horizontal"
+              ],
+              "axis": "x",
+              "to": 615,
+              "speed": 350
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 232
+        },
+        {
+          "for": 0.36
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 450
+        },
+        {
+          "for": 0.48
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 695
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "三方向反常运动，落下、上升、水平伏击"
+    },
+    {
+      "id": "1-4-5",
+      "chapter": 1,
+      "doorNo": 4,
+      "stage": 5,
+      "name": "钟种大暴走",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "third-fourth-doors",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "wall",
+          "x": 500,
+          "y": 360,
+          "w": 30,
+          "h": 64,
+          "kind": "ledge"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "chaser",
+          "x": 50,
+          "y": 332,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true,
+          "hidden": true
+        },
+        {
+          "id": "bait",
+          "x": 360,
+          "y": 332,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        },
+        {
+          "id": "side",
+          "x": 730,
+          "y": 332,
+          "w": 20,
+          "h": 20,
+          "drawRadius": 10,
+          "kind": "dot",
+          "trap": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 150
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "chaser"
+              ]
+            },
+            {
+              "type": "move",
+              "ids": [
+                "chaser"
+              ],
+              "axis": "x",
+              "to": 990,
+              "speed": 285
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 307
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "bait"
+              ],
+              "axis": "x",
+              "to": 295,
+              "speed": 170
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 450
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "wall"
+              ],
+              "axis": "y",
+              "to": 310,
+              "speed": 700
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 700
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "side"
+              ],
+              "axis": "x",
+              "to": 685,
+              "speed": 140
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 835
+          },
+          "actions": [
+            {
+              "type": "doorMove",
+              "to": 925,
+              "speed": 1000
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 278
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 460
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 680
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "hellDesign": "身后追击钟种，真假诱饵、移动障碍、逃跑出口组合"
+    }
+  ];
+  hellAlphaThirdFourthDoors.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;

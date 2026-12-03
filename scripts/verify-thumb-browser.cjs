@@ -70,7 +70,7 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
       for(let i=0;i<a.length;i+=4)if(Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2])>30)n++;
       return n;
     }
-    for(const l of __OOD__.levels.filter(l=>l.hellBatch==='second-five')){
+    for(const l of __OOD__.levels.filter(l=>l.hellBatch==='second-five'||l.hellBatch==='third-fourth-doors')){
       const rt=OODCore.createRuntime(l);
       if(OODHD.eligible(rt))throw Error('Unexpected opening renderer '+l.id);
       for(const s of rt.spikes){
@@ -84,19 +84,20 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         s.alive=alive;s.y=oldY;if(n<5)throw Error('invisible gear '+l.id+' '+s.id);results.push({room:l.id,kind:'gear',id:s.id,pixels:n});
       }
       for(const s of rt.pickups){
+        const originalHidden=s.hidden,originalY=s.y;s.hidden=false;if(s.y>360)s.y=300;
         const n=diff(rt,{x:s.x-5,y:s.y-5,w:s.w+10,h:s.h+10},()=>{s.hidden=true;return ()=>{s.hidden=false;};});
-        if(n<5)throw Error('invisible pickup '+l.id+' '+s.id);results.push({room:l.id,kind:'pickup',id:s.id,pixels:n});
+        s.hidden=originalHidden;s.y=originalY;if(n<5)throw Error('invisible pickup '+l.id+' '+s.id);results.push({room:l.id,kind:'pickup',id:s.id,pixels:n});
       }
     }
     return results;
   });
-  assert.ok(visual.length>=12);await fs.writeFile(path.join(out,'second-door-render-checks.json'),JSON.stringify(visual,null,2));
-  for(const id of ['1-2-1','1-2-2','1-2-3','1-2-4','1-2-5']){
+  assert.ok(visual.length>=36);await fs.writeFile(path.join(out,'original-doors-render-checks.json'),JSON.stringify(visual,null,2));
+  for(const id of ['1-2-1','1-2-2','1-2-3','1-2-4','1-2-5','1-3-1','1-3-2','1-3-3','1-3-4','1-3-5','1-4-1','1-4-2','1-4-3','1-4-4','1-4-5']){
     await page.evaluate(id=>__OOD__.startLevel(__OOD__.levels.findIndex(l=>l.id===id)),id);
     await page.waitForFunction(id=>__OOD__.runtime.level.id===id,id);
     await page.screenshot({path:path.join(out,id+'-desktop.png')});
   }
-  checks.push('second-door real canvas hazard pixel checks and snapshots');
+  checks.push('original doors two through four canvas hazard pixel checks and snapshots');
   checks.push('desktop keyboard unchanged');await desktop.close();console.log(checks);await fs.writeFile(path.join(out,'results.json'),JSON.stringify(checks,null,2));
  }finally{if(browser)await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
