@@ -8,7 +8,7 @@ permissions:
 jobs:
   verify:
     if: github.repository == 'ZiyiSpace/bad-guy-paradise-hell'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -45,7 +45,7 @@ jobs:
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         with:
-          name: hell-v4.0.1-alpha
+          name: hell-v4.0.1-alpha.3
           path: |
             ${{ runner.temp }}/hell-alpha
             ${{ runner.temp }}/hell-alpha-manifest.json

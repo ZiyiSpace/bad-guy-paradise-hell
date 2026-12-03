@@ -7031,8 +7031,8 @@
       "pits": [
         {
           "id": "first",
-          "x": 310,
-          "w": 92,
+          "x": 290,
+          "w": 64,
           "y": 360,
           "open": false,
           "depthSpeed": 2200
@@ -7040,7 +7040,7 @@
         {
           "id": "second",
           "x": 515,
-          "w": 90,
+          "w": 55,
           "y": 360,
           "open": false,
           "depthSpeed": 2200
@@ -7049,9 +7049,9 @@
       "spikes": [
         {
           "id": "landing-bait",
-          "x": 470,
+          "x": 495,
           "y": 344,
-          "w": 22,
+          "w": 20,
           "h": 16,
           "hidden": true
         },
@@ -7067,7 +7067,7 @@
       "events": [
         {
           "when": {
-            "x": 265
+            "x": 245
           },
           "actions": [
             {
@@ -7080,7 +7080,7 @@
         },
         {
           "when": {
-            "x": 415
+            "x": 376
           },
           "actions": [
             {
@@ -7115,7 +7115,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 254
+          "untilX": 224
         },
         {
           "run": "right",
@@ -7126,7 +7126,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 449
+          "untilX": 450
         },
         {
           "run": "right",
@@ -7151,7 +7151,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "两次地面欺骗、落脚诱刺、门前伏击"
+      "hellDesign": "双坑欺骗、落脚诱刺、门前伏击；首关加宽起跳容错与落脚区"
     },
     {
       "id": "1-1-2",
