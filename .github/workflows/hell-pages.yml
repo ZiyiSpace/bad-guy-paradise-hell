@@ -16,11 +16,11 @@ jobs:
     if: github.repository == 'ZiyiSpace/bad-guy-paradise-hell'
     runs-on: ubuntu-24.04
     env:
-      RELEASE_SHA: 6b551f6d080b9112280cea2e4cb89abe8feb53c9
+      RELEASE_SHA: a49ce64c9450e548defe6a3cd2d376a15d5f4dec
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 6b551f6d080b9112280cea2e4cb89abe8feb53c9
+          ref: a49ce64c9450e548defe6a3cd2d376a15d5f4dec
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -88,7 +88,7 @@ jobs:
           for(let i=0;i<10;i++){
             try{
               const res=await fetch(url+'?verify='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(12000)});
-              if(res.ok&&(await res.json()).source==='6b551f6d080b9112280cea2e4cb89abe8feb53c9') {console.log('Verified '+url);process.exit(0);}
+              if(res.ok&&(await res.json()).source==='a49ce64c9450e548defe6a3cd2d376a15d5f4dec') {console.log('Verified '+url);process.exit(0);}
             }catch{}
             await new Promise(r=>setTimeout(r,3000));
           }
