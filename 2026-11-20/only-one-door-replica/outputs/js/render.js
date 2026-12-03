@@ -1680,6 +1680,29 @@
       }
       }
       drawMechanismFX(ctx,rt,false);
+      // V4.2 rule readouts are derived from runtime state, not from a scripted timer.
+      if(rt.level.hellOriginal && rt.jumpsRemaining !== null){
+        ctx.save();ctx.fillStyle='#17202f';ctx.fillRect(26,46,142,34);
+        ctx.strokeStyle='#b89560';ctx.lineWidth=1.5;ctx.strokeRect(26.5,46.5,141,33);
+        ctx.font='600 16px sans-serif';ctx.textBaseline='middle';ctx.textAlign='left';
+        ctx.fillStyle='#f4ddb4';ctx.fillText('剩余跳跃',37,63);
+        ctx.fillStyle=rt.jumpsRemaining>0?'#f2cb7f':'#d78d75';ctx.font='bold 20px sans-serif';
+        ctx.fillText(String(rt.jumpsRemaining),138,63);ctx.restore();
+      }
+      if(rt.status==='playing' && rt.level.hellOriginal){
+        var routeCue=null,rcx=0,rcy=0;
+        if(rt.level.id==='1-3-2'&&rt.events[0].fired&&!rt.events[1].fired){routeCue='下一跳，路会变';rcx=397;rcy=290;}
+        if(rt.level.id==='1-6-2'&&!rt.events[0].fired){routeCue='跳跃 · 召回';rcx=315;rcy=288;}
+        if(rt.level.id==='1-6-2'&&rt.events[1].fired&&!rt.events[2].fired){routeCue='运输中';rcx=rt.findById('runner').x+72;rcy=300;}
+        if(rt.level.id==='1-6-4'&&rt.events[0].fired&&!rt.events[1].fired){routeCue='再跳一次';rcx=395;rcy=287;}
+        if(routeCue){
+          ctx.save();ctx.font='600 16px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+          var rcw=ctx.measureText(routeCue).width+22;
+          ctx.fillStyle='rgba(18,25,39,0.92)';ctx.fillRect(rcx-rcw/2,rcy-14,rcw,28);
+          ctx.strokeStyle='#c49b62';ctx.lineWidth=1;ctx.strokeRect(rcx-rcw/2,rcy-14,rcw,28);
+          ctx.fillStyle='#ffe5b3';ctx.fillText(routeCue,rcx,rcy);ctx.restore();
+        }
+      }
       // Contextual controls, drawn only after the corresponding mechanism becomes relevant.
       if (rt.status === 'playing' && ['1-4-5','1-5-5','1-6-5'].indexOf(rt.level.id) >= 0) {
         var cue = null, cueX = 0, cueY = 0;

@@ -17,8 +17,8 @@ for(const l of ls){
  assert.equal(replay(l,[{run:'right',untilX:999}],120).status,'dead',l.id+' direct rush');
  for(const e of l.events)for(const a of e.actions.filter(a=>a.type==='spikeUp'))for(const id of a.ids){const s=l.spikes.find(x=>x.id===id);if(s&&s.hidden&&(!s.dir||s.dir==='up')&&Object.keys(e.when).length===1&&typeof e.when.x==='number')assert.ok(s.x-e.when.x<=20,'near trigger '+l.id+' '+id);}
 }
-const early=replay(ls[1],[{run:'right',untilX:250},{run:'right',jump:true,untilGround:true},{run:'right',untilX:999}],120);
-assert.equal(early.deathCause,'spike');assert.ok(early.events[0].fired);
+const early=replay(ls[1],[{run:'right',untilX:250},{run:'right',jump:true,untilGround:true},{run:'right',untilX:665},{run:'right',jump:true,untilGround:true},{run:'right',untilX:999}],120);
+assert.equal(early.deathCause,'jumpBudget');assert.equal(early.jumpsRemaining,0);assert.ok(early.events[0].fired);
 const greed=replay(ls[3],[{run:'right',untilX:410}],120);assert.equal(greed.deathCause,'keyTrap');
 const badLanding=replay(ls[2],[{run:'right',untilX:171},{run:'right',jump:true,untilGround:true},{run:'right',untilX:999}],120);assert.equal(badLanding.deathCause,'fall');
-console.log('Second door: 15 winning replays, 8 negative probes; reverse gear, jump bait, precision gaps and false reward.');
+console.log('Second door: 15 winning replays, 8 negative probes; reverse gear, single accepted jump budget, precision gaps and false reward.');

@@ -8090,7 +8090,7 @@
       "chapter": 1,
       "doorNo": 2,
       "stage": 2,
-      "name": "请勿起跳",
+      "name": "跳跃只剩一次",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -8131,92 +8131,51 @@
       ],
       "pits": [
         {
-          "id": "gap",
-          "x": 418,
-          "w": 78,
+          "id": "decoy",
+          "x": 325,
+          "w": 70,
           "y": 360,
-          "open": false,
+          "open": true,
           "depthSpeed": 2200
         },
         {
-          "id": "last-gap",
-          "x": 770,
-          "w": 55,
+          "id": "real",
+          "x": 700,
+          "w": 100,
           "y": 360,
           "open": false,
           "depthSpeed": 2200
         }
       ],
-      "spikes": [
-        {
-          "id": "ceiling-bait",
-          "x": 250,
-          "y": 235,
-          "w": 132,
-          "h": 46,
-          "hidden": true,
-          "dir": "down"
-        },
-        {
-          "id": "ground-bait",
-          "x": 600,
-          "y": 344,
-          "w": 24,
-          "h": 16,
-          "hidden": true
-        }
-      ],
+      "spikes": [],
       "events": [
         {
           "when": {
-            "x": 210,
-            "xLt": 335,
-            "inputPressed": "jump"
+            "x": 260
           },
           "actions": [
             {
-              "type": "spikeUp",
+              "type": "pitMorph",
               "ids": [
-                "ceiling-bait"
-              ]
+                "decoy"
+              ],
+              "bottom": 360
+            },
+            {
+              "type": "toast",
+              "text": "省着点跳！"
             }
           ]
         },
         {
           "when": {
-            "x": 360
+            "x": 650
           },
           "actions": [
             {
               "type": "pitOpen",
               "ids": [
-                "gap"
-              ]
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 580
-          },
-          "actions": [
-            {
-              "type": "spikeUp",
-              "ids": [
-                "ground-bait"
-              ]
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 725
-          },
-          "actions": [
-            {
-              "type": "pitOpen",
-              "ids": [
-                "last-gap"
+                "real"
               ]
             }
           ]
@@ -8226,29 +8185,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 362
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 555
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 740
+          "untilX": 665
         },
         {
           "run": "right",
@@ -8262,7 +8199,8 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "提前跳触发顶刺，等待真实起跳点，再处理连环伏击"
+      "hellDesign": "可见假坑在靠近时填平，末段地面打开真坑；仅一次实际起跳资源，提前浪费后第二跳失败，资源显示始终可见。",
+      "jumpBudget": 1
     },
     {
       "id": "1-2-3",
@@ -8941,7 +8879,7 @@
       "chapter": 1,
       "doorNo": 3,
       "stage": 2,
-      "name": "落脚点不欢迎你",
+      "name": "离开才有路",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -8968,49 +8906,41 @@
         "x": 900,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
           "id": "start",
           "x": 0,
           "y": 360,
-          "w": 205,
+          "w": 230,
           "h": 180,
           "kind": "floor"
         },
         {
           "id": "crumb-1",
-          "x": 322,
+          "x": 315,
           "y": 360,
-          "w": 68,
+          "w": 165,
           "h": 22,
-          "kind": "ledge",
-          "touchCrumble": 0.22
+          "kind": "ledge"
         },
         {
           "id": "crumb-2",
-          "x": 495,
+          "x": 580,
           "y": 360,
-          "w": 70,
+          "w": 150,
           "h": 22,
           "kind": "ledge",
-          "touchCrumble": 0.2
-        },
-        {
-          "id": "crumb-3",
-          "x": 665,
-          "y": 360,
-          "w": 82,
-          "h": 22,
-          "kind": "ledge",
-          "touchCrumble": 0.25
+          "alive": false,
+          "solid": false
         },
         {
           "id": "finish",
-          "x": 837,
+          "x": 815,
           "y": 360,
-          "w": 123,
+          "w": 145,
           "h": 180,
           "kind": "floor"
         }
@@ -9022,29 +8952,39 @@
           },
           "actions": [
             {
-              "type": "platformResize",
-              "ids": [
-                "crumb-2"
-              ],
-              "to": 54,
-              "centered": true,
-              "speed": 100
+              "type": "toast",
+              "text": "离开才会变路"
             }
           ]
         },
         {
           "when": {
-            "groundId": "crumb-2"
+            "afterEvent": 0,
+            "yLt": 310
           },
           "actions": [
             {
-              "type": "move",
+              "type": "drop",
               "ids": [
-                "crumb-3"
-              ],
-              "axis": "x",
-              "to": 669,
-              "speed": 90
+                "crumb-1"
+              ]
+            },
+            {
+              "type": "show",
+              "ids": [
+                "crumb-2"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "crumb-2",
+            "afterEvent": 1
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
             }
           ]
         }
@@ -9053,7 +8993,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 165
+          "untilX": 195
         },
         {
           "run": "right",
@@ -9064,7 +9004,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 350
+          "untilX": 430
         },
         {
           "run": "right",
@@ -9075,18 +9015,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 544
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 730
+          "untilX": 690
         },
         {
           "run": "right",
@@ -9100,7 +9029,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "连续踩踏后坍塌，下一块落脚台变窄或移动"
+      "hellDesign": "落脚台不会按时间坍塌；踩上之后跃离才使原台落下并显现下一台，落到新台解锁出口，三次宽容跳跃替代四次紧凑跳跃。"
     },
     {
       "id": "1-3-3",
@@ -11665,7 +11594,7 @@
       "chapter": 1,
       "doorNo": 6,
       "stage": 2,
-      "name": "落脚台逃跑了",
+      "name": "跳一下，它就来了",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -11692,38 +11621,31 @@
         "x": 925,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
           "id": "start",
           "x": 0,
           "y": 360,
-          "w": 220,
+          "w": 240,
           "h": 180,
           "kind": "floor"
         },
         {
           "id": "runner",
-          "x": 345,
+          "x": 415,
           "y": 360,
-          "w": 86,
-          "h": 22,
-          "kind": "ledge"
-        },
-        {
-          "id": "narrow",
-          "x": 535,
-          "y": 360,
-          "w": 92,
+          "w": 145,
           "h": 22,
           "kind": "ledge"
         },
         {
           "id": "end",
-          "x": 745,
+          "x": 735,
           "y": 360,
-          "w": 215,
+          "w": 225,
           "h": 180,
           "kind": "floor"
         }
@@ -11731,7 +11653,9 @@
       "events": [
         {
           "when": {
-            "x": 170
+            "x": 180,
+            "groundId": "start",
+            "inputPressed": "jump"
           },
           "actions": [
             {
@@ -11740,13 +11664,14 @@
                 "runner"
               ],
               "axis": "x",
-              "to": 380,
-              "speed": 110
+              "to": 315,
+              "speed": 300
             }
           ]
         },
         {
           "when": {
+            "afterEvent": 0,
             "groundId": "runner"
           },
           "actions": [
@@ -11756,24 +11681,23 @@
                 "runner"
               ],
               "axis": "x",
-              "to": 355,
-              "speed": 180
+              "to": 520,
+              "speed": 200
             }
           ]
         },
         {
           "when": {
-            "groundId": "runner"
+            "afterEvent": 1,
+            "entityAt": {
+              "id": "runner",
+              "to": 518,
+              "compare": "gte"
+            }
           },
           "actions": [
             {
-              "type": "platformResize",
-              "ids": [
-                "narrow"
-              ],
-              "to": 72,
-              "centered": true,
-              "speed": 90
+              "type": "doorUnlock"
             }
           ]
         }
@@ -11782,50 +11706,40 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 205,
-          "observeInvert": true
+          "untilX": 205
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
+        },
+        {
+          "untilEntity": {
+            "id": "runner",
+            "axis": "x",
+            "compare": "gte",
+            "to": 518
+          }
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 396,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 582,
-          "observeInvert": true
+          "untilX": 610
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 999,
-          "observeInvert": true
+          "untilX": 999
         }
       ],
-      "hellDesign": "第一次起跳时平台逃离，踩上又退回，下一块收窄"
+      "hellDesign": "看似太远的落脚台由起跳召回，踩上后反向运送到对岸；通过一次跳跃召回和一次乘坐教学，替代窄台逃跑与收窄叠加。"
     },
     {
       "id": "1-6-3",
@@ -12005,7 +11919,7 @@
       "chapter": 1,
       "doorNo": 6,
       "stage": 4,
-      "name": "别在这儿过夜",
+      "name": "跳跃会换轨",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -12032,55 +11946,39 @@
         "x": 925,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
           "id": "start",
           "x": 0,
           "y": 360,
-          "w": 215,
+          "w": 235,
           "h": 180,
           "kind": "floor"
         },
         {
-          "id": "crack",
-          "x": 330,
+          "id": "switch",
+          "x": 315,
           "y": 360,
-          "w": 75,
+          "w": 160,
           "h": 22,
-          "kind": "ledge",
-          "touchCrumble": 0.24
+          "kind": "ledge"
         },
         {
-          "id": "slide",
-          "x": 510,
+          "id": "bridge",
+          "x": 530,
           "y": 360,
-          "w": 90,
+          "w": 200,
           "h": 22,
-          "kind": "ledge",
-          "motion": {
-            "axis": "x",
-            "to": 560,
-            "speed": 100,
-            "pingpong": true,
-            "auto": true
-          }
-        },
-        {
-          "id": "last",
-          "x": 700,
-          "y": 360,
-          "w": 90,
-          "h": 22,
-          "kind": "ledge",
-          "touchCrumble": 0.2
+          "kind": "ledge"
         },
         {
           "id": "end",
-          "x": 858,
+          "x": 805,
           "y": 360,
-          "w": 102,
+          "w": 155,
           "h": 180,
           "kind": "floor"
         }
@@ -12089,63 +11987,108 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 180,
-          "observeInvert": true
+          "untilX": 195
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
+        },
+        {
+          "for": 0.08
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 365,
-          "observeInvert": true
+          "untilX": 390
+        },
+        {
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 435
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 555,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 751,
-          "observeInvert": true
+          "untilX": 680
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 999,
-          "observeInvert": true
+          "untilX": 999
         }
       ],
-      "hellDesign": "踩后坍塌和移动平台组合，必须在落脚时迅速决策"
+      "hellDesign": "第一跳让桥远离，须在开关台原地跳一次再向前跳，使桥回位；两次独立按键边沿驱动换轨，不是时间坍塌。",
+      "events": [
+        {
+          "when": {
+            "groundId": "switch",
+            "inputPressed": "jump"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "bridge"
+              ],
+              "axis": "x",
+              "to": 720,
+              "speed": 700
+            },
+            {
+              "type": "toast",
+              "text": "跳跃会换轨！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "elapsed": 0.2,
+            "groundId": "switch",
+            "inputPressed": "jump"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "bridge"
+              ],
+              "axis": "x",
+              "to": 530,
+              "speed": 850
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "bridge",
+            "afterEvent": 1
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "1-6-5",

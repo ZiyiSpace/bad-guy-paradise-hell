@@ -202,3 +202,41 @@ for(const [id,sounds] of Object.entries(fxExpected)){
  }
 }
 console.log('Alpha.7: four rooms, 12 cue/route replays and idle/reset checks.');
+
+ // V4.2 P0: verify all four new mechanics, not merely reference path solvability.
+for(const id of ['1-2-2','1-3-2','1-6-2','1-6-4']){
+ const l=levels.find(l=>l.id===id),idx=l.route.flatMap((p,i)=>p.untilX!==undefined&&l.route[i+1]?.jump?[i]:[]);
+ const run=x=>({run:'right',dir:'right',untilX:x}),jump=()=>({run:'right',dir:'right',jump:true,untilGround:true});
+ for(const rate of [30,60,120]){
+  const win=replay(l,l.route,rate);assert.equal(win.status,'won');assert.ok(win.events.every(e=>e.fired));
+  const negatives=[[run(999)]];
+  if(id==='1-2-2'){
+   negatives.push([run(250),jump(),run(665),jump(),run(999)]);
+   assert.equal(win.jumpsRemaining,0);assert.equal(replay(l,negatives[1],rate).deathCause,'jumpBudget');
+  }else if(id==='1-3-2'){
+   negatives.push(l.route.filter((_,i)=>i!==3));
+   assert.ok(win.findById('crumb-1').falling);assert.ok(win.findById('crumb-2').solid);
+  }else if(id==='1-6-2'){
+   negatives.push([l.route[0],l.route[1],run(440),jump(),run(999)]);
+   assert.equal(win.findById('runner').x,520);
+  }else{
+   negatives.push(l.route.filter((_,i)=>i!==4));assert.equal(win.findById('bridge').x,530);
+  }
+  for(const r of negatives)assert.notEqual(replay(l,r,rate).status,'won',id+' negative '+rate);
+  const mutated=structuredClone(l);mutated.events[{'1-2-2':0,'1-3-2':1,'1-6-2':0,'1-6-4':1}[id]].actions=[];
+  assert.notEqual(replay(mutated,l.route,rate).status,'won',id+' deleted mechanic');
+  let n=0,total=0;function visit(i,r){if(i===idx.length){total++;if(replay(l,r,rate).status==='won')n++;return;}for(const d of [-10,0,10]){const c=structuredClone(r);c[idx[i]].untilX+=d;visit(i+1,c);}}visit(0,l.route);
+  assert.equal(n,total,id+' joint '+rate);console.log(id+' joint '+rate+' '+n+'/'+total);
+  win.reset();assert.ok(win.events.every(e=>!e.fired));
+  if(id==='1-2-2')assert.equal(win.jumpsRemaining,1);
+  if(id==='1-3-2')assert.equal(win.findById('crumb-2').alive,false);
+  if(id==='1-6-2')assert.equal(win.findById('runner').x,415);
+  if(id==='1-6-4')assert.equal(win.findById('bridge').x,530);
+ }
+ for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24]){
+  if(on>=period)continue;const rt=core.createRuntime(l);
+  for(let f=0;f<8*120&&rt.status==='playing';f++)rt.step(1/120,{right:true,jump:Math.floor(f/2)*2%period<on});
+  if(rt.status==='won')assert.ok(rt.events.every(e=>e.fired),id+' bypass '+period+'/'+on);
+ }
+}
+console.log('V4.2 P0 four-room route, resource/reset, mechanic counterfactual, joint and blind-pattern regression passed.');

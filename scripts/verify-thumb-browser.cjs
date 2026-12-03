@@ -115,7 +115,7 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
       return n;
     }
     const results=[];
-    for(const id of ['1-3-5','1-4-2','1-4-5','1-5-2','1-5-3','1-5-4','1-5-5','1-6-3','1-6-5']){
+    for(const id of ['1-2-2','1-3-2','1-3-5','1-4-2','1-4-5','1-5-2','1-5-3','1-5-4','1-5-5','1-6-2','1-6-3','1-6-4','1-6-5']){
       const l=__OOD__.levels.find(l=>l.id===id),rt=OODCore.createRuntime(l),captured=new Set();let phase=0,start=0,keys={};
       function capture(label){
         if(captured.has(label))return;captured.add(label);draw(rt);
@@ -135,11 +135,25 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         capture(label);
       }
       capture('initial');
+      if(id==='1-2-2'){
+        const n=diff(rt,{x:26,y:46,w:142,h:34},()=>{const saved=rt.jumpsRemaining;rt.jumpsRemaining=null;return ()=>{rt.jumpsRemaining=saved;};});
+        if(n<30)throw Error('jump budget indicator invisible');
+      }
       if(id==='1-4-2')fxPixel('key-engraving',{x:340,y:332,w:20,h:20},3);
       if(id==='1-6-3')fxPixel('lift-rails',{x:310,y:275,w:120,h:165},30);
       for(let f=0;f<8*120;f++){
         if(f%2===0){while(phase<l.route.length&&condition(rt,l.route[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<l.route.length?input(rt,l.route[phase],rt.time-start):{};}
         rt.step(1/120,keys);
+        if(id==='1-2-2'&&rt.jumpsRemaining===0&&!captured.has('jump-spent')){
+          const n=diff(rt,{x:130,y:49,w:30,h:30},()=>{rt.jumpsRemaining=1;return ()=>{rt.jumpsRemaining=0;};});
+          if(n<5)throw Error('jump budget not updated');
+          capture('jump-spent');
+        }
+        if(id==='1-3-2'&&rt.events[1].fired&&rt.findById('crumb-1').falling&&rt.findById('crumb-2').alive&&!captured.has('new-path'))platformPixel('crumb-2','new-path');
+        if(id==='1-6-2'&&rt.events[0].fired&&!rt.events[1].fired&&rt.findById('runner').x<390)capture('summoned');
+        if(id==='1-6-2'&&rt.events[2].fired&&!rt.door.locked&&rt.findById('runner').x>=518)capture('transport-arrived');
+        if(id==='1-6-4'&&rt.events[0].fired&&!rt.events[1].fired&&rt.findById('bridge').x>=710)capture('bridge-away');
+        if(id==='1-6-4'&&rt.events[1].fired&&rt.findById('bridge').x<=532)capture('bridge-returned');
         if(id==='1-3-5'&&rt.mechanismFX.impactAt!==undefined&&rt.time-rt.mechanismFX.impactAt>.04)fxPixel('gear-impact',{x:535,y:300,w:80,h:60},20);
         if(id==='1-3-5'&&rt.events[2].fired&&rt.findById('gate').y<=-98)capture('gate-open');
         if(id==='1-5-2'&&rt.mechanismFX.chargeAt!==undefined&&rt.player.groundId==='power')fxPixel('charged',{x:355,y:350,w:190,h:35},30);
@@ -165,14 +179,14 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         if(rt.status!=='playing')break;
       }
       if(rt.status!=='won')throw Error('bundled transition replay '+id+' '+rt.status);
-      if(captured.size!==({'1-3-5':3,'1-4-2':2,'1-4-5':4,'1-5-2':4,'1-5-5':3,'1-6-3':4,'1-6-5':3}[id]||2))throw Error('missing transition capture '+id);
+      if(captured.size!==({'1-3-5':3,'1-4-2':2,'1-4-5':4,'1-5-2':4,'1-5-5':3,'1-6-2':3,'1-6-3':4,'1-6-4':3,'1-6-5':3}[id]||2))throw Error('missing transition capture '+id);
     }
     return results;
   },{conditionSource,inputSource});
-  assert.equal(transitionEvidence.length,27);
+  assert.equal(transitionEvidence.length,37);
   for(const e of transitionEvidence)await fs.writeFile(path.join(out,e.room+'-'+e.label+'.png'),Buffer.from(e.image,'base64'));
   await fs.writeFile(path.join(out,'transition-checks.json'),JSON.stringify(transitionEvidence.map(({image,...e})=>e),null,2));
-  checks.push('exact hazard inventory, nine rooms with actual mechanism transitions and feedback and revealed bridge pixel check');
+  checks.push('exact hazard inventory, thirteen rooms with actual mechanism transitions and feedback and revealed bridge pixel check');
   for(const id of await page.evaluate(()=>__OOD__.levels.filter(l=>l.hellOriginal&&l.doorNo>=2).map(l=>l.id))){
     await page.evaluate(id=>__OOD__.startLevel(__OOD__.levels.findIndex(l=>l.id===id)),id);
     await page.waitForFunction(id=>__OOD__.runtime.level.id===id,id);

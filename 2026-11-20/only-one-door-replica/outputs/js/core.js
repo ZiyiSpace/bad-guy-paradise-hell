@@ -242,6 +242,8 @@
     this.gravityFlips = 0;
     this.physicsCycleIndex = null;
     this.airJumps = L.airJumps || 0;
+    // Opt-in resource: only an accepted jump consumes a charge. Reset per attempt.
+    this.jumpsRemaining = L.jumpBudget === undefined ? null : L.jumpBudget;
     this.airJumpsUsed = 0;
     this.playerOrbit = L.playerOrbit ? Object.assign({ active: false, angle: Math.PI, speed: 0 },
       L.playerOrbit) : null;
@@ -1921,6 +1923,10 @@
         !(jumpingWheel && jumpingWheel.supportRisingJump && jumpingWheel.dy >= 0);
       var airJump = !groundJump && (flightMode && flight.active || this.airJumpsUsed < this.airJumps);
       if (groundJump || airJump) {
+        if (this.jumpsRemaining !== null) {
+          if (this.jumpsRemaining <= 0) { this.die('jumpBudget'); return; }
+          this.jumpsRemaining--;
+        }
         if (airJump) {
           this.airJumpsUsed++;
           this.play('airjump');
