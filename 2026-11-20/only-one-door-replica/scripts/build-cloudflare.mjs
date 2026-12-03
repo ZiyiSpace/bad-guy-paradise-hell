@@ -82,7 +82,7 @@ for (const row of segments) {
   }
 }
 const manifest = {
-  version: 'v4.0.1-alpha.3-first-room-forgiveness', source, destination, bundleName, styleName,
+  version: 'v4.0.1-alpha.4-near-spike-timing', source, destination, bundleName, styleName,
   sourceFiles, segments, published, scriptOrder: scripts,
   unchangedSourceBytesInBundle: true, localLeaderboard: true,
   cloudLeaderboard: false, cloudProgress: false, fullFrameFidelityVerified: false, phoneVerified: false

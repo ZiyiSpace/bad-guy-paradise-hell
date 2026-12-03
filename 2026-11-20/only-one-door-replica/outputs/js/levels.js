@@ -7088,24 +7088,31 @@
               "ids": [
                 "second"
               ]
-            },
-            {
-              "type": "spikeUp",
-              "ids": [
-                "landing-bait"
-              ]
             }
           ]
         },
         {
           "when": {
-            "x": 650
+            "x": 718
           },
           "actions": [
             {
               "type": "spikeUp",
               "ids": [
                 "last"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 475
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "landing-bait"
               ]
             }
           ]
@@ -7264,7 +7271,7 @@
         },
         {
           "when": {
-            "x": 680
+            "x": 713
           },
           "actions": [
             {
@@ -7430,7 +7437,7 @@
         },
         {
           "when": {
-            "x": 700
+            "x": 735
           },
           "actions": [
             {
@@ -7766,7 +7773,7 @@
         },
         {
           "when": {
-            "x": 560
+            "x": 600
           },
           "actions": [
             {
@@ -7806,12 +7813,6 @@
               "ids": [
                 "out-spike"
               ]
-            },
-            {
-              "type": "spikeUp",
-              "ids": [
-                "return-spike"
-              ]
             }
           ]
         },
@@ -7830,6 +7831,20 @@
                 "outbound"
               ],
               "bottom": 360
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "xLt": 331
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "return-spike"
+              ]
             }
           ]
         }
@@ -7929,6 +7944,55 @@
   var applyOpenScenery = typeof module === 'object' && module.exports ?
     require('./open-scenery.js') : root.applyOpenScenery;
   applyOpenScenery(LEVELS);
+
+  // BEGIN HELL NEAR-SPIKE TIMING
+  // Keep distant floor ambushes hidden until a local approach. Do not change
+  // timed sequences, joint triggers, moving spikes, or scripted reversals.
+  // This is a data-only pass after stable entity IDs and room composition.
+  function retimeIndependentFloorAmbushes(lv) {
+    if (lv.hellOriginal || lv.gravity === -1 || lv.gravityAxis === 'x' ||
+        lv.jumpControlsSpikes || lv.spikeWave || lv.controlledDoor ||
+        (lv.players || []).length > 1) return;
+    var events=lv.events||[], spikes=lv.spikes||[], physics=lv.physics||{};
+    var speed=Math.max(physics.runSpeed||236, physics.airSpeed||0);
+    var playerW=physics.playerW||22;
+    // Allow the existing 15/s rise to become lethal before a runner has
+    // crossed the hazard. Higher-speed or wider-body rooms need more lead.
+    var lead=Math.max(20,Math.ceil(playerW/2+speed*.033));
+    var changes=[];
+    events.forEach(function(e,index){
+      var w=e.when||{},actions=e.actions||[];
+      if(Object.keys(w).length!==1||actions.length!==1)return;
+      var axis=typeof w.x==='number'?'x':typeof w.xLt==='number'?'xLt':null;
+      var act=actions[0];
+      if(!axis||act.type!=='spikeUp'||act.delay||!Array.isArray(act.ids)||act.ids.length!==1)return;
+      var spike=spikes.find(function(s){return s.id===act.ids[0];});
+      if(!spike||!spike.hidden||(spike.dir&&spike.dir!=='up')||spike.motion||spike.blink||
+         spike.enabled===false||spike.lethal===false||spike.visible===false)return;
+      // Only standalone ground traps: no trigger dependents or other commands
+      // referring to this entity (including switches, pickups, pads and portals).
+      if(events.some(function(other,j){return j!==index&&other.when&&other.when.afterEvent===index;}))return;
+      var idToken=JSON.stringify(spike.id);
+      var others=events.filter(function(_,j){return j!==index;}).concat(lv.sensors||[],lv.pickups||[],lv.pads||[],lv.portals||[],lv.autoActions||[]);
+      if(JSON.stringify(others).indexOf(idToken)!==-1)return;
+      var base=spike.y+(spike.h||26);
+      if(!(lv.platforms||[]).some(function(p){
+        return !p.motion&&!p.concealed&&p.kind!=='invisible'&&Math.abs(p.y-base)<=2&&
+          p.x<=spike.x+1&&p.x+p.w>=spike.x+spike.w-1;
+      }))return;
+      var old=w[axis], next=axis==='x'?spike.x-lead:spike.x+spike.w+lead;
+      var spawn=lv.spawn&&lv.spawn.x;
+      if(!Number.isFinite(spawn)|| (axis==='x'?spawn+playerW/2>=old:spawn+playerW/2<=old))return;
+      // Do not change the meaning of a trigger on the opposite side, or
+      // move a trigger earlier. Near-distance rules remain deterministic.
+      if(axis==='x'?next-old<5:old-next<5)return;
+      w[axis]=next;
+      changes.push({id:spike.id,event:index,axis:axis,old:old,next:next,lead:lead});
+    });
+    if(changes.length)lv.hellAmbushTiming=changes;
+  }
+  LEVELS.forEach(retimeIndependentFloorAmbushes);
+  // END HELL NEAR-SPIKE TIMING
 
   if (typeof module === 'object' && module.exports) {
     module.exports = LEVELS;
