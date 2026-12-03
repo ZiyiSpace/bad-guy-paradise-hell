@@ -9953,7 +9953,7 @@
         "airFriction": 10000
       },
       "spawn": {
-        "x": 100,
+        "x": 185,
         "y": 331
       },
       "door": {
@@ -9976,7 +9976,7 @@
       "pickups": [
         {
           "id": "real-key",
-          "x": 340,
+          "x": 80,
           "y": 332,
           "w": 20,
           "h": 20,
@@ -9991,17 +9991,17 @@
         },
         {
           "id": "fake-key",
-          "x": 610,
+          "x": 340,
           "y": 332,
           "w": 20,
           "h": 20,
           "drawRadius": 10,
-          "kind": "dot",
+          "kind": "key",
           "trap": true
         },
         {
           "id": "fake-air",
-          "x": 744,
+          "x": 735,
           "y": 260,
           "w": 20,
           "h": 20,
@@ -10013,7 +10013,7 @@
       "spikes": [
         {
           "id": "key-teeth",
-          "x": 405,
+          "x": 565,
           "y": 344,
           "w": 30,
           "h": 16,
@@ -10024,7 +10024,7 @@
         {
           "when": {
             "pickupsCollected": true,
-            "x": 385
+            "x": 545
           },
           "actions": [
             {
@@ -10038,9 +10038,14 @@
       ],
       "route": [
         {
+          "run": "left",
+          "dir": "left",
+          "untilX": 80
+        },
+        {
           "run": "right",
           "dir": "right",
-          "untilX": 362
+          "untilX": 280
         },
         {
           "run": "right",
@@ -10051,7 +10056,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 548
+          "untilX": 510
         },
         {
           "run": "right",
@@ -10065,7 +10070,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "真钥匙开门却激活旁边地刺，假钥匙与空中诱饵是陷阱"
+      "hellDesign": "出生点背后是真钥匙，门方向有外观相同的假钥匙；先折返取钥匙再避开假货和近身地刺"
     },
     {
       "id": "1-4-3",
@@ -11949,11 +11954,11 @@
       },
       "spawn": {
         "x": 100,
-        "y": 331
+        "y": 271
       },
       "door": {
         "x": 925,
-        "y": 234,
+        "y": 184,
         "w": 36,
         "h": 36
       },
@@ -11961,34 +11966,42 @@
         {
           "id": "start",
           "x": 0,
-          "y": 360,
+          "y": 300,
           "w": 235,
-          "h": 180,
+          "h": 240,
           "kind": "floor"
         },
         {
           "id": "lift",
-          "x": 330,
-          "y": 360,
-          "w": 110,
+          "x": 310,
+          "y": 300,
+          "w": 120,
           "h": 22,
           "kind": "ledge"
         },
         {
           "id": "upper",
-          "x": 500,
-          "y": 270,
-          "w": 145,
+          "x": 520,
+          "y": 420,
+          "w": 140,
           "h": 22,
           "kind": "ledge"
         },
         {
           "id": "end",
           "x": 730,
-          "y": 270,
+          "y": 220,
           "w": 230,
-          "h": 270,
+          "h": 320,
           "kind": "floor"
+        },
+        {
+          "id": "low-beam",
+          "x": 435,
+          "y": 0,
+          "w": 75,
+          "h": 320,
+          "kind": "ledge"
         }
       ],
       "events": [
@@ -12003,8 +12016,13 @@
                 "lift"
               ],
               "axis": "y",
-              "to": 270,
-              "speed": 150
+              "to": 420,
+              "speed": 180
+            },
+            {
+              "type": "toast",
+              "text": "电梯下行，请勿跳车",
+              "duration": 1.4
             }
           ]
         },
@@ -12016,11 +12034,11 @@
             {
               "type": "move",
               "ids": [
-                "lift"
+                "upper"
               ],
               "axis": "y",
-              "to": 360,
-              "speed": 250
+              "to": 220,
+              "speed": 180
             }
           ]
         }
@@ -12029,53 +12047,59 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 190,
-          "observeInvert": true
+          "untilX": 190
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
-          "for": 0.66
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 400,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilEntity": {
+            "id": "lift",
+            "axis": "y",
+            "compare": "gte",
+            "to": 418
+          }
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 608,
-          "observeInvert": true
+          "untilX": 410
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
+        },
+        {
+          "untilEntity": {
+            "id": "upper",
+            "axis": "y",
+            "compare": "lte",
+            "to": 222
+          }
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 999,
-          "observeInvert": true
+          "untilX": 615
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
         }
       ],
-      "hellDesign": "站上电梯才抬升，跳往上层，旧电梯下沉"
+      "hellDesign": "先乘下降电梯从低梁下通过，再乘上升电梯；两段提前跳车均有风险"
     },
     {
       "id": "1-6-4",
@@ -12253,7 +12277,7 @@
         "y": 331
       },
       "door": {
-        "x": 925,
+        "x": 920,
         "y": 324,
         "w": 36,
         "h": 36
@@ -12271,31 +12295,23 @@
           "id": "first",
           "x": 330,
           "y": 360,
-          "w": 100,
+          "w": 118,
           "h": 22,
           "kind": "ledge"
         },
         {
           "id": "second",
-          "x": 510,
+          "x": 690,
           "y": 360,
-          "w": 106,
-          "h": 22,
-          "kind": "ledge"
-        },
-        {
-          "id": "third",
-          "x": 695,
-          "y": 360,
-          "w": 100,
+          "w": 125,
           "h": 22,
           "kind": "ledge"
         },
         {
           "id": "end",
-          "x": 850,
+          "x": 880,
           "y": 360,
-          "w": 110,
+          "w": 80,
           "h": 180,
           "kind": "floor"
         }
@@ -12325,42 +12341,22 @@
             {
               "type": "move",
               "ids": [
-                "second"
+                "first"
               ],
               "axis": "x",
-              "to": 530,
-              "speed": 140
+              "to": 500,
+              "speed": 120
             },
             {
-              "type": "platformResize",
-              "ids": [
-                "second"
-              ],
-              "to": 88,
-              "centered": true,
-              "speed": 100
+              "type": "toast",
+              "text": "搭上搬家车！",
+              "duration": 1.1
             }
           ]
         },
         {
           "when": {
             "groundId": "second"
-          },
-          "actions": [
-            {
-              "type": "move",
-              "ids": [
-                "third"
-              ],
-              "axis": "x",
-              "to": 710,
-              "speed": 110
-            }
-          ]
-        },
-        {
-          "when": {
-            "groundId": "third"
           },
           "actions": [
             {
@@ -12384,63 +12380,51 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 200,
-          "observeInvert": true
+          "untilX": 200
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
+        },
+        {
+          "untilEntity": {
+            "id": "first",
+            "axis": "x",
+            "compare": "gte",
+            "to": 498
+          }
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 390,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 585,
-          "observeInvert": true
+          "untilX": 550
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 776,
-          "observeInvert": true
+          "untilX": 740
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 999,
-          "observeInvert": true
+          "untilX": 999
         }
       ],
-      "hellDesign": "每次落脚重排下一块平台，末尾撤走回程路线"
+      "hellDesign": "落脚触发横向摆渡，必须利用平台位移跨越超远间隔；抵达对岸后摆渡平台撤回"
     }
   ];
   hellAlphaFifthSixthDoors.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
