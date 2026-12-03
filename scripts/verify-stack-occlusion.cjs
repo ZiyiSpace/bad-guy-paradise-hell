@@ -1,11 +1,12 @@
 'use strict';
 const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('node:path');
 const base=path.join(__dirname,'../2026-11-20/only-one-door-replica/outputs/js/');
-const levels=require(path.join(base,'levels.js')),core=require(path.join(base,'core.js'));
+const core=require(path.join(base,'core.js'));
 const condition=require('../2026-11-20/only-one-door-replica/tests/route-condition.js'),input=require('../2026-11-20/only-one-door-replica/tests/route-input.js');
 const source=fs.readFileSync(path.join(base,'render.js'),'utf8').split('  // BEGIN STACK OCCLUSION\n')[1].split('  // END STACK OCCLUSION')[0];
 const f=Function(source+'\nreturn {pieces:stackVisiblePieces,banks:stackBanks,draw:drawStackPlatform};')();
-const lv=levels.find(l=>l.id==='1-6-3'),rt=core.createRuntime(lv);
+// Frozen baseline sample: independent of the live Hell room at this ID.
+const lv=require('./fixtures/legacy-stack-room.json'),rt=core.createRuntime(lv);
 let phase=0,started=0,hidden=0,partial=0,full=0;
 const overlap=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
 function check(){
@@ -28,4 +29,4 @@ for(let i=0;i<(lv.routeTimeout||24)*120;i++){
  if(rt.status!=='playing')break;
 }
 assert.equal(rt.status,'won');assert.ok(hidden&&partial&&full);
-console.log('1-6-3 route won in '+rt.time.toFixed(3)+'s; covered/partial/exposed: '+[hidden,partial,full].join('/'));
+console.log('Legacy stack fixture route won in '+rt.time.toFixed(3)+'s; covered/partial/exposed: '+[hidden,partial,full].join('/'));

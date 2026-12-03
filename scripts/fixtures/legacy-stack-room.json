@@ -1,0 +1,436 @@
+{
+  "id": "1-6-3",
+  "chapter": 1,
+  "doorNo": 6,
+  "stage": 3,
+  "name": "左右叠台，末层下沉",
+  "theme": "poki-reference",
+  "doorRequiresGround": true,
+  "retryOnInput": true,
+  "reference": {
+    "url": "https://poki.com/zh/g/level-devil",
+    "build": "1cadebb3-d6cc-49ba-872b-a78291c7b895",
+    "observedAt": "2026-11-24",
+    "geometry": "screen-measured",
+    "timing": "reconstructed",
+    "mechanicVerified": true,
+    "originalSolutionVerified": true
+  },
+  "physics": {
+    "playerW": 12,
+    "playerH": 29,
+    "runSpeed": 400,
+    "jumpSpeed": 565,
+    "gravity": 3200,
+    "maxFall": 1900,
+    "acceleration": 10000,
+    "friction": 10000
+  },
+  "spawn": {
+    "x": 223,
+    "y": 223
+  },
+  "door": {
+    "x": 714,
+    "y": 216,
+    "w": 36,
+    "h": 36
+  },
+  "platforms": [
+    {
+      "id": "room-left",
+      "x": 0,
+      "y": 0,
+      "w": 174,
+      "h": 540
+    },
+    {
+      "id": "room-right",
+      "x": 786,
+      "y": 0,
+      "w": 174,
+      "h": 540
+    },
+    {
+      "x": 174,
+      "y": 252,
+      "w": 180,
+      "h": 288,
+      "kind": "floor",
+      "id": "p4"
+    },
+    {
+      "x": 606,
+      "y": 252,
+      "w": 180,
+      "h": 288,
+      "kind": "floor",
+      "id": "p5"
+    },
+    {
+      "id": "stack-base",
+      "x": 426,
+      "y": 432,
+      "w": 108,
+      "h": 36,
+      "kind": "bridge"
+    },
+    {
+      "id": "stack-1",
+      "x": 606,
+      "y": 396,
+      "w": 108,
+      "h": 36,
+      "kind": "bridge",
+      "solid": false,
+      "alive": false
+    },
+    {
+      "id": "stack-2",
+      "x": 246,
+      "y": 360,
+      "w": 108,
+      "h": 36,
+      "kind": "bridge",
+      "solid": false,
+      "alive": false
+    },
+    {
+      "id": "stack-3",
+      "x": 606,
+      "y": 324,
+      "w": 108,
+      "h": 36,
+      "kind": "bridge",
+      "solid": false,
+      "alive": false
+    },
+    {
+      "id": "stack-4",
+      "x": 246,
+      "y": 288,
+      "w": 108,
+      "h": 36,
+      "kind": "bridge",
+      "solid": false,
+      "alive": false
+    },
+    {
+      "id": "stack-5",
+      "x": 606,
+      "y": 252,
+      "w": 108,
+      "h": 36,
+      "kind": "bridge",
+      "solid": false,
+      "alive": false
+    }
+  ],
+  "events": [
+    {
+      "when": {
+        "groundId": "stack-base"
+      },
+      "actions": [
+        {
+          "type": "show",
+          "ids": [
+            "stack-1"
+          ]
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-1"
+          ],
+          "to": 426,
+          "speed": 300,
+          "delay": 0.6
+        }
+      ]
+    },
+    {
+      "when": {
+        "afterEvent": 0,
+        "entityAt": {
+          "id": "stack-1",
+          "to": 426
+        },
+        "elapsed": 0.9
+      },
+      "actions": [
+        {
+          "type": "show",
+          "ids": [
+            "stack-2"
+          ]
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-2"
+          ],
+          "to": 426,
+          "speed": 300,
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "when": {
+        "afterEvent": 1,
+        "entityAt": {
+          "id": "stack-2",
+          "to": 426
+        },
+        "elapsed": 0.9
+      },
+      "actions": [
+        {
+          "type": "show",
+          "ids": [
+            "stack-3"
+          ]
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-3"
+          ],
+          "to": 426,
+          "speed": 300,
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "when": {
+        "afterEvent": 2,
+        "entityAt": {
+          "id": "stack-3",
+          "to": 426
+        },
+        "elapsed": 0.9
+      },
+      "actions": [
+        {
+          "type": "show",
+          "ids": [
+            "stack-4"
+          ]
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-4"
+          ],
+          "to": 426,
+          "speed": 300,
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "when": {
+        "afterEvent": 3,
+        "entityAt": {
+          "id": "stack-4",
+          "to": 426
+        },
+        "elapsed": 0.9
+      },
+      "actions": [
+        {
+          "type": "show",
+          "ids": [
+            "stack-5"
+          ]
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-5"
+          ],
+          "to": 426,
+          "speed": 300,
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "when": {
+        "afterEvent": 4,
+        "entityAt": {
+          "id": "stack-5",
+          "to": 426
+        }
+      },
+      "actions": [
+        {
+          "type": "move",
+          "ids": [
+            "stack-base"
+          ],
+          "axis": "y",
+          "to": 880,
+          "speed": 180
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-1"
+          ],
+          "axis": "y",
+          "to": 844,
+          "speed": 180
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-2"
+          ],
+          "axis": "y",
+          "to": 808,
+          "speed": 180
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-3"
+          ],
+          "axis": "y",
+          "to": 772,
+          "speed": 180
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-4"
+          ],
+          "axis": "y",
+          "to": 736,
+          "speed": 180
+        },
+        {
+          "type": "move",
+          "ids": [
+            "stack-5"
+          ],
+          "axis": "y",
+          "to": 700,
+          "speed": 180
+        }
+      ]
+    }
+  ],
+  "route": [
+    {
+      "run": "right",
+      "untilX": 328
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "untilX": 466
+    },
+    {
+      "untilGroundId": "stack-base"
+    },
+    {
+      "untilEntity": {
+        "id": "stack-1",
+        "axis": "x",
+        "to": 528,
+        "compare": "lte"
+      }
+    },
+    {
+      "jump": true,
+      "for": 0.31
+    },
+    {
+      "untilGroundId": "stack-1"
+    },
+    {
+      "untilEntity": {
+        "id": "stack-2",
+        "axis": "x",
+        "to": 324,
+        "compare": "gte"
+      }
+    },
+    {
+      "jump": true,
+      "for": 0.31
+    },
+    {
+      "untilGroundId": "stack-2"
+    },
+    {
+      "untilEntity": {
+        "id": "stack-3",
+        "axis": "x",
+        "to": 528,
+        "compare": "lte"
+      }
+    },
+    {
+      "jump": true,
+      "for": 0.31
+    },
+    {
+      "untilGroundId": "stack-3"
+    },
+    {
+      "untilEntity": {
+        "id": "stack-4",
+        "axis": "x",
+        "to": 324,
+        "compare": "gte"
+      }
+    },
+    {
+      "jump": true,
+      "for": 0.31
+    },
+    {
+      "untilGroundId": "stack-4"
+    },
+    {
+      "untilEntity": {
+        "id": "stack-5",
+        "axis": "x",
+        "to": 528,
+        "compare": "lte"
+      }
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "untilX": 520
+    },
+    {
+      "untilGroundId": "stack-5"
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "for": 0.35
+    },
+    {
+      "run": "right",
+      "untilX": 999
+    }
+  ],
+  "routeTimeout": 24,
+  "openScenery": {
+    "version": 2,
+    "removed": [
+      "room-ceiling"
+    ],
+    "edgeFloors": [],
+    "beams": {},
+    "ceilings": {},
+    "topStart": null
+  }
+}
