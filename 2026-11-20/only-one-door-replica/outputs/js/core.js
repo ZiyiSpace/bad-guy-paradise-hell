@@ -230,6 +230,8 @@
     this.pending = [];
     this.particles = [];
     this.sfx = [];
+    // Presentation-only state; reset along with the room, never used by collisions.
+    this.mechanismFX = L.hellOriginal && ['1-3-5','1-4-2','1-5-2','1-6-3'].indexOf(L.id) >= 0 ? {} : null;
     this.toast = null;
     this.shakePower = 0;
     this.shakeTime = 0;
@@ -1232,7 +1234,10 @@
       return;
     }
     if (!this.controlledDoor) {
+      var fxGround = this.mechanismFX && this.player.groundId;
+      var fxPlaying = this.mechanismFX && this.status === 'playing';
       this.stepActor(dt, input);
+      if (fxPlaying && this.status === 'playing') this.stepMechanismFX(fxGround);
       this.updateCamera(dt);
       return;
     }
@@ -1243,6 +1248,32 @@
       this.player = this.stationaryPlayer;
     }
     this.updateCamera(dt);
+  };
+
+  // Cue only committed gameplay transitions, once per actual action.
+  Runtime.prototype.stepMechanismFX = function (previousGround) {
+    var f = this.mechanismFX, p = this.player, id = this.level.id, self = this;
+    function cue(key, sound) {
+      if (f[key] !== undefined) return;
+      f[key] = self.time; self.play(sound);
+    }
+    if (id === '1-3-5' && this.events[2].fired && !this.findById('chase').alive && !this.door.locked) {
+      cue('impactAt','clockImpact');
+    }
+    if (id === '1-5-2') {
+      if (this.physics.jumpSpeed === 1450) cue('chargeAt','clockCharge');
+      if (previousGround === 'power' && !p.onGround && p.vy < -1000 && this.physics.jumpSpeed === 1450) {
+        f.launchAt = this.time; f.launchX = p.x + p.w/2; f.launchY = 360; this.play('clockLaunch');
+      }
+      if (p.onGround && p.groundId === 'end' && f.launchAt !== undefined) cue('landAt','clockLand');
+    }
+    if (id === '1-6-3') {
+      [['lift',420,0],['upper',220,1]].forEach(function(spec) {
+        var lift = self.findById(spec[0]);
+        if (self.events[spec[2]].fired && lift.motion && lift.motion.active) cue(spec[0]+'StartAt','liftStart');
+        if (f[spec[0]+'StartAt'] !== undefined && Math.abs(lift.y-spec[1]) < .01) cue(spec[0]+'ArriveAt','liftArrive');
+      });
+    }
   };
 
   Runtime.prototype.stepPlayers = function (dt, input) {

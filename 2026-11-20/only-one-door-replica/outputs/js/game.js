@@ -467,6 +467,19 @@
           tone(320, 0.42, 'sawtooth', 0.09, 70);
           noise(0.3, 0.1, 500);
           break;
+        // Original synthesized mechanical cues; share existing mute/rate-limit path.
+        case 'clockImpact':
+          noise(.18,.23,1700); tone(122,.21,'triangle',.18,54); tone(690,.13,'sine',.08,300,.018); break;
+        case 'clockCharge':
+          [330,440,587].forEach(function(f,i){tone(f,.07,'triangle',.10,null,i*.035);}); break;
+        case 'clockLaunch':
+          tone(180,.23,'triangle',.19,1080); noise(.10,.09,1900); break;
+        case 'clockLand':
+          noise(.09,.15,1000); tone(135,.12,'triangle',.15,60); break;
+        case 'liftStart':
+          tone(165,.20,'triangle',.09,245); noise(.15,.07,650); break;
+        case 'liftArrive':
+          tone(180,.08,'triangle',.10,92); tone(784,.13,'sine',.09,null,.035); break;
         case 'resize':
           tone(520, 0.12, 'square', 0.08, 280);
           break;

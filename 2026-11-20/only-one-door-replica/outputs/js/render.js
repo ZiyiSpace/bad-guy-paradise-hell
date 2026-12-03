@@ -955,6 +955,104 @@
     }
   }
 
+  // Lightweight, deterministic, room-local feedback; no extra textures or render buffers.
+  function drawMechanismFX(ctx,rt,back) {
+    var f=rt.mechanismFX, id=rt.level.id;
+    if(!f)return;
+    var age=function(k){return f[k]===undefined?Infinity:Math.max(0,rt.time-f[k]);};
+    function line(x,y,xx,yy,color,width){
+      ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(xx,yy);ctx.stroke();
+    }
+    function ring(x,y,r,color,width){
+      ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.stroke();
+    }
+    function spark(x,y,elapsed,life,n){
+      if(elapsed>=life)return;
+      ctx.save();ctx.globalAlpha=1-elapsed/life;
+      for(var j=0;j<n;j++){var a=j*2.39996,v=38+(j%4)*26,xx=x+Math.cos(a)*v*elapsed,yy=y+Math.sin(a)*v*elapsed+110*elapsed*elapsed;
+        line(xx,yy,xx+Math.cos(a)*9,yy+Math.sin(a)*9,j%3?'#ffe3a1':'#dc8d49',2);}
+      ctx.restore();
+    }
+    ctx.save();
+    if(id==='1-3-5'){
+      var gate=rt.findById('gate'), a=age('impactAt');
+      if(back){
+        // Rails are thin inset machinery, not fake solid platforms.
+        for(var x of [gate.x-8,gate.x+gate.w+8]){
+          line(x,35,x,359,'#384258',5);line(x,35,x,359,'#b09060',1.5);
+          for(var y=55;y<355;y+=44){ctx.fillStyle='#bd9561';ctx.fillRect(x-2,y,4,4);}
+        }
+      }else{
+        // Gate panel follows actual collider; impact remains at the contact point.
+        var gy=Math.max(0,gate.y),bottom=Math.min(360,gate.y+gate.h);
+        if(bottom>gy+8){
+          ctx.fillStyle='#453a35';ctx.fillRect(gate.x+5,gy+5,gate.w-10,bottom-gy-10);
+          for(var yy=gy+14;yy<bottom-6;yy+=22){line(gate.x+8,yy,gate.x+gate.w-8,yy,'#a77e49',2);}
+          line(gate.x+gate.w/2,gy+8,gate.x+gate.w/2,bottom-8,'#e7bb76',2);
+        }
+        if(a<.38){
+          ctx.globalAlpha=1-a/.38;ring(570,335,15+a*95,'#ffda90',3);ctx.globalAlpha=1;
+          spark(570,335,a,.38,12);
+        }
+      }
+    }else if(id==='1-4-2'&&!back){
+      // Same golden key silhouette; a small engraved second tooth is a fair tell.
+      var key=rt.findById('fake-key');
+      if(!key.used&&!key.hidden){
+        line(key.x+10,key.y+13,key.x+13,key.y+10,'#9b5446',1.7);
+        line(key.x+12,key.y+15,key.x+15,key.y+12,'#9b5446',1.2);
+      }
+    }else if(id==='1-5-2'){
+      var power=rt.findById('power'),charge=age('chargeAt'),launch=age('launchAt'),land=age('landAt');
+      if(back){
+        ctx.strokeStyle='#846748';ctx.lineWidth=2;
+        for(var px=power.x+16;px<power.x+power.w;px+=28){
+          ctx.beginPath();ctx.moveTo(px-7,power.y+22);ctx.lineTo(px+6,power.y+37);ctx.lineTo(px-7,power.y+50);ctx.stroke();
+        }
+      }else{
+        var charged=rt.physics.jumpSpeed===1450;
+        ctx.fillStyle='#463b3a';ctx.fillRect(power.x+8,power.y+5,power.w-16,9);
+        for(var j=0;j<7;j++){
+          ctx.fillStyle=charged?'#f3cd7c':'#86704e';
+          ctx.fillRect(power.x+13+j*24,power.y+7,18,5);
+        }
+        if(charge<.28){ctx.globalAlpha=1-charge/.28;ring(power.x+power.w/2,power.y-4,12+charge*70,'#ffdf9e',2);ctx.globalAlpha=1;}
+        if(launch<.52&&!rt.player.onGround){
+          var p=rt.player,cx=p.x+p.w/2,cy=p.y+p.h/2;
+          for(var j=1;j<=5;j++){
+            var fade=(1-j/6)*Math.max(0,1-launch/.52);
+            ctx.globalAlpha=fade*.6;
+            line(cx-p.vx*.014*j,cy+p.h/2,cx-p.vx*.014*j-5,cy+p.h/2+12+j*3,'#ffda8c',3);
+          }
+          ctx.globalAlpha=1;spark(f.launchX,f.launchY,launch,.32,9);
+        }
+        if(land<.25)spark(rt.player.x+rt.player.w/2,360,land,.25,8);
+      }
+    }else if(id==='1-6-3'){
+      for(var spec of [['lift',300,420],['upper',420,220]]){
+        var lift=rt.findById(spec[0]),lo=Math.min(spec[1],spec[2]),hi=Math.max(spec[1],spec[2]),cx=lift.x+lift.w/2;
+        if(back){
+          for(var rail of [lift.x+13,lift.x+lift.w-13]){
+            line(rail,lo-24,rail,hi+22,'#39445b',7);line(rail,lo-24,rail,hi+22,'#b39262',1.5);
+            for(var ry=lo-18;ry<hi+18;ry+=24){ctx.fillStyle='#8f7756';ctx.fillRect(rail-4,ry,8,2);}
+          }
+          for(var stop of [lo,hi]){ctx.fillStyle='#98774d';ctx.fillRect(lift.x+4,stop+20,lift.w-8,3);}
+        }else{
+          var arrived=age(spec[0]+'ArriveAt'),moving=lift.motion&&lift.motion.active;
+          ctx.fillStyle='#493e39';ctx.fillRect(lift.x+4,lift.y+5,lift.w-8,12);
+          ctx.fillStyle=moving?'#e9b864':arrived<Infinity?'#b6d7a7':'#9e875d';
+          ctx.fillRect(lift.x+9,lift.y+8,6,6);ctx.fillRect(lift.x+lift.w-15,lift.y+8,6,6);
+          if(moving){
+            var sign=spec[2]>spec[1]?1:-1,ay=lift.y-13;
+            line(cx-7,ay-sign*4,cx,ay+sign*4,'#ffe4aa',2.5);line(cx,ay+sign*4,cx+7,ay-sign*4,'#ffe4aa',2.5);
+          }
+          if(arrived<.22){ctx.globalAlpha=1-arrived/.22;ring(cx,lift.y+11,9+arrived*75,'#d8ecc1',2);ctx.globalAlpha=1;}
+        }
+      }
+    }
+    ctx.restore();
+  }
+
   function draw(ctx, rt, t, opts) {
     opts = opts || {};
     if (ART) ART.scene(ctx, rt.level, ctx.getTransform());
@@ -979,6 +1077,7 @@
       root.OODClockwork.background(ctx, rt, t);
       if (rt.level.horizontalScroll) ctx.translate(-Math.round(rt.cameraOffsetX / 3) * 3, 0);
       if (rt.level.verticalScroll) ctx.translate(0, Math.round(rt.cameraOffsetY / 3) * 3);
+      drawMechanismFX(ctx,rt,true);
       if (rt.level.mainlineEnding) endingLandscape(ctx,rt.time);
       if (rt.level.secondFinaleEnding) secondFinaleLandscape(ctx,rt);
       ctx.fillStyle = referenceColors.solid;
@@ -1580,6 +1679,7 @@
         ctx.restore();
       }
       }
+      drawMechanismFX(ctx,rt,false);
       // Contextual controls, drawn only after the corresponding mechanism becomes relevant.
       if (rt.status === 'playing' && ['1-4-5','1-5-5','1-6-5'].indexOf(rt.level.id) >= 0) {
         var cue = null, cueX = 0, cueY = 0;

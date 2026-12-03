@@ -187,3 +187,18 @@ for(const id of ['1-4-5','1-5-5','1-6-5']){
  }
  console.log(id+' Alpha.6: '+count+' blind patterns, legal accidental successes '+JSON.stringify(successes));
 }
+
+ // Alpha.7 presentation cues are edge-triggered and reset; no gameplay changes.
+const fxExpected={"1-3-5":["clockImpact"],"1-4-2":[],"1-5-2":["clockCharge","clockLaunch","clockLand"],"1-6-3":["liftStart","liftArrive","liftStart","liftArrive"]};
+for(const [id,sounds] of Object.entries(fxExpected)){
+ const l=levels.find(l=>l.id===id);
+ for(const rate of [30,60,120]){
+  const rt=replay(l,l.route,rate);
+  assert.equal(rt.status,'won');assert.deepEqual(rt.sfx.filter(s=>/^clock|^lift/.test(s)),sounds,id+' cue order/count '+rate);
+  assert.ok(rt.mechanismFX);
+  rt.reset();assert.deepEqual(rt.mechanismFX,{});assert.deepEqual(rt.sfx,[]);
+  const idle=core.createRuntime(l);for(let i=0;i<120;i++)idle.step(1/120,{});
+  assert.deepEqual(idle.sfx.filter(s=>/^clock|^lift/.test(s)),[],id+' idle audio');
+ }
+}
+console.log('Alpha.7: four rooms, 12 cue/route replays and idle/reset checks.');
