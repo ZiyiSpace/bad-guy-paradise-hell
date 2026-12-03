@@ -134,7 +134,8 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         if(id==='1-3-5'&&rt.events[2].fired&&rt.findById('gate').y<=-98)capture('gate-open');
         if(id==='1-4-5'&&rt.events[2].fired&&rt.findById('vault').y<=-98)capture('vault-open');
         if(id==='1-5-2'&&rt.physics.jumpSpeed===1450&&rt.player.y<170)capture('super-jump');
-        if(id==='1-5-4'&&rt.events[1].fired&&!captured.has('bridge-revealed'))platformPixel('bridge','bridge-revealed');
+        // Events queue actions; observe the committed bridge state on the next tick.
+        if(id==='1-5-4'&&rt.events[1].fired&&rt.findById('bridge').alive&&rt.findById('bridge').solid&&!rt.findById('bridge').concealed&&!rt.door.locked&&!captured.has('bridge-revealed'))platformPixel('bridge','bridge-revealed');
         if(id==='1-5-5'&&rt.gravityDir===-1&&rt.player.groundId==='ceiling')capture('inverted');
         if(rt.status!=='playing')break;
       }
