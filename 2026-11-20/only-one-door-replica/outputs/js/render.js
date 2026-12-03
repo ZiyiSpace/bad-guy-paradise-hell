@@ -1580,6 +1580,21 @@
         ctx.restore();
       }
       }
+      // Room-local feedback: progress is derived from the actual neutral-input timer.
+      if (rt.level.id === '1-5-3' && rt.status === 'playing' && rt.events[0].fired && !rt.events[1].fired) {
+        var neutralEvent = rt.events[1];
+        var progress = neutralEvent.idleSince === undefined ? 0 : Math.max(0, Math.min(1, (rt.time - neutralEvent.idleSince) / neutralEvent.when.idleFor));
+        ctx.save();
+        ctx.fillStyle = 'rgba(15,22,35,0.92)';
+        ctx.fillRect(224, 259, 136, 49);
+        ctx.strokeStyle = '#c49b62'; ctx.lineWidth = 1.5;
+        ctx.strokeRect(224.5, 259.5, 135, 48);
+        ctx.font = '600 17px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillStyle = '#ffe5b3'; ctx.fillText('松开按键', 292, 276);
+        ctx.fillStyle = '#4a5060'; ctx.fillRect(236, 291, 112, 8);
+        ctx.fillStyle = '#e7bc73'; ctx.fillRect(236, 291, 112 * progress, 8);
+        ctx.restore();
+      }
       drawParticles(ctx, rt.particles);
       if (root.OODHD && !rt.level.mainlineEnding && !rt.level.secondFinaleEnding) {
         root.OODHD.deathFeedback(ctx,rt,{left:rt.level.horizontalScroll?Math.round(rt.cameraOffsetX/3)*3:0,

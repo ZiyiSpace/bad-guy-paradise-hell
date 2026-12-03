@@ -138,3 +138,26 @@ for(const id of ['1-4-5','1-5-5']){
  assert.ok(Math.min(...windows)>=(coins?10:18),id+' pilot04 tolerance '+windows);console.log(id+' pilot04 windows '+windows.join('/'));
 }
 console.log('V4.1 pilot 04: six winning replays, 18 negative probes, four tolerance scans.');
+
+ // Alpha.5: jointly perturb all fixed jump/collection thresholds, not only one at a time.
+const jointThresholds={"1-1-2":[24,27,27],"1-1-4":[24,27,27],"1-2-3":[27,27,27],"1-3-5":[3,3,3],"1-4-2":[9,9,9],"1-4-5":[9,9,9],"1-5-2":[9,9,9],"1-5-3":[3,3,3],"1-5-4":[81,81,81],"1-5-5":[9,9,9],"1-6-3":[27,27,27],"1-6-5":[24,24,27]};
+for(const [id,minimums] of Object.entries(jointThresholds)){
+ const l=levels.find(l=>l.id===id),idx=l.route.flatMap((p,i)=>p.untilX!==undefined&&l.route[i+1]?.jump?[i]:[]);
+ if(id==='1-4-5')idx.push(2);
+ const outcomes=[];
+ for(const [j,rate] of [30,60,120].entries()){
+  let n=0,total=0;
+  function visit(k,r){
+   if(k===idx.length){total++;if(replay(l,r,rate).status==='won')n++;return;}
+   for(const d of [-10,0,10]){const t=structuredClone(r);t[idx[k]].untilX+=d;visit(k+1,t);}
+  }
+  visit(0,l.route);assert.ok(n>=minimums[j],id+' joint '+rate+' '+n+'/'+total);
+  outcomes.push(rate+':'+n+'/'+total);
+ }
+ console.log(id+' joint thresholds '+outcomes.join(' '));
+}
+for(const rate of [30,60,120]){
+ const wall=[{run:'right',for:1.2},gate.route[1],...gate.route.slice(2)];
+ const rt=replay(gate,wall,rate);assert.equal(rt.status,'won','release at shutter '+rate);assert.ok(rt.events[1].fired);
+}
+console.log('Alpha.5 joint threshold regression and release-at-wall recovery passed.');
