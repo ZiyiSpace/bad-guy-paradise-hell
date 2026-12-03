@@ -48,8 +48,9 @@ const pilot02Cases=[
  ],positive:rt=>{assert.equal(rt.findById('lift').y,420);assert.equal(rt.findById('upper').y,220);}},
  {id:'1-6-5',min:15,negative:l=>[
   {route:[pilot02Run(999)],cause:'fall'},
-  {route:l.route.filter((_,i)=>i!==2),cause:'fall'}
- ],positive:rt=>{assert.ok(rt.findById('first').x<498,'ferry retreats after landing');}}
+  {route:[...l.route.slice(0,2),{run:'right',untilX:530},{run:'right',jump:true,untilGround:true},{run:'right',untilX:999}],cause:'fall'},
+  {route:[...l.route.slice(0,3),{run:'right',untilX:590},{run:'right',jump:true,untilGround:true},{run:'right',untilX:999}],cause:'fall'}
+ ],positive:rt=>{assert.ok(rt.findById('first').x<458,'ferry retreats after landing');assert.equal(rt.findById('second').x,655);}}
 ];
 for(const c of pilot02Cases){
  const l=levels.find(l=>l.id===c.id),windows=[];
@@ -126,24 +127,25 @@ for(const id of ['1-4-5','1-5-5']){
  for(const rate of [30,60,120]){
   const win=replay(l,l.route,rate);assert.equal(win.status,'won');assert.ok(win.events.every(e=>e.fired));assert.equal(win.door.locked,false);assert.equal(win.gravityDir,1);
   if(coins){assert.ok(win.pickups.find(p=>p.id==='first').used);assert.ok(win.pickups.find(p=>p.id==='last').used);assert.ok(!win.pickups.find(p=>p.id==='bait').used);assert.equal(win.findById('vault').y,-100);}
-  const negatives=coins?[[{run:'right',untilX:999}],l.route.filter((_,i)=>i!==4),l.route.filter((_,i)=>i!==1)]:[[{run:'right',untilX:999}],l.route.filter((_,i)=>i!==3)];
+  const negatives=coins?[[{run:'right',untilX:999}],l.route.filter((_,i)=>i!==5),l.route.filter((_,i)=>i!==1),l.route.filter((_,i)=>i!==3)]:[[{run:'right',untilX:999}],l.route.filter((_,i)=>i!==3),l.route.filter((_,i)=>i!==5)];
   if(!coins){const noGravity=structuredClone(l);noGravity.events[0].actions=[];const bad=replay(noGravity,l.route,rate);assert.equal(bad.deathCause,'fall');assert.equal(bad.door.locked,true);}
   for(const route of negatives){const bad=replay(l,route,rate);assert.notEqual(bad.status,'won');assert.equal(bad.door.locked,true);}
   const fresh=core.createRuntime(l);assert.ok(fresh.events.every(e=>!e.fired));assert.equal(fresh.gravityDir,1);assert.equal(fresh.door.locked,true);
  }
- const windows=[];for(const i of coins?[0,2]:[2,7]){
+ const windows=[];for(const i of coins?[0,2,3]:[2,4,9]){
   let n=0;for(let d=-60;d<=60;d+=5){const r=structuredClone(l.route);r[i].untilX+=d;if(replay(l,r).status==='won')n++;}
   windows.push(n);
  }
- assert.ok(Math.min(...windows)>=(coins?10:18),id+' pilot04 tolerance '+windows);console.log(id+' pilot04 windows '+windows.join('/'));
+ // Two bounded flip trigger regions replace ordinary jump thresholds.
+ assert.ok(windows.every((n,i)=>n>=(coins?[18,18,10]:[13,10,19])[i]),id+' revised mechanism tolerance '+windows);console.log(id+' pilot04 windows '+windows.join('/'));
 }
 console.log('V4.1 pilot 04: six winning replays, 18 negative probes, four tolerance scans.');
 
  // Alpha.5: jointly perturb all fixed jump/collection thresholds, not only one at a time.
-const jointThresholds={"1-1-2":[24,27,27],"1-1-4":[24,27,27],"1-2-3":[27,27,27],"1-3-5":[3,3,3],"1-4-2":[9,9,9],"1-4-5":[9,9,9],"1-5-2":[9,9,9],"1-5-3":[3,3,3],"1-5-4":[81,81,81],"1-5-5":[9,9,9],"1-6-3":[27,27,27],"1-6-5":[24,24,27]};
+const jointThresholds={"1-1-2":[24,27,27],"1-1-4":[24,27,27],"1-2-3":[27,27,27],"1-3-5":[3,3,3],"1-4-2":[9,9,9],"1-4-5":[27,27,27],"1-5-2":[9,9,9],"1-5-3":[3,3,3],"1-5-4":[81,81,81],"1-5-5":[27,27,27],"1-6-3":[27,27,27],"1-6-5":[27,27,27]};
 for(const [id,minimums] of Object.entries(jointThresholds)){
  const l=levels.find(l=>l.id===id),idx=l.route.flatMap((p,i)=>p.untilX!==undefined&&l.route[i+1]?.jump?[i]:[]);
- if(id==='1-4-5')idx.push(2);
+ if(id==='1-4-5')idx.push(2,3);
  const outcomes=[];
  for(const [j,rate] of [30,60,120].entries()){
   let n=0,total=0;
@@ -161,3 +163,27 @@ for(const rate of [30,60,120]){
  const rt=replay(gate,wall,rate);assert.equal(rt.status,'won','release at shutter '+rate);assert.ok(rt.events[1].fired);
 }
 console.log('Alpha.5 joint threshold regression and release-at-wall recovery passed.');
+
+ // Alpha.6: check actual state transitions, not adherence to one reference route.
+for(const id of ['1-4-5','1-5-5','1-6-5']){
+ const l=levels.find(l=>l.id===id),coin=id==='1-4-5',gravity=id==='1-5-5';
+ for(const rate of [30,60,120]){
+  const win=replay(l,l.route,rate);assert.equal(win.status,'won');assert.ok(win.events.every(e=>e.fired));
+  const mutated=structuredClone(l);mutated.events[coin?3:gravity?4:3].actions=[];
+  assert.notEqual(replay(mutated,l.route,rate).status,'won',id+' must use new mechanic');
+  const noDecision=coin?l.route.filter((_,i)=>i!==3):gravity?l.route.filter((_,i)=>i!==5):[...l.route.slice(0,3),{run:'right',untilX:590},{run:'right',jump:true,untilGround:true},{run:'right',untilX:999}];
+  const blocked=replay(l,noDecision,rate);assert.notEqual(blocked.status,'won');assert.equal(blocked.events[coin?3:gravity?4:3].fired,false);
+  const fresh=core.createRuntime(l);assert.ok(fresh.events.every(e=>!e.fired));assert.equal(fresh.gravityDir,1);
+  if(coin){assert.equal(fresh.findById('last').y,149);assert.equal(win.findById('last').used,true);}
+  if(gravity)assert.equal(win.door.locked,false);
+  if(!coin&&!gravity){assert.equal(fresh.findById('second').x,810);assert.equal(win.findById('second').x,655);}
+ }
+ let count=0,successes=[];
+ for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24]){
+  if(on>=period)continue;const rt=core.createRuntime(l);
+  for(let f=0;f<8*120&&rt.status==='playing';f++)rt.step(1/120,{right:true,jump:Math.floor(f/2)*2%period<on});
+  if(rt.status==='won'){assert.ok(gravity&&rt.events.every(e=>e.fired)&&rt.gravityDir===1&&!rt.door.locked,id+' core bypass');successes.push(period+'/'+on);}
+  count++;
+ }
+ console.log(id+' Alpha.6: '+count+' blind patterns, legal accidental successes '+JSON.stringify(successes));
+}

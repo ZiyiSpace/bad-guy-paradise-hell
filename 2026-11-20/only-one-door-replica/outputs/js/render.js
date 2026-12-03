@@ -1580,6 +1580,27 @@
         ctx.restore();
       }
       }
+      // Contextual controls, drawn only after the corresponding mechanism becomes relevant.
+      if (rt.status === 'playing' && ['1-4-5','1-5-5','1-6-5'].indexOf(rt.level.id) >= 0) {
+        var cue = null, cueX = 0, cueY = 0;
+        if (rt.level.id === '1-4-5' && rt.events[1].fired && !rt.events[3].fired) {
+          cue = '← 它怕你追'; cueX = 630; cueY = 220;
+        } else if (rt.level.id === '1-5-5' && rt.events[0].fired && !rt.events[3].fired) {
+          cue = '跳跃 ↓'; cueX = 430; cueY = 150;
+        } else if (rt.level.id === '1-5-5' && rt.events[3].fired && !rt.events[4].fired) {
+          cue = '跳跃 ↑'; cueX = 595; cueY = 301;
+        } else if (rt.level.id === '1-6-5' && rt.events[1].fired && !rt.events[3].fired && rt.findById('first').x >= 458) {
+          cue = '← 召回平台'; cueX = 530; cueY = 286;
+        }
+        if (cue) {
+          ctx.save();
+          ctx.font = '600 16px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          var cw = ctx.measureText(cue).width + 22;
+          ctx.fillStyle = 'rgba(18,25,39,0.92)'; ctx.fillRect(cueX-cw/2,cueY-14,cw,28);
+          ctx.strokeStyle = '#c49b62'; ctx.lineWidth = 1; ctx.strokeRect(cueX-cw/2,cueY-14,cw,28);
+          ctx.fillStyle = '#ffe5b3'; ctx.fillText(cue,cueX,cueY); ctx.restore();
+        }
+      }
       // Room-local feedback: progress is derived from the actual neutral-input timer.
       if (rt.level.id === '1-5-3' && rt.status === 'playing' && rt.events[0].fired && !rt.events[1].fired) {
         var neutralEvent = rt.events[1];

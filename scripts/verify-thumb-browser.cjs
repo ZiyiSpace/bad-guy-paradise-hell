@@ -115,7 +115,7 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
       return n;
     }
     const results=[];
-    for(const id of ['1-3-5','1-4-5','1-5-2','1-5-3','1-5-4','1-5-5']){
+    for(const id of ['1-3-5','1-4-5','1-5-2','1-5-3','1-5-4','1-5-5','1-6-5']){
       const l=__OOD__.levels.find(l=>l.id===id),rt=OODCore.createRuntime(l),captured=new Set();let phase=0,start=0,keys={};
       function capture(label){
         if(captured.has(label))return;captured.add(label);draw(rt);
@@ -132,6 +132,8 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         if(f%2===0){while(phase<l.route.length&&condition(rt,l.route[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<l.route.length?input(rt,l.route[phase],rt.time-start):{};}
         rt.step(1/120,keys);
         if(id==='1-3-5'&&rt.events[2].fired&&rt.findById('gate').y<=-98)capture('gate-open');
+        if(id==='1-4-5'&&rt.events[1].fired&&!rt.events[3].fired)capture('coin-flees');
+        if(id==='1-4-5'&&rt.events[3].fired&&rt.findById('last').y>=241&&!rt.findById('last').used)capture('coin-returns');
         if(id==='1-4-5'&&rt.events[2].fired&&rt.findById('vault').y<=-98)capture('vault-open');
         if(id==='1-5-2'&&rt.physics.jumpSpeed===1450&&rt.player.y<170)capture('super-jump');
         if(id==='1-5-3'&&!captured.has('neutral-progress')&&rt.events[1].idleSince!==undefined&&!rt.events[1].fired&&rt.time-rt.events[1].idleSince>=0.18){
@@ -143,17 +145,20 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         // Events queue actions; observe the committed bridge state on the next tick.
         if(id==='1-5-4'&&rt.events[1].fired&&rt.findById('bridge').alive&&rt.findById('bridge').solid&&!rt.findById('bridge').concealed&&!rt.door.locked&&!captured.has('bridge-revealed'))platformPixel('bridge','bridge-revealed');
         if(id==='1-5-5'&&rt.gravityDir===-1&&rt.player.groundId==='ceiling')capture('inverted');
+        if(id==='1-5-5'&&rt.events[3].fired&&rt.player.groundId==='island')capture('island');
+        if(id==='1-6-5'&&rt.events[1].fired&&!rt.events[3].fired&&rt.findById('first').x>=458)capture('ferry-awaits');
+        if(id==='1-6-5'&&rt.events[3].fired&&rt.findById('second').x<=657)capture('bridge-reordered');
         if(rt.status!=='playing')break;
       }
       if(rt.status!=='won')throw Error('bundled transition replay '+id+' '+rt.status);
-      if(captured.size!==2)throw Error('missing transition capture '+id);
+      if(captured.size!==({'1-4-5':4,'1-5-5':3,'1-6-5':3}[id]||2))throw Error('missing transition capture '+id);
     }
     return results;
   },{conditionSource,inputSource});
-  assert.equal(transitionEvidence.length,12);
+  assert.equal(transitionEvidence.length,18);
   for(const e of transitionEvidence)await fs.writeFile(path.join(out,e.room+'-'+e.label+'.png'),Buffer.from(e.image,'base64'));
   await fs.writeFile(path.join(out,'transition-checks.json'),JSON.stringify(transitionEvidence.map(({image,...e})=>e),null,2));
-  checks.push('exact hazard inventory, six actual mechanism transitions and revealed bridge pixel check');
+  checks.push('exact hazard inventory, seven actual mechanism transitions and revealed bridge pixel check');
   for(const id of await page.evaluate(()=>__OOD__.levels.filter(l=>l.hellOriginal&&l.doorNo>=2).map(l=>l.id))){
     await page.evaluate(id=>__OOD__.startLevel(__OOD__.levels.findIndex(l=>l.id===id)),id);
     await page.waitForFunction(id=>__OOD__.runtime.level.id===id,id);

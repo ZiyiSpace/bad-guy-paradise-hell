@@ -10458,10 +10458,10 @@
         {
           "id": "last",
           "x": 610,
-          "y": 248,
-          "w": 44,
-          "h": 44,
-          "drawRadius": 22,
+          "y": 149,
+          "w": 56,
+          "h": 56,
+          "drawRadius": 28,
           "kind": "dot",
           "trap": false,
           "hidden": true
@@ -10481,14 +10481,15 @@
             },
             {
               "type": "toast",
-              "text": "最后一个在上面！",
+              "text": "它怕你追它！",
               "duration": 1.3
             }
           ]
         },
         {
           "when": {
-            "x": 520
+            "x": 520,
+            "input": "right"
           },
           "actions": [
             {
@@ -10497,8 +10498,8 @@
                 "last"
               ],
               "axis": "x",
-              "to": 580,
-              "speed": 90
+              "to": 650,
+              "speed": 160
             }
           ]
         },
@@ -10520,6 +10521,41 @@
               "type": "doorUnlock"
             }
           ]
+        },
+        {
+          "when": {
+            "afterEvent": 1,
+            "x": 515,
+            "xLt": 665,
+            "input": "left",
+            "groundId": "floor"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "last"
+              ],
+              "axis": "x",
+              "to": 574,
+              "speed": 220
+            },
+            {
+              "type": "move",
+              "ids": [
+                "last"
+              ],
+              "axis": "y",
+              "to": 242,
+              "speed": 220,
+              "parallel": true
+            },
+            {
+              "type": "toast",
+              "text": "它跟过来了！",
+              "duration": 1.2
+            }
+          ]
         }
       ],
       "route": [
@@ -10537,10 +10573,20 @@
         {
           "run": "right",
           "dir": "right",
+          "untilX": 620
+        },
+        {
+          "run": "left",
+          "dir": "left",
           "untilX": 590
         },
         {
-          "for": 0.12
+          "untilEntity": {
+            "id": "last",
+            "axis": "y",
+            "compare": "gte",
+            "to": 241
+          }
         },
         {
           "jump": true,
@@ -10560,7 +10606,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "先收地面真钟种，跳过同类假货；最后一枚大钟种现身并移动，停下原地跳取才解锁闸门。"
+      "hellDesign": "真钟种、假钟种、受玩家方向影响的最后钟种；追它就逃到高处，反向退让才降下并靠近，跳取后开启闸门。"
     }
   ];
   hellAlphaThirdFourthDoors.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
@@ -11302,6 +11348,14 @@
           "kind": "ledge"
         },
         {
+          "id": "island",
+          "x": 410,
+          "y": 360,
+          "w": 225,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
           "id": "end",
           "x": 675,
           "y": 360,
@@ -11314,9 +11368,9 @@
       "spikes": [
         {
           "id": "roof-spike",
-          "x": 490,
+          "x": 480,
           "y": 100,
-          "w": 28,
+          "w": 100,
           "h": 18,
           "dir": "down",
           "hidden": false
@@ -11349,8 +11403,9 @@
         },
         {
           "when": {
+            "afterEvent": 4,
             "groundId": "ceiling",
-            "x": 625
+            "x": 655
           },
           "actions": [
             {
@@ -11379,6 +11434,40 @@
               ]
             }
           ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "groundId": "ceiling",
+            "x": 385,
+            "xLt": 475,
+            "inputPressed": "jump"
+          },
+          "actions": [
+            {
+              "type": "gravity",
+              "dir": 1
+            },
+            {
+              "type": "toast",
+              "text": "换条路！",
+              "duration": 1
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 3,
+            "groundId": "island",
+            "x": 555,
+            "inputPressed": "jump"
+          },
+          "actions": [
+            {
+              "type": "gravity",
+              "dir": -1
+            }
+          ]
         }
       ],
       "route": [
@@ -11393,23 +11482,30 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 442
+          "untilX": 430
         },
         {
-          "run": "right",
-          "dir": "right",
           "jump": true,
-          "untilGround": true
+          "run": "right",
+          "untilGroundId": "island"
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 635
+          "untilX": 600
+        },
+        {
+          "jump": true,
+          "run": "right",
+          "untilX": 665
+        },
+        {
+          "untilGroundId": "ceiling"
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 700
+          "untilX": 710
         },
         {
           "untilGroundId": "end"
@@ -11431,7 +11527,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "地面断路时重力反转，沿天花板倒挂跑酷，越过顶刺后恢复重力回到地面；不再复用逃跑门回程。"
+      "hellDesign": "倒挂后利用标记区跳跃改变重力，落到孤岛，再跳回天花板，最后恢复正常重力解锁出口。"
     },
     {
       "id": "1-6-1",
@@ -12096,25 +12192,25 @@
         },
         {
           "id": "first",
-          "x": 330,
+          "x": 315,
           "y": 360,
-          "w": 118,
+          "w": 145,
           "h": 22,
           "kind": "ledge"
         },
         {
           "id": "second",
-          "x": 690,
+          "x": 810,
           "y": 360,
-          "w": 125,
+          "w": 130,
           "h": 22,
           "kind": "ledge"
         },
         {
           "id": "end",
-          "x": 880,
+          "x": 850,
           "y": 360,
-          "w": 80,
+          "w": 110,
           "h": 180,
           "kind": "floor"
         }
@@ -12131,7 +12227,7 @@
                 "first"
               ],
               "axis": "x",
-              "to": 350,
+              "to": 330,
               "speed": 120
             }
           ]
@@ -12147,7 +12243,7 @@
                 "first"
               ],
               "axis": "x",
-              "to": 500,
+              "to": 460,
               "speed": 120
             },
             {
@@ -12177,13 +12273,41 @@
               "duration": 1.1
             }
           ]
+        },
+        {
+          "when": {
+            "afterEvent": 1,
+            "groundId": "first",
+            "entityAt": {
+              "id": "first",
+              "to": 458,
+              "compare": "gte"
+            },
+            "input": "left"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "second"
+              ],
+              "axis": "x",
+              "to": 655,
+              "speed": 200
+            },
+            {
+              "type": "toast",
+              "text": "倒着开，桥过来！",
+              "duration": 1.3
+            }
+          ]
         }
       ],
       "route": [
         {
           "run": "right",
           "dir": "right",
-          "untilX": 200
+          "untilX": 195
         },
         {
           "run": "right",
@@ -12196,13 +12320,25 @@
             "id": "first",
             "axis": "x",
             "compare": "gte",
-            "to": 498
+            "to": 458
+          }
+        },
+        {
+          "run": "left",
+          "for": 0.035
+        },
+        {
+          "untilEntity": {
+            "id": "second",
+            "axis": "x",
+            "compare": "lte",
+            "to": 657
           }
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 550
+          "untilX": 530
         },
         {
           "run": "right",
@@ -12227,7 +12363,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "落脚触发横向摆渡，必须利用平台位移跨越超远间隔；抵达对岸后摆渡平台撤回"
+      "hellDesign": "乘摆渡抵达断桥，在平台上反向按键召来第二块平台，空间重组后跨越，落到第二块后撤走旧平台。"
     }
   ];
   hellAlphaFifthSixthDoors.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
