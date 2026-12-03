@@ -4,13 +4,14 @@ const base='../2026-11-20/only-one-door-replica/';
 const levels=require(base+'outputs/js/levels.js'),core=require(base+'outputs/js/core.js');
 const condition=require(base+'tests/route-condition.js'),input=require(base+'tests/route-input.js');
 const originals=levels.filter(l=>l.hellOriginal&&l.doorNo===1);
-const expected={'1-1-1':{'landing-bait':{axis:'x',value:475},last:{axis:'x',value:718}},'1-1-2':{'late-spike':{axis:'x',value:713}},'1-1-3':{'third-spike':{axis:'x',value:735}},'1-1-5':{'out-spike':{axis:'x',value:600},'return-spike':{axis:'xLt',value:331,afterEvent:2}}};
+const expected={'1-1-1':{'landing-bait':{axis:'x',value:475},last:{axis:'x',value:718}},'1-1-2':{'late-spike':{axis:'x',value:743,lead:20}},'1-1-3':{'third-spike':{axis:'x',value:735}},'1-1-5':{'out-spike':{axis:'x',value:600},'return-spike':{axis:'xLt',value:331,afterEvent:2}}};
 let originalChecks=0,legacyChecks=0;
 for(const l of originals){
  for(const [id,t] of Object.entries(expected[l.id]||{})){
   const events=l.events.filter(e=>e.actions.some(a=>a.type==='spikeUp'&&a.ids.includes(id)));
   assert.equal(events.length,1,l.id+' '+id);assert.equal(events[0].when[t.axis],t.value);
   if(t.afterEvent!==undefined)assert.equal(events[0].when.afterEvent,t.afterEvent);
+  if(t.lead!==undefined){const spike=l.spikes.find(s=>s.id===id);assert.ok(spike.hidden);assert.equal(spike.x-events[0].when[t.axis],t.lead,l.id+' near ambush lead');}
   originalChecks++;
  }
  for(const rate of [30,60,120]){
