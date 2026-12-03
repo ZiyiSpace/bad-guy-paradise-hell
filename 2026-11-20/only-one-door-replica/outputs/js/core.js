@@ -1142,6 +1142,11 @@
       });
       if (w.input) ok = ok && !!(input && (typeof w.input === 'string' ?
         input[w.input] : (input.left || input.right || input.jump)));
+      // Opt-in observation of a revealed platform, not an artificial input shortcut.
+      if (w.revealed !== undefined) {
+        var revealed = this.platforms.find(function (q) { return q.id === w.revealed; });
+        ok = ok && !!revealed && revealed.alive && !revealed.concealed;
+      }
       if (w.inputPressed) ok = ok && !!input[w.inputPressed] && !this.previousInput[w.inputPressed];
       if (w.groundId !== undefined) ok = ok && p.onGround && p.groundId === w.groundId;
       if (w.gravityFlips !== undefined) ok = ok && this.gravityFlips >= w.gravityFlips;

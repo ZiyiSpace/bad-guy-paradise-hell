@@ -9588,7 +9588,8 @@
         "x": 900,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
@@ -9601,24 +9602,17 @@
         },
         {
           "id": "gate",
-          "x": 420,
-          "y": 360,
-          "w": 36,
-          "h": 72,
+          "x": 535,
+          "y": 0,
+          "w": 38,
+          "h": 360,
           "kind": "ledge"
         }
       ],
       "saws": [
         {
           "id": "chase",
-          "x": 78,
-          "y": 335,
-          "r": 23,
-          "alive": false
-        },
-        {
-          "id": "end-gear",
-          "x": 870,
+          "x": 70,
           "y": 335,
           "r": 23,
           "alive": false
@@ -9627,7 +9621,7 @@
       "spikes": [
         {
           "id": "needle",
-          "x": 635,
+          "x": 730,
           "y": 344,
           "w": 25,
           "h": 16,
@@ -9652,14 +9646,30 @@
                 "chase"
               ],
               "axis": "x",
-              "to": 990,
-              "speed": 265
+              "to": 570,
+              "speed": 310
             }
           ]
         },
         {
           "when": {
-            "x": 355
+            "x": 420
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "别急，等它来开门",
+              "duration": 1.5
+            }
+          ]
+        },
+        {
+          "when": {
+            "entityAt": {
+              "id": "chase",
+              "to": 570,
+              "compare": "gte"
+            }
           },
           "actions": [
             {
@@ -9668,14 +9678,23 @@
                 "gate"
               ],
               "axis": "y",
-              "to": 310,
-              "speed": 720
+              "to": -100,
+              "speed": 650
+            },
+            {
+              "type": "hide",
+              "ids": [
+                "chase"
+              ]
+            },
+            {
+              "type": "doorUnlock"
             }
           ]
         },
         {
           "when": {
-            "x": 615
+            "x": 710
           },
           "actions": [
             {
@@ -9688,29 +9707,7 @@
         },
         {
           "when": {
-            "x": 783
-          },
-          "actions": [
-            {
-              "type": "show",
-              "ids": [
-                "end-gear"
-              ]
-            },
-            {
-              "type": "move",
-              "ids": [
-                "end-gear"
-              ],
-              "axis": "x",
-              "to": 815,
-              "speed": 95
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 855
+            "x": 815
           },
           "actions": [
             {
@@ -9725,29 +9722,32 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 365
+          "untilX": 430
         },
         {
-          "run": "right",
-          "dir": "right",
+          "untilEntity": {
+            "id": "chase",
+            "axis": "x",
+            "compare": "gte",
+            "to": 380
+          }
+        },
+        {
           "jump": true,
           "untilGround": true
         },
         {
-          "run": "right",
-          "dir": "right",
-          "untilX": 593
+          "untilEntity": {
+            "id": "gate",
+            "axis": "y",
+            "compare": "lte",
+            "to": -98
+          }
         },
         {
           "run": "right",
           "dir": "right",
-          "jump": true,
-          "untilGround": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 780
+          "untilX": 675
         },
         {
           "run": "right",
@@ -9761,7 +9761,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "追赶齿轮，升起墙，近身针刺和门前逃跑，第一场组合考试"
+      "hellDesign": "追击齿轮也是开门配重；在墙前停下，原地跳过齿轮，让它撞开闸门后再前进"
     },
     {
       "id": "1-4-1",
@@ -10815,7 +10815,7 @@
       "chapter": 1,
       "doorNo": 5,
       "stage": 2,
-      "name": "别乱按跳跃",
+      "name": "发条上满了",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -10827,7 +10827,7 @@
         "playerH": 29,
         "runSpeed": 400,
         "airSpeed": 400,
-        "jumpSpeed": 750,
+        "jumpSpeed": 580,
         "gravity": 3600,
         "maxFall": 1900,
         "acceleration": 10000,
@@ -10846,112 +10846,57 @@
       },
       "platforms": [
         {
-          "id": "floor",
+          "id": "start",
           "x": 0,
           "y": 360,
-          "w": 960,
+          "w": 300,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "power",
+          "x": 355,
+          "y": 360,
+          "w": 190,
+          "h": 22,
+          "kind": "ledge"
+        },
+        {
+          "id": "end",
+          "x": 800,
+          "y": 360,
+          "w": 160,
           "h": 180,
           "kind": "floor"
         }
       ],
-      "pits": [
-        {
-          "id": "real-gap",
-          "x": 410,
-          "w": 75,
-          "y": 360,
-          "open": false,
-          "depthSpeed": 2200
-        },
-        {
-          "id": "final-gap",
-          "x": 760,
-          "w": 55,
-          "y": 360,
-          "open": false,
-          "depthSpeed": 2200
-        }
-      ],
-      "spikes": [
-        {
-          "id": "ceiling",
-          "x": 250,
-          "y": 235,
-          "w": 130,
-          "h": 46,
-          "dir": "down",
-          "hidden": true
-        },
-        {
-          "id": "lower",
-          "x": 595,
-          "y": 344,
-          "w": 22,
-          "h": 16,
-          "hidden": true
-        }
-      ],
+      "pits": [],
+      "spikes": [],
       "events": [
         {
           "when": {
-            "x": 210,
-            "xLt": 340,
-            "inputPressed": "jump"
+            "groundId": "power"
           },
           "actions": [
             {
-              "type": "invert",
-              "on": true
-            },
-            {
-              "type": "spikeUp",
-              "ids": [
-                "ceiling"
-              ]
+              "type": "physics",
+              "jumpSpeed": 1450
             },
             {
               "type": "toast",
-              "text": "你确定要跳？",
-              "duration": 1.1
+              "text": "发条上满了！",
+              "duration": 1.2
             }
           ]
         },
         {
           "when": {
-            "x": 360
+            "groundId": "end"
           },
           "actions": [
             {
-              "type": "pitOpen",
-              "ids": [
-                "real-gap"
-              ]
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 575
-          },
-          "actions": [
-            {
-              "type": "spikeUp",
-              "ids": [
-                "lower"
-              ]
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 720
-          },
-          "actions": [
-            {
-              "type": "pitOpen",
-              "ids": [
-                "final-gap"
-              ]
+              "type": "physics",
+              "jumpSpeed": 750
             }
           ]
         }
@@ -10960,50 +10905,32 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 355,
-          "observeInvert": true
+          "untilX": 250
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 550,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 746,
-          "observeInvert": true
+          "untilX": 505
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 999,
-          "observeInvert": true
+          "untilX": 999
         }
       ],
-      "hellDesign": "过早起跳导致反向与顶刺；正确路线绕过行为陷阱"
+      "hellDesign": "先用弱跳跨小坑，踩发条平台获得超强跳跃以跨越宽坑，落地恢复正常；重复起跳套路改为能力反转"
     },
     {
       "id": "1-5-3",
@@ -11219,50 +11146,52 @@
         "x": 925,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
           "id": "floor",
           "x": 0,
           "y": 360,
-          "w": 960,
+          "w": 420,
           "h": 180,
           "kind": "floor"
         },
         {
           "id": "hidden-brick",
-          "x": 330,
+          "x": 270,
           "y": 270,
-          "w": 52,
+          "w": 82,
           "h": 20,
           "kind": "ledge",
           "concealed": true,
           "revealOnHead": true
-        }
-      ],
-      "pits": [
-        {
-          "id": "bait-gap",
-          "x": 425,
-          "w": 66,
-          "y": 360,
-          "open": false,
-          "depthSpeed": 2200
         },
         {
-          "id": "later-gap",
-          "x": 805,
-          "w": 48,
+          "id": "bridge",
+          "x": 510,
           "y": 360,
-          "open": false,
-          "depthSpeed": 2200
+          "w": 130,
+          "h": 22,
+          "kind": "ledge",
+          "alive": false,
+          "solid": false
+        },
+        {
+          "id": "end",
+          "x": 735,
+          "y": 360,
+          "w": 225,
+          "h": 180,
+          "kind": "floor"
         }
       ],
+      "pits": [],
       "spikes": [
         {
           "id": "needle",
-          "x": 600,
+          "x": 820,
           "y": 344,
           "w": 25,
           "h": 16,
@@ -11277,27 +11206,36 @@
           "actions": [
             {
               "type": "toast",
-              "text": "按跳跃试试看",
-              "duration": 1.1
+              "text": "头顶什么都没有",
+              "duration": 1.3
             }
           ]
         },
         {
           "when": {
-            "x": 375
+            "revealed": "hidden-brick"
           },
           "actions": [
             {
-              "type": "pitOpen",
+              "type": "show",
               "ids": [
-                "bait-gap"
-              ]
+                "bridge"
+              ],
+              "reveal": true
+            },
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "toast",
+              "text": "撞出来的路！",
+              "duration": 1.3
             }
           ]
         },
         {
           "when": {
-            "x": 580
+            "x": 800
           },
           "actions": [
             {
@@ -11307,69 +11245,58 @@
               ]
             }
           ]
-        },
-        {
-          "when": {
-            "x": 762
-          },
-          "actions": [
-            {
-              "type": "pitOpen",
-              "ids": [
-                "later-gap"
-              ]
-            }
-          ]
         }
       ],
       "route": [
         {
           "run": "right",
           "dir": "right",
-          "untilX": 375,
-          "observeInvert": true
+          "untilX": 300
+        },
+        {
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 375
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 565,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 760,
-          "observeInvert": true
+          "untilX": 582
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 999,
-          "observeInvert": true
+          "untilX": 770
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
         }
       ],
-      "hellDesign": "故意诱导过早起跳撞隐藏砖，随后近身双坑和暗刺"
+      "hellDesign": "说明书撒谎：主动撞出隐藏砖才显示桥并解锁门，曾经的陷阱成为造路工具"
     },
     {
       "id": "1-5-5",

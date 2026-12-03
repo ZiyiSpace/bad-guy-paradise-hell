@@ -73,3 +73,49 @@ for(const c of pilot02Cases){
  console.log(c.id+' pilot02: three input rates; counterfactuals blocked; jump windows '+windows.join('/'));
 }
 console.log('V4.1 pilot 02: 9 winning replays and 24 negative probes; 8 jump-window scans.');
+
+ // Pilot 03: turn hazards into tools; verify real state transitions and reset.
+const p03ids=['1-3-5','1-5-2','1-5-4'];
+const p03min={'1-3-5':22,'1-5-2':20,'1-5-4':9};
+for(const id of p03ids){
+ const lv=levels.find(l=>l.id===id),windows=[];
+ for(const rate of [30,60,120]){
+  const win=replay(lv,lv.route,rate);
+  assert.equal(win.status,'won',id+' '+rate);
+  assert.ok(win.events.every(e=>e.fired),id+' core events');
+  const rush=replay(lv,[{run:'right',untilX:999}],rate);
+  assert.equal(rush.deathCause,id==='1-3-5'?'saw':'fall');
+  if(id==='1-3-5'){
+   assert.equal(win.door.locked,false);assert.equal(win.findById('gate').y,-100);
+   assert.equal(replay(lv,lv.route.filter((_,i)=>i!==2),rate).deathCause,'saw');
+   const disabled=structuredClone(lv);disabled.events[2].actions=[];
+   const blocked=replay(disabled,lv.route,rate);
+   assert.notEqual(blocked.status,'won');assert.equal(blocked.door.locked,true);
+   let n=0;for(let d=-45;d<=45;d+=5){const r=structuredClone(lv.route);r[1].untilEntity.to+=d;if(replay(lv,r,rate).status==='won')n++;}
+   assert.ok(n>=9,id+' chase timing '+rate+' '+n);
+  }
+  if(id==='1-5-2'){
+   assert.equal(win.physics.jumpSpeed,750);
+   const weak=structuredClone(lv);weak.events[0].actions=weak.events[0].actions.filter(a=>a.type!=='physics');
+   assert.equal(replay(weak,lv.route,rate).deathCause,'fall');
+  }
+  if(id==='1-5-4'){
+   assert.equal(win.door.locked,false);assert.ok(win.findById('bridge').alive);assert.equal(win.findById('hidden-brick').concealed,false);
+   const noBump=replay(lv,lv.route.filter((_,i)=>i!==1),rate);
+   assert.equal(noBump.deathCause,'fall');assert.equal(noBump.door.locked,true);
+   assert.equal(noBump.findById('bridge').alive,false);
+  }
+  const fresh=core.createRuntime(lv);assert.ok(fresh.events.every(e=>!e.fired));
+  if(id==='1-3-5'){assert.equal(fresh.door.locked,true);assert.equal(fresh.findById('chase').alive,false);}
+  if(id==='1-5-2')assert.equal(fresh.physics.jumpSpeed,580);
+  if(id==='1-5-4'){assert.equal(fresh.door.locked,true);assert.equal(fresh.findById('hidden-brick').concealed,true);assert.equal(fresh.findById('bridge').alive,false);}
+ }
+ for(let i=0;i<lv.route.length-1;i++){
+  if(lv.route[i].untilX===undefined||!lv.route[i+1].jump)continue;
+  let n=0;for(let d=-60;d<=60;d+=5){const r=structuredClone(lv.route);r[i].untilX+=d;if(replay(lv,r).status==='won')n++;}
+  windows.push(n);
+ }
+ assert.ok(Math.min(...windows)>=p03min[id],id+' jump window '+windows);
+ console.log(id+' pilot03 jump windows '+windows.join('/'));
+}
+console.log('V4.1 pilot 03: nine winning replays, 21 negative probes, seven jump scans and three chase timing scans.');
