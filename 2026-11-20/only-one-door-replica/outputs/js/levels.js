@@ -10405,7 +10405,7 @@
       "chapter": 1,
       "doorNo": 4,
       "stage": 5,
-      "name": "钟种大暴走",
+      "name": "钟种不想被收集",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -10432,7 +10432,8 @@
         "x": 900,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
@@ -10444,29 +10445,28 @@
           "kind": "floor"
         },
         {
-          "id": "wall",
-          "x": 500,
-          "y": 360,
-          "w": 30,
-          "h": 64,
+          "id": "vault",
+          "x": 710,
+          "y": 0,
+          "w": 32,
+          "h": 360,
           "kind": "ledge"
         }
       ],
       "pickups": [
         {
-          "id": "chaser",
-          "x": 50,
+          "id": "first",
+          "x": 250,
           "y": 332,
           "w": 20,
           "h": 20,
           "drawRadius": 10,
           "kind": "dot",
-          "trap": true,
-          "hidden": true
+          "trap": false
         },
         {
           "id": "bait",
-          "x": 360,
+          "x": 450,
           "y": 332,
           "w": 20,
           "h": 20,
@@ -10475,96 +10475,68 @@
           "trap": true
         },
         {
-          "id": "side",
-          "x": 730,
-          "y": 332,
-          "w": 20,
-          "h": 20,
-          "drawRadius": 10,
+          "id": "last",
+          "x": 610,
+          "y": 248,
+          "w": 44,
+          "h": 44,
+          "drawRadius": 22,
           "kind": "dot",
-          "trap": true
+          "trap": false,
+          "hidden": true
         }
       ],
       "events": [
         {
           "when": {
-            "x": 150
+            "x": 280
           },
           "actions": [
             {
               "type": "show",
               "ids": [
-                "chaser"
+                "last"
               ]
             },
             {
-              "type": "move",
-              "ids": [
-                "chaser"
-              ],
-              "axis": "x",
-              "to": 990,
-              "speed": 285
+              "type": "toast",
+              "text": "最后一个在上面！",
+              "duration": 1.3
             }
           ]
         },
         {
           "when": {
-            "x": 307
+            "x": 520
           },
           "actions": [
             {
               "type": "move",
               "ids": [
-                "bait"
+                "last"
               ],
               "axis": "x",
-              "to": 295,
-              "speed": 170
+              "to": 580,
+              "speed": 90
             }
           ]
         },
         {
           "when": {
-            "x": 450
+            "pickupsCollected": true
           },
           "actions": [
             {
               "type": "move",
               "ids": [
-                "wall"
+                "vault"
               ],
               "axis": "y",
-              "to": 310,
-              "speed": 700
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 700
-          },
-          "actions": [
+              "to": -100,
+              "speed": 650
+            },
             {
-              "type": "move",
-              "ids": [
-                "side"
-              ],
-              "axis": "x",
-              "to": 685,
-              "speed": 140
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 835
-          },
-          "actions": [
-            {
-              "type": "doorMove",
-              "to": 925,
-              "speed": 1000
+              "type": "doorUnlock"
             }
           ]
         }
@@ -10573,7 +10545,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 278
+          "untilX": 385
         },
         {
           "run": "right",
@@ -10584,24 +10556,22 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 460
+          "untilX": 590
         },
         {
-          "run": "right",
-          "dir": "right",
+          "for": 0.12
+        },
+        {
           "jump": true,
           "untilGround": true
         },
         {
-          "run": "right",
-          "dir": "right",
-          "untilX": 680
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
+          "untilEntity": {
+            "id": "vault",
+            "axis": "y",
+            "compare": "lte",
+            "to": -98
+          }
         },
         {
           "run": "right",
@@ -10609,7 +10579,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "身后追击钟种，真假诱饵、移动障碍、逃跑出口组合"
+      "hellDesign": "先收地面真钟种，跳过同类假货；最后一枚大钟种现身并移动，停下原地跳取才解锁闸门。"
     }
   ];
   hellAlphaThirdFourthDoors.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
@@ -11303,7 +11273,7 @@
       "chapter": 1,
       "doorNo": 5,
       "stage": 5,
-      "name": "门说往回走",
+      "name": "钟楼倒过来了",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -11327,51 +11297,52 @@
         "y": 331
       },
       "door": {
-        "x": 850,
+        "x": 925,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
-          "id": "floor",
+          "id": "start",
           "x": 0,
           "y": 360,
-          "w": 960,
+          "w": 345,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "ceiling",
+          "x": 300,
+          "y": 65,
+          "w": 440,
+          "h": 35,
+          "kind": "ledge"
+        },
+        {
+          "id": "end",
+          "x": 675,
+          "y": 360,
+          "w": 285,
           "h": 180,
           "kind": "floor"
         }
       ],
-      "pits": [
-        {
-          "id": "first",
-          "x": 400,
-          "w": 70,
-          "y": 360,
-          "open": false,
-          "depthSpeed": 2200
-        },
-        {
-          "id": "return-gap",
-          "x": 655,
-          "w": 75,
-          "y": 360,
-          "open": false,
-          "depthSpeed": 2200
-        }
-      ],
+      "pits": [],
       "spikes": [
         {
-          "id": "out",
-          "x": 590,
-          "y": 344,
-          "w": 25,
-          "h": 16,
-          "hidden": true
+          "id": "roof-spike",
+          "x": 490,
+          "y": 100,
+          "w": 28,
+          "h": 18,
+          "dir": "down",
+          "hidden": false
         },
         {
-          "id": "return",
-          "x": 240,
+          "id": "last",
+          "x": 820,
           "y": 344,
           "w": 25,
           "h": 16,
@@ -11381,107 +11352,50 @@
       "events": [
         {
           "when": {
-            "x": 350
+            "x": 250
           },
           "actions": [
             {
-              "type": "pitOpen",
-              "ids": [
-                "first"
-              ]
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 570
-          },
-          "actions": [
-            {
-              "type": "spikeUp",
-              "ids": [
-                "out"
-              ]
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 815
-          },
-          "actions": [
-            {
-              "type": "doorLock"
-            },
-            {
-              "type": "doorMove",
-              "to": 85,
-              "speed": 1200
-            },
-            {
-              "type": "invert",
-              "on": true
+              "type": "gravity",
+              "dir": -1
             },
             {
               "type": "toast",
-              "text": "返回起点，左右互换",
-              "duration": 1.1
-            },
-            {
-              "type": "pitOpen",
-              "ids": [
-                "return-gap"
-              ]
-            },
-            {
-              "type": "spikeDown",
-              "ids": [
-                "out"
-              ]
+              "text": "地板在上面！",
+              "duration": 1.3
             }
           ]
         },
         {
           "when": {
-            "afterEvent": 2,
-            "elapsed": 0.65
+            "groundId": "ceiling",
+            "x": 625
           },
           "actions": [
+            {
+              "type": "gravity",
+              "dir": 1
+            },
             {
               "type": "doorUnlock"
             },
             {
-              "type": "pitMorph",
-              "ids": [
-                "first"
-              ],
-              "bottom": 360
+              "type": "toast",
+              "text": "欢迎回到地面",
+              "duration": 1.3
             }
           ]
         },
         {
           "when": {
-            "afterEvent": 2,
-            "xLt": 285
+            "x": 800
           },
           "actions": [
             {
               "type": "spikeUp",
               "ids": [
-                "return"
+                "last"
               ]
-            }
-          ]
-        },
-        {
-          "when": {
-            "afterEvent": 2,
-            "xLt": 160
-          },
-          "actions": [
-            {
-              "type": "invert",
-              "on": false
             }
           ]
         }
@@ -11490,72 +11404,53 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 355,
-          "observeInvert": true
+          "untilX": 360
+        },
+        {
+          "untilGroundId": "ceiling"
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 442
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 545,
-          "observeInvert": true
+          "untilX": 635
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 700
+        },
+        {
+          "untilGroundId": "end"
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 770
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 825,
-          "observeInvert": true
-        },
-        {
-          "for": 0.08
-        },
-        {
-          "run": "left",
-          "dir": "left",
-          "untilX": 785,
-          "observeInvert": true
-        },
-        {
-          "run": "left",
-          "dir": "left",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
-        },
-        {
-          "run": "left",
-          "dir": "left",
-          "untilX": 300,
-          "observeInvert": true
-        },
-        {
-          "run": "left",
-          "dir": "left",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
-        },
-        {
-          "run": "left",
-          "dir": "left",
-          "untilX": 0,
-          "observeInvert": true
+          "untilX": 999
         }
       ],
-      "hellDesign": "假终点逃走、反向回程、近身回程伏击"
+      "hellDesign": "地面断路时重力反转，沿天花板倒挂跑酷，越过顶刺后恢复重力回到地面；不再复用逃跑门回程。"
     },
     {
       "id": "1-6-1",

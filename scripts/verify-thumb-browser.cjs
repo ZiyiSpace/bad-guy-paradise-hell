@@ -57,7 +57,11 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
   const desktop=await browser.newContext({viewport:{width:1280,height:720},hasTouch:false,isMobile:false});const page=await desktop.newPage();await page.goto(url);await page.waitForFunction(()=>!!window.__OOD__);await page.locator('.home-play').click();await page.waitForFunction(()=>document.body.dataset.screen==='playing');
   assert.equal(await page.locator('#touch').evaluate(el=>getComputedStyle(el).display),'none');
   await page.keyboard.down('ArrowRight');await page.waitForFunction(()=>__OOD__.state.input.right);await page.keyboard.up('ArrowRight');await page.waitForFunction(()=>!__OOD__.state.input.right);
-  // Dedicated bundled-runtime render snapshots for all five new rooms.
+  // Exact hazard inventory from source, independent of the bundled browser runtime.
+  const sourceLevels=require('../2026-11-20/only-one-door-replica/outputs/js/levels.js');
+  const expected=sourceLevels.filter(l=>l.hellOriginal&&l.doorNo>=2).flatMap(l=>[['spikes','spike'],['saws','gear'],['pickups','pickup']].flatMap(([key,kind])=>(l[key]||[]).map(e=>l.id+'|'+kind+'|'+e.id))).sort();
+  assert.equal(sourceLevels.filter(l=>l.hellOriginal&&l.doorNo>=2).length,25);
+  // Dedicated bundled-runtime render snapshots for all original rooms after door one.
   const visual=await page.evaluate(()=>{
     const results=[];
     const c=document.createElement('canvas');c.width=960;c.height=540;const ctx=c.getContext('2d',{willReadFrequently:true});
@@ -91,7 +95,58 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
     }
     return results;
   });
-  assert.ok(visual.length>=45);await fs.writeFile(path.join(out,'original-doors-render-checks.json'),JSON.stringify(visual,null,2));
+  assert.deepEqual(visual.map(e=>e.room+'|'+e.kind+'|'+e.id).sort(),expected,'all authored hazards must be tested, without a fixed hazard quota');
+  await fs.writeFile(path.join(out,'original-doors-render-checks.json'),JSON.stringify(visual,null,2));
+  // Real bundled runtime transitions, sampled without mutating level configuration.
+  const conditionSource=await fs.readFile(require.resolve('../2026-11-20/only-one-door-replica/tests/route-condition.js'),'utf8');
+  const inputSource=await fs.readFile(require.resolve('../2026-11-20/only-one-door-replica/tests/route-input.js'),'utf8');
+  const transitionEvidence=await page.evaluate(({conditionSource,inputSource})=>{
+    const load=source=>{const m={exports:{}};new Function('module',source)(m);return m.exports;};
+    const condition=load(conditionSource),input=load(inputSource);
+    const c=document.createElement('canvas');c.width=960;c.height=540;const ctx=c.getContext('2d',{willReadFrequently:true});
+    const view={x:0,y:0,drawWidth:960,drawHeight:540,scale:1,left:0,top:0,viewWidth:960,viewHeight:540};
+    const draw=rt=>OODRender.drawHD(ctx,rt,rt.time,view,960,540);
+    function diff(rt,box,toggle){
+      const x=Math.max(0,Math.floor(box.x)),y=Math.max(0,Math.floor(box.y)),w=Math.min(960-x,Math.ceil(box.w)),h=Math.min(540-y,Math.ceil(box.h));
+      if(w<=0||h<=0)throw Error('empty transition region');
+      draw(rt);const a=ctx.getImageData(x,y,w,h).data;const restore=toggle();
+      draw(rt);const b=ctx.getImageData(x,y,w,h).data;restore();let n=0;
+      for(let i=0;i<a.length;i+=4)if(Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2])>30)n++;
+      return n;
+    }
+    const results=[];
+    for(const id of ['1-3-5','1-4-5','1-5-2','1-5-4','1-5-5']){
+      const l=__OOD__.levels.find(l=>l.id===id),rt=OODCore.createRuntime(l),captured=new Set();let phase=0,start=0,keys={};
+      function capture(label){
+        if(captured.has(label))return;captured.add(label);draw(rt);
+        results.push({room:id,label,time:rt.time,image:c.toDataURL('image/png').split(',')[1]});
+      }
+      function platformPixel(id,label){
+        const p=rt.findById(id);if(!p||!p.alive||p.concealed)throw Error('missing '+label);
+        const n=diff(rt,p,()=>{p.concealed=true;return ()=>{p.concealed=false;};});
+        if(n<5)throw Error('invisible '+label);
+        capture(label);
+      }
+      capture('initial');
+      for(let f=0;f<8*120;f++){
+        if(f%2===0){while(phase<l.route.length&&condition(rt,l.route[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<l.route.length?input(rt,l.route[phase],rt.time-start):{};}
+        rt.step(1/120,keys);
+        if(id==='1-3-5'&&rt.events[2].fired&&rt.findById('gate').y<=-98)capture('gate-open');
+        if(id==='1-4-5'&&rt.events[2].fired&&rt.findById('vault').y<=-98)capture('vault-open');
+        if(id==='1-5-2'&&rt.physics.jumpSpeed===1450&&rt.player.y<170)capture('super-jump');
+        if(id==='1-5-4'&&rt.events[1].fired&&!captured.has('bridge-revealed'))platformPixel('bridge','bridge-revealed');
+        if(id==='1-5-5'&&rt.gravityDir===-1&&rt.player.groundId==='ceiling')capture('inverted');
+        if(rt.status!=='playing')break;
+      }
+      if(rt.status!=='won')throw Error('bundled transition replay '+id+' '+rt.status);
+      if(captured.size!==2)throw Error('missing transition capture '+id);
+    }
+    return results;
+  },{conditionSource,inputSource});
+  assert.equal(transitionEvidence.length,10);
+  for(const e of transitionEvidence)await fs.writeFile(path.join(out,e.room+'-'+e.label+'.png'),Buffer.from(e.image,'base64'));
+  await fs.writeFile(path.join(out,'transition-checks.json'),JSON.stringify(transitionEvidence.map(({image,...e})=>e),null,2));
+  checks.push('exact hazard inventory, five actual mechanism transitions and revealed bridge pixel check');
   for(const id of await page.evaluate(()=>__OOD__.levels.filter(l=>l.hellOriginal&&l.doorNo>=2).map(l=>l.id))){
     await page.evaluate(id=>__OOD__.startLevel(__OOD__.levels.findIndex(l=>l.id===id)),id);
     await page.waitForFunction(id=>__OOD__.runtime.level.id===id,id);

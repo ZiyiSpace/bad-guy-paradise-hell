@@ -119,3 +119,22 @@ for(const id of p03ids){
  console.log(id+' pilot03 jump windows '+windows.join('/'));
 }
 console.log('V4.1 pilot 03: nine winning replays, 21 negative probes, seven jump scans and three chase timing scans.');
+
+ // Pilot 04: reward selection and gravity crossover.
+for(const id of ['1-4-5','1-5-5']){
+ const l=levels.find(l=>l.id===id),coins=id==='1-4-5';
+ for(const rate of [30,60,120]){
+  const win=replay(l,l.route,rate);assert.equal(win.status,'won');assert.ok(win.events.every(e=>e.fired));assert.equal(win.door.locked,false);assert.equal(win.gravityDir,1);
+  if(coins){assert.ok(win.pickups.find(p=>p.id==='first').used);assert.ok(win.pickups.find(p=>p.id==='last').used);assert.ok(!win.pickups.find(p=>p.id==='bait').used);assert.equal(win.findById('vault').y,-100);}
+  const negatives=coins?[[{run:'right',untilX:999}],l.route.filter((_,i)=>i!==4),l.route.filter((_,i)=>i!==1)]:[[{run:'right',untilX:999}],l.route.filter((_,i)=>i!==3)];
+  if(!coins){const noGravity=structuredClone(l);noGravity.events[0].actions=[];const bad=replay(noGravity,l.route,rate);assert.equal(bad.deathCause,'fall');assert.equal(bad.door.locked,true);}
+  for(const route of negatives){const bad=replay(l,route,rate);assert.notEqual(bad.status,'won');assert.equal(bad.door.locked,true);}
+  const fresh=core.createRuntime(l);assert.ok(fresh.events.every(e=>!e.fired));assert.equal(fresh.gravityDir,1);assert.equal(fresh.door.locked,true);
+ }
+ const windows=[];for(const i of coins?[0,2]:[2,7]){
+  let n=0;for(let d=-60;d<=60;d+=5){const r=structuredClone(l.route);r[i].untilX+=d;if(replay(l,r).status==='won')n++;}
+  windows.push(n);
+ }
+ assert.ok(Math.min(...windows)>=(coins?10:18),id+' pilot04 tolerance '+windows);console.log(id+' pilot04 windows '+windows.join('/'));
+}
+console.log('V4.1 pilot 04: six winning replays, 18 negative probes, four tolerance scans.');

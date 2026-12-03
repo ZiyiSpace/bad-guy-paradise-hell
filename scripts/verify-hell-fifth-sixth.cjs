@@ -18,7 +18,7 @@ for(const l of rooms){
   const rt=replay(l,l.route,rate);assert.equal(rt.status,'won',l.id+' '+rate);
   if(['1-5-1','1-5-3','1-5-5'].includes(l.id)){assert.ok(rt.events.every(e=>e.fired));assert.equal(rt.invert,false);}
   if(['1-6-2','1-6-3','1-6-5'].includes(l.id))assert.ok(rt.events.every(e=>e.fired),l.id+' landing events');
-  if(l.id==='1-5-5')assert.equal(rt.door.x,85);
+  if(l.id==='1-5-5'){assert.equal(rt.door.x,925);assert.equal(rt.gravityDir,1);assert.equal(rt.door.locked,false);}
  }
  assert.notEqual(replay(l,[{run:'right',untilX:999}],120).status,'won',l.id+' rush must not win');
 }
