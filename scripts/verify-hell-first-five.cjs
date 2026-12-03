@@ -5,7 +5,7 @@ const levels=require(base+'outputs/js/levels.js');
 const core=require(base+'outputs/js/core.js');
 const condition=require(base+'tests/route-condition.js');
 const input=require(base+'tests/route-input.js');
-const original=levels.filter(l=>l.hellOriginal);
+const original=levels.filter(l=>l.hellOriginal&&l.doorNo===1);
 assert.equal(levels.length,222);
 assert.deepEqual(original.map(l=>l.id),['1-1-1','1-1-2','1-1-3','1-1-4','1-1-5']);
 function replay(level,route,rate){

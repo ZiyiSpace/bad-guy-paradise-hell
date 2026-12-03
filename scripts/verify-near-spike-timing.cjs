@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const base='../2026-11-20/only-one-door-replica/';
 const levels=require(base+'outputs/js/levels.js'),core=require(base+'outputs/js/core.js');
 const condition=require(base+'tests/route-condition.js'),input=require(base+'tests/route-input.js');
-const originals=levels.filter(l=>l.hellOriginal);
+const originals=levels.filter(l=>l.hellOriginal&&l.doorNo===1);
 const expected={'1-1-1':{'landing-bait':{axis:'x',value:475},last:{axis:'x',value:718}},'1-1-2':{'late-spike':{axis:'x',value:713}},'1-1-3':{'third-spike':{axis:'x',value:735}},'1-1-5':{'out-spike':{axis:'x',value:600},'return-spike':{axis:'xLt',value:331,afterEvent:2}}};
 let originalChecks=0,legacyChecks=0;
 for(const l of originals){

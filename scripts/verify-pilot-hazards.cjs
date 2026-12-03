@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
-const base='../2026-11-20/only-one-door-replica/',levels=require(base+'outputs/js/levels.js').filter(l=>l.hellOriginal),core=require(base+'outputs/js/core.js'),condition=require(base+'tests/route-condition.js'),input=require(base+'tests/route-input.js');
+const base='../2026-11-20/only-one-door-replica/',levels=require(base+'outputs/js/levels.js').filter(l=>l.hellOriginal&&l.doorNo===1),core=require(base+'outputs/js/core.js'),condition=require(base+'tests/route-condition.js'),input=require(base+'tests/route-input.js');
 const src=fs.readFileSync(path.join(__dirname,base,'outputs/js/pilot-hd.js'),'utf8');
 const helper=src.split('// BEGIN PILOT HAZARDS\n')[1].split('// END PILOT HAZARDS')[0];
 const paint=Function(helper+'\nreturn drawPilotHazards;')(),root={};Function('globalThis',src)(root);

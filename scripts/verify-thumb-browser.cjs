@@ -57,6 +57,46 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
   const desktop=await browser.newContext({viewport:{width:1280,height:720},hasTouch:false,isMobile:false});const page=await desktop.newPage();await page.goto(url);await page.waitForFunction(()=>!!window.__OOD__);await page.locator('.home-play').click();await page.waitForFunction(()=>document.body.dataset.screen==='playing');
   assert.equal(await page.locator('#touch').evaluate(el=>getComputedStyle(el).display),'none');
   await page.keyboard.down('ArrowRight');await page.waitForFunction(()=>__OOD__.state.input.right);await page.keyboard.up('ArrowRight');await page.waitForFunction(()=>!__OOD__.state.input.right);
+  // Dedicated bundled-runtime render snapshots for all five new rooms.
+  const visual=await page.evaluate(()=>{
+    const results=[];
+    const c=document.createElement('canvas');c.width=960;c.height=540;const ctx=c.getContext('2d',{willReadFrequently:true});
+    const view={x:0,y:0,drawWidth:960,drawHeight:540,scale:1,left:0,top:0,viewWidth:960,viewHeight:540};
+    function draw(rt){OODRender.drawHD(ctx,rt,rt.time,view,960,540);}
+    function diff(rt,box,toggle){
+      const x=Math.max(0,Math.floor(box.x)),y=Math.max(0,Math.floor(box.y)),w=Math.min(960-x,Math.ceil(box.w)),h=Math.min(540-y,Math.ceil(box.h));
+      if(w<=0||h<=0)throw Error('bad region');draw(rt);const a=ctx.getImageData(x,y,w,h).data;
+      const restore=toggle();draw(rt);const b=ctx.getImageData(x,y,w,h).data;restore();let n=0;
+      for(let i=0;i<a.length;i+=4)if(Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2])>30)n++;
+      return n;
+    }
+    for(const l of __OOD__.levels.filter(l=>l.hellBatch==='second-five')){
+      const rt=OODCore.createRuntime(l);
+      if(OODHD.eligible(rt))throw Error('Unexpected opening renderer '+l.id);
+      for(const s of rt.spikes){
+        const previous=s.rise;s.rise=1;
+        const n=diff(rt,{x:s.x,y:s.y-2,w:s.w,h:s.h+4},()=>{s.rise=0;return ()=>{s.rise=1;};});
+        s.rise=previous;if(n<5)throw Error('invisible spike '+l.id+' '+s.id);results.push({room:l.id,kind:'spike',id:s.id,pixels:n});
+      }
+      for(const s of rt.saws){
+        const alive=s.alive,oldY=s.y;s.alive=true;if(s.y+s.r>360)s.y=300;
+        const n=diff(rt,{x:s.x-s.r,y:s.y-s.r,w:s.r*2,h:s.r*2},()=>{s.alive=false;return ()=>{s.alive=true;};});
+        s.alive=alive;s.y=oldY;if(n<5)throw Error('invisible gear '+l.id+' '+s.id);results.push({room:l.id,kind:'gear',id:s.id,pixels:n});
+      }
+      for(const s of rt.pickups){
+        const n=diff(rt,{x:s.x-5,y:s.y-5,w:s.w+10,h:s.h+10},()=>{s.hidden=true;return ()=>{s.hidden=false;};});
+        if(n<5)throw Error('invisible pickup '+l.id+' '+s.id);results.push({room:l.id,kind:'pickup',id:s.id,pixels:n});
+      }
+    }
+    return results;
+  });
+  assert.ok(visual.length>=12);await fs.writeFile(path.join(out,'second-door-render-checks.json'),JSON.stringify(visual,null,2));
+  for(const id of ['1-2-1','1-2-2','1-2-3','1-2-4','1-2-5']){
+    await page.evaluate(id=>__OOD__.startLevel(__OOD__.levels.findIndex(l=>l.id===id)),id);
+    await page.waitForFunction(id=>__OOD__.runtime.level.id===id,id);
+    await page.screenshot({path:path.join(out,id+'-desktop.png')});
+  }
+  checks.push('second-door real canvas hazard pixel checks and snapshots');
   checks.push('desktop keyboard unchanged');await desktop.close();console.log(checks);await fs.writeFile(path.join(out,'results.json'),JSON.stringify(checks,null,2));
  }finally{if(browser)await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

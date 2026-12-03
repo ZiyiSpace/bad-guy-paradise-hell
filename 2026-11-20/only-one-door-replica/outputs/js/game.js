@@ -129,7 +129,7 @@
       var actions=document.createElement('div'); actions.className='home-actions';
       var detail=document.createElement('div'); detail.className='home-journey';
       var detailLabel=document.createElement('span'); detailLabel.textContent=returning?'冒险进度':'新的冒险';
-      var detailValue=document.createElement('strong'); detailValue.textContent=returning?completedCount()+' / '+LEVELS.length:'5 道原创挑战 · 217 道基线';
+      var detailValue=document.createElement('strong'); detailValue.textContent=returning?completedCount()+' / '+LEVELS.length:LEVELS.filter(function(lv){return lv.hellOriginal;}).length+' 道原创挑战 · '+LEVELS.filter(function(lv){return !lv.hellOriginal;}).length+' 道基线';
       detail.append(detailLabel,detailValue);
       var progress=document.createElement('div'); progress.className='home-progress';
       if(returning){progress.setAttribute('role','progressbar');progress.setAttribute('aria-label','关卡完成进度');progress.setAttribute('aria-valuemin','0');progress.setAttribute('aria-valuemax',String(LEVELS.length));progress.setAttribute('aria-valuenow',String(completedCount()));var fill=document.createElement('span');fill.style.width=(100*completedCount()/LEVELS.length)+'%';progress.appendChild(fill);}
