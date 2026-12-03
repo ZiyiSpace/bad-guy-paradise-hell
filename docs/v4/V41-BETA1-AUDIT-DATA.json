@@ -1,0 +1,2431 @@
+[
+  {
+    "id": "1-1-1",
+    "name": "欢迎来到安全乐园",
+    "design": "双坑欺骗、落脚诱刺、门前伏击；首关加宽起跳容错与落脚区",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 1.96,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 16
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 1.96,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 19
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 1.96,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 19
+      }
+    ],
+    "jumps": 3,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "pitOpen",
+      "pitOpen",
+      "spikeUp",
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-1-2",
+    "name": "跳啊，你继续跳",
+    "design": "提前起跳触发顶刺；越过中段坑后留出落地恢复空间，最后一刺保持近身触发；扩大首个正确起跳窗口，保留早跳死亡",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.02,
+          "events": [
+            false,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          24,
+          27
+        ],
+        "min": 8
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.02,
+          "events": [
+            false,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 8
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.01,
+          "events": [
+            false,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 8
+      }
+    ],
+    "jumps": 3,
+    "spam": 3,
+    "skippedEvents": 2,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "spikeUp",
+      "pitOpen",
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-1-3",
+    "name": "地板长腿了",
+    "design": "可见深坑向左追来，落脚后第二坑向左扩张",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 1.98,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 14
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 1.97,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 16
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 1.97,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 17
+      }
+    ],
+    "jumps": 3,
+    "spam": 5,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "pitMorph",
+      "pitOpen+pitMorph",
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-1-4",
+    "name": "谁让你回头的",
+    "design": "身后齿轮追击，中间窄刺移动，末段开坑；保持追击节奏而非像素级起跳；调整坑宽和尖刺移动节奏，降低低频输入误差累积",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 1.83,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          24,
+          27
+        ],
+        "min": 8
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 1.83,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 12
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 1.83,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 13
+      }
+    ],
+    "jumps": 3,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "show+move",
+      "pitOpen",
+      "move",
+      "pitOpen"
+    ]
+  },
+  {
+    "id": "1-1-5",
+    "name": "恭喜通关，才怪",
+    "design": "假出口撤离、回程新陷阱与旧路线恢复",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 3.65,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          72,
+          81
+        ],
+        "min": 8
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 3.63,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          81,
+          81
+        ],
+        "min": 12
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 3.63,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          81,
+          81
+        ],
+        "min": 13
+      }
+    ],
+    "jumps": 4,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": true,
+    "waitProbes": [
+      {
+        "index": 5,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 5,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 5,
+        "delta": 0.16,
+        "status": "won"
+      }
+    ],
+    "events": [
+      "pitOpen",
+      "spikeUp",
+      "doorLock+doorMove+toast+pitOpen+spikeDown",
+      "doorUnlock+pitMorph",
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-2-1",
+    "name": "齿轮不听重力",
+    "design": "地下飞出的齿轮、坠落的齿轮、门前横向突袭；跳跃与绕行",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.86,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 13
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.84,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 15
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.84,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 16
+      }
+    ],
+    "jumps": 2,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [
+      {
+        "index": 1,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.16,
+        "status": "won"
+      },
+      {
+        "index": 3,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 3,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 3,
+        "delta": 0.16,
+        "status": "won"
+      }
+    ],
+    "events": [
+      "show+move",
+      "move",
+      "show+move"
+    ]
+  },
+  {
+    "id": "1-2-2",
+    "name": "请勿起跳",
+    "design": "提前跳触发顶刺，等待真实起跳点，再处理连环伏击",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          12,
+          27
+        ],
+        "min": 3
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          24,
+          27
+        ],
+        "min": 7
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          24,
+          27
+        ],
+        "min": 8
+      }
+    ],
+    "jumps": 3,
+    "spam": 3,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "spikeUp",
+      "pitOpen",
+      "spikeUp",
+      "pitOpen"
+    ]
+  },
+  {
+    "id": "1-2-3",
+    "name": "针尖上的舞蹈",
+    "design": "三段宽落脚台路线替代四次紧凑跳跃；保留可见起点刺、深坑与近身出口刺",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 16
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 16
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 16
+      }
+    ],
+    "jumps": 3,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-2-4",
+    "name": "越安全越危险",
+    "design": "看起来危险的尖刺无害，诱人的金色钟种有毒；不要贪心",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 1.96,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          6,
+          9
+        ],
+        "min": 14
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 1.96,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 15
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 1.96,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 15
+      }
+    ],
+    "jumps": 2,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "spikeUp",
+      "pitOpen"
+    ]
+  },
+  {
+    "id": "1-2-5",
+    "name": "尖刺开会",
+    "design": "运动刺、上下摆动齿轮、错误起跳惩罚及最后的迎面追击",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.15,
+          "events": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          21,
+          27
+        ],
+        "min": 6
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.13,
+          "events": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 9
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.13,
+          "events": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 11
+      }
+    ],
+    "jumps": 3,
+    "spam": 2,
+    "skippedEvents": 2,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "move",
+      "spikeUp",
+      "spikeUp",
+      "show+move"
+    ]
+  },
+  {
+    "id": "1-3-1",
+    "name": "台阶拒绝你",
+    "design": "地面凸柱突起，过早跳使下个柱升高，末段近身伏击",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.15,
+          "events": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 14
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.12,
+          "events": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 16
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.06,
+          "events": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 13
+      }
+    ],
+    "jumps": 3,
+    "spam": 5,
+    "skippedEvents": 2,
+    "rush": "playing",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "move",
+      "move",
+      "move",
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-3-2",
+    "name": "落脚点不欢迎你",
+    "design": "连续踩踏后坍塌，下一块落脚台变窄或移动",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.02,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          25,
+          81
+        ],
+        "min": 3
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.02,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          64,
+          81
+        ],
+        "min": 8
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.01,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          64,
+          81
+        ],
+        "min": 8
+      }
+    ],
+    "jumps": 4,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "platformResize",
+      "move"
+    ]
+  },
+  {
+    "id": "1-3-3",
+    "name": "钟楼夹心饼干",
+    "design": "两段下压顶刺，先等再钻，错误节奏被夹",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 3.45,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 1,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 19
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 3.42,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 1,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 19
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 3.4,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 1,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 19
+      }
+    ],
+    "jumps": 1,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [
+      {
+        "index": 1,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.16,
+        "status": "won"
+      },
+      {
+        "index": 3,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 3,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 3,
+        "delta": 0.16,
+        "status": "won"
+      }
+    ],
+    "events": [
+      "move+move+spikeUp",
+      "move+move+spikeUp",
+      "move+move+spikeDown",
+      "spikeUp",
+      "move+move+spikeDown"
+    ]
+  },
+  {
+    "id": "1-3-4",
+    "name": "齿轮下班了",
+    "design": "背景齿轮砸下，地下配重反向飞出，第三组横向追击",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.95,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 15
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.93,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 15
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.92,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 15
+      }
+    ],
+    "jumps": 2,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [
+      {
+        "index": 1,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.16,
+        "status": "won"
+      },
+      {
+        "index": 4,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 4,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 4,
+        "delta": 0.16,
+        "status": "won"
+      }
+    ],
+    "events": [
+      "move",
+      "show+move",
+      "show+move"
+    ]
+  },
+  {
+    "id": "1-3-5",
+    "name": "钟楼开始生气",
+    "design": "追击齿轮也是开门配重；在墙前停下，原地跳过齿轮，让它撞开闸门后再前进",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 3.2,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 22
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 3.2,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 22
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 3.2,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 22
+      }
+    ],
+    "jumps": 2,
+    "spam": 3,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "show+move",
+      "toast",
+      "move+hide+doorUnlock",
+      "spikeUp",
+      "doorMove"
+    ]
+  },
+  {
+    "id": "1-4-1",
+    "name": "不要捡便宜",
+    "design": "金色诱饵迎面滑来，最后一个违反重力上升",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.27,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 13
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.26,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 16
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.26,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 17
+      }
+    ],
+    "jumps": 2,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [
+      {
+        "index": 5,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 5,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 5,
+        "delta": 0.16,
+        "status": "won"
+      }
+    ],
+    "events": [
+      "move",
+      "move",
+      "move"
+    ]
+  },
+  {
+    "id": "1-4-2",
+    "name": "钥匙的代价",
+    "design": "出生点背后是真钥匙，门方向有外观相同的假钥匙；先折返取钥匙再避开假货和近身地刺",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.43,
+          "events": [
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 18
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.4,
+          "events": [
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 18
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.4,
+          "events": [
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 18
+      }
+    ],
+    "jumps": 2,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": true,
+    "waitProbes": [],
+    "events": [
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-4-3",
+    "name": "奖励自己长腿",
+    "design": "道具先逃跑再反向扑人，后半段重新出现反转",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.37,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 20
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.36,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 20
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.35,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 20
+      }
+    ],
+    "jumps": 2,
+    "spam": 2,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [
+      {
+        "index": 1,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.16,
+        "status": "won"
+      }
+    ],
+    "events": [
+      "move",
+      "move",
+      "move",
+      "move"
+    ]
+  },
+  {
+    "id": "1-4-4",
+    "name": "天上不会掉馅饼",
+    "design": "三方向反常运动，落下、上升、水平伏击",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.87,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 1,
+          "death": ""
+        },
+        "joint": null,
+        "min": null
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.86,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 1,
+          "death": ""
+        },
+        "joint": null,
+        "min": null
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.86,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 1,
+          "death": ""
+        },
+        "joint": null,
+        "min": null
+      }
+    ],
+    "jumps": 1,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [
+      {
+        "index": 1,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 1,
+        "delta": 0.16,
+        "status": "won"
+      },
+      {
+        "index": 4,
+        "delta": -0.08,
+        "status": "won"
+      },
+      {
+        "index": 4,
+        "delta": 0.08,
+        "status": "won"
+      },
+      {
+        "index": 4,
+        "delta": 0.16,
+        "status": "won"
+      }
+    ],
+    "events": [
+      "move",
+      "move",
+      "move"
+    ]
+  },
+  {
+    "id": "1-4-5",
+    "name": "钟种不想被收集",
+    "design": "真钟种、假钟种、受玩家方向影响的最后钟种；追它就逃到高处，反向退让才降下并靠近，跳取后开启闸门。",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 3,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 10
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.97,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 11
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.97,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 11
+      }
+    ],
+    "jumps": 2,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": true,
+    "waitProbes": [],
+    "events": [
+      "show+toast",
+      "move",
+      "move+doorUnlock",
+      "move+move+toast"
+    ]
+  },
+  {
+    "id": "1-5-1",
+    "name": "左右是个谎言",
+    "design": "在两个陷阱之间切换方向键，玩家需识别并纠正",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.15,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          15,
+          27
+        ],
+        "min": 8
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.12,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          21,
+          27
+        ],
+        "min": 9
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.12,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          24,
+          27
+        ],
+        "min": 10
+      }
+    ],
+    "jumps": 3,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "playing",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "invert+toast",
+      "pitOpen",
+      "invert+toast",
+      "pitOpen",
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-5-2",
+    "name": "发条上满了",
+    "design": "先用弱跳跨小坑，踩发条平台获得超强跳跃以跨越宽坑，落地恢复正常；重复起跳套路改为能力反转",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 20
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 20
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 2,
+          "death": ""
+        },
+        "joint": [
+          9,
+          9
+        ],
+        "min": 20
+      }
+    ],
+    "jumps": 2,
+    "spam": 2,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "physics+toast",
+      "physics"
+    ]
+  },
+  {
+    "id": "1-5-3",
+    "name": "松手才是答案",
+    "design": "闸门只在地面停稳并松开所有按键后抬升；途中方向反转；停到闸门跟前也可松手开启，显示连续松手进度",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.6,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 1,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 21
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.57,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 1,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 20
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.57,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 1,
+          "death": ""
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "min": 20
+      }
+    ],
+    "jumps": 1,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "playing",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "move+toast",
+      "move",
+      "invert+toast",
+      "invert",
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-5-4",
+    "name": "请相信说明书",
+    "design": "说明书撒谎：主动撞出隐藏砖才显示桥并解锁门，曾经的陷阱成为造路工具；撞砖生成更完整桥面，与对岸连通，保留末段近身伏击",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.38,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          81,
+          81
+        ],
+        "min": 11
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.37,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          81,
+          81
+        ],
+        "min": 13
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.36,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          81,
+          81
+        ],
+        "min": 15
+      }
+    ],
+    "jumps": 4,
+    "spam": 7,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "toast",
+      "show+doorUnlock+toast",
+      "spikeUp"
+    ]
+  },
+  {
+    "id": "1-5-5",
+    "name": "钟楼倒过来了",
+    "design": "倒挂后利用标记区跳跃改变重力，落到孤岛，再跳回天花板，最后恢复正常重力解锁出口。",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.65,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 8
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.65,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 10
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.64,
+          "events": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 12
+      }
+    ],
+    "jumps": 3,
+    "spam": 9,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "gravity+toast",
+      "gravity+doorUnlock+toast",
+      "spikeUp",
+      "gravity+toast",
+      "gravity"
+    ]
+  },
+  {
+    "id": "1-6-1",
+    "name": "站稳了再说",
+    "design": "双活动平台与落点修正",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.07,
+          "events": [],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          17,
+          27
+        ],
+        "min": 4
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.08,
+          "events": [],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          16,
+          27
+        ],
+        "min": 8
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.08,
+          "events": [],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          16,
+          27
+        ],
+        "min": 8
+      }
+    ],
+    "jumps": 3,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": []
+  },
+  {
+    "id": "1-6-2",
+    "name": "落脚台逃跑了",
+    "design": "第一次起跳时平台逃离，踩上又退回，下一块收窄",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.11,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          9,
+          27
+        ],
+        "min": 2
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.12,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          13,
+          27
+        ],
+        "min": 5
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.12,
+          "events": [
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          17,
+          27
+        ],
+        "min": 6
+      }
+    ],
+    "jumps": 3,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "move",
+      "move",
+      "platformResize"
+    ]
+  },
+  {
+    "id": "1-6-3",
+    "name": "搭错电梯",
+    "design": "先乘下降电梯从低梁下通过，再乘上升电梯；两段提前跳车均有风险",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 3.83,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 21
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 3.83,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 19
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 3.84,
+          "events": [
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 19
+      }
+    ],
+    "jumps": 3,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": [
+      "move+toast",
+      "move"
+    ]
+  },
+  {
+    "id": "1-6-4",
+    "name": "别在这儿过夜",
+    "design": "踩后坍塌和移动平台组合，必须在落脚时迅速决策",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 2.05,
+          "events": [],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          22,
+          81
+        ],
+        "min": 2
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 2.05,
+          "events": [],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          63,
+          81
+        ],
+        "min": 8
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 2.05,
+          "events": [],
+          "jumps": 4,
+          "death": ""
+        },
+        "joint": [
+          72,
+          81
+        ],
+        "min": 8
+      }
+    ],
+    "jumps": 4,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": false,
+    "waitProbes": [],
+    "events": []
+  },
+  {
+    "id": "1-6-5",
+    "name": "钟楼大搬家",
+    "design": "乘摆渡抵达断桥，在平台上反向按键召来第二块平台，空间重组后跨越，落到第二块后撤走旧平台。",
+    "rates": [
+      {
+        "rate": 30,
+        "reference": {
+          "status": "won",
+          "time": 3.67,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 18
+      },
+      {
+        "rate": 60,
+        "reference": {
+          "status": "won",
+          "time": 3.65,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 18
+      },
+      {
+        "rate": 120,
+        "reference": {
+          "status": "won",
+          "time": 3.62,
+          "events": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "jumps": 3,
+          "death": ""
+        },
+        "joint": [
+          27,
+          27
+        ],
+        "min": 18
+      }
+    ],
+    "jumps": 3,
+    "spam": 0,
+    "skippedEvents": 0,
+    "rush": "dead",
+    "leftInput": true,
+    "waitProbes": [],
+    "events": [
+      "move",
+      "move+toast",
+      "move+toast",
+      "move+toast"
+    ]
+  }
+]
