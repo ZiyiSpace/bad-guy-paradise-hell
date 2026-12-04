@@ -269,3 +269,30 @@ const before=trt.saws.map(s=>s.y);for(let f=0;f<12;f++)trt.step(1/120,{right:tru
 for(let f=0;f<12;f++)trt.step(1/120,{});assert.ok(trt.saws.every((s,i)=>Math.abs(s.y-before[i])>10));
 const resumed=trt.saws.map(s=>s.y);for(let f=0;f<12;f++)trt.step(1/120,{right:true});assert.deepEqual(trt.saws.map(s=>s.y),resumed);
 console.log('V4.2 P1 four-room mechanics, freeze/resume, joint, reset and blind-pattern regression passed.');
+
+ // V4.2 P1.2: keep existing chapter identity and test actual rule consequences.
+for(const id of ['1-1-5','1-2-4','1-4-4','1-5-1','1-6-1']){
+ const l=levels.find(l=>l.id===id),idx=id==='1-4-4'?[0]:l.route.flatMap((p,i)=>p.untilX!==undefined&&l.route[i+1]?.jump?[i]:[]);
+ const run=x=>({run:'right',dir:'right',untilX:x}),jump=()=>({run:'right',dir:'right',jump:true,untilGround:true});
+ for(const rate of [30,60,120]){
+  const win=replay(l,l.route,rate);assert.equal(win.status,'won');assert.ok(win.events.every(e=>e.fired));assert.equal(win.door.locked,false);
+  const bads=[[run(999)]];
+  if(id==='1-1-5'){bads.push(l.route.filter((_,i)=>i!==7));assert.equal(win.door.x,85);}
+  if(id==='1-2-4'){bads.push([run(160),jump(),run(999)]);assert.equal(replay(l,bads[1],rate).deathCause,'spike');}
+  if(id==='1-4-4'){bads.push(l.route.filter((_,i)=>i!==1));assert.ok(win.findById('falling').used&&!win.findById('rising').used);}
+  if(id==='1-5-1'){bads.push(l.route.map(({observeInvert,...r})=>r));assert.equal(win.invert,false);}
+  if(id==='1-6-1'){bads.push(l.route.filter((_,i)=>i!==3));assert.ok(win.platforms.filter(p=>p.id.startsWith('moving')).every(p=>!p.motion.active));}
+  for(const r of bads)assert.notEqual(replay(l,r,rate).status,'won',id+' negative '+rate);
+  const mod=structuredClone(l);
+  if(id==='1-1-5')mod.events[5].actions=[];
+  if(id==='1-2-4')mod.spikes[0].lethal=true;
+  if(id==='1-4-4')mod.pickups[0].actions=[];
+  if(id==='1-6-1')mod.events[1].actions=mod.events[1].actions.filter(a=>a.type!=='doorUnlock');
+  if(id!=='1-5-1')assert.notEqual(replay(mod,l.route,rate).status,'won',id+' absent rule');
+  let n=0,total=0;function visit(i,r){if(i===idx.length){total++;if(replay(l,r,rate).status==='won')n++;return;}for(const d of [-10,0,10]){const c=structuredClone(r);c[idx[i]].untilX+=d;visit(i+1,c);}}visit(0,l.route);
+  assert.equal(n,total,id+' joint '+rate);console.log(id+' joint '+rate+' '+n+'/'+total);
+  win.reset();assert.ok(win.events.every(e=>!e.fired));assert.equal(win.invert,false);
+  if(id==='1-6-1')assert.ok(win.platforms.filter(p=>p.id.startsWith('moving')).every(p=>p.motion.active));
+ }
+}
+console.log('V4.2 P1.2 five rooms reference, joint, negative and reset regression passed.');

@@ -1680,6 +1680,23 @@
       }
       }
       drawMechanismFX(ctx,rt,false);
+      // V4.2 P1.2: actual input / landing / exit state, never fake collision geometry.
+      if(rt.status==='playing'&&rt.level.id==='1-5-1'){
+        ctx.save();ctx.fillStyle='#17202f';ctx.fillRect(26,46,198,34);
+        ctx.strokeStyle=rt.invert?'#d49b7a':'#b89560';ctx.lineWidth=1.5;ctx.strokeRect(26.5,46.5,197,33);
+        ctx.font='600 15px sans-serif';ctx.textBaseline='middle';ctx.textAlign='left';
+        ctx.fillStyle=rt.invert?'#ffcfb0':'#f4ddb4';ctx.fillText(rt.invert?'← 向右   向左 →':'← 向左   向右 →',37,63);ctx.restore();
+      }
+      if(rt.status==='playing'&&rt.level.id==='1-6-1'){
+        ctx.save();ctx.font='600 14px sans-serif';ctx.textBaseline='middle';ctx.textAlign='center';
+        for(var pid of ['moving-a','moving-b']){
+          var pp=rt.findById(pid);
+          if(pp&&pp.motion&&!pp.motion.active){
+            ctx.fillStyle='#b9d8a7';ctx.fillRect(pp.x+7,pp.y+7,6,6);ctx.fillRect(pp.x+pp.w-13,pp.y+7,6,6);
+            ctx.fillStyle='#d6eac7';ctx.fillText('已停靠',pp.x+pp.w/2,pp.y+11);
+          }
+        }ctx.restore();
+      }
       // V4.2 P1: persistent time rule status, and causal feedback derived from live states.
       if(rt.status==='playing' && rt.level.id==='1-3-4' && rt.level.freezeOnRight){
         var frozen=!!(rt.currentInput&&rt.currentInput.right);

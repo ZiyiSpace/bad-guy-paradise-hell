@@ -7733,7 +7733,7 @@
         {
           "id": "return",
           "x": 665,
-          "w": 95,
+          "w": 80,
           "y": 360,
           "open": false,
           "depthSpeed": 2200
@@ -7823,9 +7823,6 @@
           },
           "actions": [
             {
-              "type": "doorUnlock"
-            },
-            {
               "type": "pitMorph",
               "ids": [
                 "outbound"
@@ -7847,13 +7844,28 @@
               ]
             }
           ]
+        },
+        {
+          "when": {
+            "afterEvent": 4,
+            "xLt": 200
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "toast",
+              "text": "这次是真的。"
+            }
+          ]
         }
       ],
       "route": [
         {
           "run": "right",
           "dir": "right",
-          "untilX": 380
+          "untilX": 375
         },
         {
           "run": "right",
@@ -7864,7 +7876,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 580
+          "untilX": 575
         },
         {
           "run": "right",
@@ -7883,7 +7895,7 @@
         {
           "run": "left",
           "dir": "left",
-          "untilX": 789
+          "untilX": 770
         },
         {
           "run": "left",
@@ -7908,7 +7920,7 @@
           "untilX": 0
         }
       ],
-      "hellDesign": "假出口撤离、回程新陷阱与旧路线恢复"
+      "hellDesign": "保留假出口撤离与回程新陷阱，真门抵达左侧后保持锁定，回程触发伏击并越过最后区域才开启；四个起跳点重新校准。"
     }
   ];
   hellAlphaFirstFive.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
@@ -8406,6 +8418,15 @@
           "w": 32,
           "h": 16,
           "hidden": true
+        },
+        {
+          "id": "ceiling",
+          "x": 180,
+          "y": 235,
+          "w": 155,
+          "h": 46,
+          "hidden": false,
+          "dir": "down"
         }
       ],
       "pickups": [
@@ -8424,7 +8445,7 @@
         {
           "id": "greed-gap",
           "x": 682,
-          "w": 58,
+          "w": 45,
           "y": 360,
           "open": false,
           "depthSpeed": 2200
@@ -8462,7 +8483,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 380
+          "untilX": 365
         },
         {
           "run": "right",
@@ -8473,7 +8494,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 608
+          "untilX": 620
         },
         {
           "run": "right",
@@ -8487,7 +8508,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "看起来危险的尖刺无害，诱人的金色钟种有毒；不要贪心"
+      "hellDesign": "可见地刺无害，但上方真顶刺惩罚试图跳过它的习惯；安全地刺只能走过，随后避开毒钟种与近身真刺；保留观察与反直觉选择。"
     },
     {
       "id": "1-2-5",
@@ -10040,7 +10061,7 @@
       "chapter": 1,
       "doorNo": 4,
       "stage": 4,
-      "name": "天上不会掉馅饼",
+      "name": "馅饼真的会掉",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -10067,7 +10088,8 @@
         "x": 900,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
@@ -10082,31 +10104,35 @@
       "pickups": [
         {
           "id": "falling",
-          "x": 300,
-          "y": 110,
-          "w": 20,
-          "h": 20,
-          "drawRadius": 10,
+          "x": 325,
+          "y": 95,
+          "w": 28,
+          "h": 28,
+          "drawRadius": 14,
           "kind": "dot",
-          "trap": true
+          "actions": [
+            {
+              "type": "spikeDown",
+              "ids": [
+                "bank"
+              ]
+            },
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "toast",
+              "text": "这次是真的奖励！"
+            }
+          ]
         },
         {
           "id": "rising",
-          "x": 505,
-          "y": 397,
-          "w": 20,
-          "h": 20,
-          "drawRadius": 10,
-          "kind": "dot",
-          "trap": true
-        },
-        {
-          "id": "horizontal",
-          "x": 800,
-          "y": 270,
-          "w": 20,
-          "h": 20,
-          "drawRadius": 10,
+          "x": 520,
+          "y": 332,
+          "w": 24,
+          "h": 24,
+          "drawRadius": 12,
           "kind": "dot",
           "trap": true
         }
@@ -10114,7 +10140,7 @@
       "events": [
         {
           "when": {
-            "x": 235
+            "x": 230
           },
           "actions": [
             {
@@ -10123,14 +10149,18 @@
                 "falling"
               ],
               "axis": "y",
-              "to": 335,
-              "speed": 680
+              "to": 332,
+              "speed": 400
+            },
+            {
+              "type": "toast",
+              "text": "别急，等它落下"
             }
           ]
         },
         {
           "when": {
-            "x": 450
+            "x": 470
           },
           "actions": [
             {
@@ -10139,24 +10169,8 @@
                 "rising"
               ],
               "axis": "y",
-              "to": 190,
-              "speed": 520
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 670
-          },
-          "actions": [
-            {
-              "type": "move",
-              "ids": [
-                "horizontal"
-              ],
-              "axis": "x",
-              "to": 615,
-              "speed": 350
+              "to": 252,
+              "speed": 450
             }
           ]
         }
@@ -10165,29 +10179,15 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 232
+          "untilX": 270
         },
         {
-          "for": 0.36
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 450
-        },
-        {
-          "for": 0.48
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 695
+          "untilEntity": {
+            "id": "falling",
+            "axis": "y",
+            "compare": "gte",
+            "to": 330
+          }
         },
         {
           "run": "right",
@@ -10195,7 +10195,17 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "三方向反常运动，落下、上升、水平伏击"
+      "hellDesign": "前三关教过玩家警惕钟种，此关必须等待真奖励落地并取得，毒钟种主动升起形成反向选择；收集真钟种解除宽刺阵并开门。",
+      "spikes": [
+        {
+          "id": "bank",
+          "x": 680,
+          "y": 326,
+          "w": 150,
+          "h": 34,
+          "hidden": false
+        }
+      ]
     },
     {
       "id": "1-4-5",
@@ -10476,16 +10486,8 @@
       "pits": [
         {
           "id": "first",
-          "x": 335,
-          "w": 70,
-          "y": 360,
-          "open": false,
-          "depthSpeed": 2200
-        },
-        {
-          "id": "second",
-          "x": 645,
-          "w": 65,
+          "x": 380,
+          "w": 100,
           "y": 360,
           "open": false,
           "depthSpeed": 2200
@@ -10520,7 +10522,7 @@
         },
         {
           "when": {
-            "x": 290
+            "x": 325
           },
           "actions": [
             {
@@ -10533,7 +10535,8 @@
         },
         {
           "when": {
-            "x": 510
+            "x": 540,
+            "groundId": "floor"
           },
           "actions": [
             {
@@ -10542,21 +10545,7 @@
             },
             {
               "type": "toast",
-              "text": "恢复正常",
-              "duration": 1.1
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 600
-          },
-          "actions": [
-            {
-              "type": "pitOpen",
-              "ids": [
-                "second"
-              ]
+              "text": "恢复正常"
             }
           ]
         },
@@ -10578,7 +10567,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 280,
+          "untilX": 345,
           "observeInvert": true
         },
         {
@@ -10591,20 +10580,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 590,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 772,
+          "untilX": 770,
           "observeInvert": true
         },
         {
@@ -10621,7 +10597,7 @@
           "observeInvert": true
         }
       ],
-      "hellDesign": "在两个陷阱之间切换方向键，玩家需识别并纠正"
+      "hellDesign": "反向输入教学关，先切换方向再跨一段宽坑，落地抵达恢复区后正常输入；取消第二个重复坑，常驻提示实际输入规则，保留末段伏击。"
     },
     {
       "id": "1-5-2",
@@ -11350,7 +11326,7 @@
       "chapter": 1,
       "doorNo": 6,
       "stage": 1,
-      "name": "站稳了再说",
+      "name": "站稳了就停",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -11377,52 +11353,53 @@
         "x": 925,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
           "id": "start",
           "x": 0,
           "y": 360,
-          "w": 210,
+          "w": 235,
           "h": 180,
           "kind": "floor"
         },
         {
           "id": "moving-a",
-          "x": 330,
+          "x": 305,
           "y": 360,
-          "w": 85,
+          "w": 150,
           "h": 22,
           "kind": "ledge",
           "motion": {
             "axis": "x",
-            "to": 375,
-            "speed": 85,
-            "pingpong": true,
-            "auto": true
-          }
-        },
-        {
-          "id": "moving-b",
-          "x": 520,
-          "y": 360,
-          "w": 75,
-          "h": 22,
-          "kind": "ledge",
-          "motion": {
-            "axis": "x",
-            "to": 550,
+            "to": 345,
             "speed": 70,
             "pingpong": true,
             "auto": true
           }
         },
         {
-          "id": "end",
-          "x": 735,
+          "id": "moving-b",
+          "x": 545,
           "y": 360,
-          "w": 225,
+          "w": 150,
+          "h": 22,
+          "kind": "ledge",
+          "motion": {
+            "axis": "x",
+            "to": 570,
+            "speed": 60,
+            "pingpong": true,
+            "auto": true
+          }
+        },
+        {
+          "id": "end",
+          "x": 780,
+          "y": 360,
+          "w": 180,
           "h": 180,
           "kind": "floor"
         }
@@ -11431,50 +11408,79 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 190,
-          "observeInvert": true
+          "untilX": 200
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 390,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true,
-          "observeInvert": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 570,
-          "observeInvert": true
+          "untilX": 440
         },
         {
           "run": "right",
           "dir": "right",
           "jump": true,
-          "untilGround": true,
-          "observeInvert": true
+          "untilGround": true
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 999,
-          "observeInvert": true
+          "untilX": 665
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
         }
       ],
-      "hellDesign": "双活动平台与落点修正"
+      "hellDesign": "移动台在首次踩踏时停止，两个台依次稳定，出口验证落脚；为下一关主动召回教学，不再持续漂移压缩操作窗口。",
+      "events": [
+        {
+          "when": {
+            "groundId": "moving-a"
+          },
+          "actions": [
+            {
+              "type": "stop",
+              "ids": [
+                "moving-a"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "踩住就停！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "groundId": "moving-b",
+            "afterEvent": 0
+          },
+          "actions": [
+            {
+              "type": "stop",
+              "ids": [
+                "moving-b"
+              ]
+            },
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "1-6-2",

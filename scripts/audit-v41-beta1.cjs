@@ -25,6 +25,7 @@ for(const l of levels){
  if(l.id==='1-4-5')idx.push(2,3);
  if(l.id==='1-3-4')idx.push(0,2);
  if(l.id==='1-4-3')idx.push(0,1);
+ if(l.id==='1-4-4')idx.push(0);
  const indices=[...new Set(idx)],rates=[];
  for(const rate of [30,60,120]){
   let n=0,total=0;
