@@ -1680,6 +1680,21 @@
       }
       }
       drawMechanismFX(ctx,rt,false);
+      // V4.2 P1: persistent time rule status, and causal feedback derived from live states.
+      if(rt.status==='playing' && rt.level.id==='1-3-4' && rt.level.freezeOnRight){
+        var frozen=!!(rt.currentInput&&rt.currentInput.right);
+        ctx.save();ctx.fillStyle='#17202f';ctx.fillRect(26,46,208,34);
+        ctx.strokeStyle=frozen?'#83c7d3':'#b89560';ctx.lineWidth=1.5;ctx.strokeRect(26.5,46.5,207,33);
+        ctx.font='600 15px sans-serif';ctx.textBaseline='middle';ctx.textAlign='left';
+        ctx.fillStyle=frozen?'#b7e4e9':'#f4ddb4';ctx.fillText(frozen?'Ⅱ 冻结 · 松手恢复':'▶ 流动 · 右键冻结',37,63);ctx.restore();
+      }
+      if(rt.status==='playing' && rt.level.hellOriginal){
+        var tradeCue=null,tradeX=0,tradeY=0;
+        if(rt.level.id==='1-2-5'&&rt.events[0].fired){tradeCue='刺阵已关闭';tradeX=635;tradeY=290;}
+        if(rt.level.id==='1-3-1'&&rt.events[0].fired&&!rt.events[1].fired){tradeCue='高度交换';tradeX=625;tradeY=215;}
+        if(rt.level.id==='1-4-3'&&rt.findById('purchase').used&&!rt.findById('refund').used){tradeCue='← 取回钟种';tradeX=310;tradeY=205;}
+        if(tradeCue){ctx.save();ctx.font='600 16px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';var tw=ctx.measureText(tradeCue).width+22;ctx.fillStyle='rgba(18,25,39,.92)';ctx.fillRect(tradeX-tw/2,tradeY-14,tw,28);ctx.strokeStyle='#c49b62';ctx.lineWidth=1;ctx.strokeRect(tradeX-tw/2,tradeY-14,tw,28);ctx.fillStyle='#ffe5b3';ctx.fillText(tradeCue,tradeX,tradeY);ctx.restore();}
+      }
       // V4.2 rule readouts are derived from runtime state, not from a scripted timer.
       if(rt.level.hellOriginal && rt.jumpsRemaining !== null){
         ctx.save();ctx.fillStyle='#17202f';ctx.fillRect(26,46,142,34);

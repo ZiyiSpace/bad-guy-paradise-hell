@@ -1477,7 +1477,8 @@
         if (surface && base) others[i].parallelMotion.max = surface.h > 0 ?
           surface.y - others[i].r : base.y - others[i].r;
       }
-      if (this.motionStarted) stepMover(others[i], dt);
+      // Room-local time rule: only opted-in mover translation is frozen by right input.
+      if (this.motionStarted && !(input.right && this.level.freezeOnRight && this.level.freezeOnRight.indexOf(others[i].id) >= 0)) stepMover(others[i], dt);
       if (others[i].resize) {
         var otherResize = others[i].resize, otherAxis = otherResize.axis;
         var oldSize = others[i][otherAxis];

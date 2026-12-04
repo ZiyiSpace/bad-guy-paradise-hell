@@ -8494,7 +8494,7 @@
       "chapter": 1,
       "doorNo": 2,
       "stage": 5,
-      "name": "尖刺开会",
+      "name": "尖刺听齿轮的",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -8521,7 +8521,8 @@
         "x": 930,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
@@ -8535,117 +8536,61 @@
       ],
       "saws": [
         {
-          "id": "clock-guard",
-          "x": 445,
-          "y": 335,
-          "r": 25,
-          "motion": {
-            "axis": "y",
-            "to": 125,
-            "speed": 240,
-            "pingpong": true,
-            "auto": true
-          }
-        },
-        {
-          "id": "last-guard",
-          "x": 875,
-          "y": 335,
-          "r": 22,
-          "alive": false
+          "id": "switch-gear",
+          "x": 365,
+          "y": 338,
+          "r": 19
         }
       ],
       "spikes": [
         {
-          "id": "slider",
-          "x": 275,
-          "y": 344,
-          "w": 36,
-          "h": 16,
+          "id": "bank",
+          "x": 530,
+          "y": 326,
+          "w": 210,
+          "h": 34,
           "hidden": false
         },
         {
-          "id": "near",
-          "x": 625,
+          "id": "last",
+          "x": 825,
           "y": 344,
-          "w": 26,
+          "w": 25,
           "h": 16,
           "hidden": true
-        },
-        {
-          "id": "top-bait",
-          "x": 480,
-          "y": 235,
-          "w": 110,
-          "h": 46,
-          "hidden": true,
-          "dir": "down"
         }
       ],
       "events": [
         {
           "when": {
-            "x": 210
+            "overEntity": "switch-gear"
           },
           "actions": [
             {
-              "type": "move",
+              "type": "spikeDown",
               "ids": [
-                "slider"
-              ],
-              "axis": "x",
-              "to": 340,
-              "speed": 130
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 420,
-            "xLt": 510,
-            "inputPressed": "jump"
-          },
-          "actions": [
-            {
-              "type": "spikeUp",
-              "ids": [
-                "top-bait"
-              ]
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 605
-          },
-          "actions": [
-            {
-              "type": "spikeUp",
-              "ids": [
-                "near"
-              ]
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 780
-          },
-          "actions": [
-            {
-              "type": "show",
-              "ids": [
-                "last-guard"
+                "bank"
               ]
             },
             {
-              "type": "move",
+              "type": "toast",
+              "text": "齿轮是开关！"
+            },
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 805
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
               "ids": [
-                "last-guard"
-              ],
-              "axis": "x",
-              "to": 810,
-              "speed": 100
+                "last"
+              ]
             }
           ]
         }
@@ -8654,7 +8599,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 270
+          "untilX": 290
         },
         {
           "run": "right",
@@ -8665,18 +8610,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 590
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 780
+          "untilX": 775
         },
         {
           "run": "right",
@@ -8690,7 +8624,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "运动刺、上下摆动齿轮、错误起跳惩罚及最后的迎面追击"
+      "hellDesign": "跨越可见齿轮触发远处宽刺阵收回与门解锁；最后近身地刺作为反转，替代独立陷阱堆叠。"
     }
   ];
   hellAlphaSecondFive.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
@@ -8702,7 +8636,7 @@
       "chapter": 1,
       "doorNo": 3,
       "stage": 1,
-      "name": "台阶拒绝你",
+      "name": "台阶交换了",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -8729,105 +8663,82 @@
         "x": 900,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
-          "id": "floor",
+          "id": "start",
           "x": 0,
           "y": 360,
-          "w": 960,
+          "w": 270,
           "h": 180,
           "kind": "floor"
         },
         {
-          "id": "wall-one",
-          "x": 300,
-          "y": 360,
-          "w": 36,
-          "h": 60,
+          "id": "step-a",
+          "x": 320,
+          "y": 305,
+          "w": 160,
+          "h": 55,
           "kind": "ledge"
         },
         {
-          "id": "wall-two",
+          "id": "step-b",
           "x": 560,
-          "y": 360,
-          "w": 40,
-          "h": 60,
+          "y": 130,
+          "w": 180,
+          "h": 45,
           "kind": "ledge"
-        }
-      ],
-      "spikes": [
+        },
         {
-          "id": "exit-teeth",
+          "id": "end",
           "x": 780,
-          "y": 344,
-          "w": 30,
-          "h": 16,
-          "hidden": true
+          "y": 360,
+          "w": 180,
+          "h": 180,
+          "kind": "floor"
         }
       ],
+      "spikes": [],
       "events": [
         {
           "when": {
-            "x": 258
+            "groundId": "step-a"
           },
           "actions": [
             {
               "type": "move",
               "ids": [
-                "wall-one"
+                "step-a"
               ],
               "axis": "y",
-              "to": 306,
-              "speed": 650
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 480,
-            "xLt": 530,
-            "inputPressed": "jump"
-          },
-          "actions": [
+              "to": 360,
+              "speed": 240
+            },
             {
               "type": "move",
               "ids": [
-                "wall-two"
+                "step-b"
               ],
               "axis": "y",
-              "to": 270,
-              "speed": 780
+              "to": 305,
+              "speed": 500
+            },
+            {
+              "type": "toast",
+              "text": "台阶交换！"
             }
           ]
         },
         {
           "when": {
-            "x": 535
+            "afterEvent": 0,
+            "groundId": "step-b"
           },
           "actions": [
             {
-              "type": "move",
-              "ids": [
-                "wall-two"
-              ],
-              "axis": "y",
-              "to": 318,
-              "speed": 600
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 760
-          },
-          "actions": [
-            {
-              "type": "spikeUp",
-              "ids": [
-                "exit-teeth"
-              ]
+              "type": "doorUnlock"
             }
           ]
         }
@@ -8836,7 +8747,26 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 260
+          "untilX": 225
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "untilEntity": {
+            "id": "step-b",
+            "axis": "y",
+            "compare": "gte",
+            "to": 304
+          }
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 438
         },
         {
           "run": "right",
@@ -8847,18 +8777,7 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 531
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 730
+          "untilX": 685
         },
         {
           "run": "right",
@@ -8872,7 +8791,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "地面凸柱突起，过早跳使下个柱升高，末段近身伏击"
+      "hellDesign": "落在第一台触发两台高度重新分配，原本过高的第二台降到可达位置；落到第二台开门。可等待或连续通过，不强制脚本时机。"
     },
     {
       "id": "1-3-2",
@@ -9301,7 +9220,7 @@
       "chapter": 1,
       "doorNo": 3,
       "stage": 4,
-      "name": "齿轮下班了",
+      "name": "右键冻结时间",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -9328,7 +9247,8 @@
         "x": 900,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
@@ -9342,84 +9262,84 @@
       ],
       "saws": [
         {
-          "id": "decoration",
-          "x": 390,
-          "y": 104,
-          "r": 24
-        },
-        {
-          "id": "counterweight",
-          "x": 590,
-          "y": 430,
-          "r": 24,
-          "alive": false
-        },
-        {
-          "id": "last",
-          "x": 830,
+          "id": "clock-a",
+          "x": 365,
           "y": 335,
-          "r": 22,
-          "alive": false
+          "r": 25,
+          "motion": {
+            "axis": "y",
+            "to": 120,
+            "speed": 200,
+            "pingpong": true,
+            "auto": true
+          }
+        },
+        {
+          "id": "clock-b",
+          "x": 665,
+          "y": 120,
+          "r": 25,
+          "motion": {
+            "axis": "y",
+            "to": 335,
+            "speed": 200,
+            "pingpong": true,
+            "auto": true
+          }
         }
       ],
       "events": [
         {
           "when": {
-            "x": 315
+            "x": 200
           },
           "actions": [
             {
-              "type": "move",
-              "ids": [
-                "decoration"
-              ],
-              "axis": "y",
-              "to": 335,
-              "speed": 900
+              "type": "toast",
+              "text": "按右键，齿轮就停！",
+              "duration": 1.8
             }
           ]
         },
         {
           "when": {
-            "x": 505
+            "x": 480
           },
           "actions": [
             {
-              "type": "show",
-              "ids": [
-                "counterweight"
-              ]
-            },
-            {
-              "type": "move",
-              "ids": [
-                "counterweight"
-              ],
-              "axis": "y",
-              "to": 100,
-              "speed": 740
+              "type": "toast",
+              "text": "松手换时机！",
+              "duration": 1.3
             }
           ]
         },
         {
           "when": {
-            "x": 755
+            "x": 410,
+            "xLt": 500,
+            "entityAt": {
+              "id": "clock-a",
+              "axis": "y",
+              "compare": "lte",
+              "to": 160
+            }
+          },
+          "actions": []
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "x": 710,
+            "entityAt": {
+              "id": "clock-b",
+              "axis": "y",
+              "compare": "lte",
+              "to": 160
+            }
           },
           "actions": [
             {
-              "type": "show",
-              "ids": [
-                "last"
-              ]
-            },
-            {
-              "type": "move",
-              "ids": [
-                "last"
-              ],
-              "axis": "x",
-              "to": 755,
-              "speed": 130
+              "type": "doorUnlock"
             }
           ]
         }
@@ -9428,35 +9348,28 @@
         {
           "run": "right",
           "dir": "right",
-          "untilX": 311
+          "untilX": 255
         },
         {
-          "for": 0.35
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 510
-        },
-        {
-          "for": 0.52
+          "untilEntity": {
+            "id": "clock-a",
+            "axis": "y",
+            "compare": "lte",
+            "to": 145
+          }
         },
         {
           "run": "right",
           "dir": "right",
-          "untilX": 746
+          "untilX": 540
         },
         {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
+          "untilEntity": {
+            "id": "clock-b",
+            "axis": "y",
+            "compare": "lte",
+            "to": 145
+          }
         },
         {
           "run": "right",
@@ -9464,7 +9377,12 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "背景齿轮砸下，地下配重反向飞出，第三组横向追击"
+      "hellDesign": "仅两个齿轮的位移受右键控制，按住冻结、松开恢复；两齿轮初始相位相反，必须分别选择安全状态穿越，出口验证两段安全穿越。",
+      "freezeOnRight": [
+        "clock-a",
+        "clock-b"
+      ],
+      "spikes": []
     },
     {
       "id": "1-3-5",
@@ -9987,7 +9905,7 @@
       "chapter": 1,
       "doorNo": 4,
       "stage": 3,
-      "name": "奖励自己长腿",
+      "name": "钥匙要退货",
       "theme": "poki-reference",
       "doorRequiresGround": true,
       "retryOnInput": true,
@@ -10014,7 +9932,8 @@
         "x": 900,
         "y": 324,
         "w": 36,
-        "h": 36
+        "h": 36,
+        "locked": true
       },
       "platforms": [
         {
@@ -10028,115 +9947,73 @@
       ],
       "pickups": [
         {
-          "id": "runaway",
-          "x": 360,
-          "y": 331,
-          "w": 20,
-          "h": 20,
-          "drawRadius": 10,
+          "id": "purchase",
+          "x": 365,
+          "y": 332,
+          "w": 24,
+          "h": 24,
+          "kind": "key",
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "price"
+              ]
+            },
+            {
+              "type": "show",
+              "ids": [
+                "refund"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "钥匙的代价：路没了！"
+            }
+          ]
+        },
+        {
+          "id": "refund",
+          "x": 230,
+          "y": 250,
+          "w": 35,
+          "h": 35,
+          "drawRadius": 17,
           "kind": "dot",
-          "trap": true
-        },
-        {
-          "id": "returning",
-          "x": 650,
-          "y": 331,
-          "w": 20,
-          "h": 20,
-          "drawRadius": 10,
-          "kind": "dot",
-          "trap": true
-        }
-      ],
-      "events": [
-        {
-          "when": {
-            "x": 230
-          },
+          "hidden": true,
           "actions": [
             {
-              "type": "move",
+              "type": "pitMorph",
               "ids": [
-                "runaway"
+                "price"
               ],
-              "axis": "x",
-              "to": 490,
-              "speed": 210
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 425
-          },
-          "actions": [
+              "bottom": 360
+            },
             {
-              "type": "move",
-              "ids": [
-                "runaway"
-              ],
-              "axis": "x",
-              "to": 400,
-              "speed": 220
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 590
-          },
-          "actions": [
+              "type": "doorUnlock"
+            },
             {
-              "type": "move",
-              "ids": [
-                "returning"
-              ],
-              "axis": "x",
-              "to": 760,
-              "speed": 250
-            }
-          ]
-        },
-        {
-          "when": {
-            "x": 695
-          },
-          "actions": [
-            {
-              "type": "move",
-              "ids": [
-                "returning"
-              ],
-              "axis": "x",
-              "to": 630,
-              "speed": 310
+              "type": "toast",
+              "text": "退货成功！"
             }
           ]
         }
       ],
+      "events": [],
       "route": [
         {
           "run": "right",
           "dir": "right",
-          "untilX": 335
+          "untilX": 380
         },
         {
-          "for": 0.34
+          "run": "left",
+          "dir": "left",
+          "untilX": 300
         },
         {
-          "run": "right",
-          "dir": "right",
-          "jump": true,
-          "untilGround": true
-        },
-        {
-          "run": "right",
-          "dir": "right",
-          "untilX": 645
-        },
-        {
-          "run": "right",
-          "dir": "right",
+          "run": "left",
+          "dir": "left",
           "jump": true,
           "untilGround": true
         },
@@ -10146,7 +10023,17 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "道具先逃跑再反向扑人，后半段重新出现反转"
+      "hellDesign": "第一把钥匙实际打开宽坑并显示身后退款钟种；折返跃取钟种才填平地面与解锁门。道具改变地形而非重复毒道具追击。",
+      "pits": [
+        {
+          "id": "price",
+          "x": 600,
+          "w": 200,
+          "y": 360,
+          "open": false,
+          "depthSpeed": 2400
+        }
+      ]
     },
     {
       "id": "1-4-4",

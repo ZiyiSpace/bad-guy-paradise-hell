@@ -23,6 +23,8 @@ const rows=[];
 for(const l of levels){
  const idx=l.route.flatMap((p,i)=>p.untilX!==undefined&&l.route[i+1]?.jump?[i]:[]);
  if(l.id==='1-4-5')idx.push(2,3);
+ if(l.id==='1-3-4')idx.push(0,2);
+ if(l.id==='1-4-3')idx.push(0,1);
  const indices=[...new Set(idx)],rates=[];
  for(const rate of [30,60,120]){
   let n=0,total=0;
