@@ -16,11 +16,11 @@ jobs:
     if: github.repository == 'ZiyiSpace/bad-guy-paradise-hell'
     runs-on: ubuntu-24.04
     env:
-      RELEASE_SHA: f2e43ab3ac580d742693e6f709fbd075a833733d
+      RELEASE_SHA: 4e9d64bc7ba1aee8169df4e5b4c0137e13bd4448
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: f2e43ab3ac580d742693e6f709fbd075a833733d
+          ref: 4e9d64bc7ba1aee8169df4e5b4c0137e13bd4448
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -62,7 +62,7 @@ jobs:
           fs.writeFileSync(html,src.replace('<head>', '<head>\n  <meta http-equiv="Content-Security-Policy" content="connect-src &apos;none&apos;">'));
           fs.writeFileSync(root+'/.nojekyll','');
           fs.writeFileSync(root+'/404.html','<!doctype html><meta charset="utf-8"><title>页面不存在</title><p>页面不存在。<a href="/bad-guy-paradise-hell/">返回地狱模式</a></p>');
-          fs.writeFileSync(root+'/version.json',JSON.stringify({version:'4.2.0-alpha.1',source:process.env.RELEASE_SHA}));
+          fs.writeFileSync(root+'/version.json',JSON.stringify({version:'4.2.0-alpha.2',source:process.env.RELEASE_SHA}));
           JS
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -88,7 +88,7 @@ jobs:
           for(let i=0;i<10;i++){
             try{
               const res=await fetch(url+'?verify='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(12000)});
-              if(res.ok&&(await res.json()).source==='f2e43ab3ac580d742693e6f709fbd075a833733d') {console.log('Verified '+url);process.exit(0);}
+              if(res.ok&&(await res.json()).source==='4e9d64bc7ba1aee8169df4e5b4c0137e13bd4448') {console.log('Verified '+url);process.exit(0);}
             }catch{}
             await new Promise(r=>setTimeout(r,3000));
           }
