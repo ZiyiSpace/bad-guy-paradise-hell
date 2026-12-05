@@ -1,0 +1,760 @@
+{
+  "results": [
+    {
+      "id": "1-1-1",
+      "dims": [
+        [
+          0,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          2,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          4,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ]
+      ],
+      "results": [
+        {
+          "rate": 30,
+          "n": 27,
+          "total": 27,
+          "failures": {},
+          "examples": []
+        },
+        {
+          "rate": 60,
+          "n": 27,
+          "total": 27,
+          "failures": {},
+          "examples": []
+        },
+        {
+          "rate": 120,
+          "n": 27,
+          "total": 27,
+          "failures": {},
+          "examples": []
+        }
+      ],
+      "longWait": [],
+      "skipWait": [],
+      "spam": []
+    },
+    {
+      "id": "1-1-3",
+      "dims": [
+        [
+          0,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          2,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          4,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ]
+      ],
+      "results": [
+        {
+          "rate": 30,
+          "n": 27,
+          "total": 27,
+          "failures": {},
+          "examples": []
+        },
+        {
+          "rate": 60,
+          "n": 27,
+          "total": 27,
+          "failures": {},
+          "examples": []
+        },
+        {
+          "rate": 120,
+          "n": 27,
+          "total": 27,
+          "failures": {},
+          "examples": []
+        }
+      ],
+      "longWait": [],
+      "skipWait": [],
+      "spam": [
+        {
+          "period": 30,
+          "on": 18,
+          "events": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "period": 30,
+          "on": 24,
+          "events": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "period": 60,
+          "on": 12,
+          "events": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "period": 60,
+          "on": 18,
+          "events": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "period": 60,
+          "on": 24,
+          "events": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-2-1",
+      "dims": [
+        [
+          0,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          2,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          5,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          1,
+          "for",
+          [
+            -0.08,
+            0,
+            0.08
+          ]
+        ],
+        [
+          3,
+          "for",
+          [
+            -0.08,
+            0,
+            0.08
+          ]
+        ]
+      ],
+      "results": [
+        {
+          "rate": 30,
+          "n": 162,
+          "total": 243,
+          "failures": {
+            "saw": 81
+          },
+          "examples": [
+            {
+              "route": [
+                237,
+                0.39999999999999997,
+                475,
+                0.32,
+                "jump",
+                680,
+                "jump",
+                999
+              ],
+              "cause": "saw"
+            },
+            {
+              "route": [
+                237,
+                0.39999999999999997,
+                475,
+                0.4,
+                "jump",
+                680,
+                "jump",
+                999
+              ],
+              "cause": "saw"
+            }
+          ]
+        },
+        {
+          "rate": 60,
+          "n": 162,
+          "total": 243,
+          "failures": {
+            "saw": 81
+          },
+          "examples": [
+            {
+              "route": [
+                237,
+                0.39999999999999997,
+                475,
+                0.32,
+                "jump",
+                680,
+                "jump",
+                999
+              ],
+              "cause": "saw"
+            },
+            {
+              "route": [
+                237,
+                0.39999999999999997,
+                475,
+                0.4,
+                "jump",
+                680,
+                "jump",
+                999
+              ],
+              "cause": "saw"
+            }
+          ]
+        },
+        {
+          "rate": 120,
+          "n": 243,
+          "total": 243,
+          "failures": {},
+          "examples": []
+        }
+      ],
+      "longWait": [
+        [
+          30,
+          1,
+          "won",
+          ""
+        ],
+        [
+          30,
+          3,
+          "won",
+          ""
+        ],
+        [
+          60,
+          1,
+          "won",
+          ""
+        ],
+        [
+          60,
+          3,
+          "won",
+          ""
+        ],
+        [
+          120,
+          1,
+          "won",
+          ""
+        ],
+        [
+          120,
+          3,
+          "won",
+          ""
+        ]
+      ],
+      "skipWait": [
+        [
+          30,
+          1,
+          "dead",
+          "saw"
+        ],
+        [
+          30,
+          3,
+          "dead",
+          "saw"
+        ],
+        [
+          60,
+          1,
+          "dead",
+          "saw"
+        ],
+        [
+          60,
+          3,
+          "dead",
+          "saw"
+        ],
+        [
+          120,
+          1,
+          "dead",
+          "saw"
+        ],
+        [
+          120,
+          3,
+          "dead",
+          "saw"
+        ]
+      ],
+      "spam": [],
+      "candidate": {
+        "stopX": [
+          247,
+          445
+        ],
+        "results": [
+          {
+            "rate": 30,
+            "n": 243,
+            "total": 243,
+            "failures": {},
+            "examples": []
+          },
+          {
+            "rate": 60,
+            "n": 243,
+            "total": 243,
+            "failures": {},
+            "examples": []
+          },
+          {
+            "rate": 120,
+            "n": 243,
+            "total": 243,
+            "failures": {},
+            "examples": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "1-3-3",
+      "dims": [
+        [
+          0,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          2,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          4,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          1,
+          "for",
+          [
+            -0.08,
+            0,
+            0.08
+          ]
+        ],
+        [
+          3,
+          "for",
+          [
+            -0.08,
+            0,
+            0.08
+          ]
+        ]
+      ],
+      "results": [
+        {
+          "rate": 30,
+          "n": 243,
+          "total": 243,
+          "failures": {},
+          "examples": []
+        },
+        {
+          "rate": 60,
+          "n": 243,
+          "total": 243,
+          "failures": {},
+          "examples": []
+        },
+        {
+          "rate": 120,
+          "n": 162,
+          "total": 243,
+          "failures": {
+            "spike": 81
+          },
+          "examples": [
+            {
+              "route": [
+                250,
+                0.56,
+                530,
+                0.5700000000000001,
+                757,
+                "jump",
+                999
+              ],
+              "cause": "spike"
+            },
+            {
+              "route": [
+                250,
+                0.56,
+                530,
+                0.65,
+                757,
+                "jump",
+                999
+              ],
+              "cause": "spike"
+            }
+          ]
+        }
+      ],
+      "longWait": [
+        [
+          30,
+          1,
+          "won",
+          ""
+        ],
+        [
+          30,
+          3,
+          "won",
+          ""
+        ],
+        [
+          60,
+          1,
+          "won",
+          ""
+        ],
+        [
+          60,
+          3,
+          "won",
+          ""
+        ],
+        [
+          120,
+          1,
+          "won",
+          ""
+        ],
+        [
+          120,
+          3,
+          "won",
+          ""
+        ]
+      ],
+      "skipWait": [
+        [
+          30,
+          1,
+          "dead",
+          "spike"
+        ],
+        [
+          30,
+          3,
+          "dead",
+          "spike"
+        ],
+        [
+          60,
+          1,
+          "dead",
+          "spike"
+        ],
+        [
+          60,
+          3,
+          "dead",
+          "spike"
+        ],
+        [
+          120,
+          1,
+          "dead",
+          "spike"
+        ],
+        [
+          120,
+          3,
+          "dead",
+          "spike"
+        ]
+      ],
+      "spam": [],
+      "candidate": {
+        "stopX": [
+          270,
+          540
+        ],
+        "results": [
+          {
+            "rate": 30,
+            "n": 243,
+            "total": 243,
+            "failures": {},
+            "examples": []
+          },
+          {
+            "rate": 60,
+            "n": 243,
+            "total": 243,
+            "failures": {},
+            "examples": []
+          },
+          {
+            "rate": 120,
+            "n": 243,
+            "total": 243,
+            "failures": {},
+            "examples": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "1-4-1",
+      "dims": [
+        [
+          0,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          2,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          4,
+          "untilX",
+          [
+            -10,
+            0,
+            10
+          ]
+        ],
+        [
+          5,
+          "for",
+          [
+            -0.08,
+            0,
+            0.08
+          ]
+        ]
+      ],
+      "results": [
+        {
+          "rate": 30,
+          "n": 81,
+          "total": 81,
+          "failures": {},
+          "examples": []
+        },
+        {
+          "rate": 60,
+          "n": 81,
+          "total": 81,
+          "failures": {},
+          "examples": []
+        },
+        {
+          "rate": 120,
+          "n": 81,
+          "total": 81,
+          "failures": {},
+          "examples": []
+        }
+      ],
+      "longWait": [
+        [
+          30,
+          5,
+          "won",
+          ""
+        ],
+        [
+          60,
+          5,
+          "won",
+          ""
+        ],
+        [
+          120,
+          5,
+          "won",
+          ""
+        ]
+      ],
+      "skipWait": [
+        [
+          30,
+          5,
+          "won",
+          ""
+        ],
+        [
+          60,
+          5,
+          "won",
+          ""
+        ],
+        [
+          120,
+          5,
+          "won",
+          ""
+        ]
+      ],
+      "spam": []
+    }
+  ],
+  "optionalEvents": [
+    {
+      "period": 30,
+      "on": 24,
+      "events": [
+        false,
+        true,
+        true
+      ],
+      "conditions": [
+        {
+          "x": 215,
+          "xLt": 280,
+          "inputPressed": "jump"
+        },
+        {
+          "x": 405
+        },
+        {
+          "x": 743
+        }
+      ]
+    },
+    {
+      "period": 60,
+      "on": 24,
+      "events": [
+        false,
+        true,
+        true
+      ],
+      "conditions": [
+        {
+          "x": 215,
+          "xLt": 280,
+          "inputPressed": "jump"
+        },
+        {
+          "x": 405
+        },
+        {
+          "x": 743
+        }
+      ]
+    }
+  ]
+}
