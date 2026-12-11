@@ -60,7 +60,7 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
   // Exact hazard inventory from source, independent of the bundled browser runtime.
   const sourceLevels=require('../2026-11-20/only-one-door-replica/outputs/js/levels.js');
   const expected=sourceLevels.filter(l=>l.hellOriginal&&l.doorNo>=2).flatMap(l=>[['spikes','spike'],['saws','gear'],['pickups','pickup']].flatMap(([key,kind])=>(l[key]||[]).map(e=>l.id+'|'+kind+'|'+e.id))).sort();
-  assert.equal(sourceLevels.filter(l=>l.hellOriginal&&l.doorNo>=2).length,25);
+  assert.equal(sourceLevels.filter(l=>l.hellOriginal&&l.doorNo>=2).length,30);
   // Dedicated bundled-runtime render snapshots for all original rooms after door one.
   const visual=await page.evaluate(()=>{
     const results=[];
@@ -115,7 +115,7 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
       return n;
     }
     const results=[];
-    for(const id of ['1-1-5','1-2-2','1-2-4','1-2-5','1-3-1','1-3-2','1-3-4','1-3-5','1-4-2','1-4-3','1-4-4','1-4-5','1-5-1','1-5-2','1-5-3','1-5-4','1-5-5','1-6-1','1-6-2','1-6-3','1-6-4','1-6-5']){
+    for(const id of ['1-1-5','1-2-2','1-2-4','1-2-5','1-3-1','1-3-2','1-3-4','1-3-5','1-4-2','1-4-3','1-4-4','1-4-5','1-5-1','1-5-2','1-5-3','1-5-4','1-5-5','1-6-1','1-6-2','1-6-3','1-6-4','1-6-5','1-7-1','1-7-2','1-7-3','1-7-4','1-7-5']){
       const l=__OOD__.levels.find(l=>l.id===id),rt=OODCore.createRuntime(l),captured=new Set();let phase=0,start=0,keys={};
       function capture(label){
         if(captured.has(label))return;captured.add(label);draw(rt);
@@ -144,6 +144,10 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
       for(let f=0;f<8*120;f++){
         if(f%2===0){while(phase<l.route.length&&condition(rt,l.route[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<l.route.length?input(rt,l.route[phase],rt.time-start):{};}
         rt.step(1/120,keys);
+        if(l.hellBatch==='seventh-door'&&rt.pads.some(p=>p.bounceCount>0)&&rt.player.vy<-500)capture('spring-launch');
+        if(id==='1-7-4'&&rt.findById('air-key').used)capture('air-key');
+        if(id==='1-7-5'&&rt.findById('second').bounceCount>0)capture('second-launch');
+        if(id==='1-7-5'&&rt.events[2].fired&&rt.door.y>320)capture('exit-dropped');
         if(id==='1-1-5'&&rt.events[3].fired&&rt.door.x<=86&&rt.door.locked)capture('false-exit-return');
         if(id==='1-1-5'&&rt.events[5].fired&&!rt.door.locked)capture('true-exit-unlocked');
         if(id==='1-2-4'&&rt.player.x>=260&&rt.player.x<=290&&rt.player.onGround)capture('safe-spikes-crossed');
@@ -199,14 +203,14 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         if(rt.status!=='playing')break;
       }
       if(rt.status!=='won')throw Error('bundled transition replay '+id+' '+rt.status);
-      if(captured.size!==({'1-1-5':3,'1-3-4':3,'1-3-5':3,'1-4-2':2,'1-4-3':3,'1-4-5':4,'1-5-1':3,'1-5-2':4,'1-5-5':3,'1-6-1':3,'1-6-2':3,'1-6-3':4,'1-6-4':3,'1-6-5':3}[id]||2))throw Error('missing transition capture '+id);
+      if(captured.size!==({'1-1-5':3,'1-3-4':3,'1-3-5':3,'1-4-2':2,'1-4-3':3,'1-4-5':4,'1-5-1':3,'1-5-2':4,'1-5-5':3,'1-6-1':3,'1-6-2':3,'1-6-3':4,'1-6-4':3,'1-6-5':3,'1-7-4':3,'1-7-5':4}[id]||2))throw Error('missing transition capture '+id);
     }
     return results;
   },{conditionSource,inputSource});
-  assert.equal(transitionEvidence.length,60);
+  assert.equal(transitionEvidence.length,73);
   for(const e of transitionEvidence)await fs.writeFile(path.join(out,e.room+'-'+e.label+'.png'),Buffer.from(e.image,'base64'));
   await fs.writeFile(path.join(out,'transition-checks.json'),JSON.stringify(transitionEvidence.map(({image,...e})=>e),null,2));
-  checks.push('exact hazard inventory, twenty-two rooms with actual mechanism transitions and feedback and revealed bridge pixel check');
+  checks.push('exact hazard inventory, twenty-seven rooms with actual mechanism transitions and feedback and revealed bridge pixel check');
   for(const id of await page.evaluate(()=>__OOD__.levels.filter(l=>l.hellOriginal&&l.doorNo>=2).map(l=>l.id))){
     await page.evaluate(id=>__OOD__.startLevel(__OOD__.levels.findIndex(l=>l.id===id)),id);
     await page.waitForFunction(id=>__OOD__.runtime.level.id===id,id);

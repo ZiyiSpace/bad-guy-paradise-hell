@@ -7981,7 +7981,7 @@
         },
         {
           "id": "falling-gear",
-          "x": 530,
+          "x": 550,
           "y": 112,
           "r": 24
         },
@@ -8095,7 +8095,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "地下飞出的齿轮、坠落的齿轮、门前横向突袭；跳跃与绕行"
+      "hellDesign": "地下飞出的齿轮、坠落的齿轮、门前横向突袭；跳跃与绕行；实际坠落齿轮右移20，保持原参考路线，增加起跳空间"
     },
     {
       "id": "1-2-2",
@@ -9062,7 +9062,7 @@
       "events": [
         {
           "when": {
-            "x": 264
+            "x": 250
           },
           "actions": [
             {
@@ -9234,7 +9234,7 @@
           "untilX": 999
         }
       ],
-      "hellDesign": "两段下压顶刺，先等再钻，错误节奏被夹"
+      "hellDesign": "两段下压顶刺，先等再钻，错误节奏被夹；首段压顶提前14触发，保持原路线，减少误等待"
     },
     {
       "id": "1-3-4",
@@ -12203,6 +12203,706 @@
     }
   ];
   hellAlphaFifthSixthDoors.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
+  var hellAlphaSeventhDoor = [
+    {
+      "id": "1-7-1",
+      "chapter": 1,
+      "doorNo": 7,
+      "stage": 1,
+      "name": "弹簧借你一双翅膀",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "seventh-door",
+      "hellDesign": "弹射进入高台，再处理前六门已学过的末段近身伏击",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 174,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 390,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 490,
+          "y": 210,
+          "w": 470,
+          "h": 330,
+          "kind": "floor"
+        }
+      ],
+      "pads": [
+        {
+          "id": "lift",
+          "x": 285,
+          "y": 360,
+          "w": 85,
+          "spring": true,
+          "barW": 85,
+          "power": 1350,
+          "flightGravity": 3600,
+          "compressionTime": 0.06
+        }
+      ],
+      "spikes": [
+        {
+          "id": "last",
+          "x": 820,
+          "y": 194,
+          "w": 24,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "bounce": {
+              "id": "lift"
+            }
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 800
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "last"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "untilBounce": {
+            "id": "lift",
+            "count": 1
+          }
+        },
+        {
+          "run": "right",
+          "untilGroundId": "end"
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 770
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-7-2",
+      "chapter": 1,
+      "doorNo": 7,
+      "stage": 2,
+      "name": "弹簧也会说谎",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "seventh-door",
+      "hellDesign": "跃过将玩家送入顶刺的假弹簧，选择第二块真正的弹簧",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 174,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 550,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 640,
+          "y": 210,
+          "w": 320,
+          "h": 330,
+          "kind": "floor"
+        }
+      ],
+      "pads": [
+        {
+          "id": "bait",
+          "x": 225,
+          "y": 360,
+          "w": 65,
+          "spring": true,
+          "barW": 65,
+          "power": 1350,
+          "flightGravity": 3600,
+          "compressionTime": 0.06
+        },
+        {
+          "id": "real",
+          "x": 450,
+          "y": 360,
+          "w": 85,
+          "spring": true,
+          "barW": 85,
+          "power": 1350,
+          "flightGravity": 3600,
+          "compressionTime": 0.06
+        }
+      ],
+      "spikes": [
+        {
+          "id": "roof",
+          "x": 170,
+          "y": 135,
+          "w": 200,
+          "h": 24,
+          "dir": "down"
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "bounce": {
+              "id": "real"
+            }
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 180
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "untilBounce": {
+            "id": "real",
+            "count": 1
+          }
+        },
+        {
+          "run": "right",
+          "untilGroundId": "end"
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-7-3",
+      "chapter": 1,
+      "doorNo": 7,
+      "stage": 3,
+      "name": "弹回去才有路",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "seventh-door",
+      "hellDesign": "弹起后反向进入左侧高台，继续向右会碰到顶刺",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 70,
+        "y": 174,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "balcony",
+          "x": 30,
+          "y": 210,
+          "w": 380,
+          "h": 20,
+          "kind": "ledge"
+        }
+      ],
+      "pads": [
+        {
+          "id": "reverse",
+          "x": 520,
+          "y": 360,
+          "w": 80,
+          "spring": true,
+          "barW": 80,
+          "power": 1350,
+          "flightGravity": 3600,
+          "compressionTime": 0.06
+        }
+      ],
+      "spikes": [
+        {
+          "id": "forward-trap",
+          "x": 665,
+          "y": 85,
+          "w": 155,
+          "h": 24,
+          "dir": "down",
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "bounce": {
+              "id": "reverse"
+            }
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "forward-trap"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "untilBounce": {
+            "id": "reverse",
+            "count": 1
+          }
+        },
+        {
+          "run": "left",
+          "untilGroundId": "balcony"
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0
+        }
+      ]
+    },
+    {
+      "id": "1-7-4",
+      "chapter": 1,
+      "doorNo": 7,
+      "stage": 4,
+      "name": "空中签收",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "seventh-door",
+      "hellDesign": "弹射后空中调整水平速度取钥匙再落地；漏取可从高台左缘返回",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 174,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 385,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 415,
+          "y": 210,
+          "w": 545,
+          "h": 330,
+          "kind": "floor"
+        }
+      ],
+      "pads": [
+        {
+          "id": "lift",
+          "x": 285,
+          "y": 360,
+          "w": 85,
+          "spring": true,
+          "barW": 85,
+          "power": 1350,
+          "flightGravity": 3600,
+          "compressionTime": 0.06
+        }
+      ],
+      "spikes": [],
+      "events": [
+        {
+          "when": {
+            "bounce": {
+              "id": "lift"
+            }
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "空中签收！"
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "untilBounce": {
+            "id": "lift",
+            "count": 1
+          }
+        },
+        {
+          "holdX": 330,
+          "untilY": {
+            "to": 104,
+            "compare": "lte"
+          }
+        },
+        {
+          "run": "right",
+          "untilGroundId": "end"
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "pickups": [
+        {
+          "id": "air-key",
+          "x": 305,
+          "y": 75,
+          "w": 65,
+          "h": 55,
+          "kind": "key",
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-7-5",
+      "chapter": 1,
+      "doorNo": 7,
+      "stage": 5,
+      "name": "门也会弹跳",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "seventh-door",
+      "hellDesign": "两级接力、空中反向、高台触发出口下落，再回到地面解锁；复用首门折返并扩展垂直路线",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "id": "exit",
+        "x": 270,
+        "y": 24,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 340,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "middle",
+          "x": 450,
+          "y": 210,
+          "w": 220,
+          "h": 20,
+          "kind": "ledge"
+        },
+        {
+          "id": "end",
+          "x": 230,
+          "y": 60,
+          "w": 230,
+          "h": 20,
+          "kind": "ledge"
+        }
+      ],
+      "pads": [
+        {
+          "id": "first",
+          "x": 250,
+          "y": 360,
+          "w": 80,
+          "spring": true,
+          "barW": 80,
+          "power": 1350,
+          "flightGravity": 3600,
+          "compressionTime": 0.06
+        },
+        {
+          "id": "second",
+          "x": 565,
+          "y": 210,
+          "w": 85,
+          "spring": true,
+          "barW": 85,
+          "power": 1350,
+          "flightGravity": 3600,
+          "compressionTime": 0.06
+        }
+      ],
+      "spikes": [],
+      "events": [
+        {
+          "when": {
+            "bounce": {
+              "id": "first"
+            }
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "接力！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "bounce": {
+              "id": "second"
+            }
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "出口在后面！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 1,
+            "groundId": "end"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "exit"
+              ],
+              "axis": "x",
+              "to": 85,
+              "speed": 800
+            },
+            {
+              "type": "move",
+              "ids": [
+                "exit"
+              ],
+              "axis": "y",
+              "to": 324,
+              "speed": 800,
+              "parallel": true
+            },
+            {
+              "type": "toast",
+              "text": "门也跳下去了！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "groundId": "start",
+            "xLt": 225
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "untilBounce": {
+            "id": "first",
+            "count": 1
+          }
+        },
+        {
+          "run": "right",
+          "untilBounce": {
+            "id": "second",
+            "count": 1
+          }
+        },
+        {
+          "run": "left",
+          "untilGroundId": "end"
+        },
+        {
+          "run": "left",
+          "untilGroundId": "start"
+        },
+        {
+          "followDoor": true,
+          "untilX": 999
+        }
+      ]
+    }
+  ];
+  hellAlphaSeventhDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {

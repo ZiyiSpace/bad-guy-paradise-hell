@@ -296,3 +296,49 @@ for(const id of ['1-1-5','1-2-4','1-4-4','1-5-1','1-6-1']){
  }
 }
 console.log('V4.2 P1.2 five rooms reference, joint, negative and reset regression passed.');
+
+ // V4.3: original route mixed-position/wait tests plus independent spring reaction-delay sweeps.
+function replayV43(l,r=l.route,rate=60,delays={},policy){
+ const rt=core.createRuntime(l);let phase=0,start=0,keys={};
+ for(let f=0;f<12*120;f++){
+  if(f%(120/rate)===0){while(phase<r.length&&condition(rt,r[phase],rt.time-start+1e-9)&&(!r[phase].untilBounce||rt.time-rt.lastBounce.time>=(delays[phase]||0))){phase++;start=rt.time;}keys=phase<r.length?input(rt,r[phase],rt.time-start):{};if(policy)keys=policy(f);}
+  rt.step(1/120,keys);if(rt.status!=='playing')break;
+ }return rt;
+}
+const statsV43={};
+for(const id of ['1-2-1','1-3-3']){
+ const l=levels.find(l=>l.id===id),dims=[];
+ for(let i=0;i<l.route.length;i++){const p=l.route[i],next=l.route[i+1];if(p.untilX!==undefined&&(next?.jump||next?.for!==undefined))dims.push([i,'untilX',[-10,0,10]]);if(p.for!==undefined&&!p.run&&!p.jump)dims.push([i,'for',[-.08,0,.08]]);}
+ statsV43[id]=[];
+ for(const rate of [30,60,120]){
+  let n=0,total=0;function visit(i,r){if(i===dims.length){total++;if(replayV43(l,r,rate).status==='won')n++;return;}const[j,key,ds]=dims[i];for(const d of ds){const c=structuredClone(r);c[j][key]+=d;visit(i+1,c);}}
+  visit(0,l.route);assert.equal(n,243,id+' mixed '+rate);assert.equal(total,243);
+  for(const index of [1,3]){assert.notEqual(replayV43(l,l.route.filter((_,i)=>i!==index),rate).status,'won',id+' required wait');const longer=structuredClone(l.route);longer[index].for+=1;assert.equal(replayV43(l,longer,rate).status,'won',id+' longer wait');}
+  statsV43[id].push({rate,n,total});
+ }
+}
+const springRooms=levels.filter(l=>l.hellOriginal&&l.hellBatch==='seventh-door');
+assert.deepEqual(springRooms.map(l=>l.id),['1-7-1','1-7-2','1-7-3','1-7-4','1-7-5']);
+function checkSpringResult(l,rt){
+ assert.equal(rt.status,'won',l.id+' reference');assert.ok(rt.events.every(e=>e.fired),l.id+' event');assert.equal(rt.door.locked,false);
+ const required=l.stage===2?['real']:l.pads.map(p=>p.id);assert.ok(required.every(id=>rt.findById(id).bounceCount>=1),l.id+' required bounce');
+ if(l.stage===4)assert.ok(rt.findById('air-key').used,l.id+' air key');
+ if(l.stage===5){assert.ok(rt.door.y>323&&rt.door.x<86,l.id+' moving exit '+rt.door.x+'/'+rt.door.y);assert.equal(rt.player.groundId,'start');}
+}
+for(const l of springRooms){
+ const id=l.id,dims=l.stage===1?[[2,'untilX',[-10,0,10]]]:l.stage===2?[[0,'untilX',[-10,0,10]]]:l.stage===4?[[1,'holdX',[-10,0,10]]]:[],bs=l.route.flatMap((p,i)=>p.untilBounce?[i]:[]);
+ const stat={rates:[],blindSuccess:0};statsV43[id]=stat;
+ for(const rate of [30,60,120]){
+  const win=replayV43(l,l.route,rate);checkSpringResult(l,win);if(l.stage===2)assert.equal(win.findById('bait').bounceCount,0);
+  assert.notEqual(replayV43(l,[{run:'right',untilX:999}],rate).status,'won',id+' straight rush');
+  const mod=structuredClone(l);const disabled=l.stage===2?'real':l.stage===5?'second':l.pads[0].id;mod.pads.find(p=>p.id===disabled).alive=false;assert.notEqual(replayV43(mod,l.route,rate).status,'won',id+' disabled spring');
+  const missed=structuredClone(l);if(l.stage===4){missed.pickups[0].actions=[];assert.notEqual(replayV43(missed,l.route,rate).status,'won');}if(l.stage===5){missed.events[3].actions=[];assert.notEqual(replayV43(missed,l.route,rate).status,'won');}
+  let n=0,total=0;
+  function visit(i,r,d){if(i===dims.length+bs.length){total++;if(replayV43(l,r,rate,d).status==='won')n++;return;}if(i<dims.length){const[j,key,ds]=dims[i];for(const v of ds){let c=structuredClone(r);c[j][key]+=v;visit(i+1,c,d);}}else for(const v of [0,.025,.05])visit(i+1,r,{...d,[bs[i-dims.length]]:v});}
+  visit(0,l.route,{});assert.equal(n,total,id+' mixed bounce/position '+rate);stat.rates.push({rate,n,total,time:+win.time.toFixed(2)});
+  win.reset();assert.ok(win.events.every(e=>!e.fired));assert.ok(win.pads.every(p=>p.bounceCount===0));assert.ok(win.door.locked);
+ }
+ for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24])if(on<period){const rt=replayV43(l,l.route,60,{},f=>({right:true,jump:Math.floor(f/2)*2%period<on}));if(rt.status==='won'){stat.blindSuccess++;checkSpringResult(l,rt);}}
+}
+for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=7))for(const rate of [30,60,120])assert.equal(replayV43(l,l.route,rate).status,'won',l.id+' cumulative reference '+rate);
+console.log('V4.3 verified '+JSON.stringify(statsV43));

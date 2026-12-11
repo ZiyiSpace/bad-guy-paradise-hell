@@ -1680,6 +1680,16 @@
       }
       }
       drawMechanismFX(ctx,rt,false);
+      // V4.3: actual wait and spring state feedback (no extra collision geometry).
+      if(rt.status==='playing'&&rt.level.hellOriginal){
+        ctx.save();
+        if(rt.level.id==='1-2-1'&&rt.events[1].fired&&rt.player.x<510){ctx.fillStyle='#ba9764';for(var mx=432;mx<=480;mx+=12)ctx.fillRect(mx,354,7,3);}
+        if(rt.level.id==='1-3-3')for(var j=0;j<2;j++){var rr=rt.findById(j===0?'first-roof':'second-roof'),done=rt.events[j===0?4:2].fired;ctx.fillStyle=done?'#b9d8a7':rt.events[j].fired?'#d68b71':'#b89560';ctx.fillRect(rr.x+6,rr.y+5,8,8);ctx.fillRect(rr.x+rr.w-14,rr.y+5,8,8);}
+        if(rt.level.hellBatch==='seventh-door'){
+          for(var sp of rt.pads){if(!sp.alive)continue;ctx.fillStyle=sp.bounceCount?'#cbe3ab':'#efc77d';ctx.fillRect(sp.x+8,sp.y+3,6,4);ctx.fillRect(sp.x+sp.w-14,sp.y+3,6,4);}
+          if(rt.level.id==='1-7-4'&&rt.player.x>550&&rt.door.locked){ctx.fillStyle='#f4ddb4';ctx.font='600 16px sans-serif';ctx.textAlign='center';ctx.fillText('钥匙还在空中',rt.door.x-85,rt.door.y-18);}
+        }ctx.restore();
+      }
       // V4.2 P1.2: actual input / landing / exit state, never fake collision geometry.
       if(rt.status==='playing'&&rt.level.id==='1-5-1'){
         ctx.save();ctx.fillStyle='#17202f';ctx.fillRect(26,46,198,34);
