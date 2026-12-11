@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const base='../2026-11-20/only-one-door-replica/';
 const levels=require(base+'outputs/js/levels.js'),core=require(base+'outputs/js/core.js'),condition=require(base+'tests/route-condition.js'),input=require(base+'tests/route-input.js');
 const rooms=levels.filter(l=>l.hellBatch==='fifth-sixth-doors');
-assert.equal(levels.length,222);assert.equal(rooms.length,10);assert.equal(levels.filter(l=>l.hellOriginal).length,30);
+assert.equal(levels.length,222);assert.equal(rooms.length,10);assert.deepEqual(levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=6).map(l=>l.id),Array.from({length:30},(_,i)=>'1-'+(1+Math.floor(i/5))+'-'+(i%5+1)));
 assert.deepEqual(rooms.map(l=>l.id),Array.from({length:10},(_,i)=>'1-'+(5+Math.floor(i/5))+'-'+(i%5+1)));
 function replay(l,route,rate){
  const rt=core.createRuntime(l);let phase=0,start=0,keys={};
