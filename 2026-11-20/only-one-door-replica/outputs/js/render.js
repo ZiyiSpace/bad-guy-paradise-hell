@@ -1685,6 +1685,14 @@
         ctx.save();
         if(rt.level.id==='1-2-1'&&rt.events[1].fired&&rt.player.x<510){ctx.fillStyle='#ba9764';for(var mx=432;mx<=480;mx+=12)ctx.fillRect(mx,354,7,3);}
         if(rt.level.id==='1-3-3')for(var j=0;j<2;j++){var rr=rt.findById(j===0?'first-roof':'second-roof'),done=rt.events[j===0?4:2].fired;ctx.fillStyle=done?'#b9d8a7':rt.events[j].fired?'#d68b71':'#b89560';ctx.fillRect(rr.x+6,rr.y+5,8,8);ctx.fillRect(rr.x+rr.w-14,rr.y+5,8,8);}
+        if(rt.level.hellBatch==='eighth-door'){
+          // Local brass portal indicators reflect live visits, not a prerecorded sequence.
+          ctx.font='600 13px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+          for(var pp of rt.portals){if(pp.hidden||!pp.enabled)continue;ctx.fillStyle='#192332';ctx.fillRect(pp.x-19,pp.y-pp.r-21,38,17);ctx.strokeStyle='#b89560';ctx.strokeRect(pp.x-18.5,pp.y-pp.r-20.5,37,16);ctx.fillStyle='#f0d6a5';ctx.fillText(pp.uses?'已用 '+pp.uses:'旋涡',pp.x,pp.y-pp.r-12);}
+          if(rt.level.id==='1-8-3'&&rt.findById('repeat').uses===1&&!rt.portalTransit){ctx.fillStyle='#f4ddb4';ctx.fillText('← 返回旋涡',475,303);}
+          if(rt.level.id==='1-8-4'&&rt.events[0].fired&&rt.findById('catch').enabled&&!rt.events[1].fired){ctx.fillStyle='#b9d8a7';ctx.fillText('回程通道',375,265);}
+          if(rt.level.id==='1-8-5'){ctx.fillStyle='#17202f';ctx.fillRect(26,46,126,34);ctx.strokeStyle='#b89560';ctx.strokeRect(26.5,46.5,125,33);ctx.fillStyle='#f4ddb4';ctx.textAlign='left';ctx.fillText('传送 '+rt.portals.filter(p=>p.uses>0).length+'/3',37,63);}
+        }
         if(rt.level.hellBatch==='seventh-door'){
           for(var sp of rt.pads){if(!sp.alive)continue;ctx.fillStyle=sp.bounceCount?'#cbe3ab':'#efc77d';ctx.fillRect(sp.x+8,sp.y+3,6,4);ctx.fillRect(sp.x+sp.w-14,sp.y+3,6,4);}
           if(rt.level.id==='1-7-4'&&rt.player.x>550&&rt.door.locked){ctx.fillStyle='#f4ddb4';ctx.font='600 16px sans-serif';ctx.textAlign='center';ctx.fillText('钥匙还在空中',rt.door.x-85,rt.door.y-18);}

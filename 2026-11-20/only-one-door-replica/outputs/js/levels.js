@@ -12904,6 +12904,894 @@
   ];
   hellAlphaSeventhDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
+  var hellAlphaEighthDoor = [
+    {
+      "id": "1-8-1",
+      "chapter": 1,
+      "doorNo": 8,
+      "stage": 1,
+      "name": "送到了，不等于到了",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "eighth-door",
+      "hellDesign": "传送不是直接通关：真实落点是中间高台，需要跨缺口和处理近身伏击，延续前门空中控制与跳跃。",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 174,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 345,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "landing",
+          "x": 480,
+          "y": 210,
+          "w": 175,
+          "h": 330,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 765,
+          "y": 210,
+          "w": 195,
+          "h": 330,
+          "kind": "floor"
+        }
+      ],
+      "portals": [
+        {
+          "id": "entry",
+          "x": 260,
+          "y": 345,
+          "r": 28,
+          "to": {
+            "x": 510,
+            "y": 181
+          },
+          "topLeft": true,
+          "transitTime": 0.25,
+          "oneUse": true,
+          "hideOnUse": true
+        }
+      ],
+      "spikes": [
+        {
+          "id": "last",
+          "x": 865,
+          "y": 194,
+          "w": 24,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "portal": {
+              "id": "entry",
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 845
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "last"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "untilPortal": {
+            "id": "entry",
+            "count": 1,
+            "arrived": true
+          }
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 610
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 815
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-8-2",
+      "chapter": 1,
+      "doorNo": 8,
+      "stage": 2,
+      "name": "门里不是路",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "eighth-door",
+      "hellDesign": "第一扇旋涡是致死诱饵，需跳过它再进入真正的高台入口，随后避开出口伏击；不把所有传送门都当作奖励。",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 174,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 590,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 700,
+          "y": 210,
+          "w": 260,
+          "h": 330,
+          "kind": "floor"
+        }
+      ],
+      "portals": [
+        {
+          "id": "bait",
+          "x": 265,
+          "y": 345,
+          "r": 28,
+          "to": null,
+          "topLeft": true,
+          "transitTime": 0.25,
+          "trap": true
+        },
+        {
+          "id": "real",
+          "x": 500,
+          "y": 345,
+          "r": 28,
+          "to": {
+            "x": 740,
+            "y": 181
+          },
+          "topLeft": true,
+          "transitTime": 0.25,
+          "oneUse": true,
+          "hideOnUse": true
+        }
+      ],
+      "spikes": [
+        {
+          "id": "last",
+          "x": 860,
+          "y": 194,
+          "w": 24,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "portal": {
+              "id": "real",
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 840
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "last"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 190
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "untilPortal": {
+            "id": "real",
+            "count": 1,
+            "arrived": true
+          }
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 810
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-8-3",
+      "chapter": 1,
+      "doorNo": 8,
+      "stage": 3,
+      "name": "同一扇门，两种答案",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "eighth-door",
+      "hellDesign": "同一入口第一次送回原区域的右侧，第二次才抵达高台。必须折返再次使用；真实使用次数决定目的地。",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 174,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 615,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 770,
+          "y": 210,
+          "w": 190,
+          "h": 330,
+          "kind": "floor"
+        }
+      ],
+      "portals": [
+        {
+          "id": "repeat",
+          "x": 350,
+          "y": 345,
+          "r": 28,
+          "to": null,
+          "topLeft": true,
+          "transitTime": 0.25,
+          "arrivals": [
+            {
+              "to": {
+                "x": 500,
+                "y": 331
+              }
+            },
+            {
+              "to": {
+                "x": 800,
+                "y": 181
+              }
+            }
+          ]
+        }
+      ],
+      "spikes": [],
+      "events": [
+        {
+          "when": {
+            "portal": {
+              "id": "repeat",
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "怎么还在这儿？"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "portal": {
+              "id": "repeat",
+              "count": 2,
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "untilPortal": {
+            "id": "repeat",
+            "count": 1,
+            "arrived": true
+          }
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 540
+        },
+        {
+          "run": "left",
+          "untilPortal": {
+            "id": "repeat",
+            "count": 2,
+            "arrived": true
+          }
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-8-4",
+      "chapter": 1,
+      "doorNo": 8,
+      "stage": 4,
+      "name": "落点不是出口",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "eighth-door",
+      "hellDesign": "第一扇门将玩家送到半空，必须向左落在中间台；落脚触发隐藏回程入口，进入第二扇门才开出口，再跳过末段伏击。",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 174,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 300,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "landing",
+          "x": 350,
+          "y": 325,
+          "w": 220,
+          "h": 20,
+          "kind": "ledge"
+        },
+        {
+          "id": "end",
+          "x": 710,
+          "y": 210,
+          "w": 250,
+          "h": 330,
+          "kind": "floor"
+        }
+      ],
+      "portals": [
+        {
+          "id": "drop",
+          "x": 250,
+          "y": 345,
+          "r": 28,
+          "to": {
+            "x": 625,
+            "y": 60
+          },
+          "topLeft": true,
+          "transitTime": 0.25
+        },
+        {
+          "id": "catch",
+          "x": 375,
+          "y": 310,
+          "r": 28,
+          "to": {
+            "x": 740,
+            "y": 181
+          },
+          "topLeft": true,
+          "transitTime": 0.25,
+          "enabled": false,
+          "hidden": true
+        }
+      ],
+      "spikes": [
+        {
+          "id": "last",
+          "x": 860,
+          "y": 194,
+          "w": 24,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "portal": {
+              "id": "drop",
+              "arrived": true
+            },
+            "groundId": "landing"
+          },
+          "actions": [
+            {
+              "type": "portalConfigure",
+              "ids": [
+                "catch"
+              ],
+              "enabled": true,
+              "hidden": false
+            },
+            {
+              "type": "toast",
+              "text": "回程通道打开！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "portal": {
+              "id": "catch",
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 1,
+            "x": 840
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "last"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "untilPortal": {
+            "id": "drop",
+            "count": 1,
+            "arrived": true
+          }
+        },
+        {
+          "run": "left",
+          "untilGroundId": "landing"
+        },
+        {
+          "run": "left",
+          "untilPortal": {
+            "id": "catch",
+            "count": 1,
+            "arrived": true
+          }
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 810
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-8-5",
+      "chapter": 1,
+      "doorNo": 8,
+      "stage": 5,
+      "name": "三次传送才算数",
+      "theme": "poki-reference",
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "hellOriginal": true,
+      "hellBatch": "eighth-door",
+      "hellDesign": "三次传送组合：第一站高台反向跳过缺口，第二站右侧寻找回程入口，第三站空中向左落脚并跳过最后伏击。可重用入口防止漏落点后软锁。",
+      "routeTimeout": 24,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 0,
+        "y": 94,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 330,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "middle-left",
+          "x": 345,
+          "y": 200,
+          "w": 130,
+          "h": 20,
+          "kind": "ledge"
+        },
+        {
+          "id": "middle-right",
+          "x": 550,
+          "y": 200,
+          "w": 140,
+          "h": 20,
+          "kind": "ledge"
+        },
+        {
+          "id": "right",
+          "x": 710,
+          "y": 360,
+          "w": 250,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "exit-shelf",
+          "x": 0,
+          "y": 130,
+          "w": 280,
+          "h": 20,
+          "kind": "ledge"
+        }
+      ],
+      "portals": [
+        {
+          "id": "entry",
+          "x": 250,
+          "y": 345,
+          "r": 28,
+          "to": {
+            "x": 630,
+            "y": 171
+          },
+          "topLeft": true,
+          "transitTime": 0.25
+        },
+        {
+          "id": "second",
+          "x": 385,
+          "y": 185,
+          "r": 28,
+          "to": {
+            "x": 760,
+            "y": 331
+          },
+          "topLeft": true,
+          "transitTime": 0.25
+        },
+        {
+          "id": "return",
+          "x": 880,
+          "y": 345,
+          "r": 28,
+          "to": {
+            "x": 280,
+            "y": 0
+          },
+          "topLeft": true,
+          "transitTime": 0.25
+        }
+      ],
+      "spikes": [
+        {
+          "id": "high-bait",
+          "x": 105,
+          "y": 114,
+          "w": 24,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "portal": {
+              "id": "entry",
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "第二站在身后！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "portal": {
+              "id": "second",
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "回程入口在前面"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 1,
+            "portal": {
+              "id": "return",
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "往左！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "groundId": "exit-shelf"
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "high-bait"
+              ]
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "untilPortal": {
+            "id": "entry",
+            "count": 1,
+            "arrived": true
+          }
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 590
+        },
+        {
+          "run": "left",
+          "untilPortal": {
+            "id": "second",
+            "count": 1,
+            "arrived": true
+          },
+          "jump": true
+        },
+        {
+          "run": "right",
+          "untilPortal": {
+            "id": "return",
+            "count": 1,
+            "arrived": true
+          }
+        },
+        {
+          "run": "left",
+          "untilGroundId": "exit-shelf"
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 165
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0
+        }
+      ]
+    }
+  ];
+  hellAlphaEighthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;

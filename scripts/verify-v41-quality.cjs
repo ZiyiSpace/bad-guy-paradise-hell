@@ -342,3 +342,53 @@ for(const l of springRooms){
 }
 for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=7))for(const rate of [30,60,120])assert.equal(replayV43(l,l.route,rate).status,'won',l.id+' cumulative reference '+rate);
 console.log('V4.3 verified '+JSON.stringify(statsV43));
+
+ // V4.3 door eight: arrival-aware portals, independent reaction delays, and no automatic bypass.
+function replayPortalRoom(l,r=l.route,rate=60,delays={},policy){
+ const rt=core.createRuntime(l);let phase=0,start=0,keys={};
+ for(let f=0;f<16*120;f++){
+  if(f%(120/rate)===0){
+   while(phase<r.length&&condition(rt,r[phase],rt.time-start+1e-9)&&(!r[phase].untilPortal||rt.time-(rt.lastPortal.arrivedAt||0)>=(delays[phase]||0))){phase++;start=rt.time;}
+   keys=phase<r.length?input(rt,r[phase],rt.time-start):{};if(policy)keys=policy(f);
+  }rt.step(1/120,keys);if(rt.status!=='playing')break;
+ }return rt;
+}
+const portalRooms=levels.filter(l=>l.hellOriginal&&l.hellBatch==='eighth-door');
+assert.deepEqual(portalRooms.map(l=>l.id),['1-8-1','1-8-2','1-8-3','1-8-4','1-8-5']);
+assert.deepEqual(levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=8).map(l=>l.id),Array.from({length:40},(_,i)=>'1-'+(1+Math.floor(i/5))+'-'+(i%5+1)));
+function checkPortalWin(l,rt){
+ assert.equal(rt.status,'won',l.id+' reference');assert.equal(rt.door.locked,false);
+ assert.ok(rt.events.every(e=>e.fired),l.id+' required events');
+ assert.ok(l.portals.filter(p=>!p.trap).every(p=>rt.findById(p.id).uses>=(p.id==='repeat'?2:1)),l.id+' required portal visits');
+ if(l.stage===2)assert.equal(rt.findById('bait').uses,0);
+ if(l.stage===4)assert.ok(rt.findById('catch').enabled&&!rt.findById('catch').hidden);
+ if(l.stage===5)assert.equal(rt.player.groundId,'exit-shelf');
+}
+const portalStats={};
+for(const l of portalRooms){
+ const id=l.id,dims=l.route.flatMap((p,i)=>p.untilX!==undefined&&l.route[i+1]?.jump?[i]:[]),ps=l.route.flatMap((p,i)=>p.untilPortal?[i]:[]),stats={rates:[],blindSuccess:0,negative:0};portalStats[id]=stats;
+ for(const rate of [30,60,120]){
+  const win=replayPortalRoom(l,l.route,rate);checkPortalWin(l,win);
+  const wrong=replayPortalRoom(l,[{run:'right',untilX:999}],rate);assert.notEqual(wrong.status,'won',id+' rush');stats.negative++;
+  if(l.stage===2)assert.equal(wrong.deathCause,'portal');
+  for(const p of l.portals.filter(p=>!p.trap)){
+   const mod=structuredClone(l),disabled=mod.portals.find(q=>q.id===p.id);disabled.to=null;disabled.arrivals=null;
+   assert.notEqual(replayPortalRoom(mod,l.route,rate).status,'won',id+' removed '+p.id);stats.negative++;
+  }
+  if(l.stage===3){const mod=structuredClone(l);mod.portals[0].arrivals=mod.portals[0].arrivals.slice(0,1);assert.notEqual(replayPortalRoom(mod,l.route,rate).status,'won',id+' no second destination');stats.negative++;}
+  if(l.stage===4){const mod=structuredClone(l);mod.events[0].actions=[];assert.notEqual(replayPortalRoom(mod,l.route,rate).status,'won',id+' no landing activation');stats.negative++;}
+  if(l.stage===5){const mod=structuredClone(l);mod.events[3].actions=mod.events[3].actions.filter(a=>a.type!=='doorUnlock');assert.notEqual(replayPortalRoom(mod,l.route,rate).status,'won',id+' no final landing unlock');stats.negative++;}
+  let n=0,total=0;function visit(i,r,d){if(i===dims.length+ps.length){total++;const rt=replayPortalRoom(l,r,rate,d);if(rt.status==='won'){checkPortalWin(l,rt);n++;}return;}if(i<dims.length){for(const x of [-10,0,10]){const c=structuredClone(r);c[dims[i]].untilX+=x;visit(i+1,c,d);}}else for(const x of [0,.025,.05])visit(i+1,r,{...d,[ps[i-dims.length]]:x});}
+  visit(0,l.route,{});assert.equal(n,total,id+' mixed arrival-delay/position '+rate);stats.rates.push({rate,n,total,time:+win.time.toFixed(2)});
+  win.reset();assert.ok(win.events.every(e=>!e.fired));assert.ok(win.portals.every(p=>p.uses===0));assert.ok(win.door.locked);assert.equal(win.portalTransit,null);
+  if(l.stage===4){assert.ok(win.findById('catch').hidden&&!win.findById('catch').enabled);}
+ }
+ for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24])if(on<period){const rt=replayPortalRoom(l,l.route,60,{},f=>({right:true,jump:Math.floor(f/2)*2%period<on}));if(rt.status==='won'){stats.blindSuccess++;checkPortalWin(l,rt);}}
+}
+// The last room must remain recoverable when the player falls past the final shelf.
+// Re-use all three portals rather than teleporting the player or auto-unlocking.
+const retryPortalRoom=portalRooms[4],r=retryPortalRoom.route;
+const retryRoute=[...r.slice(0,4),{untilGroundId:'start'},{run:'left',untilPortal:{id:'entry',count:2,arrived:true}},r[1],{...r[2],untilPortal:{id:'second',count:2,arrived:true}},{...r[3],untilPortal:{id:'return',count:2,arrived:true}},...r.slice(4)];
+for(const rate of [30,60,120]){const rt=replayPortalRoom(retryPortalRoom,retryRoute,rate);checkPortalWin(retryPortalRoom,rt);assert.ok(rt.portals.every(p=>p.uses===2),'retry loop actually reused all entrances');}
+for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=8))for(const rate of [30,60,120])assert.equal(replayPortalRoom(l,l.route,rate).status,'won',l.id+' cumulative reference '+rate);
+console.log('V4.3 portal verified '+JSON.stringify(portalStats));
