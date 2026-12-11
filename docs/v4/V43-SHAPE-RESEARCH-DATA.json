@@ -1,0 +1,3374 @@
+{
+  "gap": [
+    {
+      "w": 12,
+      "results": [
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 448,
+          "w": 12,
+          "h": 29,
+          "t": 1.12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 448,
+          "w": 12,
+          "h": 29,
+          "t": 1.12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 448,
+          "w": 12,
+          "h": 29,
+          "t": 1.12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "w": 45,
+      "results": [
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 415,
+          "w": 45,
+          "h": 29,
+          "t": 1.16,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 45,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 415,
+          "w": 45,
+          "h": 29,
+          "t": 1.16,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 45,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 415,
+          "w": 45,
+          "h": 29,
+          "t": 1.16,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 45,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "w": 90,
+      "results": [
+        {
+          "status": "won",
+          "death": "",
+          "x": 818,
+          "w": 90,
+          "h": 29,
+          "t": 1.91,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 90,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 818,
+          "w": 90,
+          "h": 29,
+          "t": 1.91,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 90,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 818,
+          "w": 90,
+          "h": 29,
+          "t": 1.91,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 90,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "clearance": [
+    {
+      "h": 15,
+      "results": [
+        {
+          "status": "won",
+          "death": "",
+          "x": 897,
+          "w": 12,
+          "h": 15,
+          "t": 2.01,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 897,
+          "w": 12,
+          "h": 15,
+          "t": 2.01,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 897,
+          "w": 12,
+          "h": 15,
+          "t": 2.01,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "h": 29,
+      "results": [
+        {
+          "status": "playing",
+          "death": "",
+          "x": 308,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 308,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 308,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "h": 65,
+      "results": [
+        {
+          "status": "playing",
+          "death": "",
+          "x": 308,
+          "w": 12,
+          "h": 65,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 65,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 308,
+          "w": 12,
+          "h": 65,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 65,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 308,
+          "w": 12,
+          "h": 65,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 65,
+          "maxW": 12,
+          "events": [
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "growthInTunnel": [
+    {
+      "status": "playing",
+      "death": "",
+      "x": 248,
+      "w": 12,
+      "h": 65,
+      "t": 12,
+      "overlaps": 0,
+      "maxBackStep": 148.9,
+      "maxH": 65,
+      "maxW": 12,
+      "events": [
+        true,
+        true
+      ],
+      "reset": {
+        "w": 12,
+        "h": 29,
+        "tween": false,
+        "events": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "status": "playing",
+      "death": "",
+      "x": 248,
+      "w": 12,
+      "h": 65,
+      "t": 12,
+      "overlaps": 0,
+      "maxBackStep": 148.9,
+      "maxH": 65,
+      "maxW": 12,
+      "events": [
+        true,
+        true
+      ],
+      "reset": {
+        "w": 12,
+        "h": 29,
+        "tween": false,
+        "events": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "status": "playing",
+      "death": "",
+      "x": 248,
+      "w": 12,
+      "h": 65,
+      "t": 12,
+      "overlaps": 0,
+      "maxBackStep": 148.9,
+      "maxH": 65,
+      "maxW": 12,
+      "events": [
+        true,
+        true
+      ],
+      "reset": {
+        "w": 12,
+        "h": 29,
+        "tween": false,
+        "events": [
+          false,
+          false
+        ]
+      }
+    }
+  ],
+  "prototypes": {
+    "p41": {
+      "reference": [
+        {
+          "status": "won",
+          "death": "",
+          "x": 897,
+          "w": 12,
+          "h": 29,
+          "t": 2.01,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 897,
+          "w": 12,
+          "h": 29,
+          "t": 2.01,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 897,
+          "w": 12,
+          "h": 29,
+          "t": 2.01,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "rush": [
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 652,
+          "w": 12,
+          "h": 15,
+          "t": 1.53,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 652,
+          "w": 12,
+          "h": 15,
+          "t": 1.53,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 652,
+          "w": 12,
+          "h": 15,
+          "t": 1.53,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "noShape": [
+        {
+          "status": "playing",
+          "death": "",
+          "x": 288,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": []
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 288,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": []
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 288,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": []
+          }
+        }
+      ],
+      "positionSweep": [
+        [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ]
+      ]
+    },
+    "p42": [
+      {
+        "duration": 1,
+        "reference": [
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 477,
+            "w": 12,
+            "h": 76.33333333333334,
+            "t": 0.96,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333334,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 477,
+            "w": 12,
+            "h": 76.33333333333334,
+            "t": 0.96,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333334,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 477,
+            "w": 12,
+            "h": 76.33333333333334,
+            "t": 0.96,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333334,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        "longWait": [
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 357,
+            "w": 12,
+            "h": 76.33333333333334,
+            "t": 0.96,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333334,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 357,
+            "w": 12,
+            "h": 76.33333333333334,
+            "t": 0.96,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333334,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 357,
+            "w": 12,
+            "h": 76.33333333333334,
+            "t": 0.96,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333334,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        "shortWait": [
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 437,
+            "w": 12,
+            "h": 76.33333333333334,
+            "t": 0.96,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333334,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 444,
+            "w": 12,
+            "h": 76.33333333333334,
+            "t": 0.96,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333334,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 444,
+            "w": 12,
+            "h": 76.33333333333334,
+            "t": 0.96,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333334,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "duration": 1.2,
+        "reference": [
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 530,
+            "w": 12,
+            "h": 76.33333333333331,
+            "t": 1.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333331,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 530,
+            "w": 12,
+            "h": 76.33333333333331,
+            "t": 1.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333331,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 530,
+            "w": 12,
+            "h": 76.33333333333331,
+            "t": 1.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333331,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        "longWait": [
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 410,
+            "w": 12,
+            "h": 76.33333333333331,
+            "t": 1.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333331,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 410,
+            "w": 12,
+            "h": 76.33333333333331,
+            "t": 1.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333331,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 410,
+            "w": 12,
+            "h": 76.33333333333331,
+            "t": 1.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333331,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        "shortWait": [
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 490,
+            "w": 12,
+            "h": 76.33333333333331,
+            "t": 1.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333331,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 497,
+            "w": 12,
+            "h": 76.33333333333331,
+            "t": 1.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333331,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 497,
+            "w": 12,
+            "h": 76.33333333333331,
+            "t": 1.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333331,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "duration": 1.4,
+        "reference": [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 79.71428571428567,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 79.71428571428567,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 79.71428571428567,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        "longWait": [
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 464,
+            "w": 12,
+            "h": 76.33333333333329,
+            "t": 1.22,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333329,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 464,
+            "w": 12,
+            "h": 76.33333333333329,
+            "t": 1.22,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333329,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 464,
+            "w": 12,
+            "h": 76.33333333333329,
+            "t": 1.22,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333329,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        "shortWait": [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.11,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 84.78571428571422,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 83.94047619047612,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 83.94047619047612,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "duration": 1.6,
+        "reference": [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 73.37499999999994,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 73.37499999999994,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.01,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 73.37499999999994,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        "longWait": [
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 517,
+            "w": 12,
+            "h": 76.33333333333326,
+            "t": 1.36,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333326,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 517,
+            "w": 12,
+            "h": 76.33333333333326,
+            "t": 1.36,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333326,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "dead",
+            "death": "spike",
+            "x": 517,
+            "w": 12,
+            "h": 76.33333333333326,
+            "t": 1.36,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 76.33333333333326,
+            "maxW": 12,
+            "events": [
+              true,
+              false
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        "shortWait": [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.11,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 77.81249999999993,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 77.0729166666666,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.09,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 77.0729166666666,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "p43": {
+      "reference": [
+        {
+          "status": "won",
+          "death": "",
+          "x": 897,
+          "w": 12,
+          "h": 29,
+          "t": 2.5,
+          "overlaps": 0,
+          "maxBackStep": 4.6,
+          "maxH": 29,
+          "maxW": 90,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 897,
+          "w": 12,
+          "h": 29,
+          "t": 2.5,
+          "overlaps": 0,
+          "maxBackStep": 4.6,
+          "maxH": 29,
+          "maxW": 90,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 897,
+          "w": 12,
+          "h": 29,
+          "t": 2.5,
+          "overlaps": 0,
+          "maxBackStep": 4.6,
+          "maxH": 29,
+          "maxW": 90,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "rush": [
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 448,
+          "w": 12,
+          "h": 29,
+          "t": 0.84,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 448,
+          "w": 12,
+          "h": 29,
+          "t": 0.84,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 448,
+          "w": 12,
+          "h": 29,
+          "t": 0.84,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "wrongJump": [
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 448,
+          "w": 12,
+          "h": 29,
+          "t": 0.84,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 448,
+          "w": 12,
+          "h": 29,
+          "t": 0.84,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "dead",
+          "death": "fall",
+          "x": 448,
+          "w": 12,
+          "h": 29,
+          "t": 0.84,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "mixed": [
+        [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.5,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.57,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.67,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.43,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.5,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.6,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.43,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.5,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.6,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.47,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.53,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.62,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.43,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.5,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.58,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.4,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.47,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.55,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.46,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.53,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.62,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.42,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.5,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.58,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.39,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.47,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 897,
+            "w": 12,
+            "h": 29,
+            "t": 2.55,
+            "overlaps": 0,
+            "maxBackStep": 4.6,
+            "maxH": 29,
+            "maxW": 90,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ]
+      ]
+    },
+    "p44": {
+      "reference": [
+        {
+          "status": "won",
+          "death": "",
+          "x": 895,
+          "w": 12,
+          "h": 29,
+          "t": 1.81,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 895,
+          "w": 12,
+          "h": 29,
+          "t": 1.81,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 895,
+          "w": 12,
+          "h": 29,
+          "t": 1.8,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "rush": [
+        {
+          "status": "playing",
+          "death": "",
+          "x": 488,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 488,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 488,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "wrongJump": [
+        {
+          "status": "playing",
+          "death": "",
+          "x": 488,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 488,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "playing",
+          "death": "",
+          "x": 488,
+          "w": 12,
+          "h": 29,
+          "t": 12,
+          "overlaps": 0,
+          "maxBackStep": 0,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            false,
+            false
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "recovery": [
+        {
+          "status": "won",
+          "death": "",
+          "x": 896,
+          "w": 12,
+          "h": 29,
+          "t": 3.06,
+          "overlaps": 0,
+          "maxBackStep": 3.3,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 896,
+          "w": 12,
+          "h": 29,
+          "t": 3.01,
+          "overlaps": 0,
+          "maxBackStep": 3.3,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "status": "won",
+          "death": "",
+          "x": 896,
+          "w": 12,
+          "h": 29,
+          "t": 2.98,
+          "overlaps": 0,
+          "maxBackStep": 3.3,
+          "maxH": 29,
+          "maxW": 12,
+          "events": [
+            true,
+            true
+          ],
+          "reset": {
+            "w": 12,
+            "h": 29,
+            "tween": false,
+            "events": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "positionSweep": [
+        [
+          {
+            "status": "won",
+            "death": "",
+            "x": 895,
+            "w": 12,
+            "h": 29,
+            "t": 1.77,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 895,
+            "w": 12,
+            "h": 29,
+            "t": 1.81,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 895,
+            "w": 12,
+            "h": 29,
+            "t": 1.84,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "status": "won",
+            "death": "",
+            "x": 895,
+            "w": 12,
+            "h": 29,
+            "t": 1.77,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 895,
+            "w": 12,
+            "h": 29,
+            "t": 1.81,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 895,
+            "w": 12,
+            "h": 29,
+            "t": 1.82,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "status": "won",
+            "death": "",
+            "x": 895,
+            "w": 12,
+            "h": 29,
+            "t": 1.77,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 895,
+            "w": 12,
+            "h": 29,
+            "t": 1.8,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          },
+          {
+            "status": "won",
+            "death": "",
+            "x": 895,
+            "w": 12,
+            "h": 29,
+            "t": 1.82,
+            "overlaps": 0,
+            "maxBackStep": 0,
+            "maxH": 29,
+            "maxW": 12,
+            "events": [
+              true,
+              true
+            ],
+            "reset": {
+              "w": 12,
+              "h": 29,
+              "tween": false,
+              "events": [
+                false,
+                false
+              ]
+            }
+          }
+        ]
+      ]
+    }
+  }
+}
