@@ -444,3 +444,48 @@ for(const l of shapeRooms){
 }
 for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=9))for(const rate of [30,60,120])assert.equal(shapeReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
 console.log('V4.3 shape verified '+JSON.stringify(shapeStats));
+
+ // V4.3 door ten: both actors are real, with opt-in simultaneous goals and delayed input.
+function echoReplay(l,r=l.route,rate=60,policy){
+ const rt=core.createRuntime(l);let phase=0,start=0,keys={},maxHistory=0,shadowJump=false,primaryJump=false,waited=false,primaryAtGoalBeforeShadow=false;
+ function goal(g){const p=rt.players[g.actor];return p&&p.onGround&&p.groundId===g.groundId&&p.x+p.w/2>=g.minX&&p.x+p.w/2<=g.maxX;}
+ for(let f=0;f<15*120&&rt.status==='playing';f++){
+  if(f%(120/rate)===0){while(phase<r.length&&condition(rt,r[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<r.length?input(rt,r[phase],rt.time-start):{};if(policy)keys=policy(f);}
+  rt.step(1/120,keys);maxHistory=Math.max(maxHistory,rt.echoHistory?.length||0);
+  if(rt.players[1]){shadowJump=shadowJump||rt.players[1].vy<-100;primaryJump=primaryJump||rt.players[0].vy<-100;
+   waited=waited||(!keys.left&&!keys.right&&!keys.jump&&Math.abs(rt.players[0].vx)<10&&Math.abs(rt.players[1].vx)>100);
+   if(l.actorGoals)primaryAtGoalBeforeShadow=primaryAtGoalBeforeShadow||!!(goal(l.actorGoals[0])&&!goal(l.actorGoals[1]));}
+ }
+ return {rt,maxHistory,shadowJump,primaryJump,waited,primaryAtGoalBeforeShadow};
+}
+const echoRooms=levels.filter(l=>l.hellOriginal&&l.hellBatch==='tenth-door');
+assert.deepEqual(echoRooms.map(l=>l.id),['1-10-1','1-10-2','1-10-3','1-10-4','1-10-5']);
+assert.deepEqual(levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=10).map(l=>l.id),Array.from({length:50},(_,i)=>'1-'+(1+Math.floor(i/5))+'-'+(i%5+1)));
+function echoWin(l,result){
+ const rt=result.rt;assert.equal(rt.status,'won',l.id+' '+rt.deathCause);assert.equal(rt.players.length,2);assert.ok(result.shadowJump&&result.primaryJump,l.id+' real jumps');
+ assert.ok(l.actorGoals.every(g=>{const p=rt.players[g.actor];return p.onGround&&p.groundId===g.groundId&&p.x+p.w/2>=g.minX&&p.x+p.w/2<=g.maxX;}),l.id+' dual goal');
+ assert.ok(rt.sensors.every(p=>p.fired),l.id+' sensors');
+ if(l.echoDelay){assert.ok(result.maxHistory<=Math.ceil(l.echoDelay*120)+2,l.id+' bounded buffer');assert.ok(result.waited,l.id+' actual delayed movement');assert.ok(rt.findById('bridge').alive&&rt.findById('bridge').solid);}
+}
+const echoStats={};
+for(const l of echoRooms){
+ const id=l.id,stat={rates:[],negative:0,blindSuccess:0};echoStats[id]=stat;
+ const dims=l.route.flatMap((p,i)=>p.untilX!==undefined&&(l.route[i+1]?.jump||l.route[i+1]?.untilSensor)?[i]:[]);
+ for(const rate of [30,60,120]){
+  const win=echoReplay(l,l.route,rate);echoWin(l,win);
+  if(l.stage===3)assert.ok(win.primaryAtGoalBeforeShadow,id+' waiting for real second goal');
+  function fails(level,route,deathActor){const result=echoReplay(level,route,rate);assert.notEqual(result.rt.status,'won',id+' negative '+rate);if(deathActor!==undefined)assert.equal(result.rt.deathActorIndex,deathActor,id+' death actor');stat.negative++;}
+  fails(l,[{run:'right',untilX:999}],l.stage===1||l.stage===2?1:undefined);
+  // Removing the second body must not let the primary satisfy both goals.
+  const one=structuredClone(l);one.actors=[one.actors[0]];fails(one,l.route);
+  if(l.stage===2){const mod=structuredClone(l);mod.sensors=[];fails(mod,l.route);}
+  if(l.stage===4||l.stage===5){const mod=structuredClone(l);mod.sensors[0].actions=[];fails(mod,l.route);fails(l,l.route.filter((_,i)=>i!==1));}
+  if(l.stage===5){const mod=structuredClone(l);mod.sensors[1].actions=[];fails(mod,l.route);fails(l,l.route.filter((_,i)=>i!==9));}
+  let n=0,total=0;function visit(i,r){if(i===dims.length){total++;const result=echoReplay(l,r,rate);if(result.rt.status==='won'){echoWin(l,result);n++;}return;}for(const d of [-10,0,10]){const c=structuredClone(r);c[dims[i]].untilX+=d;visit(i+1,c);}}
+  visit(0,l.route);assert.equal(n,total,id+' mixed '+rate);stat.rates.push({rate,n,total,time:+win.rt.time.toFixed(2),history:win.maxHistory});
+  win.rt.reset();assert.equal(win.rt.players.length,2);assert.equal(win.rt.deathActorIndex,null);assert.ok(win.rt.sensors.every(s=>!s.fired));assert.ok(!win.rt.echoHistory||win.rt.echoHistory.length===0);if(l.echoDelay)assert.ok(!win.rt.findById('bridge').alive);
+ }
+ for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24])if(on<period){const result=echoReplay(l,l.route,60,f=>({right:true,jump:Math.floor(f/2)*2%period<on}));if(result.rt.status==='won'){assert.ok(result.rt.players.length===2);stat.blindSuccess++;}}
+}
+for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=10))for(const rate of [30,60,120])assert.equal(echoReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
+console.log('V4.3 echo verified '+JSON.stringify(echoStats));

@@ -1685,6 +1685,24 @@
         ctx.save();
         if(rt.level.id==='1-2-1'&&rt.events[1].fired&&rt.player.x<510){ctx.fillStyle='#ba9764';for(var mx=432;mx<=480;mx+=12)ctx.fillRect(mx,354,7,3);}
         if(rt.level.id==='1-3-3')for(var j=0;j<2;j++){var rr=rt.findById(j===0?'first-roof':'second-roof'),done=rt.events[j===0?4:2].fired;ctx.fillStyle=done?'#b9d8a7':rt.events[j].fired?'#d68b71':'#b89560';ctx.fillRect(rr.x+6,rr.y+5,8,8);ctx.fillRect(rr.x+rr.w-14,rr.y+5,8,8);}
+        if(rt.level.hellBatch==='tenth-door'){
+          ctx.font='600 14px sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
+          ctx.fillStyle='#17202f';ctx.fillRect(26,46,270,38);ctx.strokeStyle='#b89560';ctx.strokeRect(26.5,46.5,269,37);
+          ctx.fillStyle='#f4ddb4';ctx.fillText(rt.level.echoDelay?'影子延迟 '+Math.round(rt.level.echoDelay*1000)+'ms':rt.players[1].inputDirection<0?'镜像：方向相反':rt.level.stage===3?'影子速度 75%':'双角色同步',37,65);
+          for(var goal of rt.level.actorGoals){
+            var p=rt.players[goal.actor],surface=rt.findById(goal.groundId);
+            var ready=p.onGround&&p.groundId===goal.groundId&&p.x+p.w/2>=goal.minX&&p.x+p.w/2<=goal.maxX;
+            ctx.fillStyle=ready?'#b9d8a7':goal.actor?'#9eaed8':'#e4ba76';
+            ctx.fillRect(goal.minX,surface.y-4,goal.maxX-goal.minX,4);
+          }
+          for(var i=0;i<rt.players.length;i++){
+            var body=rt.players[i];ctx.fillStyle=i?'#bec9f2':'#f4ddb4';ctx.textAlign='center';
+            ctx.fillText(i?'影':'我',body.x+body.w/2,body.y-10);
+          }
+          if(rt.level.echoDelay&&!rt.findById('echo-plate').fired){
+            ctx.fillStyle='#b9d8a7';ctx.textAlign='center';ctx.fillText('等影子踩板',480,310);
+          }
+        }
         if(rt.level.hellBatch==='ninth-door'){
           ctx.font='600 14px sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
           ctx.fillStyle='#17202f';ctx.fillRect(26,46,212,42);ctx.strokeStyle='#b89560';ctx.strokeRect(26.5,46.5,211,41);

@@ -1,7 +1,7 @@
 {
   "name": "bad-guy-paradise-hell",
-  "version": "4.3.0-alpha.3",
-  "description": "坏蛋乐园地狱模式：前45关原创实验，其余177关为基线",
+  "version": "4.3.0-alpha.4",
+  "description": "坏蛋乐园地狱模式：前50关原创实验，其余172关为基线",
   "private": true,
   "engines": {
     "node": ">=18"

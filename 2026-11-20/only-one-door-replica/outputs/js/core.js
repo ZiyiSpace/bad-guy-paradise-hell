@@ -311,6 +311,7 @@
       return {airJumpsUsed: 0, currentInput: {}, previousInput: {}};
     });
     this.multiActorStepping = false;
+    this.echoHistory = L.echoDelay ? [] : null;
     this.deathActorIndex = null;
 
     var self = this;
@@ -1285,6 +1286,11 @@
     }
     var primary = this.players[0], previousJump = this.prevJump;
     var previousCycle = this.physicsCycleIndex;
+    // Only echo rooms keep a bounded, simulation-time input history.
+    if (this.level.echoDelay) {
+      this.echoHistory.push({at:this.time,input:Object.assign({},input)});
+      while(this.echoHistory.length>1&&this.echoHistory[1].at<=this.time-this.level.echoDelay+1e-9)this.echoHistory.shift();
+    }
     this.multiActorStepping = true;
     try {
       for (var i = 0; i < this.players.length && this.status === 'playing'; i++) {
@@ -1296,8 +1302,10 @@
         this.previousInput = this.playerStates[i].previousInput;
         if (i && this.level.physicsCycle && this.level.physicsCycle.resetVelocity &&
             previousCycle !== null && previousCycle !== this.physicsCycleIndex) actor.vy = 0;
+        var sourceInput = i && this.level.echoDelay ? (this.echoHistory[0].at <= this.time-dt-this.level.echoDelay+1e-9 ? this.echoHistory[0].input : {}) : input;
+        if(i && this.level.echoDelay) this.prevJump=!!this.playerStates[i].currentInput.jump;
         var actorInput = actor.inputDirection < 0 ?
-          Object.assign({}, input, {left: input.right, right: input.left}) : input;
+          Object.assign({}, sourceInput, {left: sourceInput.right, right: sourceInput.left}) : sourceInput;
         this.stepActor(dt, actorInput, i > 0);
         this.playerStates[i].airJumpsUsed = this.airJumpsUsed;
         this.playerStates[i].currentInput = this.currentInput;
@@ -2990,6 +2998,11 @@
     if (d.hidden || d.locked || d.alpha < 0.35) return;
     if (this.level.doorRequiresPickups &&
         this.pickups.some(function (pickup) { return !pickup.trap && !pickup.used; })) return;
+    // Opt-in simultaneous grounded goals, checked after every actor's hazards.
+    if (this.level.actorGoals && !this.level.actorGoals.every(function(g){
+      var a=this.players[g.actor];
+      return a&&a.onGround&&a.groundId===g.groundId&&a.x+a.w/2>=g.minX&&a.x+a.w/2<=g.maxX;
+    },this)) return;
     var p = this.stationaryPlayer || this.player;
     var goalSupportDistance = this.gravityDir < 0 ?
       Math.abs(p.y - d.y) : Math.abs(p.y + p.h - d.y - d.h);

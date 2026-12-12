@@ -14653,6 +14653,788 @@
   ];
   hellAlphaNinthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
+  var hellAlphaTenthDoor = [
+    {
+      "id": "1-10-1",
+      "chapter": 1,
+      "doorNo": 10,
+      "stage": 1,
+      "name": "别只看自己",
+      "hellDesign": "上下双轨同步移动，第一次跳跃只为影子，第二次为主角。任何一个死亡均失败，必须同时抵达目标。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "tenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "actors": [
+        {
+          "x": 100,
+          "y": 331
+        },
+        {
+          "x": 100,
+          "y": 151
+        }
+      ],
+      "door": {
+        "x": 924,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "doorActor": 0,
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "low",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "upper",
+          "x": 0,
+          "y": 180,
+          "w": 960,
+          "h": 20,
+          "kind": "floor"
+        }
+      ],
+      "spikes": [
+        {
+          "id": "upper-needle",
+          "x": 390,
+          "y": 164,
+          "w": 70,
+          "h": 16
+        },
+        {
+          "id": "lower-needle",
+          "x": 680,
+          "y": 344,
+          "w": 60,
+          "h": 16
+        }
+      ],
+      "actorGoals": [
+        {
+          "actor": 0,
+          "groundId": "low",
+          "minX": 900,
+          "maxX": 960
+        },
+        {
+          "actor": 1,
+          "groundId": "upper",
+          "minX": 900,
+          "maxX": 960
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 350
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 640
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-10-2",
+      "chapter": 1,
+      "doorNo": 10,
+      "stage": 2,
+      "name": "它跟你唱反调",
+      "hellDesign": "影子反向运动；上层先跨刺，随后下层跨刺，影子在左侧实际触发解锁板。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "tenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "actors": [
+        {
+          "x": 100,
+          "y": 331
+        },
+        {
+          "x": 848,
+          "y": 151,
+          "inputDirection": -1
+        }
+      ],
+      "door": {
+        "x": 924,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "doorActor": 0,
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "low",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "upper",
+          "x": 0,
+          "y": 180,
+          "w": 960,
+          "h": 20,
+          "kind": "floor"
+        }
+      ],
+      "spikes": [
+        {
+          "id": "upper-needle",
+          "x": 500,
+          "y": 164,
+          "w": 70,
+          "h": 16
+        },
+        {
+          "id": "lower-needle",
+          "x": 680,
+          "y": 344,
+          "w": 60,
+          "h": 16
+        }
+      ],
+      "actorGoals": [
+        {
+          "actor": 0,
+          "groundId": "low",
+          "minX": 900,
+          "maxX": 960
+        },
+        {
+          "actor": 1,
+          "groundId": "upper",
+          "minX": 0,
+          "maxX": 80
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 350
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 640
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "sensors": [
+        {
+          "id": "mirror-plate",
+          "x": 55,
+          "y": 165,
+          "w": 85,
+          "h": 16,
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-10-3",
+      "chapter": 1,
+      "doorNo": 10,
+      "stage": 3,
+      "name": "别跑那么快",
+      "hellDesign": "影子速度只有主角的75%，两次不等距离跳跃需要匹配二者节奏，主角先到终点也必须等待影子。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "tenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "actors": [
+        {
+          "x": 100,
+          "y": 331
+        },
+        {
+          "x": 100,
+          "y": 151,
+          "physics": {
+            "runSpeed": 300,
+            "airSpeed": 300
+          }
+        }
+      ],
+      "door": {
+        "x": 924,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "doorActor": 0,
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "low",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "upper",
+          "x": 0,
+          "y": 180,
+          "w": 960,
+          "h": 20,
+          "kind": "floor"
+        }
+      ],
+      "spikes": [
+        {
+          "id": "l",
+          "x": 390,
+          "y": 344,
+          "w": 60,
+          "h": 16
+        },
+        {
+          "id": "u",
+          "x": 320,
+          "y": 164,
+          "w": 45,
+          "h": 16
+        },
+        {
+          "id": "l2",
+          "x": 680,
+          "y": 344,
+          "w": 60,
+          "h": 16
+        },
+        {
+          "id": "u2",
+          "x": 540,
+          "y": 164,
+          "w": 45,
+          "h": 16
+        }
+      ],
+      "actorGoals": [
+        {
+          "actor": 0,
+          "groundId": "low",
+          "minX": 900,
+          "maxX": 960
+        },
+        {
+          "actor": 1,
+          "groundId": "upper",
+          "minX": 900,
+          "maxX": 960
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 350
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 640
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-10-4",
+      "chapter": 1,
+      "doorNo": 10,
+      "stage": 4,
+      "name": "等一等自己",
+      "hellDesign": "影子延迟0.4秒执行同样输入。先停下来让影子踩桥板并同步动作，再共享跳跃越过双轨尖刺；省略等待会使影子提前撞刺。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "tenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "actors": [
+        {
+          "x": 100,
+          "y": 331
+        },
+        {
+          "x": 100,
+          "y": 151
+        }
+      ],
+      "door": {
+        "x": 924,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "doorActor": 0,
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "low",
+          "x": 0,
+          "y": 360,
+          "w": 530,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 665,
+          "y": 360,
+          "w": 295,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "bridge",
+          "x": 530,
+          "y": 360,
+          "w": 135,
+          "h": 180,
+          "kind": "floor",
+          "alive": false,
+          "solid": false
+        },
+        {
+          "id": "upper",
+          "x": 0,
+          "y": 180,
+          "w": 960,
+          "h": 20,
+          "kind": "floor"
+        }
+      ],
+      "spikes": [
+        {
+          "id": "l",
+          "x": 745,
+          "y": 344,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "id": "u",
+          "x": 745,
+          "y": 164,
+          "w": 55,
+          "h": 16
+        }
+      ],
+      "actorGoals": [
+        {
+          "actor": 0,
+          "groundId": "end",
+          "minX": 900,
+          "maxX": 960
+        },
+        {
+          "actor": 1,
+          "groundId": "upper",
+          "minX": 900,
+          "maxX": 960
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 500
+        },
+        {
+          "untilSensor": "echo-plate"
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 700
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "echoDelay": 0.4,
+      "sensors": [
+        {
+          "id": "echo-plate",
+          "x": 490,
+          "y": 165,
+          "w": 35,
+          "h": 16,
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "bridge"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-10-5",
+      "chapter": 1,
+      "doorNo": 10,
+      "stage": 5,
+      "name": "影子不肯回家",
+      "hellDesign": "镜像且延迟0.4秒；上层第一板开桥，第二板解锁左侧出口并升起回程刺。主角必须等待影子、往返跳跃且双角色同时回家。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "tenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "actors": [
+        {
+          "x": 100,
+          "y": 331
+        },
+        {
+          "x": 848,
+          "y": 151,
+          "inputDirection": -1
+        }
+      ],
+      "door": {
+        "x": 0,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "doorActor": 0,
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "low",
+          "x": 0,
+          "y": 360,
+          "w": 530,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 665,
+          "y": 360,
+          "w": 295,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "bridge",
+          "x": 530,
+          "y": 360,
+          "w": 135,
+          "h": 180,
+          "kind": "floor",
+          "alive": false,
+          "solid": false
+        },
+        {
+          "id": "upper",
+          "x": 0,
+          "y": 180,
+          "w": 960,
+          "h": 20,
+          "kind": "floor"
+        }
+      ],
+      "spikes": [
+        {
+          "id": "l",
+          "x": 745,
+          "y": 344,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "id": "u",
+          "x": 165,
+          "y": 164,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "id": "return-needle",
+          "x": 310,
+          "y": 344,
+          "w": 45,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "actorGoals": [
+        {
+          "actor": 0,
+          "groundId": "low",
+          "minX": 0,
+          "maxX": 40
+        },
+        {
+          "actor": 1,
+          "groundId": "upper",
+          "minX": 900,
+          "maxX": 960
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 500
+        },
+        {
+          "untilSensor": "echo-plate"
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 700
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 890
+        },
+        {
+          "untilSensor": "return-plate"
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 840
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 390
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0
+        }
+      ],
+      "echoDelay": 0.4,
+      "sensors": [
+        {
+          "id": "echo-plate",
+          "x": 425,
+          "y": 165,
+          "w": 40,
+          "h": 16,
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "bridge"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "return-plate",
+          "x": 40,
+          "y": 165,
+          "w": 95,
+          "h": 16,
+          "actions": [
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "return-needle"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ];
+  hellAlphaTenthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;
