@@ -392,3 +392,55 @@ const retryRoute=[...r.slice(0,4),{untilGroundId:'start'},{run:'left',untilPorta
 for(const rate of [30,60,120]){const rt=replayPortalRoom(retryPortalRoom,retryRoute,rate);checkPortalWin(retryPortalRoom,rt);assert.ok(rt.portals.every(p=>p.uses===2),'retry loop actually reused all entrances');}
 for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=8))for(const rate of [30,60,120])assert.equal(replayPortalRoom(l,l.route,rate).status,'won',l.id+' cumulative reference '+rate);
 console.log('V4.3 portal verified '+JSON.stringify(portalStats));
+
+ // V4.3 door nine: actual collision geometry and recovery, no invisible support multiplier.
+function shapeReplay(l,r=l.route,rate=60,delays={},policy){
+ const rt=core.createRuntime(l);let phase=0,start=0,keys={},overlaps=0,maxW=rt.player.w,maxH=rt.player.h,minH=rt.player.h,unexpectedStep=0;
+ for(let f=0;f<15*120&&rt.status==='playing';f++){
+  if(f%(120/rate)===0){
+   while(phase<r.length&&condition(rt,r[phase],rt.time-start+1e-9)&&(!r[phase].untilPortal||rt.time-(rt.lastPortal.arrivedAt||0)>=(delays[phase]||0))){phase++;start=rt.time;}
+   keys=phase<r.length?input(rt,r[phase],rt.time-start):{};if(policy)keys=policy(f);
+  }
+  const x=rt.player.x,uses=rt.portals.reduce((n,p)=>n+p.uses,0),transit=rt.portalTransit;
+  rt.step(1/120,keys);if(rt.overlapsSolid(rt.player))overlaps++;
+  if(!transit&&!rt.portalTransit&&uses===rt.portals.reduce((n,p)=>n+p.uses,0))unexpectedStep=Math.max(unexpectedStep,Math.abs(rt.player.x-x));
+  maxW=Math.max(maxW,rt.player.w);maxH=Math.max(maxH,rt.player.h);minH=Math.min(minH,rt.player.h);
+ }return {rt,overlaps,maxW,maxH,minH,unexpectedStep};
+}
+const shapeRooms=levels.filter(l=>l.hellOriginal&&l.hellBatch==='ninth-door');
+assert.deepEqual(shapeRooms.map(l=>l.id),['1-9-1','1-9-2','1-9-3','1-9-4','1-9-5']);
+assert.deepEqual(levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=9).map(l=>l.id),Array.from({length:45},(_,i)=>'1-'+(1+Math.floor(i/5))+'-'+(i%5+1)));
+function assertShapeWin(l,result,allowBait=false){
+ const {rt,overlaps,maxW,maxH,minH,unexpectedStep}=result;
+ assert.equal(rt.status,'won',l.id+' reference '+rt.deathCause);
+ assert.equal(overlaps,0,l.id+' residual overlap');assert.ok(unexpectedStep<10,l.id+' unexplained displacement '+unexpectedStep);
+ assert.ok(rt.events.every((e,i)=>l.stage===4&&i===0||e.fired),l.id+' required event');
+ if(l.stage===4&&!allowBait)assert.equal(rt.events[0].fired,false,l.id+' reference avoided bait');
+ if(l.stage===1||l.stage===4||l.stage===5)assert.ok(minH<=15.01,l.id+' shrink');
+ if(l.stage===3||l.stage===5)assert.ok(maxW>=(l.stage===3?119.99:89.99),l.id+' width');
+ if(l.stage===2||l.stage===5)assert.ok(maxH>50,l.id+' height');
+ if(l.stage===3)assert.equal(rt.player.groundId,'lower');
+ if(l.stage===5){assert.ok(rt.findById('bridge').alive&&rt.findById('bridge').solid);assert.equal(rt.findById('lift').enabled,false);assert.equal(rt.findById('back').uses,1);assert.equal(rt.door.locked,false);}
+}
+const shapeStats={};
+for(const l of shapeRooms){
+ const id=l.id,stat={rates:[],negative:0,blindSuccess:0,recovery:0};shapeStats[id]=stat;
+ const dims=l.stage===1?[[0,'untilX',[-10,0,10]]]:l.stage===2?[[2,'untilX',[-10,0,10]],[1,'for',[0,.04,.08]]]:l.stage===3?[[0,'untilX',[-10,0,10]],[1,'for',[-.08,0,.08]]]:l.stage===4?[[0,'untilX',[-10,0,10]]]:[[0,'untilX',[-10,0,10]],[1,'for',[-.08,0,.08]],[3,'untilX',[-10,0,10]],[6,'untilX',[-10,0,10]]];
+ const ps=l.stage===5?[2,5]:[],baseRoute=l.stage===2?[{run:'right',untilX:275},{for:0},...l.route]:l.route;
+ for(const rate of [30,60,120]){
+  const win=shapeReplay(l,l.route,rate);assertShapeWin(l,win);
+  function fails(level,route,cause){const result=shapeReplay(level,route,rate);assert.notEqual(result.rt.status,'won',id+' negative '+rate);if(cause)assert.equal(result.rt.deathCause,cause,id+' cause');stat.negative++;}
+  fails(l,[{run:'right',untilX:999}]);const mod=structuredClone(l);
+  if(l.stage===1){mod.events[0].actions=[];fails(mod,l.route);fails(l,l.route.filter((_,i)=>i!==1),'fall');}
+  if(l.stage===2)fails(l,[{run:'right',untilX:275},{for:.3},...l.route],'spike');
+  if(l.stage===3){mod.events[0].actions=[];fails(mod,l.route,'fall');const wide=structuredClone(l);wide.events[1].actions=[];fails(wide,l.route);fails(l,[{run:'right',untilX:335},{run:'right',jump:true,untilGround:true},{run:'right',untilX:999}],'fall');}
+  if(l.stage===4){mod.events[1].actions=[];fails(mod,l.route);const rec=[{run:'right',untilX:270},{run:'right',jump:true,untilGround:true},{run:'right',untilX:470},{run:'left',dir:'left',untilX:365},{for:.14},{jump:true,untilGround:true},{run:'right',untilX:999}];const recovered=shapeReplay(l,rec,rate);assertShapeWin(l,recovered,true);assert.ok(recovered.rt.events[0].fired);stat.recovery++;}
+  if(l.stage===5){for(const idx of [0,1,6]){const removed=structuredClone(l);removed.events[idx].actions=[];fails(removed,l.route);}const bridge=structuredClone(l);bridge.events[5].actions=bridge.events[5].actions.filter(a=>a.type!=='show');fails(bridge,l.route);fails(l,l.route.filter((_,i)=>i!==4));fails(l,l.route.filter((_,i)=>i!==7));fails(l,[...l.route.slice(0,3),{run:'left',dir:'left',untilX:700},{for:.5},...l.route.slice(3)],'spike');}
+  let n=0,total=0;function visit(i,r,d){if(i===dims.length+ps.length){total++;const result=shapeReplay(l,r,rate,d);if(result.rt.status==='won'){assertShapeWin(l,result);n++;}return;}if(i<dims.length){const[j,key,ds]=dims[i];for(const delta of ds){const c=structuredClone(r);c[j][key]+=delta;visit(i+1,c,d);}}else for(const delta of [0,.025,.05])visit(i+1,r,{...d,[ps[i-dims.length]]:delta});}
+  visit(0,baseRoute,{});assert.equal(n,total,id+' mixed '+rate);stat.rates.push({rate,n,total,time:+win.rt.time.toFixed(2),maxW:win.maxW,maxH:win.maxH,minH:win.minH});
+  win.rt.reset();assert.equal(win.rt.player.w,12);assert.equal(win.rt.player.h,29);assert.equal(win.rt.shapeTween,null);assert.ok(win.rt.events.every(e=>!e.fired));if(l.stage===5){assert.ok(!win.rt.findById('bridge').alive);assert.equal(win.rt.findById('back').enabled,false);assert.ok(win.rt.door.locked);}
+ }
+ for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24])if(on<period){const result=shapeReplay(l,l.route,60,{},f=>({right:true,jump:Math.floor(f/2)*2%period<on}));if(result.rt.status==='won'){assertShapeWin(l,result,true);stat.blindSuccess++;}}
+}
+for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=9))for(const rate of [30,60,120])assert.equal(shapeReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
+console.log('V4.3 shape verified '+JSON.stringify(shapeStats));

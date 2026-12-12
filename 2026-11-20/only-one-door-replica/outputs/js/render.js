@@ -1685,6 +1685,18 @@
         ctx.save();
         if(rt.level.id==='1-2-1'&&rt.events[1].fired&&rt.player.x<510){ctx.fillStyle='#ba9764';for(var mx=432;mx<=480;mx+=12)ctx.fillRect(mx,354,7,3);}
         if(rt.level.id==='1-3-3')for(var j=0;j<2;j++){var rr=rt.findById(j===0?'first-roof':'second-roof'),done=rt.events[j===0?4:2].fired;ctx.fillStyle=done?'#b9d8a7':rt.events[j].fired?'#d68b71':'#b89560';ctx.fillRect(rr.x+6,rr.y+5,8,8);ctx.fillRect(rr.x+rr.w-14,rr.y+5,8,8);}
+        if(rt.level.hellBatch==='ninth-door'){
+          ctx.font='600 14px sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
+          ctx.fillStyle='#17202f';ctx.fillRect(26,46,212,42);ctx.strokeStyle='#b89560';ctx.strokeRect(26.5,46.5,211,41);
+          ctx.fillStyle='#f4ddb4';ctx.fillText('体型 '+Math.round(rt.player.w)+' × '+Math.round(rt.player.h),37,61);
+          ctx.fillStyle='#39414c';ctx.fillRect(37,76,190,5);
+          var tween=rt.shapeTween;ctx.fillStyle=tween?'#d68b71':'#b9d8a7';ctx.fillRect(37,76,190*(tween?Math.min(1,tween.elapsed/Math.max(.001,tween.duration)):1),5);
+          if((rt.level.id==='1-9-3'||rt.level.id==='1-9-5')&&!rt.events[0].fired){ctx.fillStyle='#b9d8a7';ctx.fillRect(104,354,42,4);ctx.fillText('← 变宽',93,333);}
+          if(rt.level.id==='1-9-3'&&rt.events[1].fired){ctx.fillStyle='#f4ddb4';ctx.fillText('↓ 下层出口',620,405);}
+          if(rt.level.id==='1-9-4')for(var zone of [{x:245,w:50,done:rt.events[0].fired,word:'Ⅰ'},{x:330,w:90,done:rt.events[1].fired,word:'Ⅱ'}]){
+            ctx.fillStyle=zone.done?'#b9d8a7':'#b89560';ctx.fillRect(zone.x,354,zone.w,4);ctx.textAlign='center';ctx.fillText(zone.word+' 跳',zone.x+zone.w/2,335);
+          }
+        }
         if(rt.level.hellBatch==='eighth-door'){
           // Local brass portal indicators reflect live visits, not a prerecorded sequence.
           ctx.font='600 13px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';

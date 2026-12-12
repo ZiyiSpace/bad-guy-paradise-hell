@@ -13792,6 +13792,867 @@
   ];
   hellAlphaEighthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
+  var hellAlphaNinthDoor = [
+    {
+      "id": "1-9-1",
+      "chapter": 1,
+      "doorNo": 9,
+      "stage": 1,
+      "name": "你怎么漏下去了？",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "ninth-door",
+      "hellDesign": "缩矮穿过低顶后地面突然打开90单位缺口，主动跳过并恢复体型。",
+      "routeTimeout": 24,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": false
+      },
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "shapeAnimation": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "roof",
+          "x": 300,
+          "y": 0,
+          "w": 170,
+          "h": 340
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 160
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 15,
+              "duration": 0.25
+            },
+            {
+              "type": "toast",
+              "text": "身体变矮了！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 495
+          },
+          "actions": [
+            {
+              "type": "pitOpen",
+              "ids": [
+                "gap"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 740
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 29,
+              "duration": 0.25
+            }
+          ]
+        }
+      ],
+      "spikes": [],
+      "pits": [
+        {
+          "id": "gap",
+          "x": 560,
+          "y": 360,
+          "w": 90,
+          "open": false,
+          "depthSpeed": 2400
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 520
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-9-2",
+      "chapter": 1,
+      "doorNo": 9,
+      "stage": 2,
+      "name": "长高不一定是好事",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "ninth-door",
+      "hellDesign": "渐进长高造成顶刺时间压力，穿过后恢复体型并跨坑。",
+      "routeTimeout": 24,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": false
+      },
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "shapeAnimation": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 690,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 790,
+          "y": 360,
+          "w": 170,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 210
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 100,
+              "duration": 1.5
+            },
+            {
+              "type": "toast",
+              "text": "越来越高！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 595
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 29,
+              "duration": 0.22
+            }
+          ]
+        }
+      ],
+      "spikes": [
+        {
+          "id": "roof-spike",
+          "x": 300,
+          "y": 265,
+          "w": 240,
+          "h": 20,
+          "dir": "down",
+          "hidden": false
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 650
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-9-3",
+      "chapter": 1,
+      "doorNo": 9,
+      "stage": 3,
+      "name": "胖子的优势",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "ninth-door",
+      "hellDesign": "先反向变宽，真实120宽跨90缝；低顶阻止正常跳。远端缩窄才能落入下层出口，宽体会被阻挡。",
+      "routeTimeout": 24,
+      "spawn": {
+        "x": 210,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 424,
+        "w": 36,
+        "h": 36,
+        "locked": false
+      },
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "shapeAnimation": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 390,
+          "h": 180
+        },
+        {
+          "id": "upper",
+          "x": 480,
+          "y": 360,
+          "w": 230,
+          "h": 30
+        },
+        {
+          "id": "roof",
+          "x": 290,
+          "y": 0,
+          "w": 290,
+          "h": 325
+        },
+        {
+          "id": "block",
+          "x": 770,
+          "y": 200,
+          "w": 190,
+          "h": 210
+        },
+        {
+          "id": "lower",
+          "x": 610,
+          "y": 460,
+          "w": 350,
+          "h": 80,
+          "kind": "floor"
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "xLt": 145
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 120,
+              "height": 29,
+              "duration": 0.25
+            },
+            {
+              "type": "toast",
+              "text": "变宽才能跨缝！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "x": 645
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 29,
+              "duration": 0.25
+            },
+            {
+              "type": "toast",
+              "text": "这次要掉下去"
+            }
+          ]
+        }
+      ],
+      "spikes": [],
+      "route": [
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 120
+        },
+        {
+          "for": 0.3
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-9-4",
+      "chapter": 1,
+      "doorNo": 9,
+      "stage": 4,
+      "name": "谁让你变大的？",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "ninth-door",
+      "hellDesign": "第一块跳跃触发区长高，第二块才缩矮；提前误跳可回到正确区域重新起跳恢复。",
+      "routeTimeout": 24,
+      "spawn": {
+        "x": 210,
+        "y": 331
+      },
+      "door": {
+        "x": 900,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": false
+      },
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "shapeAnimation": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "roof",
+          "x": 500,
+          "y": 0,
+          "w": 170,
+          "h": 340
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 245,
+            "xLt": 295,
+            "inputPressed": "jump",
+            "groundId": "floor"
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 65,
+              "duration": 0.22
+            },
+            {
+              "type": "toast",
+              "text": "怎么变高了！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "x": 330,
+            "xLt": 420,
+            "inputPressed": "jump",
+            "groundId": "floor"
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 15,
+              "duration": 0.2
+            },
+            {
+              "type": "toast",
+              "text": "这次对了"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 1,
+            "x": 740
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 29,
+              "duration": 0.25
+            }
+          ]
+        }
+      ],
+      "spikes": [],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 365
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-9-5",
+      "chapter": 1,
+      "doorNo": 9,
+      "stage": 5,
+      "name": "身体失控",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "ninth-door",
+      "hellDesign": "宽体跨缝、矮体通行、传送后反向渐进长高、跳过上层缺口，随后矮体回到底层，原缺口填平，最终近身伏击。",
+      "routeTimeout": 24,
+      "spawn": {
+        "x": 210,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "doorRequiresGround": true,
+      "retryOnInput": true,
+      "shapeAnimation": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 390,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 450,
+          "y": 360,
+          "w": 510,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "bridge",
+          "x": 390,
+          "y": 360,
+          "w": 60,
+          "h": 180,
+          "kind": "floor",
+          "alive": false,
+          "solid": false
+        },
+        {
+          "id": "wide-roof",
+          "x": 290,
+          "y": 270,
+          "w": 250,
+          "h": 45
+        },
+        {
+          "id": "short-roof",
+          "x": 680,
+          "y": 310,
+          "w": 100,
+          "h": 30
+        },
+        {
+          "id": "upper-left",
+          "x": 0,
+          "y": 200,
+          "w": 200,
+          "h": 22
+        },
+        {
+          "id": "upper-right",
+          "x": 280,
+          "y": 200,
+          "w": 680,
+          "h": 22
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "xLt": 145
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 90,
+              "height": 29,
+              "duration": 0.25
+            },
+            {
+              "type": "toast",
+              "text": "先变宽！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "x": 610
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 15,
+              "duration": 0.24
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 1,
+            "portal": {
+              "id": "lift",
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "现在往回走！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "xLt": 760,
+            "yLt": 200
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 100,
+              "duration": 1.9
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 3,
+            "xLt": 345,
+            "yLt": 200
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 29,
+              "duration": 0.2
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 4,
+            "groundId": "upper-left"
+          },
+          "actions": [
+            {
+              "type": "resize",
+              "width": 12,
+              "height": 15,
+              "duration": 0.2
+            },
+            {
+              "type": "portalConfigure",
+              "ids": [
+                "lift"
+              ],
+              "enabled": false,
+              "hidden": true
+            },
+            {
+              "type": "portalConfigure",
+              "ids": [
+                "back"
+              ],
+              "enabled": true,
+              "hidden": false
+            },
+            {
+              "type": "show",
+              "ids": [
+                "bridge"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "变矮了！回到第一层"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 5,
+            "portal": {
+              "id": "back",
+              "arrived": true
+            }
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "toast",
+              "text": "这次地板能走了"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 6,
+            "x": 850
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "return-spike"
+              ]
+            }
+          ]
+        }
+      ],
+      "spikes": [
+        {
+          "id": "upper-needles",
+          "x": 380,
+          "y": 105,
+          "w": 290,
+          "h": 20,
+          "dir": "down",
+          "hidden": false
+        },
+        {
+          "id": "missed-shelf",
+          "x": 200,
+          "y": 230,
+          "w": 80,
+          "h": 12,
+          "hidden": false
+        },
+        {
+          "id": "return-spike",
+          "x": 875,
+          "y": 344,
+          "w": 25,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "portals": [
+        {
+          "id": "lift",
+          "x": 860,
+          "y": 345,
+          "r": 28,
+          "to": {
+            "x": 830,
+            "y": 185
+          },
+          "topLeft": true,
+          "transitTime": 0.25
+        },
+        {
+          "id": "back",
+          "x": 60,
+          "y": 185,
+          "r": 28,
+          "to": {
+            "x": 110,
+            "y": 345
+          },
+          "topLeft": true,
+          "transitTime": 0.25,
+          "enabled": false,
+          "hidden": true
+        }
+      ],
+      "route": [
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 120
+        },
+        {
+          "for": 0.3
+        },
+        {
+          "run": "right",
+          "untilPortal": {
+            "id": "lift",
+            "count": 1,
+            "arrived": true
+          }
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 330
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "untilPortal": {
+            "id": "back",
+            "count": 1,
+            "arrived": true
+          }
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 815
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    }
+  ];
+  hellAlphaNinthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;
