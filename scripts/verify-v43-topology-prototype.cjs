@@ -117,3 +117,25 @@ for(const rate of [30,60,120]){
  assert.notEqual(blind.status,'won');
 }
 console.log('69–70: 18 positive reference replays, 12 counterexamples, contextual seam reset and compound topology verified.');
+
+// Joint perturbation scan: report actual windows, not inferred human difficulty.
+for(const rate of [30,60,120]){
+ const l=levels.find(l=>l.id==='1-14-5');let won=0,total=0;const failures=[];
+ for(const fall of [-20,0,20])for(const first of [-10,0,10])for(const last of [-10,0,10]){
+  const route=structuredClone(l.route);
+  route[1].untilX+=fall;route[2].holdX+=fall;route[3].holdX+=fall;
+  route[4].untilX+=first;route[7].untilX+=last;
+  const r=replayTopology(l,rate,route);total++;
+  if(r.status==='won'&&r.wrapCounts.x===2&&r.wrapCounts.y===1)won++;
+  else failures.push({fall,first,last,status:r.status,cause:r.deathCause});
+ }
+ console.log('70 joint tolerance '+rate+'Hz '+won+'/'+total+' failures='+JSON.stringify(failures));
+ // An intended easy-to-learn solution should tolerate ordinary variation.
+ assert.ok(won>=24,'70 joint tolerance below 24/27 at '+rate+'Hz');
+}
+for(let stage=1;stage<=5;stage++){
+ const l=levels.find(l=>l.id==='1-14-'+stage);
+ const rt=replayTopology(l,60);
+ console.log('Topology stage '+stage+' reference time '+rt.time.toFixed(2)+'s; status='+rt.status);
+ assert.equal(rt.status,'won');
+}
