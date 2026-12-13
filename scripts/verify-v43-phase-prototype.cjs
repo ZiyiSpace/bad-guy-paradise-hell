@@ -79,3 +79,36 @@ for(const rate of [30,60,120]){
  assert.equal(bad73.status,'dead','73 early second switch restores lethal spikes');
 }
 console.log('72–73: 162 joint replays; 18 wrong-route checks; phase solidity, alpha, collision collection and hazard consistency verified.');
+
+for(const rate of [30,60,120]){
+ const l74=levels.find(l=>l.id==='1-15-4'),l75=levels.find(l=>l.id==='1-15-5');
+ for(const baseLevel of [l74,l75]){
+  let passed=0,total=0;
+  for(const spawn of [-10,0,10])for(const first of [-10,0,10])for(const second of [-10,0,10])for(const third of baseLevel.stage===5?[-10,0,10]:[0]){
+   const l=structuredClone(baseLevel);l.spawn.x+=spawn;l.route[0].untilX+=first;l.route[2].untilX+=second;
+   if(l.stage===5)l.route[4].untilX+=third;
+   const r=replay(l,rate,l.route,consistent);total++;
+   assert.equal(r.status,'won',l.id+' '+rate+' '+spawn+' '+first+' '+second+' '+third+' '+JSON.stringify({x:r.player.x,y:r.player.y,phase:r.phaseState,ground:r.player.groundId,cause:r.deathCause}));
+   assert.equal(r.phaseState.switches,l.stage===5?3:2);
+   assert.equal(r.phaseState.jumps,r.phaseState.switches);
+   assert.equal(r.phaseState.current,l.stage===5?'B':'A');
+   passed++;
+   r.reset();assert.equal(r.phaseState.current,'A');assert.equal(r.phaseState.switches,0);consistent(r);
+  }
+  console.log(baseLevel.id+' '+rate+'Hz '+passed+'/'+total+' joint positive replays');
+  const straight=replay(baseLevel,rate,[{run:'right',for:8}]);
+  assert.notEqual(straight.status,'won');
+  const omitSecond=replay(baseLevel,rate,[...baseLevel.route.slice(0,2),{run:'right',for:8}]);
+  assert.notEqual(omitSecond.status,'won');assert.equal(omitSecond.phaseState.switches,1);
+ }
+ const omitThird=replay(l75,rate,[...l75.route.slice(0,4),{run:'right',for:8}]);
+ assert.notEqual(omitThird.status,'won');assert.equal(omitThird.phaseState.switches,2);
+ const wrongDirection=replay(l75,rate,[...l75.route.slice(0,5),{run:'right',jump:true,for:1},{run:'right',for:5}]);
+ assert.notEqual(wrongDirection.status,'won');
+}
+for(let stage=1;stage<=5;stage++){
+ const l=levels.find(l=>l.id==='1-15-'+stage),r=replay(l,60);
+ assert.equal(r.status,'won');
+ console.log('Phase stage '+stage+' reference time '+r.time.toFixed(2)+'s; jumps='+r.phaseState.jumps);
+}
+console.log('74–75: 324 joint route variants and 18 route counterexamples verified.');
