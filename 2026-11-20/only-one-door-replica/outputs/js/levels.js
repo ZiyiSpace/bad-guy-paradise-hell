@@ -17610,6 +17610,184 @@
   var topologyIndex = LEVELS.findIndex(function(lv){return lv.id===topologyPrototype.id;});
   if(topologyIndex<0)throw new Error('Missing topology baseline');
   LEVELS[topologyIndex]=topologyPrototype;
+  var topologyNext = [
+  {
+    "id": "1-14-2",
+    "chapter": 1,
+    "doorNo": 14,
+    "stage": 2,
+    "name": "下面才是上面",
+    "hellDesign": "右侧底部仅有一段空间接缝；从出生台落入指定范围，保留速度从顶部进入高台。普通坠落仍然死亡。",
+    "hellOriginal": true,
+    "hellBatch": "fourteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 18,
+    "wrap": {
+      "y": true,
+      "periodic": true,
+      "bottomRange": [
+        720,
+        880
+      ]
+    },
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "spawn": {
+      "x": 560,
+      "y": 331
+    },
+    "door": {
+      "x": 700,
+      "y": 109,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "start",
+        "x": 500,
+        "y": 360,
+        "w": 160,
+        "h": 180
+      },
+      {
+        "id": "upper",
+        "x": 690,
+        "y": 145,
+        "w": 260,
+        "h": 35
+      }
+    ],
+    "spikes": [],
+    "events": [],
+    "route": [
+      {
+        "run": "right",
+        "untilX": 800
+      },
+      {
+        "holdX": 800,
+        "untilWrap": {
+          "axis": "y",
+          "count": 1
+        }
+      },
+      {
+        "holdX": 800,
+        "untilGroundId": "upper"
+      },
+      {
+        "run": "left",
+        "untilX": 695
+      }
+    ]
+  },
+  {
+    "id": "1-14-3",
+    "chapter": 1,
+    "doorNo": 14,
+    "stage": 3,
+    "name": "回头不是回去",
+    "hellDesign": "右下边界连接左下区域；左下边界反向连接右上区域，而不是回到右下。隔墙与高度阻止直接到达终点。",
+    "hellOriginal": true,
+    "hellBatch": "fourteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 18,
+    "wrap": {
+      "x": true,
+      "periodic": true,
+      "leftOffsetY": -260,
+      "leftRangeY": [
+        300,
+        400
+      ]
+    },
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "spawn": {
+      "x": 580,
+      "y": 331
+    },
+    "door": {
+      "x": 700,
+      "y": 114,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "floor",
+        "x": 0,
+        "y": 360,
+        "w": 960,
+        "h": 180
+      },
+      {
+        "id": "partition",
+        "x": 455,
+        "y": 0,
+        "w": 45,
+        "h": 360
+      },
+      {
+        "id": "upper",
+        "x": 640,
+        "y": 150,
+        "w": 320,
+        "h": 35
+      }
+    ],
+    "spikes": [],
+    "events": [],
+    "route": [
+      {
+        "run": "right",
+        "untilWrap": {
+          "axis": "x",
+          "count": 1
+        }
+      },
+      {
+        "run": "left",
+        "untilWrap": {
+          "axis": "x",
+          "count": 2
+        }
+      },
+      {
+        "run": "left",
+        "untilX": 695
+      }
+    ]
+  }
+];
+  topologyNext.forEach(function(candidate){var i=LEVELS.findIndex(function(lv){return lv.id===candidate.id;});if(i<0)throw new Error('Missing topology baseline '+candidate.id);LEVELS[i]=candidate;});
 
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
