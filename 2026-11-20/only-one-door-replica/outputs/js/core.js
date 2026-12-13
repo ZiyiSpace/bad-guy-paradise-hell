@@ -552,6 +552,16 @@
       return { when: e.when || {}, actions: e.actions || [], fired: false };
     });
 
+    // Static phase groups are opt-in, and never mutate authored data.
+    this.phaseState = L.jumpPhase ? { current: L.jumpPhase.initial === 'B' ? 'B' : 'A', pending: null, jumps: 0, switches: 0 } : null;
+    if (this.phaseState) {
+      var phaseGroups = L.jumpPhase.groups || {};
+      this.platforms.concat(this.spikes).forEach(function(e) {
+        if (phaseGroups[e.id] === 'A' || phaseGroups[e.id] === 'B') e.phaseGroup = phaseGroups[e.id];
+      });
+      this.applyJumpPhase(this.phaseState.current);
+    }
+
     // Auto 动作在关卡开始时立即启用
     var all = this.movers();
     for (var i = 0; i < all.length; i++) {
@@ -570,6 +580,32 @@
       });
     }
     self = this;
+  };
+
+  // Atomic phase change. Static solid groups must not overlap the actor when
+  // activated. A blocked transition remains pending until the actor clears it.
+  Runtime.prototype.applyJumpPhase = function (target) {
+    var state = this.phaseState;
+    if (!state) return false;
+    var p = this.player;
+    if (this.platforms.some(function(e){return e.phaseGroup === target && rectsOverlap(p,e);})) {
+      state.pending = target;
+      return false;
+    }
+    this.platforms.forEach(function(e){
+      if (!e.phaseGroup) return;
+      e.solid = e.phaseGroup === target;
+    });
+    this.spikes.forEach(function(e){
+      if (!e.phaseGroup) return;
+      e.enabled = e.phaseGroup === target;
+      e.rise = e.enabled ? 1 : 0;
+      e.state = e.enabled ? 'up' : 'hidden';
+    });
+    if (state.current !== target) state.switches++;
+    state.current = target;
+    state.pending = null;
+    return true;
   };
 
   Runtime.prototype.movers = function () {
@@ -1980,6 +2016,13 @@
           jumpSpeed -= (jumpingRamp.dy - jumpSlope * jumpingRamp.dx) / dt;
         }
         player.vy = -jumpSpeed * this.gravityDir;
+        if (this.phaseState) {
+          this.phaseState.jumps++;
+          // Another accepted jump reverses the requested phase, even when
+          // a previous switch was deferred. Airborne key edges alone do not count.
+          var requested = this.phaseState.pending || this.phaseState.current;
+          this.applyJumpPhase(requested === 'A' ? 'B' : 'A');
+        }
         if (flightMode) flight.flaps++;
         player.onGround = false;
         player.groundId = null;
@@ -2184,6 +2227,9 @@
     this.interactWorld();
     PROJECTILES.interact(this);
     this.syncAirborneBodyHeight();
+
+    if (this.phaseState && this.phaseState.pending)
+      this.applyJumpPhase(this.phaseState.pending);
 
     // 7) 危险与胜利判定
     if (this.controlledDoor) {
