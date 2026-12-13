@@ -61,11 +61,13 @@ for(const rate of [30,60,120]){
   assert.equal(crossings,1);assert.equal(rt.player.groundId,'upper');
   rt.reset();assert.equal(rt.wrapCounts.y,0);
  }
- for(const route of [[{run:'left',for:5}],[{run:'right',for:5}]]){
+ for(const [label,route] of [['left gap',[{run:'left',for:5}]],['outside aperture',[{run:'right',untilX:680},{holdX:680,for:5}]]]){
   const r=replayTopology(lv67,rate,route);
-  assert.equal(r.status,'dead','67 wrong gap '+rate);
+  assert.equal(r.status,'dead','67 '+label+' '+rate+' '+JSON.stringify({x:r.player.x,y:r.player.y,wrap:r.wrapCounts}));
   assert.equal(r.wrapCounts.y,0);
  }
+ const blindRight=replayTopology(lv67,rate,[{run:'right',for:5}]);
+ assert.notEqual(blindRight.status,'won','67 blind run');
  for(const dx of [-30,0,30]){
   const l=structuredClone(lv68);l.spawn.x+=dx;
   let shifted=0;
