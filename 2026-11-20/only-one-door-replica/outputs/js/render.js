@@ -1685,6 +1685,19 @@
         ctx.save();
         if(rt.level.id==='1-2-1'&&rt.events[1].fired&&rt.player.x<510){ctx.fillStyle='#ba9764';for(var mx=432;mx<=480;mx+=12)ctx.fillRect(mx,354,7,3);}
         if(rt.level.id==='1-3-3')for(var j=0;j<2;j++){var rr=rt.findById(j===0?'first-roof':'second-roof'),done=rt.events[j===0?4:2].fired;ctx.fillStyle=done?'#b9d8a7':rt.events[j].fired?'#d68b71':'#b89560';ctx.fillRect(rr.x+6,rr.y+5,8,8);ctx.fillRect(rr.x+rr.w-14,rr.y+5,8,8);}
+        if(rt.level.hellBatch==='eleventh-door'){
+          ctx.font='600 14px sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
+          ctx.fillStyle='#17202f';ctx.fillRect(26,46,210,38);ctx.strokeStyle='#b89560';ctx.strokeRect(26.5,46.5,209,37);
+          ctx.fillStyle='#f4ddb4';ctx.fillText('贴墙再次起跳 · '+rt.wallState.count,37,65);
+          var wc=rt.wallContact();
+          for(var id of rt.level.hellWallJump.ids){
+            var wall=rt.findById(id);if(!wall||!wall.alive||!wall.solid)continue;
+            ctx.fillStyle=wc&&wc.id===id&&!rt.player.onGround?'#b9d8a7':'#b89560';
+            for(var y=wall.y+12;y<wall.y+wall.h-8;y+=18){ctx.fillRect(wall.x+2,y,3,9);ctx.fillRect(wall.x+wall.w-5,y,3,9);}
+          }
+          if(rt.level.stage===3){ctx.fillStyle='#b9d8a7';ctx.fillRect(415,335,15,4);ctx.textAlign='right';ctx.fillText('在此反弹 ←',410,326);}
+          if(wc&&!rt.player.onGround){ctx.fillStyle='#f4ddb4';ctx.textAlign='center';ctx.fillText(wc.away<0?'← 跳':'跳 →',rt.player.x+rt.player.w/2+wc.away*26,rt.player.y-12);}
+        }
         if(rt.level.hellBatch==='tenth-door'){
           ctx.font='600 14px sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
           ctx.fillStyle='#17202f';ctx.fillRect(26,46,270,38);ctx.strokeStyle='#b89560';ctx.strokeRect(26.5,46.5,269,37);

@@ -15435,6 +15435,650 @@
   ];
   hellAlphaTenthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
+  var hellAlphaEleventhDoor = [
+    {
+      "id": "1-11-1",
+      "chapter": 1,
+      "doorNo": 11,
+      "stage": 1,
+      "name": "墙不是终点",
+      "hellDesign": "普通跳跃不能够到高处出口，接触右墙后二次起跳，向左反弹到高台。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "eleventh-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 260,
+        "y": 331
+      },
+      "door": {
+        "x": 50,
+        "y": 164,
+        "w": 36,
+        "h": 36
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "hellWallJump": {
+        "ids": [
+          "wall"
+        ],
+        "kickY": 1000,
+        "kickX": 400,
+        "slideSpeed": 120
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 200,
+          "y": 360,
+          "w": 230,
+          "h": 180
+        },
+        {
+          "id": "wall",
+          "x": 430,
+          "y": 80,
+          "w": 30,
+          "h": 280
+        },
+        {
+          "id": "exit",
+          "x": 0,
+          "y": 200,
+          "w": 300,
+          "h": 20
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 350
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilX": 418
+        },
+        {
+          "run": "right",
+          "for": 0.04
+        },
+        {
+          "run": "left",
+          "jump": true,
+          "untilGroundId": "exit"
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0
+        }
+      ],
+      "events": [],
+      "spikes": []
+    },
+    {
+      "id": "1-11-2",
+      "chapter": 1,
+      "doorNo": 11,
+      "stage": 2,
+      "name": "这墙不讲信用",
+      "hellDesign": "靠近第一面墙时它消失，必须越过原先墙位，利用真正的墙反向弹回高台。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "eleventh-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 260,
+        "y": 331
+      },
+      "door": {
+        "x": 50,
+        "y": 164,
+        "w": 36,
+        "h": 36
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "hellWallJump": {
+        "ids": [
+          "fake",
+          "wall"
+        ],
+        "kickY": 1000,
+        "kickX": 400,
+        "slideSpeed": 120
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 200,
+          "y": 360,
+          "w": 400,
+          "h": 180
+        },
+        {
+          "id": "fake",
+          "x": 430,
+          "y": 80,
+          "w": 30,
+          "h": 280
+        },
+        {
+          "id": "wall",
+          "x": 600,
+          "y": 80,
+          "w": 30,
+          "h": 280
+        },
+        {
+          "id": "exit",
+          "x": 0,
+          "y": 200,
+          "w": 470,
+          "h": 20
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 520
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilX": 588
+        },
+        {
+          "run": "right",
+          "for": 0.04
+        },
+        {
+          "run": "left",
+          "jump": true,
+          "untilGroundId": "exit"
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 390
+          },
+          "actions": [
+            {
+              "type": "hide",
+              "ids": [
+                "fake"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "这面墙没了！"
+            }
+          ]
+        }
+      ],
+      "spikes": []
+    },
+    {
+      "id": "1-11-3",
+      "chapter": 1,
+      "doorNo": 11,
+      "stage": 3,
+      "name": "别急着离开墙",
+      "hellDesign": "靠墙减缓下坠，观察左边顶部尖刺，到下方安全高度才反弹至出口。过早反弹撞刺，持续滑落会坠毁。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "eleventh-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 360,
+        "y": 56
+      },
+      "door": {
+        "x": 60,
+        "y": 314,
+        "w": 36,
+        "h": 36
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "hellWallJump": {
+        "ids": [
+          "wall"
+        ],
+        "kickY": 1000,
+        "kickX": 400,
+        "slideSpeed": 120
+      },
+      "platforms": [
+        {
+          "id": "start",
+          "x": 300,
+          "y": 85,
+          "w": 100,
+          "h": 20
+        },
+        {
+          "id": "wall",
+          "x": 430,
+          "y": 0,
+          "w": 30,
+          "h": 470
+        },
+        {
+          "id": "exit",
+          "x": 0,
+          "y": 350,
+          "w": 300,
+          "h": 20
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 418
+        },
+        {
+          "run": "right",
+          "untilY": {
+            "compare": "gte",
+            "to": 345
+          }
+        },
+        {
+          "run": "left",
+          "jump": true,
+          "untilGroundId": "exit"
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0
+        }
+      ],
+      "events": [],
+      "spikes": [
+        {
+          "id": "ceiling-needles",
+          "x": 100,
+          "y": 150,
+          "w": 245,
+          "h": 20,
+          "dir": "down"
+        }
+      ]
+    },
+    {
+      "id": "1-11-4",
+      "chapter": 1,
+      "doorNo": 11,
+      "stage": 4,
+      "name": "左右都得借力",
+      "hellDesign": "狭窄竖井内右墙反弹、左墙再反弹，越过普通跳跃无法到达的高层。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "eleventh-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 325,
+        "y": 331
+      },
+      "door": {
+        "x": 850,
+        "y": 44,
+        "w": 36,
+        "h": 36
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "hellWallJump": {
+        "ids": [
+          "left",
+          "right"
+        ],
+        "kickY": 1000,
+        "kickX": 400,
+        "slideSpeed": 120
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 280,
+          "y": 360,
+          "w": 150,
+          "h": 180
+        },
+        {
+          "id": "left",
+          "x": 250,
+          "y": 80,
+          "w": 30,
+          "h": 280
+        },
+        {
+          "id": "right",
+          "x": 430,
+          "y": 80,
+          "w": 30,
+          "h": 280
+        },
+        {
+          "id": "exit",
+          "x": 460,
+          "y": 80,
+          "w": 500,
+          "h": 20
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 350
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilX": 418
+        },
+        {
+          "run": "right",
+          "for": 0.04
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilX": 280
+        },
+        {
+          "run": "left",
+          "for": 0.04
+        },
+        {
+          "run": "right",
+          "jump": true,
+          "untilGroundId": "exit"
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "events": [],
+      "spikes": []
+    },
+    {
+      "id": "1-11-5",
+      "chapter": 1,
+      "doorNo": 11,
+      "stage": 5,
+      "name": "爬上去只是开始",
+      "hellDesign": "交替墙跳出井后，踩远端压板填平竖井顶部并升起回程尖刺；出口在出发侧，必须返回越过新危险。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "eleventh-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 325,
+        "y": 331
+      },
+      "door": {
+        "x": 40,
+        "y": 44,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "hellWallJump": {
+        "ids": [
+          "left",
+          "right"
+        ],
+        "kickY": 1000,
+        "kickX": 400,
+        "slideSpeed": 120
+      },
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 280,
+          "y": 360,
+          "w": 150,
+          "h": 180
+        },
+        {
+          "id": "left",
+          "x": 250,
+          "y": 80,
+          "w": 30,
+          "h": 280
+        },
+        {
+          "id": "right",
+          "x": 430,
+          "y": 80,
+          "w": 30,
+          "h": 280
+        },
+        {
+          "id": "exit",
+          "x": 460,
+          "y": 80,
+          "w": 500,
+          "h": 20
+        },
+        {
+          "id": "left-exit",
+          "x": 0,
+          "y": 80,
+          "w": 250,
+          "h": 20
+        },
+        {
+          "id": "return-bridge",
+          "x": 280,
+          "y": 80,
+          "w": 150,
+          "h": 20,
+          "alive": false,
+          "solid": false
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 350
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilX": 418
+        },
+        {
+          "run": "right",
+          "for": 0.04
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilX": 280
+        },
+        {
+          "run": "left",
+          "for": 0.04
+        },
+        {
+          "run": "right",
+          "jump": true,
+          "untilGroundId": "exit"
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 850
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 735
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 390
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0
+        }
+      ],
+      "events": [],
+      "spikes": [
+        {
+          "id": "return-spike",
+          "x": 650,
+          "y": 64,
+          "w": 45,
+          "h": 16,
+          "hidden": true
+        },
+        {
+          "id": "bridge-spike",
+          "x": 300,
+          "y": 64,
+          "w": 40,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "sensors": [
+        {
+          "id": "return",
+          "x": 815,
+          "y": 65,
+          "w": 45,
+          "h": 16,
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "return-bridge"
+              ]
+            },
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "return-spike",
+                "bridge-spike"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "真正的出口在左边！"
+            }
+          ]
+        }
+      ]
+    }
+  ];
+  hellAlphaEleventhDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;

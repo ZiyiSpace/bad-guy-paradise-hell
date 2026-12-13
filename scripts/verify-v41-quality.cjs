@@ -489,3 +489,46 @@ for(const l of echoRooms){
 }
 for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=10))for(const rate of [30,60,120])assert.equal(echoReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
 console.log('V4.3 echo verified '+JSON.stringify(echoStats));
+
+ // V4.3 door eleven: physical wall contact, no airborne jump without a marked wall.
+function wallReplay(l,r=l.route,rate=60,policy){
+ const rt=core.createRuntime(l);let phase=0,start=0,keys={},kicks=[],badContact=0;
+ for(let f=0;f<15*120&&rt.status==='playing';f++){
+  if(f%(120/rate)===0){while(phase<r.length&&condition(rt,r[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<r.length?input(rt,r[phase],rt.time-start):{};if(policy)keys=policy(f);}
+  const before=rt.wallState?.count||0,contact=rt.wallContact(),ground=rt.player.onGround;
+  rt.step(1/120,keys);
+  if((rt.wallState?.count||0)>before){kicks.push(rt.wallState.lastId);if(!contact||ground||contact.id!==rt.wallState.lastId)badContact++;}
+ }
+ return {rt,kicks,badContact};
+}
+const wallRooms=levels.filter(l=>l.hellOriginal&&l.hellBatch==='eleventh-door');
+assert.deepEqual(wallRooms.map(l=>l.id),['1-11-1','1-11-2','1-11-3','1-11-4','1-11-5']);
+assert.deepEqual(levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=11).map(l=>l.id),Array.from({length:55},(_,i)=>'1-'+(1+Math.floor(i/5))+'-'+(i%5+1)));
+const wallStats={};
+for(const l of wallRooms){
+ const id=l.id,stat={rates:[],negative:0,blindSuccess:0,blindKickPaths:[]};wallStats[id]=stat;
+ const dims=l.route.flatMap((p,i)=>p.untilX!==undefined&&l.route[i+1]?.jump&&!p.jump?[[i,'untilX',[-10,0,10]]]:p.for!==undefined?[[i,'for',[-.02,0,.02]]]:p.untilY?[[i,'y',[-10,0,10]]]:[]);
+ function checkWin(res){assert.equal(res.rt.status,'won',id+' '+res.rt.deathCause);assert.equal(res.badContact,0,id+' invalid contact');
+  assert.ok(res.kicks.length>=(l.stage>=4?2:1),id+' kick necessity');
+  if(l.stage===2)assert.ok(!res.rt.findById('fake').alive&&res.kicks.includes('wall'));
+  if(l.stage===3)assert.ok(res.rt.wallState.slideTime>1.5,id+' actual sliding');
+  if(l.stage>=4)assert.deepEqual(res.kicks.slice(0,2),['right','left'],id+' alternating');
+  if(l.stage===5)assert.ok(res.rt.findById('return').fired&&res.rt.findById('return-bridge').alive&&!res.rt.door.locked);
+ }
+ for(const rate of [30,60,120]){
+  const win=wallReplay(l,l.route,rate);checkWin(win);
+  function fails(level,route){const r=wallReplay(level,route,rate);assert.notEqual(r.rt.status,'won',id+' negative '+rate);stat.negative++;}
+  fails(l,[{run:'right',untilX:999}]);const mod=structuredClone(l);delete mod.hellWallJump;fails(mod,l.route);
+  if(l.stage===2){const fake=structuredClone(l);fake.events=[];fails(fake,l.route);}
+  if(l.stage===3){const early=structuredClone(l.route);early[1].untilY.to=270;fails(l,early);}
+  if(l.stage===5){const bridge=structuredClone(l);bridge.sensors[0].actions=bridge.sensors[0].actions.filter(a=>a.type!=='doorUnlock');fails(bridge,l.route);fails(l,l.route.filter((_,i)=>i!==8));fails(l,l.route.filter((_,i)=>i!==10));}
+  let n=0,total=0,fail=[];
+  function visit(i,r){if(i===dims.length){total++;const result=wallReplay(l,r,rate);if(result.rt.status==='won'){checkWin(result);n++;}else if(fail.length<2)fail.push(r);return;}const[j,key,ds]=dims[i];for(const d of ds){const c=structuredClone(r);if(key==='y')c[j].untilY.to+=d;else c[j][key]+=d;visit(i+1,c);}}
+  visit(0,l.route);assert.equal(n,total,id+' mixed '+rate+' '+JSON.stringify(fail));stat.rates.push({rate,n,total,time:+win.rt.time.toFixed(2),kicks:win.kicks,slideTime:+win.rt.wallState.slideTime.toFixed(2)});
+  win.rt.reset();assert.equal(win.rt.wallState.count,0);assert.equal(win.rt.wallState.lastId,null);assert.equal(win.rt.wallState.slideTime,0);assert.equal(win.rt.wallState.lockUntil,0);
+  if(l.stage===5){assert.ok(!win.rt.findById('return-bridge').alive);assert.ok(win.rt.door.locked);}
+ }
+ for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24])if(on<period){const r=wallReplay(l,l.route,60,f=>({right:true,jump:Math.floor(f/2)*2%period<on}));if(r.rt.status==='won'){assert.equal(r.badContact,0);stat.blindSuccess++;stat.blindKickPaths.push(r.kicks);}}
+}
+for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=11))for(const rate of [30,60,120])assert.equal(wallReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
+console.log('V4.3 wall verified '+JSON.stringify(wallStats));

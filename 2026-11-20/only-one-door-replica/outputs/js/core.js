@@ -279,6 +279,7 @@
     };
 
     this.forcedRun = null;
+    this.wallState = L.hellWallJump ? {count:0,lastId:null,lockUntil:0,away:0,slideTime:0} : null;
     this.player = {
       x: L.spawn.x,
       y: L.spawn.y,
@@ -1926,6 +1927,15 @@
       player[velocity] = approach(player[velocity], 0, friction * dt);
     }
 
+    var wall=this.wallState && this.wallContact();
+    if(this.wallState && this.time<this.wallState.lockUntil) player.vx=this.wallState.away*(this.level.hellWallJump.kickX||400);
+    if(wall && !player.onGround && player.coyote<=0 && player.buffer>0 && this.time>=this.wallState.lockUntil){
+      var wc=this.level.hellWallJump;
+      player.vx=wall.away*(wc.kickX||400);player.vy=-(wc.kickY||900);
+      player.buffer=0;player.coyote=0;player.jumpCut=false;player.flightGravity=0;
+      this.wallState.count++;this.wallState.lastId=wall.id;this.wallState.away=wall.away;this.wallState.lockUntil=this.time+(wc.lock||.10);
+      this.play('jump');
+    }
     if (player.buffer > 0) {
       var jumpingWheel = this.saws.find(function (s) { return s.id === player.groundId; });
       var groundJump = player.coyote > 0 && !onInputSpring &&
@@ -2020,6 +2030,10 @@
       } else {
         player.vy += (player.flightGravity || bodyPhysics.gravity) * this.gravityDir * dt;
         player.vy = clamp(player.vy, -bodyPhysics.maxRise, bodyPhysics.maxFall);
+      }
+      var slide=this.wallState && !wasGrounded && this.wallContact();
+      if(slide && dir===-slide.away && player.vy>0 && this.time>=this.wallState.lockUntil){
+        player.vy=Math.min(player.vy,this.level.hellWallJump.slideSpeed||120);this.wallState.slideTime+=dt;
       }
       if (!player.surfaceTransit)
         player.y += player.vy * dt * (flightMode && flight.active ? flight.rate : 1);
@@ -2441,6 +2455,17 @@
     block.y = nextY;
   };
 
+  // Only explicitly marked, currently solid walls grant an airborne kick.
+  Runtime.prototype.wallContact = function () {
+    if (!this.level.hellWallJump || this.gravityAxis !== 'y' || this.gravityDir !== 1) return null;
+    var p=this.player, cfg=this.level.hellWallJump;
+    for (var q of this.solidPlatforms()) {
+      if(q.oneWay || cfg.ids.indexOf(q.id)<0 || p.y+p.h<=q.y+3 || p.y>=q.y+q.h-3) continue;
+      if(Math.abs(p.x+p.w-q.x)<= (cfg.reach||4)) return {id:q.id,away:-1};
+      if(Math.abs(p.x-q.x-q.w)<= (cfg.reach||4)) return {id:q.id,away:1};
+    }
+    return null;
+  };
   Runtime.prototype.resolveX = function (ramp) {
     var p = this.player;
     var solids = this.solidPlatforms();

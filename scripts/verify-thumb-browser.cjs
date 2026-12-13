@@ -60,7 +60,7 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
   // Exact hazard inventory from source, independent of the bundled browser runtime.
   const sourceLevels=require('../2026-11-20/only-one-door-replica/outputs/js/levels.js');
   const expected=sourceLevels.filter(l=>l.hellOriginal&&l.doorNo>=2).flatMap(l=>[['spikes','spike'],['saws','gear'],['pickups','pickup'],['portals','portal']].flatMap(([key,kind])=>(l[key]||[]).map(e=>l.id+'|'+kind+'|'+e.id))).sort();
-  assert.deepEqual(sourceLevels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo>=2&&l.doorNo<=10).map(l=>l.id),Array.from({length:45},(_,i)=>'1-'+(2+Math.floor(i/5))+'-'+(i%5+1)));
+  assert.deepEqual(sourceLevels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo>=2&&l.doorNo<=11).map(l=>l.id),Array.from({length:50},(_,i)=>'1-'+(2+Math.floor(i/5))+'-'+(i%5+1)));
   // Dedicated bundled-runtime render snapshots for all original rooms after door one.
   const visual=await page.evaluate(()=>{
     const results=[];
@@ -120,7 +120,7 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
       return n;
     }
     const results=[];
-    for(const id of ['1-1-5','1-2-2','1-2-4','1-2-5','1-3-1','1-3-2','1-3-4','1-3-5','1-4-2','1-4-3','1-4-4','1-4-5','1-5-1','1-5-2','1-5-3','1-5-4','1-5-5','1-6-1','1-6-2','1-6-3','1-6-4','1-6-5','1-7-1','1-7-2','1-7-3','1-7-4','1-7-5','1-8-1','1-8-2','1-8-3','1-8-4','1-8-5','1-9-1','1-9-2','1-9-3','1-9-4','1-9-5','1-10-1','1-10-2','1-10-3','1-10-4','1-10-5']){
+    for(const id of ['1-1-5','1-2-2','1-2-4','1-2-5','1-3-1','1-3-2','1-3-4','1-3-5','1-4-2','1-4-3','1-4-4','1-4-5','1-5-1','1-5-2','1-5-3','1-5-4','1-5-5','1-6-1','1-6-2','1-6-3','1-6-4','1-6-5','1-7-1','1-7-2','1-7-3','1-7-4','1-7-5','1-8-1','1-8-2','1-8-3','1-8-4','1-8-5','1-9-1','1-9-2','1-9-3','1-9-4','1-9-5','1-10-1','1-10-2','1-10-3','1-10-4','1-10-5','1-11-1','1-11-2','1-11-3','1-11-4','1-11-5']){
       const l=__OOD__.levels.find(l=>l.id===id),rt=OODCore.createRuntime(l),captured=new Set();let phase=0,start=0,keys={};
       function capture(label){
         if(captured.has(label))return;captured.add(label);draw(rt);
@@ -149,6 +149,16 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
       for(let f=0;f<8*120;f++){
         if(f%2===0){while(phase<l.route.length&&condition(rt,l.route[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<l.route.length?input(rt,l.route[phase],rt.time-start):{};}
         rt.step(1/120,keys);
+        if(l.hellBatch==='eleventh-door'){
+          if(rt.wallState.count===1)capture('first-kick');
+          if(id==='1-11-2'&&!rt.findById('fake').alive)capture('false-wall');
+          if(id==='1-11-3'&&rt.wallState.slideTime>1&&rt.wallContact()&&!captured.has('wall-slide')){
+            const n=diff(rt,{x:430,y:0,w:30,h:470},()=>{const ids=l.hellWallJump.ids;l.hellWallJump.ids=[];return ()=>{l.hellWallJump.ids=ids;};});
+            if(n<5)throw Error('wall grip markings invisible');capture('wall-slide');
+          }
+          if((id==='1-11-4'||id==='1-11-5')&&rt.wallState.count===2)capture('second-kick');
+          if(id==='1-11-5'&&rt.findById('return-bridge').alive&&!captured.has('return-bridge'))platformPixel('return-bridge','return-bridge');
+        }
         if(l.hellBatch==='tenth-door'){
           if(id==='1-10-1'&&rt.players.every(p=>p.vy<-100))capture('shared-jump');
           if(id==='1-10-2'&&rt.findById('mirror-plate').fired&&!rt.door.locked)capture('mirror-unlocked');
@@ -244,14 +254,14 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         if(rt.status!=='playing')break;
       }
       if(rt.status!=='won')throw Error('bundled transition replay '+id+' '+rt.status);
-      if(captured.size!==({'1-1-5':3,'1-3-4':3,'1-3-5':3,'1-4-2':2,'1-4-3':3,'1-4-5':4,'1-5-1':3,'1-5-2':4,'1-5-5':3,'1-6-1':3,'1-6-2':3,'1-6-3':4,'1-6-4':3,'1-6-5':3,'1-7-4':3,'1-7-5':4,'1-8-3':3,'1-8-4':4,'1-8-5':5,'1-9-1':3,'1-9-3':3,'1-9-5':5,'1-10-4':3,'1-10-5':4}[id]||2))throw Error('missing transition capture '+id);
+      if(captured.size!==({'1-1-5':3,'1-3-4':3,'1-3-5':3,'1-4-2':2,'1-4-3':3,'1-4-5':4,'1-5-1':3,'1-5-2':4,'1-5-5':3,'1-6-1':3,'1-6-2':3,'1-6-3':4,'1-6-4':3,'1-6-5':3,'1-7-4':3,'1-7-5':4,'1-8-3':3,'1-8-4':4,'1-8-5':5,'1-9-1':3,'1-9-3':3,'1-9-5':5,'1-10-4':3,'1-10-5':4,'1-11-2':3,'1-11-3':3,'1-11-4':3,'1-11-5':4}[id]||2))throw Error('missing transition capture '+id);
     }
     return results;
   },{conditionSource,inputSource});
-  assert.equal(transitionEvidence.length,117);
+  assert.equal(transitionEvidence.length,132);
   for(const e of transitionEvidence)await fs.writeFile(path.join(out,e.room+'-'+e.label+'.png'),Buffer.from(e.image,'base64'));
   await fs.writeFile(path.join(out,'transition-checks.json'),JSON.stringify(transitionEvidence.map(({image,...e})=>e),null,2));
-  checks.push('exact hazard inventory, forty-two rooms with actual mechanism transitions and feedback and revealed bridge pixel check');
+  checks.push('exact hazard inventory, forty-seven rooms with actual mechanism transitions and feedback and revealed bridge pixel check');
   for(const id of await page.evaluate(()=>__OOD__.levels.filter(l=>l.hellOriginal&&l.doorNo>=2).map(l=>l.id))){
     await page.evaluate(id=>__OOD__.startLevel(__OOD__.levels.findIndex(l=>l.id===id)),id);
     await page.waitForFunction(id=>__OOD__.runtime.level.id===id,id);
