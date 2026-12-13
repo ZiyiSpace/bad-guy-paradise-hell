@@ -17787,6 +17787,289 @@
         "dir": "left"
       }
     ]
+  },
+  {
+    "chapter": 1,
+    "doorNo": 14,
+    "hellOriginal": true,
+    "hellBatch": "fourteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 24,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "spikes": [],
+    "events": [
+      {
+        "when": {
+          "groundId": "inner"
+        },
+        "actions": [
+          {
+            "type": "topologyContext",
+            "leftOffsetY": -260
+          }
+        ]
+      }
+    ],
+    "id": "1-14-4",
+    "stage": 4,
+    "name": "房间里的房间",
+    "hellDesign": "进入左侧内层高台后，左侧接缝的实际邻接由右下切换为右上；不进内层只会回到原处。",
+    "wrap": {
+      "x": true,
+      "periodic": true,
+      "contextual": true,
+      "leftRangeY": [
+        300,
+        400
+      ]
+    },
+    "spawn": {
+      "x": 580,
+      "y": 331
+    },
+    "door": {
+      "x": 700,
+      "y": 114,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "floor",
+        "x": 0,
+        "y": 360,
+        "w": 960,
+        "h": 180
+      },
+      {
+        "id": "partition",
+        "x": 455,
+        "y": 0,
+        "w": 45,
+        "h": 360
+      },
+      {
+        "id": "inner",
+        "x": 115,
+        "y": 300,
+        "w": 150,
+        "h": 18
+      },
+      {
+        "id": "upper",
+        "x": 640,
+        "y": 150,
+        "w": 320,
+        "h": 35
+      }
+    ],
+    "route": [
+      {
+        "run": "right",
+        "untilWrap": {
+          "axis": "x",
+          "count": 1
+        }
+      },
+      {
+        "run": "right",
+        "untilX": 50
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilGroundId": "inner"
+      },
+      {
+        "run": "left",
+        "untilWrap": {
+          "axis": "x",
+          "count": 2
+        }
+      },
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 695
+      }
+    ]
+  },
+  {
+    "chapter": 1,
+    "doorNo": 14,
+    "hellOriginal": true,
+    "hellBatch": "fourteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 24,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "spikes": [
+      {
+        "id": "first",
+        "x": 100,
+        "y": 129,
+        "w": 45,
+        "h": 16,
+        "hidden": false
+      },
+      {
+        "id": "last",
+        "x": 790,
+        "y": 234,
+        "w": 35,
+        "h": 16,
+        "hidden": false
+      }
+    ],
+    "events": [],
+    "id": "1-14-5",
+    "stage": 5,
+    "name": "地图不再是地图",
+    "hellDesign": "右侧横向接缝进入左下层；控制落点从局部底部接缝进入左上层，跨刺后反向越界接至右中层，再跨末段尖刺抵达出口。",
+    "wrap": {
+      "x": true,
+      "y": true,
+      "periodic": true,
+      "bottomRange": [
+        280,
+        390
+      ],
+      "leftOffsetY": 105,
+      "leftRangeY": [
+        90,
+        170
+      ]
+    },
+    "spawn": {
+      "x": 580,
+      "y": 331
+    },
+    "door": {
+      "x": 700,
+      "y": 214,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "right-floor",
+        "x": 500,
+        "y": 360,
+        "w": 460,
+        "h": 180
+      },
+      {
+        "id": "left-floor",
+        "x": 0,
+        "y": 360,
+        "w": 190,
+        "h": 180
+      },
+      {
+        "id": "partition",
+        "x": 455,
+        "y": 0,
+        "w": 45,
+        "h": 360
+      },
+      {
+        "id": "left-upper",
+        "x": 0,
+        "y": 145,
+        "w": 420,
+        "h": 35
+      },
+      {
+        "id": "right-upper",
+        "x": 640,
+        "y": 250,
+        "w": 320,
+        "h": 35
+      }
+    ],
+    "route": [
+      {
+        "run": "right",
+        "untilWrap": {
+          "axis": "x",
+          "count": 1
+        }
+      },
+      {
+        "run": "right",
+        "untilX": 330
+      },
+      {
+        "holdX": 330,
+        "untilWrap": {
+          "axis": "y",
+          "count": 1
+        }
+      },
+      {
+        "holdX": 330,
+        "untilGroundId": "left-upper"
+      },
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 190
+      },
+      {
+        "run": "left",
+        "jump": true,
+        "untilGroundId": "left-upper"
+      },
+      {
+        "run": "left",
+        "untilWrap": {
+          "axis": "x",
+          "count": 2
+        }
+      },
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 875
+      },
+      {
+        "run": "left",
+        "jump": true,
+        "untilGroundId": "right-upper"
+      },
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 680
+      }
+    ]
   }
 ];
   topologyNext.forEach(function(candidate){var i=LEVELS.findIndex(function(lv){return lv.id===candidate.id;});if(i<0)throw new Error('Missing topology baseline '+candidate.id);LEVELS[i]=candidate;});
