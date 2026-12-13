@@ -90,3 +90,30 @@ for(const rate of [30,60,120]){
  assert.notEqual(right.status,'won');
 }
 console.log('67–68: 18 successful reference replays, 12 incorrect-route checks, direction and fall semantics, reset.');
+
+for(const rate of [30,60,120]){
+ const lv69=levels.find(l=>l.id==='1-14-4'),lv70=levels.find(l=>l.id==='1-14-5');
+ for(const dx of [-20,0,20]){
+  const l=structuredClone(lv69);l.spawn.x+=dx;
+  const r=replayTopology(l,rate);
+  assert.equal(r.status,'won','69 '+rate+' '+dx+' '+JSON.stringify({x:r.player.x,y:r.player.y,wrap:r.wrapCounts,context:r.wrap.contextChanged,ground:r.player.groundId}));
+  assert.equal(r.wrap.contextChanged,true);assert.equal(r.wrapCounts.x,2);assert.equal(r.player.groundId,'upper');
+  assert.equal(l.wrap.leftOffsetY,undefined,'runtime must not mutate level data');
+  r.reset();assert.equal(r.wrap.contextChanged,undefined);assert.equal(r.wrap.leftOffsetY,undefined);assert.equal(r.wrapCounts.x,0);
+ }
+ const skipInner=replayTopology(lv69,rate,[{run:'right',untilWrap:{axis:'x',count:1}},{run:'left',untilWrap:{axis:'x',count:2}},{run:'left',for:4}]);
+ assert.notEqual(skipInner.status,'won');assert.equal(skipInner.wrap.contextChanged,undefined);
+ for(const dx of [-20,0,20]){
+  const l=structuredClone(lv70);l.spawn.x+=dx;
+  const r=replayTopology(l,rate);
+  assert.equal(r.status,'won','70 '+rate+' '+dx+' '+JSON.stringify({x:r.player.x,y:r.player.y,wrap:r.wrapCounts,ground:r.player.groundId}));
+  assert.equal(r.wrapCounts.x,2);assert.equal(r.wrapCounts.y,1);assert.equal(r.player.groundId,'right-upper');
+ }
+ const wrongGap=replayTopology(lv70,rate,[lv70.route[0],{run:'right',untilX:250},{holdX:250,for:5}]);
+ assert.equal(wrongGap.status,'dead');assert.equal(wrongGap.wrapCounts.y,0);
+ const skipJump=replayTopology(lv70,rate,[...lv70.route.slice(0,4),{run:'left',for:4}]);
+ assert.equal(skipJump.status,'dead');assert.equal(skipJump.wrapCounts.x,1);
+ const blind=replayTopology(lv70,rate,[{run:'right',for:8}]);
+ assert.notEqual(blind.status,'won');
+}
+console.log('69–70: 18 positive reference replays, 12 counterexamples, contextual seam reset and compound topology verified.');
