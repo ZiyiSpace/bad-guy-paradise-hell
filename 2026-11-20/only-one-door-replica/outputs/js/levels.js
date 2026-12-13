@@ -18370,6 +18370,280 @@
         "untilX": 999
       }
     ]
+  },
+  {
+    "chapter": 1,
+    "doorNo": 15,
+    "hellOriginal": true,
+    "hellBatch": "fifteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 24,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "events": [],
+    "id": "1-15-4",
+    "stage": 4,
+    "name": "别把自己的路跳没",
+    "hellDesign": "两段错层相位平台：B桥上A刺关闭，必须走到中立高台才可跳向A高桥，同时关闭B刺；盲跳会让支撑消失或恢复尖刺。",
+    "jumpPhase": {
+      "initial": "A",
+      "groups": {
+        "b-ledge": "B",
+        "a-ledge": "A",
+        "a-bank": "A",
+        "b-bank": "B"
+      }
+    },
+    "spawn": {
+      "x": 80,
+      "y": 331
+    },
+    "door": {
+      "x": 865,
+      "y": 224,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "start",
+        "x": 0,
+        "y": 360,
+        "w": 210,
+        "h": 180
+      },
+      {
+        "id": "b-ledge",
+        "x": 210,
+        "y": 310,
+        "w": 215,
+        "h": 30
+      },
+      {
+        "id": "neutral",
+        "x": 425,
+        "y": 310,
+        "w": 110,
+        "h": 230
+      },
+      {
+        "id": "a-ledge",
+        "x": 535,
+        "y": 260,
+        "w": 230,
+        "h": 30
+      },
+      {
+        "id": "exit-floor",
+        "x": 765,
+        "y": 260,
+        "w": 195,
+        "h": 280
+      }
+    ],
+    "spikes": [
+      {
+        "id": "a-bank",
+        "x": 275,
+        "y": 286,
+        "w": 120,
+        "h": 24
+      },
+      {
+        "id": "b-bank",
+        "x": 590,
+        "y": 236,
+        "w": 130,
+        "h": 24
+      }
+    ],
+    "route": [
+      {
+        "run": "right",
+        "untilX": 145
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilGroundId": "b-ledge"
+      },
+      {
+        "run": "right",
+        "untilX": 485
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilGroundId": "a-ledge"
+      },
+      {
+        "run": "right",
+        "untilX": 999
+      }
+    ]
+  },
+  {
+    "chapter": 1,
+    "doorNo": 15,
+    "hellOriginal": true,
+    "hellBatch": "fifteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 24,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "events": [],
+    "id": "1-15-5",
+    "stage": 5,
+    "name": "世界只剩一半",
+    "hellDesign": "B低桥→中立台→A高桥→右侧中立台→向左起跳回到B上层，出口在身后。不同相位同时改变支撑和危险，末段必须反向起跳。",
+    "jumpPhase": {
+      "initial": "A",
+      "groups": {
+        "low-b": "B",
+        "mid-a": "A",
+        "return-b": "B",
+        "low-a-spikes": "A",
+        "mid-b-spikes": "B",
+        "return-a-spikes": "A"
+      }
+    },
+    "spawn": {
+      "x": 75,
+      "y": 331
+    },
+    "door": {
+      "x": 550,
+      "y": 164,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "start",
+        "x": 0,
+        "y": 360,
+        "w": 200,
+        "h": 180
+      },
+      {
+        "id": "low-b",
+        "x": 200,
+        "y": 310,
+        "w": 200,
+        "h": 30
+      },
+      {
+        "id": "neutral-one",
+        "x": 400,
+        "y": 310,
+        "w": 100,
+        "h": 230
+      },
+      {
+        "id": "mid-a",
+        "x": 500,
+        "y": 260,
+        "w": 200,
+        "h": 30
+      },
+      {
+        "id": "neutral-two",
+        "x": 700,
+        "y": 260,
+        "w": 260,
+        "h": 280
+      },
+      {
+        "id": "return-b",
+        "x": 530,
+        "y": 200,
+        "w": 240,
+        "h": 24
+      }
+    ],
+    "spikes": [
+      {
+        "id": "low-a-spikes",
+        "x": 255,
+        "y": 286,
+        "w": 100,
+        "h": 24
+      },
+      {
+        "id": "mid-b-spikes",
+        "x": 550,
+        "y": 236,
+        "w": 115,
+        "h": 24
+      },
+      {
+        "id": "return-a-spikes",
+        "x": 610,
+        "y": 176,
+        "w": 100,
+        "h": 24
+      }
+    ],
+    "route": [
+      {
+        "run": "right",
+        "untilX": 140
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilGroundId": "low-b"
+      },
+      {
+        "run": "right",
+        "untilX": 450
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilGroundId": "mid-a"
+      },
+      {
+        "run": "right",
+        "untilX": 850
+      },
+      {
+        "run": "left",
+        "jump": true,
+        "untilGroundId": "return-b"
+      },
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 545
+      }
+    ]
   }
 ];
   phaseNext.forEach(function(candidate){var i=LEVELS.findIndex(function(lv){return lv.id===candidate.id;});if(i<0)throw new Error('Missing phase baseline '+candidate.id);LEVELS[i]=candidate;});
