@@ -60,7 +60,7 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
   // Exact hazard inventory from source, independent of the bundled browser runtime.
   const sourceLevels=require('../2026-11-20/only-one-door-replica/outputs/js/levels.js');
   const expected=sourceLevels.filter(l=>l.hellOriginal&&l.doorNo>=2).flatMap(l=>[['spikes','spike'],['saws','gear'],['pickups','pickup'],['portals','portal']].flatMap(([key,kind])=>(l[key]||[]).map(e=>l.id+'|'+kind+'|'+e.id))).sort();
-  assert.deepEqual(sourceLevels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo>=2&&l.doorNo<=14).map(l=>l.id),Array.from({length:65},(_,i)=>'1-'+(2+Math.floor(i/5))+'-'+(i%5+1)));
+  assert.deepEqual(sourceLevels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo>=2&&l.doorNo<=15).map(l=>l.id),Array.from({length:70},(_,i)=>'1-'+(2+Math.floor(i/5))+'-'+(i%5+1)));
   // Dedicated bundled-runtime render snapshots for all original rooms after door one.
   const visual=await page.evaluate(()=>{
     const results=[];
@@ -120,7 +120,7 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
       return n;
     }
     const results=[];
-    for(const id of ['1-1-5','1-2-2','1-2-4','1-2-5','1-3-1','1-3-2','1-3-4','1-3-5','1-4-2','1-4-3','1-4-4','1-4-5','1-5-1','1-5-2','1-5-3','1-5-4','1-5-5','1-6-1','1-6-2','1-6-3','1-6-4','1-6-5','1-7-1','1-7-2','1-7-3','1-7-4','1-7-5','1-8-1','1-8-2','1-8-3','1-8-4','1-8-5','1-9-1','1-9-2','1-9-3','1-9-4','1-9-5','1-10-1','1-10-2','1-10-3','1-10-4','1-10-5','1-11-1','1-11-2','1-11-3','1-11-4','1-11-5','1-12-1','1-12-2','1-12-3','1-12-4','1-12-5','1-13-1','1-13-2','1-13-3','1-13-4','1-13-5','1-14-1','1-14-2','1-14-3','1-14-4','1-14-5']){
+    for(const id of ['1-1-5','1-2-2','1-2-4','1-2-5','1-3-1','1-3-2','1-3-4','1-3-5','1-4-2','1-4-3','1-4-4','1-4-5','1-5-1','1-5-2','1-5-3','1-5-4','1-5-5','1-6-1','1-6-2','1-6-3','1-6-4','1-6-5','1-7-1','1-7-2','1-7-3','1-7-4','1-7-5','1-8-1','1-8-2','1-8-3','1-8-4','1-8-5','1-9-1','1-9-2','1-9-3','1-9-4','1-9-5','1-10-1','1-10-2','1-10-3','1-10-4','1-10-5','1-11-1','1-11-2','1-11-3','1-11-4','1-11-5','1-12-1','1-12-2','1-12-3','1-12-4','1-12-5','1-13-1','1-13-2','1-13-3','1-13-4','1-13-5','1-14-1','1-14-2','1-14-3','1-14-4','1-14-5','1-15-1','1-15-2','1-15-3','1-15-4','1-15-5']){
       const l=__OOD__.levels.find(l=>l.id===id),rt=OODCore.createRuntime(l),captured=new Set();let phase=0,start=0,keys={};
       function capture(label){
         if(captured.has(label))return;captured.add(label);draw(rt);
@@ -140,6 +140,23 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         capture(label);
       }
       capture('initial');
+      if(rt.phaseState){
+        const p=rt.phaseState,original=p.current;
+        const hud=diff(rt,{x:20,y:20,w:112,h:30},()=>{rt.phaseState=null;return ()=>{rt.phaseState=p;};});
+        if(hud<50)throw Error('phase HUD invisible '+id);
+        for(const e of rt.platforms.concat(rt.spikes).filter(e=>e.phaseGroup)){
+          const box={x:e.x,y:e.y,w:e.w,h:e.h};
+          const pixels=diff(rt,box,()=>{
+            if(!rt.applyJumpPhase(original==='A'?'B':'A'))throw Error('initial phase probe blocked '+id);
+            return ()=>{rt.applyJumpPhase(original);p.switches=0;};
+          });
+          if(pixels<12)throw Error('phase appearance indistinguishable '+id+' '+e.id);
+          if(e.phaseGroup!==original){
+            const outline=diff(rt,box,()=>{rt.phaseState=null;return ()=>{rt.phaseState=p;};});
+            if(outline<8)throw Error('inactive phase outline invisible '+id+' '+e.id);
+          }
+        }
+      }
       if(l.hellBatch==='fourteenth-door-prototype'){
         const box=rt.wrap.x?{x:950,y:295,w:10,h:65}:{x:720,y:531,w:160,h:9};
         const n=diff(rt,box,()=>{const old=l.hellBatch;l.hellBatch='test-no-seam';return ()=>{l.hellBatch=old;};});
@@ -154,6 +171,17 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
       for(let f=0;f<8*120;f++){
         if(f%2===0){while(phase<l.route.length&&condition(rt,l.route[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<l.route.length?input(rt,l.route[phase],rt.time-start):{};}
         rt.step(1/120,keys);
+        if(rt.phaseState){
+          for(const e of rt.platforms.filter(e=>e.phaseGroup)){
+            const active=e.phaseGroup===rt.phaseState.current;
+            if(e.solid!==active||e.alpha!==(active?1:0)||rt.solidPlatforms().some(q=>q.id===e.id)!==active)throw Error('phase platform disagreement '+id+' '+e.id);
+          }
+          for(const e of rt.spikes.filter(e=>e.phaseGroup)){
+            const active=e.phaseGroup===rt.phaseState.current;
+            if(e.enabled!==active||e.rise!==(active?1:0))throw Error('phase hazard disagreement '+id+' '+e.id);
+          }
+          if(rt.phaseState.switches>0)capture('switch-'+rt.phaseState.switches+'-'+rt.phaseState.current);
+        }
         if(l.hellBatch==='fourteenth-door-prototype'){
           if(rt.wrapCounts.x>=1)capture('horizontal-crossing');
           if(rt.wrapCounts.y>=1)capture('vertical-crossing');
@@ -297,14 +325,14 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
         if(rt.status!=='playing')break;
       }
       if(rt.status!=='won')throw Error('bundled transition replay '+id+' '+rt.status);
-      if(captured.size!==({'1-1-5':3,'1-3-4':3,'1-3-5':3,'1-4-2':2,'1-4-3':3,'1-4-5':4,'1-5-1':3,'1-5-2':4,'1-5-5':3,'1-6-1':3,'1-6-2':3,'1-6-3':4,'1-6-4':3,'1-6-5':3,'1-7-4':3,'1-7-5':4,'1-8-3':3,'1-8-4':4,'1-8-5':5,'1-9-1':3,'1-9-3':3,'1-9-5':5,'1-10-4':3,'1-10-5':4,'1-11-2':3,'1-11-3':3,'1-11-4':3,'1-11-5':4,'1-12-1':3,'1-12-2':3,'1-12-3':3,'1-12-4':3,'1-12-5':4,'1-13-3':3,'1-13-4':3,'1-13-5':4,'1-14-3':3,'1-14-4':4,'1-14-5':4}[id]||2))throw Error('missing transition capture '+id);
+      if(captured.size!==({'1-1-5':3,'1-3-4':3,'1-3-5':3,'1-4-2':2,'1-4-3':3,'1-4-5':4,'1-5-1':3,'1-5-2':4,'1-5-5':3,'1-6-1':3,'1-6-2':3,'1-6-3':4,'1-6-4':3,'1-6-5':3,'1-7-4':3,'1-7-5':4,'1-8-3':3,'1-8-4':4,'1-8-5':5,'1-9-1':3,'1-9-3':3,'1-9-5':5,'1-10-4':3,'1-10-5':4,'1-11-2':3,'1-11-3':3,'1-11-4':3,'1-11-5':4,'1-12-1':3,'1-12-2':3,'1-12-3':3,'1-12-4':3,'1-12-5':4,'1-13-3':3,'1-13-4':3,'1-13-5':4,'1-14-3':3,'1-14-4':4,'1-14-5':4,'1-15-2':3,'1-15-3':3,'1-15-4':3,'1-15-5':4}[id]||2))throw Error('missing transition capture '+id);
     }
     return results;
   },{conditionSource,inputSource});
-  assert.equal(transitionEvidence.length,177);
+  assert.equal(transitionEvidence.length,192);
   for(const e of transitionEvidence)await fs.writeFile(path.join(out,e.room+'-'+e.label+'.png'),Buffer.from(e.image,'base64'));
   await fs.writeFile(path.join(out,'transition-checks.json'),JSON.stringify(transitionEvidence.map(({image,...e})=>e),null,2));
-  checks.push('exact hazard inventory, sixty-two rooms with actual mechanism transitions and feedback and revealed bridge pixel check');
+  checks.push('exact hazard inventory, sixty-seven rooms with actual mechanism transitions and feedback and revealed bridge pixel check');
   for(const id of await page.evaluate(()=>__OOD__.levels.filter(l=>l.hellOriginal&&l.doorNo>=2).map(l=>l.id))){
     await page.evaluate(id=>__OOD__.startLevel(__OOD__.levels.findIndex(l=>l.id===id)),id);
     await page.waitForFunction(id=>__OOD__.runtime.level.id===id,id);
