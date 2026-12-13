@@ -605,6 +605,10 @@
     if (state.current !== target) state.switches++;
     state.current = target;
     state.pending = null;
+    var support = p.groundId && this.findById(p.groundId);
+    if (support && support.phaseGroup && !support.solid) {
+      p.onGround = false; p.groundId = null; p.coyote = 0;
+    }
     return true;
   };
 
