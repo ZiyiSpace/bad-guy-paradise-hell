@@ -17533,6 +17533,84 @@
   ];
   hellAlphaThirteenthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
+  // V4.3 Alpha.8 isolated topology prototype (66 only).
+  var topologyPrototype = {
+  "id": "1-14-1",
+  "chapter": 1,
+  "doorNo": 14,
+  "stage": 1,
+  "name": "世界的另一端",
+  "hellDesign": "右边界与左侧连通，但左边界是实体边界；从出生侧向右跨接缝，落到隔墙另一侧后抵达出口。",
+  "hellOriginal": true,
+  "hellBatch": "fourteenth-door-prototype",
+  "theme": "poki-reference",
+  "retryOnInput": true,
+  "doorRequiresGround": true,
+  "fullJump": true,
+  "routeTimeout": 12,
+  "wrap": {
+    "x": true,
+    "periodic": true,
+    "rightOnly": true
+  },
+  "physics": {
+    "playerW": 12,
+    "playerH": 29,
+    "runSpeed": 400,
+    "airSpeed": 400,
+    "jumpSpeed": 750,
+    "gravity": 3600,
+    "maxFall": 1900,
+    "acceleration": 10000,
+    "friction": 10000,
+    "airFriction": 10000
+  },
+  "spawn": {
+    "x": 580,
+    "y": 331
+  },
+  "door": {
+    "x": 190,
+    "y": 324,
+    "w": 36,
+    "h": 36
+  },
+  "platforms": [
+    {
+      "id": "floor",
+      "x": 0,
+      "y": 360,
+      "w": 960,
+      "h": 180
+    },
+    {
+      "id": "partition",
+      "x": 455,
+      "y": 0,
+      "w": 45,
+      "h": 360
+    }
+  ],
+  "spikes": [],
+  "events": [],
+  "route": [
+    {
+      "run": "right",
+      "untilWrap": {
+        "axis": "x",
+        "count": 1
+      }
+    },
+    {
+      "run": "right",
+      "untilX": 999
+    }
+  ]
+};
+  var topologyIndex = LEVELS.findIndex(function(lv){return lv.id===topologyPrototype.id;});
+  if(topologyIndex<0)throw new Error('Missing topology baseline');
+  LEVELS[topologyIndex]=topologyPrototype;
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;
