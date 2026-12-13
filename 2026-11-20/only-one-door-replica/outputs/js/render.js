@@ -1680,6 +1680,34 @@
       }
       }
       drawMechanismFX(ctx,rt,false);
+      // Directional seam cues: matching notches show connected edges without
+      // introducing a portal collider or covering the player's route.
+      if (rt.level.hellBatch === 'fourteenth-door-prototype' && rt.wrap) {
+        ctx.save();
+        var seamA='#5d887d', seamB='#b78953';
+        function seamVertical(x,y,color) {
+          ctx.fillStyle=color;
+          for(var j=0;j<4;j++)ctx.fillRect(x,y-30+j*13,5,8);
+        }
+        if(rt.wrap.x) {
+          seamVertical(rt.width-7,330,seamA);
+          seamVertical(2,330,seamA);
+          if(Number.isFinite(rt.wrap.leftOffsetY)) {
+            seamVertical(10,330,seamB);
+            seamVertical(rt.width-15,330+rt.wrap.leftOffsetY,seamB);
+          }
+        }
+        if(rt.wrap.bottomRange) {
+          var seamStart=rt.wrap.bottomRange[0],seamEnd=rt.wrap.bottomRange[1];
+          ctx.fillStyle=seamA;
+          for(var sx=seamStart;sx<seamEnd;sx+=18){
+            var sw=Math.min(11,seamEnd-sx);
+            ctx.fillRect(sx,rt.height-7,sw,5);
+            ctx.fillRect(sx,2,sw,5);
+          }
+        }
+        ctx.restore();
+      }
       // V4.3: actual wait and spring state feedback (no extra collision geometry).
       if(rt.status==='playing'&&rt.level.hellOriginal){
         ctx.save();
