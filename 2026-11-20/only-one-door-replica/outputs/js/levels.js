@@ -18074,6 +18074,102 @@
 ];
   topologyNext.forEach(function(candidate){var i=LEVELS.findIndex(function(lv){return lv.id===candidate.id;});if(i<0)throw new Error('Missing topology baseline '+candidate.id);LEVELS[i]=candidate;});
 
+  // Alpha.9 pilot — one static phase room only.
+  var phasePrototype = {
+  "id": "1-15-1",
+  "chapter": 1,
+  "doorNo": 15,
+  "stage": 1,
+  "name": "跳一下，墙没了",
+  "hellOriginal": true,
+  "hellBatch": "fifteenth-door-prototype",
+  "hellDesign": "每次真正起跳切换房间的固体相位：A墙挡住前进，切换至B后墙变为空影，桥获得真实碰撞。",
+  "theme": "poki-reference",
+  "retryOnInput": true,
+  "doorRequiresGround": true,
+  "fullJump": true,
+  "routeTimeout": 12,
+  "physics": {
+    "playerW": 12,
+    "playerH": 29,
+    "runSpeed": 400,
+    "airSpeed": 400,
+    "jumpSpeed": 750,
+    "gravity": 3600,
+    "maxFall": 1900,
+    "acceleration": 10000,
+    "friction": 10000,
+    "airFriction": 10000
+  },
+  "jumpPhase": {
+    "initial": "A",
+    "groups": {
+      "phase-wall": "A",
+      "phase-bridge": "B"
+    }
+  },
+  "spawn": {
+    "x": 100,
+    "y": 331
+  },
+  "door": {
+    "x": 820,
+    "y": 324,
+    "w": 36,
+    "h": 36
+  },
+  "platforms": [
+    {
+      "id": "start",
+      "x": 0,
+      "y": 360,
+      "w": 355,
+      "h": 180
+    },
+    {
+      "id": "phase-wall",
+      "x": 325,
+      "y": 0,
+      "w": 30,
+      "h": 360
+    },
+    {
+      "id": "phase-bridge",
+      "x": 355,
+      "y": 360,
+      "w": 270,
+      "h": 32
+    },
+    {
+      "id": "exit-floor",
+      "x": 625,
+      "y": 360,
+      "w": 335,
+      "h": 180
+    }
+  ],
+  "spikes": [],
+  "events": [],
+  "route": [
+    {
+      "run": "right",
+      "untilX": 245
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "untilGroundId": "phase-bridge"
+    },
+    {
+      "run": "right",
+      "untilX": 999
+    }
+  ]
+};
+  var phaseIndex=LEVELS.findIndex(function(lv){return lv.id===phasePrototype.id;});
+  if(phaseIndex<0)throw new Error('Missing phase prototype baseline');
+  LEVELS[phaseIndex]=phasePrototype;
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;
