@@ -18169,6 +18169,210 @@
   var phaseIndex=LEVELS.findIndex(function(lv){return lv.id===phasePrototype.id;});
   if(phaseIndex<0)throw new Error('Missing phase prototype baseline');
   LEVELS[phaseIndex]=phasePrototype;
+  var phaseNext = [
+  {
+    "chapter": 1,
+    "doorNo": 15,
+    "hellOriginal": true,
+    "hellBatch": "fifteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 18,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "events": [],
+    "id": "1-15-2",
+    "stage": 2,
+    "name": "落地才是陷阱",
+    "hellDesign": "先跳入B桥；桥上再次起跳会使脚下整段桥消失。走到中立岛后才可以切换到A桥。稳定地面允许重新调整相位。",
+    "jumpPhase": {
+      "initial": "A",
+      "groups": {
+        "bridge-b": "B",
+        "bridge-a": "A"
+      }
+    },
+    "spawn": {
+      "x": 80,
+      "y": 331
+    },
+    "door": {
+      "x": 875,
+      "y": 324,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "start",
+        "x": 0,
+        "y": 360,
+        "w": 230,
+        "h": 180
+      },
+      {
+        "id": "bridge-b",
+        "x": 230,
+        "y": 360,
+        "w": 220,
+        "h": 32
+      },
+      {
+        "id": "island",
+        "x": 450,
+        "y": 360,
+        "w": 110,
+        "h": 180
+      },
+      {
+        "id": "bridge-a",
+        "x": 560,
+        "y": 360,
+        "w": 240,
+        "h": 32
+      },
+      {
+        "id": "exit-floor",
+        "x": 800,
+        "y": 360,
+        "w": 160,
+        "h": 180
+      }
+    ],
+    "spikes": [],
+    "route": [
+      {
+        "run": "right",
+        "untilX": 120
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilGroundId": "bridge-b"
+      },
+      {
+        "run": "right",
+        "untilX": 490
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilGroundId": "bridge-a"
+      },
+      {
+        "run": "right",
+        "untilX": 999
+      }
+    ]
+  },
+  {
+    "chapter": 1,
+    "doorNo": 15,
+    "hellOriginal": true,
+    "hellBatch": "fifteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 18,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "events": [],
+    "id": "1-15-3",
+    "stage": 3,
+    "name": "尖刺也有阵营",
+    "hellDesign": "A与B的长刺阵交替生效，两段均长于普通跳跃的水平跨越范围；先让A刺失效，通过后在中立地面起跳恢复A，同时关闭前方B刺。",
+    "jumpPhase": {
+      "initial": "A",
+      "groups": {
+        "bank-a": "A",
+        "bank-b": "B"
+      }
+    },
+    "spawn": {
+      "x": 100,
+      "y": 331
+    },
+    "door": {
+      "x": 900,
+      "y": 324,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "floor",
+        "x": 0,
+        "y": 360,
+        "w": 960,
+        "h": 180
+      }
+    ],
+    "spikes": [
+      {
+        "id": "bank-a",
+        "x": 300,
+        "y": 335,
+        "w": 190,
+        "h": 25
+      },
+      {
+        "id": "bank-b",
+        "x": 630,
+        "y": 335,
+        "w": 190,
+        "h": 25
+      }
+    ],
+    "route": [
+      {
+        "run": "right",
+        "untilX": 200
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilX": 365
+      },
+      {
+        "run": "right",
+        "untilX": 540
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilX": 705
+      },
+      {
+        "run": "right",
+        "untilX": 999
+      }
+    ]
+  }
+];
+  phaseNext.forEach(function(candidate){var i=LEVELS.findIndex(function(lv){return lv.id===candidate.id;});if(i<0)throw new Error('Missing phase baseline '+candidate.id);LEVELS[i]=candidate;});
 
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
