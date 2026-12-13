@@ -1680,6 +1680,32 @@
       }
       }
       drawMechanismFX(ctx,rt,false);
+      // Phase state is collision-backed. Inactive matter remains a readable
+      // dashed outline; the letter glyph is redundant with color.
+      if (rt.phaseState) {
+        ctx.save();
+        var ps=rt.phaseState;
+        ctx.lineWidth=2;ctx.font='600 13px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+        rt.platforms.concat(rt.spikes).forEach(function(e){
+          if(!e.phaseGroup)return;
+          var active=e.phaseGroup===ps.current;
+          ctx.strokeStyle=e.phaseGroup==='A'?'#c58b51':'#80b8b1';
+          ctx.globalAlpha=active?0.95:0.65;
+          ctx.setLineDash(active?[]:[7,5]);
+          ctx.strokeRect(e.x+1,e.y+1,Math.max(1,e.w-2),Math.max(1,e.h-2));
+          ctx.setLineDash([]);
+          ctx.fillStyle='#17202f';
+          var px=e.x+e.w/2,py=Math.max(12,e.y+11);
+          ctx.fillRect(px-9,py-8,18,16);
+          ctx.fillStyle=e.phaseGroup==='A'?'#ffd3a0':'#c1eeea';
+          ctx.fillText(e.phaseGroup,px,py);
+        });
+        ctx.globalAlpha=1;ctx.setLineDash([]);
+        ctx.fillStyle='#17202f';ctx.fillRect(20,20,112,30);
+        ctx.fillStyle=ps.current==='A'?'#ffd3a0':'#c1eeea';
+        ctx.fillText(ps.pending?ps.current+' → '+ps.pending+' …':'相位 '+ps.current,76,35);
+        ctx.restore();
+      }
       // Directional seam cues: matching notches show connected edges without
       // introducing a portal collider or covering the player's route.
       if (rt.level.hellBatch === 'fourteenth-door-prototype' && rt.wrap) {
