@@ -17691,7 +17691,8 @@
       },
       {
         "run": "left",
-        "untilX": 695
+        "untilX": 695,
+        "dir": "left"
       }
     ]
   },
@@ -17782,7 +17783,8 @@
       },
       {
         "run": "left",
-        "untilX": 695
+        "untilX": 695,
+        "dir": "left"
       }
     ]
   }
