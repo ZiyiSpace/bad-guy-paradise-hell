@@ -1685,6 +1685,20 @@
         ctx.save();
         if(rt.level.id==='1-2-1'&&rt.events[1].fired&&rt.player.x<510){ctx.fillStyle='#ba9764';for(var mx=432;mx<=480;mx+=12)ctx.fillRect(mx,354,7,3);}
         if(rt.level.id==='1-3-3')for(var j=0;j<2;j++){var rr=rt.findById(j===0?'first-roof':'second-roof'),done=rt.events[j===0?4:2].fired;ctx.fillStyle=done?'#b9d8a7':rt.events[j].fired?'#d68b71':'#b89560';ctx.fillRect(rr.x+6,rr.y+5,8,8);ctx.fillRect(rr.x+rr.w-14,rr.y+5,8,8);}
+        if(rt.level.hellBatch==='thirteenth-door'){
+          ctx.save();ctx.font='600 13px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+          function sign(x,y,w,label){ctx.fillStyle='#17202f';ctx.fillRect(x,y,w,28);ctx.strokeStyle='#b89560';ctx.strokeRect(x+.5,y+.5,w-1,27);ctx.fillStyle='#f4ddb4';ctx.fillText(label,x+w/2,y+14);}
+          var stage=rt.level.stage;
+          if(stage===1||stage===5){var fake=rt.findById('fake-save');sign(fake.x-7,298,fake.w+14,'存档');}
+          if(stage===2)sign(270,305,160,rt.events[0].fired?'提示失效':'↑ 在此跳跃');
+          if(stage===3&&rt.events[0].fired)sign(300,265,140,rt.events[1].fired?'结算撤销':'通关成功');
+          if(stage===4&&rt.events[0].fired)sign(385,270,140,rt.events[1].fired?'指令撤销':'继续向右 →');
+          if(stage===5&&rt.events[0].fired){
+            var panel=rt.findById('panel');if(panel.alive)sign(panel.x,panel.y+1,panel.w,rt.events[3].fired?'系统已恢复':'结算板');
+            else sign(440,260,170,'结算完成 · 勿跳');
+          }
+          ctx.restore();
+        }
         if(rt.level.hellBatch==='twelfth-door'){
           ctx.save();ctx.font='600 13px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
           for(var cell of rt.pickups){

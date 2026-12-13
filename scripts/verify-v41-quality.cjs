@@ -569,3 +569,36 @@ for(const l of chargeRooms){
 const chargeCap=core.createRuntime(chargeRooms[0]);chargeCap.runAction({type:'jumpCharge',delta:99});assert.equal(chargeCap.jumpsRemaining,3);chargeCap.runAction({type:'jumpCharge',delta:-99});assert.equal(chargeCap.jumpsRemaining,0);
 for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=12))for(const rate of [30,60,120])assert.equal(chargeReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
 console.log('V4.3 charge verified '+JSON.stringify(chargeStats));
+
+function lieReplay(l,r=l.route,rate=60,policy){
+ const rt=core.createRuntime(l);let phase=0,start=0,keys={},onPanel=false;
+ for(let f=0;f<12*120&&rt.status==='playing';f++){
+  if(f%(120/rate)===0){while(phase<r.length&&condition(rt,r[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<r.length?input(rt,r[phase],rt.time-start):{};if(policy)keys=policy(f);}
+  rt.step(1/120,keys);onPanel=onPanel||rt.player.groundId==='panel';
+ }return {rt,onPanel};
+}
+const lieRooms=levels.filter(l=>l.hellOriginal&&l.hellBatch==='thirteenth-door');
+assert.deepEqual(lieRooms.map(l=>l.id),['1-13-1','1-13-2','1-13-3','1-13-4','1-13-5']);
+assert.deepEqual(levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=13).map(l=>l.id),Array.from({length:65},(_,i)=>'1-'+(1+Math.floor(i/5))+'-'+(i%5+1)));
+const lieStats={};
+for(const l of lieRooms){
+ const id=l.id,stat={rates:[],negative:0,blindSuccess:0};lieStats[id]=stat;
+ function checkWin(v){const rt=v.rt;assert.equal(rt.status,'won',id+' '+rt.deathCause);if(l.stage===1||l.stage===5)assert.ok(!rt.findById('fake-save').fired);if(l.stage===2)assert.ok(!rt.events[0].fired);else assert.ok(rt.events.every(e=>e.fired));if(l.stage===3)assert.ok(rt.findById('bridge').alive&&!rt.door.locked);if(l.stage===4)assert.ok(rt.findById('bank').rise<.02&&!rt.door.locked);if(l.stage===5)assert.ok(v.onPanel&&rt.findById('panel').y<=141&&!rt.door.locked);}
+ const dims=l.route.flatMap((p,i)=>p.untilX!==undefined&&!p.jump&&l.route[i+1]?.jump?[[i,'untilX',[-10,0,10]]]:p.for!==undefined?[[i,'for',[-.015,0,.015]]]:[]);
+ for(const rate of [30,60,120]){
+  const win=lieReplay(l,l.route,rate);checkWin(win);
+  function fails(room,route,cause){const v=lieReplay(room,route,rate);assert.notEqual(v.rt.status,'won',id+' negative '+rate);if(cause)assert.equal(v.rt.deathCause,cause,id+' cause');stat.negative++;return v;}
+  fails(l,[{run:'right',untilX:999}]);
+  if(l.stage===1)fails(l,l.route.filter((_,i)=>i!==1),'trap');
+  if(l.stage===2){const v=fails(l,[{run:'right',untilX:270},{run:'right',jump:true,untilGround:true},...l.route]);assert.ok(v.rt.events[0].fired);}
+  if(l.stage===3||l.stage===4){const no=structuredClone(l);no.events[1].actions=[];fails(no,l.route);fails(l,l.route.filter((_,i)=>i!==1));}
+  if(l.stage===5){for(const idx of [1,2,3]){const no=structuredClone(l);no.events[idx].actions=[];fails(no,l.route);}fails(l,l.route.filter((_,i)=>i!==8));}
+  let n=0,total=0;function visit(i,r){if(i===dims.length){total++;const v=lieReplay(l,r,rate);if(v.rt.status==='won'){checkWin(v);n++;}return;}const[j,key,ds]=dims[i];for(const d of ds){const c=structuredClone(r);c[j][key]+=d;visit(i+1,c);}}
+  visit(0,l.route);assert.equal(n,total,id+' mixed '+rate);stat.rates.push({rate,n,total,time:+win.rt.time.toFixed(2)});
+  win.rt.reset();assert.ok(win.rt.events.every(e=>!e.fired));assert.ok(win.rt.sensors.every(s=>!s.fired));if(l.stage===5){assert.ok(!win.rt.findById('panel').alive);assert.ok(win.rt.door.locked);}
+ }
+ for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24])if(on<period){const v=lieReplay(l,l.route,60,f=>({right:true,jump:Math.floor(f/2)*2%period<on}));if(v.rt.status==='won'){checkWin(v);stat.blindSuccess++;}}
+ if(l.stage===4)assert.equal(stat.blindSuccess,0,id+' no forward-only bypass');
+}
+for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=13))for(const rate of [30,60,120])assert.equal(lieReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
+console.log('V4.3 deception verified '+JSON.stringify(lieStats));

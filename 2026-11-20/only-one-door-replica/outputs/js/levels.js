@@ -16840,6 +16840,699 @@
   ];
   hellAlphaTwelfthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
+  var hellAlphaThirteenthDoor = [
+    {
+      "id": "1-13-1",
+      "chapter": 1,
+      "doorNo": 13,
+      "stage": 1,
+      "name": "存档点是假的",
+      "hellDesign": "假存档实体触碰即死；不触碰真实存档数据。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "thirteenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": false
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180
+        }
+      ],
+      "events": [],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 270
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 635
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "spikes": [
+        {
+          "id": "last",
+          "x": 690,
+          "y": 344,
+          "w": 45,
+          "h": 16,
+          "hidden": false
+        }
+      ],
+      "sensors": [
+        {
+          "id": "fake-save",
+          "x": 325,
+          "y": 330,
+          "w": 60,
+          "h": 30,
+          "actions": [
+            {
+              "type": "kill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-13-2",
+      "chapter": 1,
+      "doorNo": 13,
+      "stage": 2,
+      "name": "请在此处跳跃",
+      "hellDesign": "假跳跃提示触发顶刺，地面通过才安全；后方缺口需要起跳。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "thirteenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": false
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 620,
+          "h": 180
+        },
+        {
+          "id": "end",
+          "x": 730,
+          "y": 360,
+          "w": 230,
+          "h": 180
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 235,
+            "xLt": 440,
+            "inputPressed": "jump"
+          },
+          "actions": [
+            {
+              "type": "spikeUp",
+              "ids": [
+                "ceiling"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "提示是假的！"
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 580
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "spikes": [
+        {
+          "id": "ceiling",
+          "x": 230,
+          "y": 245,
+          "w": 245,
+          "h": 55,
+          "dir": "down",
+          "hidden": true
+        }
+      ],
+      "sensors": []
+    },
+    {
+      "id": "1-13-3",
+      "chapter": 1,
+      "doorNo": 13,
+      "stage": 3,
+      "name": "你以为结束了？",
+      "hellDesign": "假结算后在提示区原地跳，出现桥并解锁门。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "thirteenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 435,
+          "h": 180
+        },
+        {
+          "id": "end",
+          "x": 600,
+          "y": 360,
+          "w": 360,
+          "h": 180
+        },
+        {
+          "id": "bridge",
+          "x": 435,
+          "y": 360,
+          "w": 165,
+          "h": 180,
+          "alive": false,
+          "solid": false
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 300
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "通关成功？"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "x": 310,
+            "xLt": 410,
+            "inputPressed": "jump",
+            "groundId": "start"
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "bridge"
+              ]
+            },
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "toast",
+              "text": "还没结束！"
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 355
+        },
+        {
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 640
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "spikes": [
+        {
+          "id": "last",
+          "x": 695,
+          "y": 344,
+          "w": 45,
+          "h": 16,
+          "hidden": false
+        }
+      ],
+      "sensors": []
+    },
+    {
+      "id": "1-13-4",
+      "chapter": 1,
+      "doorNo": 13,
+      "stage": 4,
+      "name": "请继续向右",
+      "hellDesign": "假指令引诱直冲尖刺墙；反向撤销指令。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "thirteenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "platforms": [
+        {
+          "id": "floor",
+          "x": 0,
+          "y": 360,
+          "w": 960,
+          "h": 180
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 435
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "请继续向右"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "x": 290,
+            "xLt": 425,
+            "input": "left"
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "spikeDown",
+              "ids": [
+                "bank"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "指令撤销！"
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 470
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 365
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 735
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "spikes": [
+        {
+          "id": "bank",
+          "x": 545,
+          "y": 300,
+          "w": 160,
+          "h": 60,
+          "hidden": false
+        },
+        {
+          "id": "last",
+          "x": 785,
+          "y": 344,
+          "w": 45,
+          "h": 16,
+          "hidden": false
+        }
+      ],
+      "sensors": []
+    },
+    {
+      "id": "1-13-5",
+      "chapter": 1,
+      "doorNo": 13,
+      "stage": 5,
+      "name": "结算界面叛变",
+      "hellDesign": "跳过假存档，违反禁止跳跃指令，结算板实体化；实际踩上后升至上层。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "thirteenth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 104,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 700,
+          "h": 180
+        },
+        {
+          "id": "upper",
+          "x": 780,
+          "y": 140,
+          "w": 180,
+          "h": 20
+        },
+        {
+          "id": "panel",
+          "x": 545,
+          "y": 305,
+          "w": 160,
+          "h": 22,
+          "alive": false,
+          "solid": false
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "x": 435
+          },
+          "actions": [
+            {
+              "type": "toast",
+              "text": "结算完成，请勿跳跃"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 0,
+            "x": 455,
+            "xLt": 520,
+            "inputPressed": "jump",
+            "groundId": "start"
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "panel"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "结算板居然是平台！"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 1,
+            "groundId": "panel"
+          },
+          "actions": [
+            {
+              "type": "move",
+              "ids": [
+                "panel"
+              ],
+              "axis": "y",
+              "to": 140,
+              "speed": 90
+            },
+            {
+              "type": "toast",
+              "text": "系统正在修复…"
+            }
+          ]
+        },
+        {
+          "when": {
+            "afterEvent": 2,
+            "entityAt": {
+              "id": "panel",
+              "axis": "y",
+              "to": 141,
+              "compare": "lte"
+            }
+          },
+          "actions": [
+            {
+              "type": "doorUnlock"
+            }
+          ]
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 265
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 475
+        },
+        {
+          "run": "right",
+          "jump": true,
+          "untilGroundId": "panel"
+        },
+        {
+          "untilEntity": {
+            "id": "panel",
+            "axis": "y",
+            "to": 141,
+            "compare": "lte"
+          }
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 660
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "for": 0.05
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ],
+      "spikes": [
+        {
+          "id": "last",
+          "x": 910,
+          "y": 124,
+          "w": 15,
+          "h": 16,
+          "hidden": false
+        }
+      ],
+      "sensors": [
+        {
+          "id": "fake-save",
+          "x": 310,
+          "y": 330,
+          "w": 55,
+          "h": 30,
+          "actions": [
+            {
+              "type": "kill"
+            }
+          ]
+        }
+      ]
+    }
+  ];
+  hellAlphaThirteenthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;
