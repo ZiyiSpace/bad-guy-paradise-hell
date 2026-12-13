@@ -249,7 +249,7 @@
       L.playerOrbit) : null;
     this.flight = { active: false, direction: L.flight && L.flight.direction || 1,
       turns: 0, flaps: 0, rate: 1, targetRate: 1, slowdown: 0 };
-    this.wrap = L.wrap || null;
+    this.wrap = L.wrap ? Object.assign({}, L.wrap) : null;
     this.wrapCounts = { x: 0, y: 0 };
     this.padCd = 0;
     this.lastBounce = null;
@@ -859,6 +859,13 @@
         break;
       case 'automaticBounce':
         if (this.automaticBounce) this.automaticBounce.height = a.height;
+        break;
+      case 'topologyContext':
+        // Room-local, opt-in topology mutation; reset restores the data baseline.
+        if (this.wrap && this.wrap.contextual && Number.isFinite(a.leftOffsetY)) {
+          this.wrap.leftOffsetY = a.leftOffsetY;
+          this.wrap.contextChanged = true;
+        }
         break;
       case 'portalConfigure':
         (a.ids || []).forEach(function (id) {
