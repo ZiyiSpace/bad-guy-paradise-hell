@@ -2129,7 +2129,10 @@
     // 边界 / 循环
     if (this.wrap && this.wrap.x) {
       var didWrap = false;
-      if (player.x + player.w < 0) { player.x = this.wrap.periodic ? player.x + this.width : this.width; this.wrapCounts.x++; didWrap = true; this.spawnDust(0, player.y + player.h / 2, 6); }
+      if (this.wrap.rightOnly && player.x < 0) {
+        // Opt-in asymmetric topology: the left edge is a normal boundary.
+        player.x = 0; if (player.vx < 0) player.vx = 0;
+      } else if (player.x + player.w < 0) { player.x = this.wrap.periodic ? player.x + this.width : this.width; this.wrapCounts.x++; didWrap = true; this.spawnDust(0, player.y + player.h / 2, 6); }
       else if (player.x > this.width) { player.x = this.wrap.periodic ? player.x - this.width : -player.w; this.wrapCounts.x++; didWrap = true; this.spawnDust(this.width, player.y + player.h / 2, 6); }
       if (didWrap && this.wrap.periodic) this.resolveY();
     } else if (!horizontalGravity) {
