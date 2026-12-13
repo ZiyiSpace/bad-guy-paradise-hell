@@ -595,6 +595,9 @@
     this.platforms.forEach(function(e){
       if (!e.phaseGroup) return;
       e.solid = e.phaseGroup === target;
+      // The shared collision collector rejects alpha <= .12; restore it atomically.
+      e.alpha = e.solid ? 1 : 0;
+      e.fadeTo = e.alpha;
     });
     this.spikes.forEach(function(e){
       if (!e.phaseGroup) return;
