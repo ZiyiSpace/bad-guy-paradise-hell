@@ -1685,6 +1685,20 @@
         ctx.save();
         if(rt.level.id==='1-2-1'&&rt.events[1].fired&&rt.player.x<510){ctx.fillStyle='#ba9764';for(var mx=432;mx<=480;mx+=12)ctx.fillRect(mx,354,7,3);}
         if(rt.level.id==='1-3-3')for(var j=0;j<2;j++){var rr=rt.findById(j===0?'first-roof':'second-roof'),done=rt.events[j===0?4:2].fired;ctx.fillStyle=done?'#b9d8a7':rt.events[j].fired?'#d68b71':'#b89560';ctx.fillRect(rr.x+6,rr.y+5,8,8);ctx.fillRect(rr.x+rr.w-14,rr.y+5,8,8);}
+        if(rt.level.hellBatch==='twelfth-door'){
+          ctx.save();ctx.font='600 13px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+          for(var cell of rt.pickups){
+            if(cell.used||cell.hidden)continue;
+            var charge=cell.actions.find(function(a){return a.type==='jumpCharge';});
+            if(!charge)continue;
+            ctx.fillStyle='#17202f';ctx.fillRect(cell.x+cell.w/2-16,cell.y-19,32,16);
+            ctx.fillStyle='#f2cb7f';ctx.fillText('+'+(cell.trap?1:charge.delta),cell.x+cell.w/2,cell.y-11);
+          }
+          ctx.textAlign='left';ctx.fillStyle='#e7ce9d';
+          if(rt.level.stage===3||rt.level.stage===4)ctx.fillText('落地不充能',180,63);
+          if(rt.level.stage===5)ctx.fillText(rt.door.locked?'保留跳跃，去取补给':'回程 · 两处伏击',180,63);
+          ctx.restore();
+        }
         if(rt.level.hellBatch==='eleventh-door'){
           ctx.font='600 14px sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
           ctx.fillStyle='#17202f';ctx.fillRect(26,46,210,38);ctx.strokeStyle='#b89560';ctx.strokeRect(26.5,46.5,209,37);

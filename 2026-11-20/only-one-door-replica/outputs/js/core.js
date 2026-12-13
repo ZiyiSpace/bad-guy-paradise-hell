@@ -848,6 +848,12 @@
           if (a[key] !== undefined) self.physics[key] = a[key];
         });
         break;
+      case 'jumpCharge':
+        if(this.level.jumpChargeMax!==undefined && this.jumpsRemaining!==null){
+          this.jumpsRemaining=clamp(this.jumpsRemaining+(a.delta||0),0,this.level.jumpChargeMax);
+          if(a.refreshAir)this.airJumpsUsed=0;
+        }
+        break;
       case 'forcedRun':
         this.forcedRun = { direction: a.direction, speed: a.speed, untilX: a.untilX };
         break;
@@ -1155,6 +1161,7 @@
       }
       if (w.inputPressed) ok = ok && !!input[w.inputPressed] && !this.previousInput[w.inputPressed];
       if (w.groundId !== undefined) ok = ok && p.onGround && p.groundId === w.groundId;
+      if(w.chargeAtMost!==undefined)ok=ok&&this.jumpsRemaining!==null&&this.jumpsRemaining<=w.chargeAtMost;
       if (w.gravityFlips !== undefined) ok = ok && this.gravityFlips >= w.gravityFlips;
       if (w.y !== undefined) ok = ok && p.y >= w.y;
       if (w.yLt !== undefined) ok = ok && p.y <= w.yLt;

@@ -16081,6 +16081,765 @@
   ];
   hellAlphaEleventhDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
 
+  var hellAlphaTwelfthDoor = [
+    {
+      "id": "1-12-1",
+      "chapter": 1,
+      "doorNo": 12,
+      "stage": 1,
+      "name": "第二跳才是真的",
+      "hellDesign": "235单位缺口超过单跳；释放跳键再用第二格空中资源。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "twelfth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "jumpBudget": 2,
+      "jumpChargeMax": 3,
+      "airJumps": 1,
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 300,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 535,
+          "y": 360,
+          "w": 425,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "events": [],
+      "pickups": [],
+      "spikes": [],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 265
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 345,
+          "jump": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 385
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-12-2",
+      "chapter": 1,
+      "doorNo": 12,
+      "stage": 2,
+      "name": "别乱吃补给",
+      "hellDesign": "一格初始资源，空中真补给恢复一格，低处假补给致死。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "twelfth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "jumpBudget": 1,
+      "jumpChargeMax": 3,
+      "airJumps": 1,
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 300,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 555,
+          "y": 360,
+          "w": 405,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "events": [],
+      "pickups": [
+        {
+          "id": "cell",
+          "x": 365,
+          "y": 235,
+          "w": 55,
+          "h": 55,
+          "kind": "dot",
+          "drawRadius": 27.5,
+          "actions": [
+            {
+              "type": "jumpCharge",
+              "delta": 1
+            }
+          ]
+        },
+        {
+          "id": "bait",
+          "x": 340,
+          "y": 313,
+          "w": 32,
+          "h": 32,
+          "kind": "dot",
+          "drawRadius": 16,
+          "actions": [
+            {
+              "type": "jumpCharge",
+              "delta": 0
+            }
+          ],
+          "trap": true
+        }
+      ],
+      "spikes": [],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 265
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 345,
+          "jump": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 395
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-12-3",
+      "chapter": 1,
+      "doorNo": 12,
+      "stage": 3,
+      "name": "落地也不充能",
+      "hellDesign": "第一跳耗尽，普通平台不充能，回头取补给再跳。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "twelfth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "jumpBudget": 1,
+      "jumpChargeMax": 3,
+      "airJumps": 0,
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 260,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "middle",
+          "x": 350,
+          "y": 360,
+          "w": 230,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 680,
+          "y": 360,
+          "w": 280,
+          "h": 180,
+          "kind": "floor"
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "groundId": "middle",
+            "chargeAtMost": 0
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "cell"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "落地没有恢复跳跃！"
+            }
+          ]
+        }
+      ],
+      "pickups": [
+        {
+          "id": "cell",
+          "x": 355,
+          "y": 330,
+          "w": 22,
+          "h": 22,
+          "kind": "dot",
+          "drawRadius": 11,
+          "actions": [
+            {
+              "type": "jumpCharge",
+              "delta": 1
+            }
+          ],
+          "hidden": true
+        }
+      ],
+      "spikes": [],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 240
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 355
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 530
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-12-4",
+      "chapter": 1,
+      "doorNo": 12,
+      "stage": 4,
+      "name": "把你的跳跃还给我",
+      "hellDesign": "第一次跨坑后回程桥出现，原出生处生成两格资源，折返取回再过两个缺口。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "twelfth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 210,
+        "y": 331
+      },
+      "door": {
+        "x": 920,
+        "y": 324,
+        "w": 36,
+        "h": 36
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "jumpBudget": 1,
+      "jumpChargeMax": 3,
+      "airJumps": 0,
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 320,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "middle",
+          "x": 420,
+          "y": 360,
+          "w": 145,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "next",
+          "x": 650,
+          "y": 360,
+          "w": 110,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 850,
+          "y": 360,
+          "w": 110,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "refund-bridge",
+          "x": 320,
+          "y": 360,
+          "w": 100,
+          "h": 180,
+          "kind": "floor",
+          "alive": false,
+          "solid": false
+        }
+      ],
+      "events": [
+        {
+          "when": {
+            "groundId": "middle",
+            "chargeAtMost": 0
+          },
+          "actions": [
+            {
+              "type": "show",
+              "ids": [
+                "refund"
+              ]
+            },
+            {
+              "type": "show",
+              "ids": [
+                "refund-bridge"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "跳跃掉在出发点了！"
+            }
+          ]
+        }
+      ],
+      "pickups": [
+        {
+          "id": "refund",
+          "x": 210,
+          "y": 325,
+          "w": 40,
+          "h": 40,
+          "kind": "dot",
+          "drawRadius": 20,
+          "actions": [
+            {
+              "type": "jumpCharge",
+              "delta": 2
+            }
+          ],
+          "hidden": true
+        }
+      ],
+      "spikes": [],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 280
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 210
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 525
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "for": 0.05
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 735
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 999
+        }
+      ]
+    },
+    {
+      "id": "1-12-5",
+      "chapter": 1,
+      "doorNo": 12,
+      "stage": 5,
+      "name": "最后一次跳跃",
+      "hellDesign": "空中补给换来第二跳与后续跨坑，远端补给填平缺口并打开回程，恰好两格资源应对两处新伏击。",
+      "theme": "poki-reference",
+      "hellOriginal": true,
+      "hellBatch": "twelfth-door",
+      "routeTimeout": 24,
+      "retryOnInput": true,
+      "spawn": {
+        "x": 100,
+        "y": 331
+      },
+      "door": {
+        "x": 0,
+        "y": 324,
+        "w": 36,
+        "h": 36,
+        "locked": true
+      },
+      "doorRequiresGround": true,
+      "physics": {
+        "playerW": 12,
+        "playerH": 29,
+        "runSpeed": 400,
+        "airSpeed": 400,
+        "jumpSpeed": 750,
+        "gravity": 3600,
+        "maxFall": 1900,
+        "acceleration": 10000,
+        "friction": 10000,
+        "airFriction": 10000
+      },
+      "fullJump": true,
+      "jumpBudget": 1,
+      "jumpChargeMax": 3,
+      "airJumps": 1,
+      "platforms": [
+        {
+          "id": "start",
+          "x": 0,
+          "y": 360,
+          "w": 250,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "middle",
+          "x": 490,
+          "y": 360,
+          "w": 190,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "end",
+          "x": 780,
+          "y": 360,
+          "w": 180,
+          "h": 180,
+          "kind": "floor"
+        },
+        {
+          "id": "bridge",
+          "x": 250,
+          "y": 360,
+          "w": 240,
+          "h": 180,
+          "kind": "floor",
+          "alive": false,
+          "solid": false
+        },
+        {
+          "id": "bridge2",
+          "x": 680,
+          "y": 360,
+          "w": 100,
+          "h": 180,
+          "kind": "floor",
+          "alive": false,
+          "solid": false
+        }
+      ],
+      "events": [],
+      "pickups": [
+        {
+          "id": "air",
+          "x": 310,
+          "y": 230,
+          "w": 65,
+          "h": 65,
+          "kind": "dot",
+          "drawRadius": 32.5,
+          "actions": [
+            {
+              "type": "jumpCharge",
+              "delta": 2
+            }
+          ]
+        },
+        {
+          "id": "return",
+          "x": 865,
+          "y": 325,
+          "w": 35,
+          "h": 35,
+          "kind": "dot",
+          "drawRadius": 17.5,
+          "actions": [
+            {
+              "type": "jumpCharge",
+              "delta": 2
+            },
+            {
+              "type": "show",
+              "ids": [
+                "bridge",
+                "bridge2"
+              ]
+            },
+            {
+              "type": "doorUnlock"
+            },
+            {
+              "type": "spikeUp",
+              "ids": [
+                "a",
+                "b"
+              ]
+            },
+            {
+              "type": "toast",
+              "text": "只剩两次跳跃，回去！"
+            }
+          ]
+        }
+      ],
+      "spikes": [
+        {
+          "id": "a",
+          "x": 570,
+          "y": 344,
+          "w": 35,
+          "h": 16,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "x": 170,
+          "y": 344,
+          "w": 35,
+          "h": 16,
+          "hidden": true
+        }
+      ],
+      "route": [
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 215
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 295,
+          "jump": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 345
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 635
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "right",
+          "dir": "right",
+          "untilX": 880
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 640
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 240
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "jump": true,
+          "untilGround": true
+        },
+        {
+          "run": "left",
+          "dir": "left",
+          "untilX": 0
+        }
+      ]
+    }
+  ];
+  hellAlphaTwelfthDoor.forEach(function(lv){var index=LEVELS.findIndex(function(old){return old.id===lv.id;});if(index<0)throw new Error('Missing baseline level '+lv.id);LEVELS[index]=lv;});
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;

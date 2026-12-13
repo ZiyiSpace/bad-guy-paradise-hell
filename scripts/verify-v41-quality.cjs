@@ -533,3 +533,39 @@ for(const l of wallRooms){
 }
 for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=11))for(const rate of [30,60,120])assert.equal(wallReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
 console.log('V4.3 wall verified '+JSON.stringify(wallStats));
+
+ // Door twelve: persistent charge, real airborne refill, and reset.
+function chargeReplay(l,r=l.route,rate=60,policy){
+ const rt=core.createRuntime(l);let phase=0,start=0,keys={},changes=[],landEmpty=false,airRefill=false,invalid=0;
+ for(let f=0;f<10*120&&rt.status==='playing';f++){
+  if(f%(120/rate)===0){while(phase<r.length&&condition(rt,r[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<r.length?input(rt,r[phase],rt.time-start):{};if(policy)keys=policy(f);}
+  const before=rt.jumpsRemaining,ground=rt.player.onGround;rt.step(1/120,keys);const after=rt.jumpsRemaining;
+  if(l.jumpChargeMax!==undefined){if(after<0||after>l.jumpChargeMax)invalid++;if(after>before&&!rt.player.onGround)airRefill=true;if(!ground&&rt.player.onGround&&after===0)landEmpty=true;if(after!==before)changes.push([before,after,rt.player.groundId||null]);}
+ }return {rt,changes,landEmpty,airRefill,invalid};
+}
+const chargeRooms=levels.filter(l=>l.hellOriginal&&l.hellBatch==='twelfth-door');
+assert.deepEqual(chargeRooms.map(l=>l.id),['1-12-1','1-12-2','1-12-3','1-12-4','1-12-5']);
+assert.deepEqual(levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=12).map(l=>l.id),Array.from({length:60},(_,i)=>'1-'+(1+Math.floor(i/5))+'-'+(i%5+1)));
+const chargeStats={};
+for(const l of chargeRooms){
+ const id=l.id,stat={rates:[],negative:0,blindSuccess:0};chargeStats[id]=stat;
+ function checkWin(v){assert.equal(v.rt.status,'won',id+' '+v.rt.deathCause);assert.equal(v.invalid,0);assert.equal(v.rt.jumpsRemaining,0,id+' charge');assert.ok(v.rt.pickups.every(p=>p.trap?!p.used:p.used));assert.ok(v.rt.events.every(e=>e.fired));if(l.stage===2||l.stage===5)assert.ok(v.airRefill);if(l.stage===3||l.stage===4)assert.ok(v.landEmpty);if(l.stage===5)assert.ok(v.rt.findById('bridge').alive&&v.rt.findById('bridge2').alive&&!v.rt.door.locked);}
+ const dims=l.route.flatMap((p,i)=>p.untilX!==undefined&&!p.jump&&l.route[i+1]?.jump?[[i,'untilX',[-10,0,10]]]:p.for!==undefined?[[i,'for',[-.015,0,.015]]]:[]);
+ for(const rate of [30,60,120]){
+  const win=chargeReplay(l,l.route,rate);checkWin(win);
+  function fails(room,route,cause){const v=chargeReplay(room,route,rate);assert.notEqual(v.rt.status,'won',id+' negative '+rate);if(cause)assert.equal(v.rt.deathCause,cause,id+' cause');stat.negative++;return v;}
+  fails(l,[{run:'right',untilX:999}]);
+  if(l.stage===1){fails(l,l.route.filter((_,i)=>i!==3));const one=structuredClone(l);one.jumpBudget=1;fails(one,l.route,'jumpBudget');}
+  if(l.stage===2){const no=structuredClone(l);no.pickups[0].actions=[];fails(no,l.route,'jumpBudget');}
+  if(l.stage===3||l.stage===4){const no=structuredClone(l);no.events=[];fails(no,l.route,l.stage===4?'fall':'jumpBudget');fails(l,l.route.filter((_,i)=>i!==2),'jumpBudget');}
+  if(l.stage===5){const no=structuredClone(l);no.pickups[1].actions=no.pickups[1].actions.filter(a=>a.type!=='jumpCharge');fails(no,l.route,'jumpBudget');fails(l,l.route.filter((_,i)=>i!==8));fails(l,l.route.filter((_,i)=>i!==10));}
+  let n=0,total=0,fail=[];function visit(i,r){if(i===dims.length){total++;const v=chargeReplay(l,r,rate);if(v.rt.status==='won'){checkWin(v);n++;}else if(fail.length<2)fail.push({r,reason:v.rt.deathCause});return;}const[j,key,ds]=dims[i];for(const d of ds){const c=structuredClone(r);c[j][key]+=d;visit(i+1,c);}}
+  visit(0,l.route);assert.equal(n,total,id+' mixed '+rate+' '+JSON.stringify(fail));stat.rates.push({rate,n,total,time:+win.rt.time.toFixed(2),changes:win.changes});
+  win.rt.reset();assert.equal(win.rt.jumpsRemaining,l.jumpBudget);assert.equal(win.rt.airJumpsUsed,0);assert.ok(win.rt.pickups.every(p=>!p.used));assert.ok(win.rt.events.every(e=>!e.fired));
+ }
+ for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24])if(on<period){const v=chargeReplay(l,l.route,60,f=>({right:true,jump:Math.floor(f/2)*2%period<on}));if(v.rt.status==='won')stat.blindSuccess++;}
+ if(l.stage>=3)assert.equal(stat.blindSuccess,0,id+' no forward-only bypass');
+}
+const chargeCap=core.createRuntime(chargeRooms[0]);chargeCap.runAction({type:'jumpCharge',delta:99});assert.equal(chargeCap.jumpsRemaining,3);chargeCap.runAction({type:'jumpCharge',delta:-99});assert.equal(chargeCap.jumpsRemaining,0);
+for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=12))for(const rate of [30,60,120])assert.equal(chargeReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
+console.log('V4.3 charge verified '+JSON.stringify(chargeStats));
