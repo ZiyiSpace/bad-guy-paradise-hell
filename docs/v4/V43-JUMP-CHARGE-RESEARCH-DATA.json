@@ -1,0 +1,1070 @@
+{
+  "56": {
+    "rates": [
+      {
+        "rate": 30,
+        "n": 9,
+        "total": 9,
+        "reference": {
+          "status": "won",
+          "cause": "",
+          "x": 920,
+          "y": 331,
+          "time": 2.067,
+          "charges": [
+            [
+              310,
+              325,
+              1,
+              0
+            ],
+            [
+              510,
+              331,
+              0,
+              1
+            ],
+            [
+              630,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "failures": []
+      },
+      {
+        "rate": 60,
+        "n": 9,
+        "total": 9,
+        "reference": {
+          "status": "won",
+          "cause": "",
+          "x": 920,
+          "y": 331,
+          "time": 2.067,
+          "charges": [
+            [
+              304,
+              325,
+              1,
+              0
+            ],
+            [
+              510,
+              331,
+              0,
+              1
+            ],
+            [
+              624,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "failures": []
+      },
+      {
+        "rate": 120,
+        "n": 9,
+        "total": 9,
+        "reference": {
+          "status": "won",
+          "cause": "",
+          "x": 920,
+          "y": 331,
+          "time": 2.067,
+          "charges": [
+            [
+              304,
+              325,
+              1,
+              0
+            ],
+            [
+              510,
+              331,
+              0,
+              1
+            ],
+            [
+              624,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "failures": []
+      }
+    ],
+    "negative": [
+      {
+        "rate": 30,
+        "noCharge": {
+          "status": "dead",
+          "cause": "jumpBudget",
+          "x": 627,
+          "y": 331,
+          "time": 1.342,
+          "charges": [
+            [
+              310,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "rush": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 448,
+          "y": 601,
+          "time": 0.992,
+          "charges": [],
+          "sensors": [
+            false
+          ],
+          "remaining": 1,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        }
+      },
+      {
+        "rate": 60,
+        "noCharge": {
+          "status": "dead",
+          "cause": "jumpBudget",
+          "x": 620,
+          "y": 331,
+          "time": 1.325,
+          "charges": [
+            [
+              304,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "rush": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 448,
+          "y": 601,
+          "time": 0.992,
+          "charges": [],
+          "sensors": [
+            false
+          ],
+          "remaining": 1,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        }
+      },
+      {
+        "rate": 120,
+        "noCharge": {
+          "status": "dead",
+          "cause": "jumpBudget",
+          "x": 620,
+          "y": 331,
+          "time": 1.325,
+          "charges": [
+            [
+              304,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "rush": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 448,
+          "y": 601,
+          "time": 0.992,
+          "charges": [],
+          "sensors": [
+            false
+          ],
+          "remaining": 1,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        }
+      }
+    ],
+    "blindSuccess": 0
+  },
+  "57": {
+    "rates": [
+      {
+        "rate": 30,
+        "n": 9,
+        "total": 9,
+        "reference": {
+          "status": "won",
+          "cause": "",
+          "x": 920,
+          "y": 331,
+          "time": 2.067,
+          "charges": [
+            [
+              257,
+              325,
+              1,
+              0
+            ],
+            [
+              344,
+              257,
+              0,
+              1
+            ],
+            [
+              617,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            false,
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false,
+              false
+            ]
+          }
+        },
+        "failures": []
+      },
+      {
+        "rate": 60,
+        "n": 9,
+        "total": 9,
+        "reference": {
+          "status": "won",
+          "cause": "",
+          "x": 920,
+          "y": 331,
+          "time": 2.067,
+          "charges": [
+            [
+              250,
+              325,
+              1,
+              0
+            ],
+            [
+              344,
+              259,
+              0,
+              1
+            ],
+            [
+              617,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            false,
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false,
+              false
+            ]
+          }
+        },
+        "failures": []
+      },
+      {
+        "rate": 120,
+        "n": 9,
+        "total": 9,
+        "reference": {
+          "status": "won",
+          "cause": "",
+          "x": 920,
+          "y": 331,
+          "time": 2.067,
+          "charges": [
+            [
+              250,
+              325,
+              1,
+              0
+            ],
+            [
+              344,
+              259,
+              0,
+              1
+            ],
+            [
+              614,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            false,
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false,
+              false
+            ]
+          }
+        },
+        "failures": []
+      }
+    ],
+    "negative": [
+      {
+        "rate": 30,
+        "noCharge": {
+          "status": "dead",
+          "cause": "jumpBudget",
+          "x": 614,
+          "y": 331,
+          "time": 1.308,
+          "charges": [
+            [
+              257,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            false,
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false,
+              false
+            ]
+          }
+        },
+        "rush": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 758,
+          "y": 601,
+          "time": 1.767,
+          "charges": [
+            [
+              290,
+              331,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true,
+            false
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false,
+              false
+            ]
+          }
+        }
+      },
+      {
+        "rate": 60,
+        "noCharge": {
+          "status": "dead",
+          "cause": "jumpBudget",
+          "x": 614,
+          "y": 331,
+          "time": 1.308,
+          "charges": [
+            [
+              250,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            false,
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false,
+              false
+            ]
+          }
+        },
+        "rush": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 758,
+          "y": 601,
+          "time": 1.767,
+          "charges": [
+            [
+              290,
+              331,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true,
+            false
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false,
+              false
+            ]
+          }
+        }
+      },
+      {
+        "rate": 120,
+        "noCharge": {
+          "status": "dead",
+          "cause": "jumpBudget",
+          "x": 610,
+          "y": 331,
+          "time": 1.3,
+          "charges": [
+            [
+              250,
+              325,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            false,
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false,
+              false
+            ]
+          }
+        },
+        "rush": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 758,
+          "y": 601,
+          "time": 1.767,
+          "charges": [
+            [
+              290,
+              331,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true,
+            false
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 1,
+            "airUsed": 0,
+            "sensors": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    ],
+    "blindSuccess": 0
+  },
+  "58": {
+    "rates": [
+      {
+        "rate": 30,
+        "n": 27,
+        "total": 27,
+        "reference": {
+          "status": "won",
+          "cause": "",
+          "x": 920,
+          "y": 331,
+          "time": 2.067,
+          "charges": [
+            [
+              310,
+              325,
+              2,
+              1
+            ],
+            [
+              444,
+              280,
+              1,
+              0
+            ],
+            [
+              534,
+              213,
+              0,
+              1
+            ],
+            [
+              537,
+              207,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "failures": []
+      },
+      {
+        "rate": 60,
+        "n": 27,
+        "total": 27,
+        "reference": {
+          "status": "won",
+          "cause": "",
+          "x": 920,
+          "y": 331,
+          "time": 2.067,
+          "charges": [
+            [
+              304,
+              325,
+              2,
+              1
+            ],
+            [
+              437,
+              280,
+              1,
+              0
+            ],
+            [
+              534,
+              215,
+              0,
+              1
+            ],
+            [
+              537,
+              209,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "failures": []
+      },
+      {
+        "rate": 120,
+        "n": 27,
+        "total": 27,
+        "reference": {
+          "status": "won",
+          "cause": "",
+          "x": 920,
+          "y": 331,
+          "time": 2.067,
+          "charges": [
+            [
+              304,
+              325,
+              2,
+              1
+            ],
+            [
+              434,
+              276,
+              1,
+              0
+            ],
+            [
+              534,
+              213,
+              0,
+              1
+            ],
+            [
+              537,
+              207,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "failures": []
+      }
+    ],
+    "negative": [
+      {
+        "rate": 30,
+        "noCharge": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 710,
+          "y": 610,
+          "time": 1.542,
+          "charges": [
+            [
+              310,
+              325,
+              2,
+              1
+            ],
+            [
+              444,
+              280,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "rush": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 490,
+          "y": 601,
+          "time": 0.992,
+          "charges": [],
+          "sensors": [
+            false
+          ],
+          "remaining": 2,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "noAir": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 710,
+          "y": 610,
+          "time": 1.542,
+          "charges": [
+            [
+              310,
+              325,
+              2,
+              1
+            ],
+            [
+              444,
+              280,
+              1,
+              0
+            ],
+            [
+              534,
+              213,
+              0,
+              1
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 1,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        }
+      },
+      {
+        "rate": 60,
+        "noCharge": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 704,
+          "y": 610,
+          "time": 1.525,
+          "charges": [
+            [
+              304,
+              325,
+              2,
+              1
+            ],
+            [
+              437,
+              280,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "rush": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 490,
+          "y": 601,
+          "time": 0.992,
+          "charges": [],
+          "sensors": [
+            false
+          ],
+          "remaining": 2,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "noAir": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 704,
+          "y": 610,
+          "time": 1.525,
+          "charges": [
+            [
+              304,
+              325,
+              2,
+              1
+            ],
+            [
+              437,
+              280,
+              1,
+              0
+            ],
+            [
+              534,
+              215,
+              0,
+              1
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 1,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        }
+      },
+      {
+        "rate": 120,
+        "noCharge": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 700,
+          "y": 606,
+          "time": 1.517,
+          "charges": [
+            [
+              304,
+              325,
+              2,
+              1
+            ],
+            [
+              434,
+              276,
+              1,
+              0
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 0,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "rush": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 490,
+          "y": 601,
+          "time": 0.992,
+          "charges": [],
+          "sensors": [
+            false
+          ],
+          "remaining": 2,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        },
+        "noAir": {
+          "status": "dead",
+          "cause": "fall",
+          "x": 700,
+          "y": 606,
+          "time": 1.517,
+          "charges": [
+            [
+              304,
+              325,
+              2,
+              1
+            ],
+            [
+              434,
+              276,
+              1,
+              0
+            ],
+            [
+              534,
+              213,
+              0,
+              1
+            ]
+          ],
+          "sensors": [
+            true
+          ],
+          "remaining": 1,
+          "overlap": 0,
+          "reset": {
+            "remaining": 2,
+            "airUsed": 0,
+            "sensors": [
+              false
+            ]
+          }
+        }
+      }
+    ],
+    "blindSuccess": 0
+  }
+}
