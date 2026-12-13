@@ -1693,13 +1693,21 @@
           seamVertical(rt.width-7,330,seamA);
           seamVertical(2,330,seamA);
           if(Number.isFinite(rt.wrap.leftOffsetY)) {
-            seamVertical(10,330,seamB);
-            seamVertical(rt.width-15,330+rt.wrap.leftOffsetY,seamB);
+            var seamY=rt.wrap.leftRangeY?(rt.wrap.leftRangeY[0]+rt.wrap.leftRangeY[1])/2:330;
+            seamVertical(10,seamY,seamB);
+            seamVertical(rt.width-15,seamY+rt.wrap.leftOffsetY,seamB);
+          }
+          if(rt.wrap.contextual) {
+            var inner=rt.findById('inner');
+            if(inner) {
+              ctx.fillStyle=rt.wrap.contextChanged?seamB:'#8f9a99';
+              for(var ix=inner.x+12;ix<inner.x+inner.w-10;ix+=18)ctx.fillRect(ix,inner.y+4,9,4);
+            }
           }
         }
         if(rt.wrap.bottomRange) {
           var seamStart=rt.wrap.bottomRange[0],seamEnd=rt.wrap.bottomRange[1];
-          ctx.fillStyle=seamA;
+          ctx.fillStyle='#778ab0';
           for(var sx=seamStart;sx<seamEnd;sx+=18){
             var sw=Math.min(11,seamEnd-sx);
             ctx.fillRect(sx,rt.height-7,sw,5);
