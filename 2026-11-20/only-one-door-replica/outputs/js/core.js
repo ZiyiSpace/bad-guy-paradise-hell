@@ -2132,14 +2132,37 @@
       if (this.wrap.rightOnly && player.x < 0) {
         // Opt-in asymmetric topology: the left edge is a normal boundary.
         player.x = 0; if (player.vx < 0) player.vx = 0;
-      } else if (player.x + player.w < 0) { player.x = this.wrap.periodic ? player.x + this.width : this.width; this.wrapCounts.x++; didWrap = true; this.spawnDust(0, player.y + player.h / 2, 6); }
+      } else if (player.x + player.w < 0) {
+        player.x = this.wrap.periodic ? player.x + this.width : this.width;
+        this.wrapCounts.x++; didWrap = true;
+        if (Number.isFinite(this.wrap.leftOffsetY) &&
+            (!this.wrap.leftRangeY || (player.y + player.h / 2 >= this.wrap.leftRangeY[0] &&
+              player.y + player.h / 2 <= this.wrap.leftRangeY[1]))) {
+          // A directional seam changes the vertical neighbor, not velocity.
+          player.y += this.wrap.leftOffsetY;
+          player.onGround = false; player.groundId = null; player.coyote = 0;
+          this.previousFoot = player.y + player.h;
+        }
+        this.spawnDust(0, player.y + player.h / 2, 6);
+      }
       else if (player.x > this.width) { player.x = this.wrap.periodic ? player.x - this.width : -player.w; this.wrapCounts.x++; didWrap = true; this.spawnDust(this.width, player.y + player.h / 2, 6); }
       if (didWrap && this.wrap.periodic) this.resolveY();
     } else if (!horizontalGravity) {
       if (player.x < 0) { player.x = 0; if (player.vx < 0) player.vx = 0; }
       if (player.x + player.w > this.width) { player.x = this.width - player.w; if (player.vx > 0) player.vx = 0; }
     }
-    if (this.wrap && this.wrap.y) {
+    if (this.wrap && this.wrap.y && this.wrap.bottomRange) {
+      // Only the declared bottom aperture connects to the upper region.
+      // Other gaps retain the normal fall-death rule.
+      var seamCenter = player.x + player.w / 2;
+      if (player.y > this.height && seamCenter >= this.wrap.bottomRange[0] &&
+          seamCenter <= this.wrap.bottomRange[1]) {
+        player.y -= this.height; this.wrapCounts.y++;
+        player.onGround = false; player.groundId = null; player.coyote = 0;
+        this.previousFoot = player.y + player.h;
+        this.spawnDust(seamCenter, this.height, 6);
+      }
+    } else if (this.wrap && this.wrap.y) {
       if (player.y + player.h < 0) { player.y = this.wrap.periodic ? player.y + this.height : this.height; this.wrapCounts.y++; this.spawnDust(player.x + player.w / 2, 0, 6); }
       else if (player.y > this.height) { player.y = this.wrap.periodic ? player.y - this.height : -player.h; this.wrapCounts.y++; this.spawnDust(player.x + player.w / 2, this.height, 6); }
     }
@@ -2161,7 +2184,7 @@
     }
     if (!this.portalTransit) this.checkHazards();
     if (this.status === 'playing' && !this.portalTransit) this.checkDoor();
-    if (this.status === 'playing' && !this.portalTransit && !(this.wrap && this.wrap.y)) {
+    if (this.status === 'playing' && !this.portalTransit && !(this.wrap && this.wrap.y && !this.wrap.bottomRange)) {
       if (horizontalGravity) {
         if (player.x > this.width + 60 || player.x + player.w < -60 ||
             player.y > this.height + 60 || player.y + player.h < -60) this.die('fall');
