@@ -529,6 +529,7 @@ for(const l of wallRooms){
   if(l.stage===5){assert.ok(!win.rt.findById('return-bridge').alive);assert.ok(win.rt.door.locked);}
  }
  for(const period of [12,18,24,30,42,48,60,72,90,120])for(const on of [3,6,12,18,24])if(on<period){const r=wallReplay(l,l.route,60,f=>({right:true,jump:Math.floor(f/2)*2%period<on}));if(r.rt.status==='won'){assert.equal(r.badContact,0);stat.blindSuccess++;stat.blindKickPaths.push(r.kicks);}}
+ if(l.stage>=4)assert.equal(stat.blindSuccess,0,id+' fixed-direction wall spam');
 }
 for(const l of levels.filter(l=>l.hellOriginal&&l.chapter===1&&l.doorNo<=11))for(const rate of [30,60,120])assert.equal(wallReplay(l,l.route,rate).rt.status,'won',l.id+' cumulative reference '+rate);
 console.log('V4.3 wall verified '+JSON.stringify(wallStats));

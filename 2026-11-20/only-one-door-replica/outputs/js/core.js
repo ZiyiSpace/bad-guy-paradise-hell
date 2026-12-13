@@ -279,7 +279,7 @@
     };
 
     this.forcedRun = null;
-    this.wallState = L.hellWallJump ? {count:0,lastId:null,lockUntil:0,away:0,slideTime:0} : null;
+    this.wallState = L.hellWallJump ? {count:0,lastId:null,chainWall:null,lockUntil:0,away:0,slideTime:0} : null;
     this.player = {
       x: L.spawn.x,
       y: L.spawn.y,
@@ -1927,13 +1927,14 @@
       player[velocity] = approach(player[velocity], 0, friction * dt);
     }
 
+    if(this.wallState && player.onGround) this.wallState.chainWall=null;
     var wall=this.wallState && this.wallContact();
     if(this.wallState && this.time<this.wallState.lockUntil) player.vx=this.wallState.away*(this.level.hellWallJump.kickX||400);
-    if(wall && !player.onGround && player.coyote<=0 && player.buffer>0 && this.time>=this.wallState.lockUntil){
+    if(wall && !player.onGround && player.coyote<=0 && player.buffer>0 && this.time>=this.wallState.lockUntil && (!this.level.hellWallJump.alternate || this.wallState.chainWall!==wall.id)){
       var wc=this.level.hellWallJump;
       player.vx=wall.away*(wc.kickX||400);player.vy=-(wc.kickY||900);
       player.buffer=0;player.coyote=0;player.jumpCut=false;player.flightGravity=0;
-      this.wallState.count++;this.wallState.lastId=wall.id;this.wallState.away=wall.away;this.wallState.lockUntil=this.time+(wc.lock||.10);
+      this.wallState.count++;this.wallState.lastId=wall.id;this.wallState.chainWall=wall.id;this.wallState.away=wall.away;this.wallState.lockUntil=this.time+(wc.lock||.10);
       this.play('jump');
     }
     if (player.buffer > 0) {

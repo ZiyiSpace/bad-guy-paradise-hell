@@ -15798,7 +15798,8 @@
         ],
         "kickY": 1000,
         "kickX": 400,
-        "slideSpeed": 120
+        "slideSpeed": 120,
+        "alternate": true
       },
       "platforms": [
         {
@@ -15913,7 +15914,8 @@
         ],
         "kickY": 1000,
         "kickX": 400,
-        "slideSpeed": 120
+        "slideSpeed": 120,
+        "alternate": true
       },
       "platforms": [
         {
