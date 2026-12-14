@@ -552,6 +552,15 @@
       return { when: e.when || {}, actions: e.actions || [], fired: false };
     });
 
+    // Local timeline: actual grounded displacement on a designated strip,
+    // not input duration, drives bounded reversible object positions.
+    var rail = L.timeRail;
+    this.timeRail = rail ? { value: clamp(rail.initial,0,1), lastX:this.player.x,
+      lastGround:null, forward:0, backward:0 } : null;
+    if (this.timeRail) this.platforms.concat(this.spikes).forEach(function(e){
+      self.positionTimeRail(e);
+    });
+
     // Static phase groups are opt-in, and never mutate authored data.
     this.phaseState = L.jumpPhase ? { current: L.jumpPhase.initial === 'B' ? 'B' : 'A', pending: null, jumps: 0, switches: 0 } : null;
     if (this.phaseState) {
@@ -613,6 +622,30 @@
       p.onGround = false; p.groundId = null; p.coyote = 0;
     }
     return true;
+  };
+
+  Runtime.prototype.positionTimeRail = function (e) {
+    if (!this.timeRail) return;
+    var track = this.level.timeRail.tracks[e.id];
+    if (!track) return;
+    var t=this.timeRail.value;
+    if (track.x) e.x=track.x[0]+(track.x[1]-track.x[0])*t;
+    if (track.y) e.y=track.y[0]+(track.y[1]-track.y[0])*t;
+  };
+
+  Runtime.prototype.stepTimeRail = function () {
+    var state=this.timeRail;
+    if (!state) return;
+    var cfg=this.level.timeRail,p=this.player;
+    var ground=p.onGround?p.groundId:null;
+    if (ground===cfg.surface && state.lastGround===cfg.surface) {
+      var dx=clamp(p.x,cfg.range[0],cfg.range[1])-clamp(state.lastX,cfg.range[0],cfg.range[1]);
+      var next=clamp(state.value+dx/cfg.distance,0,1),change=next-state.value;
+      if (change>0) state.forward+=change;
+      if (change<0) state.backward-=change;
+      state.value=next;
+    }
+    state.lastX=p.x;state.lastGround=ground;
   };
 
   Runtime.prototype.movers = function () {
@@ -1498,6 +1531,7 @@
         trainState.reversedAt = this.time;
       }
     }
+    this.stepTimeRail();
     // 1) 各类可移动装置的位移
     for (i = 0; i < this.platforms.length; i++) {
       p = this.platforms[i];
@@ -1527,6 +1561,7 @@
           p.w = approach(p.w, train.minW, train.shrinkSpeed * dt);
         }
       }
+      this.positionTimeRail(p);
       p.dx = p.x - ox - resizeShiftX;
       // 循环的台在另一边重现，承载位移仍是这一帧的真实行进量。
       if (train && train.ids.indexOf(p.id) !== -1 && Math.abs(p.dx) > (train.right - train.left) / 2) {
@@ -1545,6 +1580,7 @@
       }
       // Room-local time rule: only opted-in mover translation is frozen by right input.
       if (this.motionStarted && !(input.right && this.level.freezeOnRight && this.level.freezeOnRight.indexOf(others[i].id) >= 0)) stepMover(others[i], dt);
+      this.positionTimeRail(others[i]);
       if (others[i].resize) {
         var otherResize = others[i].resize, otherAxis = otherResize.axis;
         var oldSize = others[i][otherAxis];
