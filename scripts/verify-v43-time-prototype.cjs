@@ -64,7 +64,7 @@ for(const rate of [30,60,120]){
     if(l.stage===3)assert.equal(rt.findById('fixed-spike').y,335);
    });
    assert.equal(r.status,'won',l.id+' '+rate+' '+spawn+' '+turn+' '+jump+' '+JSON.stringify({x:r.player.x,y:r.player.y,clock:r.timeRail,cause:r.deathCause}));
-   if(l.stage===2)assert.ok(r.timeRail.value>.25&&r.timeRail.value<.65);
+   if(l.stage===2)assert.ok(r.timeRail.value>.15&&r.timeRail.value<.5);
    else assert.ok(r.timeRail.value>.95);
    n++;r.reset();assert.equal(r.timeRail.value,l.timeRail.initial);
   }
