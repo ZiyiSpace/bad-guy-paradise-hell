@@ -18648,6 +18648,106 @@
 ];
   phaseNext.forEach(function(candidate){var i=LEVELS.findIndex(function(lv){return lv.id===candidate.id;});if(i<0)throw new Error('Missing phase baseline '+candidate.id);LEVELS[i]=candidate;});
 
+  // Alpha.10: original finale, local time prototype.
+  var timePrototype = {
+  "id": "1-16-1",
+  "chapter": 1,
+  "doorNo": 16,
+  "stage": 1,
+  "name": "昨天的桥",
+  "hellOriginal": true,
+  "hellBatch": "sixteenth-door-prototype",
+  "hellDesign": "站在时间轨上向左走，沉桥倒退到原来的高度；向右步行会让桥再次下沉。跳过时间轨，保持桥的时间状态，再前进通关。",
+  "theme": "poki-reference",
+  "retryOnInput": true,
+  "doorRequiresGround": true,
+  "fullJump": true,
+  "routeTimeout": 18,
+  "physics": {
+    "playerW": 12,
+    "playerH": 29,
+    "runSpeed": 400,
+    "airSpeed": 400,
+    "jumpSpeed": 750,
+    "gravity": 3600,
+    "maxFall": 1900,
+    "acceleration": 10000,
+    "friction": 10000,
+    "airFriction": 10000
+  },
+  "timeRail": {
+    "initial": 1,
+    "surface": "start",
+    "range": [
+      50,
+      190
+    ],
+    "distance": 95,
+    "tracks": {
+      "past-bridge": {
+        "y": [
+          360,
+          520
+        ]
+      }
+    }
+  },
+  "spawn": {
+    "x": 190,
+    "y": 331
+  },
+  "door": {
+    "x": 850,
+    "y": 324,
+    "w": 36,
+    "h": 36
+  },
+  "platforms": [
+    {
+      "id": "start",
+      "x": 0,
+      "y": 360,
+      "w": 340,
+      "h": 180
+    },
+    {
+      "id": "past-bridge",
+      "x": 340,
+      "y": 520,
+      "w": 320,
+      "h": 20
+    },
+    {
+      "id": "exit-floor",
+      "x": 660,
+      "y": 360,
+      "w": 300,
+      "h": 180
+    }
+  ],
+  "spikes": [],
+  "events": [],
+  "route": [
+    {
+      "run": "left",
+      "dir": "left",
+      "untilX": 75
+    },
+    {
+      "run": "right",
+      "jump": true,
+      "untilX": 245
+    },
+    {
+      "run": "right",
+      "untilX": 999
+    }
+  ]
+};
+  var timeIndex=LEVELS.findIndex(function(lv){return lv.id===timePrototype.id;});
+  if(timeIndex<0)throw new Error('Missing time prototype baseline');
+  LEVELS[timeIndex]=timePrototype;
+
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
     var ca = a.chapter || 1, cb = b.chapter || 1;
