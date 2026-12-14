@@ -18747,6 +18747,226 @@
   var timeIndex=LEVELS.findIndex(function(lv){return lv.id===timePrototype.id;});
   if(timeIndex<0)throw new Error('Missing time prototype baseline');
   LEVELS[timeIndex]=timePrototype;
+  var timeNext = [
+  {
+    "chapter": 1,
+    "doorNo": 16,
+    "hellOriginal": true,
+    "hellBatch": "sixteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 18,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "events": [],
+    "id": "1-16-2",
+    "stage": 2,
+    "name": "不能回到最初",
+    "hellDesign": "两块桥沿相反的时间轨迹升降；完全倒回或完全前进均留下不可跨越的高度差，选择中间刻度并跳离控制轨，再跳上出口台。",
+    "timeRail": {
+      "initial": 1,
+      "surface": "start",
+      "range": [
+        50,
+        200
+      ],
+      "distance": 100,
+      "tracks": {
+        "left-bridge": {
+          "y": [
+            310,
+            470
+          ]
+        },
+        "right-bridge": {
+          "y": [
+            470,
+            310
+          ]
+        }
+      }
+    },
+    "spawn": {
+      "x": 200,
+      "y": 331
+    },
+    "door": {
+      "x": 885,
+      "y": 324,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "start",
+        "x": 0,
+        "y": 360,
+        "w": 320,
+        "h": 180
+      },
+      {
+        "id": "left-bridge",
+        "x": 320,
+        "y": 470,
+        "w": 200,
+        "h": 25
+      },
+      {
+        "id": "right-bridge",
+        "x": 520,
+        "y": 310,
+        "w": 200,
+        "h": 25
+      },
+      {
+        "id": "exit-floor",
+        "x": 720,
+        "y": 360,
+        "w": 240,
+        "h": 180
+      }
+    ],
+    "spikes": [],
+    "route": [
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 145
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilX": 300
+      },
+      {
+        "run": "right",
+        "untilX": 655
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilX": 810
+      },
+      {
+        "run": "right",
+        "untilX": 999
+      }
+    ]
+  },
+  {
+    "chapter": 1,
+    "doorNo": 16,
+    "hellOriginal": true,
+    "hellBatch": "sixteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 18,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "events": [],
+    "id": "1-16-3",
+    "stage": 3,
+    "name": "危险也有昨天",
+    "hellDesign": "初始时间为零，必须先退回控制轨左侧，再步行向右推进时间使长刺阵下沉。普通末段尖刺不受时间轨影响，仍然需要跳过。",
+    "timeRail": {
+      "initial": 0,
+      "surface": "floor",
+      "range": [
+        50,
+        190
+      ],
+      "distance": 95,
+      "tracks": {
+        "time-bank": {
+          "y": [
+            335,
+            435
+          ]
+        }
+      }
+    },
+    "spawn": {
+      "x": 190,
+      "y": 331
+    },
+    "door": {
+      "x": 880,
+      "y": 324,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "floor",
+        "x": 0,
+        "y": 360,
+        "w": 960,
+        "h": 180
+      }
+    ],
+    "spikes": [
+      {
+        "id": "time-bank",
+        "x": 350,
+        "y": 335,
+        "w": 220,
+        "h": 25
+      },
+      {
+        "id": "fixed-spike",
+        "x": 710,
+        "y": 335,
+        "w": 36,
+        "h": 25
+      }
+    ],
+    "route": [
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 75
+      },
+      {
+        "run": "right",
+        "untilX": 650
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilX": 815
+      },
+      {
+        "run": "right",
+        "untilX": 999
+      }
+    ]
+  }
+];
+  timeNext.forEach(function(candidate){var i=LEVELS.findIndex(function(lv){return lv.id===candidate.id;});if(i<0)throw new Error('Missing time baseline '+candidate.id);LEVELS[i]=candidate;});
 
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
