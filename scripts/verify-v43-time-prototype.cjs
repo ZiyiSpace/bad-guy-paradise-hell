@@ -4,7 +4,7 @@ const base='../2026-11-20/only-one-door-replica/';
 const levels=require(base+'outputs/js/levels.js'),core=require(base+'outputs/js/core.js'),condition=require(base+'tests/route-condition.js'),input=require(base+'tests/route-input.js');
 const level=levels.find(l=>l.id==='1-16-1');
 assert.equal(levels.length,222);
-assert.equal(levels.filter(l=>l.hellOriginal).length,76);
+assert.equal(levels.filter(l=>l.hellOriginal).length,78);
 function replay(l,rate,route=l.route,check){
  const rt=core.createRuntime(l);let phase=0,start=0,keys={};
  for(let f=0;f<12*120;f++){
