@@ -18964,9 +18964,305 @@
         "untilX": 999
       }
     ]
+  },
+  {
+    "chapter": 1,
+    "doorNo": 16,
+    "hellOriginal": true,
+    "hellBatch": "sixteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 24,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "events": [],
+    "id": "1-16-4",
+    "stage": 4,
+    "name": "两只钟不同步",
+    "hellDesign": "第一条控制轨倒退恢复桥，第二条控制轨向前沉下长刺；两者独立，不应让后段时间变化重置前段桥。",
+    "timeRails": [
+      {
+        "initial": 1,
+        "surface": "start",
+        "range": [
+          50,
+          190
+        ],
+        "distance": 95,
+        "tracks": {
+          "first-bridge": {
+            "y": [
+              360,
+              520
+            ]
+          }
+        }
+      },
+      {
+        "initial": 0,
+        "surface": "far-floor",
+        "range": [
+          515,
+          650
+        ],
+        "distance": 100,
+        "tracks": {
+          "second-bank": {
+            "y": [
+              335,
+              435
+            ]
+          }
+        }
+      }
+    ],
+    "spawn": {
+      "x": 190,
+      "y": 331
+    },
+    "door": {
+      "x": 910,
+      "y": 324,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "start",
+        "x": 0,
+        "y": 360,
+        "w": 300,
+        "h": 180
+      },
+      {
+        "id": "first-bridge",
+        "x": 300,
+        "y": 520,
+        "w": 200,
+        "h": 25
+      },
+      {
+        "id": "far-floor",
+        "x": 500,
+        "y": 360,
+        "w": 460,
+        "h": 180
+      }
+    ],
+    "spikes": [
+      {
+        "id": "second-bank",
+        "x": 690,
+        "y": 335,
+        "w": 200,
+        "h": 25
+      }
+    ],
+    "route": [
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 75
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilX": 245
+      },
+      {
+        "run": "right",
+        "untilX": 999
+      }
+    ]
+  },
+  {
+    "chapter": 1,
+    "doorNo": 16,
+    "hellOriginal": true,
+    "hellBatch": "sixteenth-door-prototype",
+    "theme": "poki-reference",
+    "retryOnInput": true,
+    "doorRequiresGround": true,
+    "fullJump": true,
+    "routeTimeout": 24,
+    "physics": {
+      "playerW": 12,
+      "playerH": 29,
+      "runSpeed": 400,
+      "airSpeed": 400,
+      "jumpSpeed": 750,
+      "gravity": 3600,
+      "maxFall": 1900,
+      "acceleration": 10000,
+      "friction": 10000,
+      "airFriction": 10000
+    },
+    "events": [],
+    "id": "1-16-5",
+    "stage": 5,
+    "name": "时间没有终点",
+    "hellDesign": "倒退第一条时间轨恢复桥并关闭局部危险，步行推进第二条时间轨，改变上层平台及后方刺阵；跳上右侧高台再反向起跳回到上层终点。保留原章末承接流程。",
+    "timeRails": [
+      {
+        "initial": 1,
+        "surface": "start",
+        "range": [
+          50,
+          190
+        ],
+        "distance": 95,
+        "tracks": {
+          "first-bridge": {
+            "y": [
+              360,
+              520
+            ]
+          },
+          "first-bank": {
+            "y": [
+              390,
+              335
+            ]
+          }
+        }
+      },
+      {
+        "initial": 0,
+        "surface": "mid",
+        "range": [
+          515,
+          650
+        ],
+        "distance": 100,
+        "tracks": {
+          "return-upper": {
+            "y": [
+              90,
+              250
+            ]
+          },
+          "right-bank": {
+            "y": [
+              285,
+              395
+            ]
+          }
+        }
+      }
+    ],
+    "spawn": {
+      "x": 190,
+      "y": 331
+    },
+    "door": {
+      "x": 550,
+      "y": 214,
+      "w": 36,
+      "h": 36
+    },
+    "platforms": [
+      {
+        "id": "start",
+        "x": 0,
+        "y": 360,
+        "w": 290,
+        "h": 180
+      },
+      {
+        "id": "first-bridge",
+        "x": 290,
+        "y": 520,
+        "w": 210,
+        "h": 25
+      },
+      {
+        "id": "mid",
+        "x": 500,
+        "y": 360,
+        "w": 180,
+        "h": 180
+      },
+      {
+        "id": "right-floor",
+        "x": 680,
+        "y": 310,
+        "w": 280,
+        "h": 230
+      },
+      {
+        "id": "return-upper",
+        "x": 530,
+        "y": 90,
+        "w": 290,
+        "h": 20
+      }
+    ],
+    "spikes": [
+      {
+        "id": "first-bank",
+        "x": 335,
+        "y": 335,
+        "w": 120,
+        "h": 25
+      },
+      {
+        "id": "right-bank",
+        "x": 725,
+        "y": 285,
+        "w": 175,
+        "h": 25
+      }
+    ],
+    "route": [
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 75
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilX": 245
+      },
+      {
+        "run": "right",
+        "untilX": 635
+      },
+      {
+        "run": "right",
+        "jump": true,
+        "untilX": 800
+      },
+      {
+        "run": "right",
+        "untilX": 865
+      },
+      {
+        "run": "left",
+        "jump": true,
+        "untilGroundId": "return-upper"
+      },
+      {
+        "run": "left",
+        "dir": "left",
+        "untilX": 545
+      }
+    ]
   }
 ];
-  timeNext.forEach(function(candidate){var i=LEVELS.findIndex(function(lv){return lv.id===candidate.id;});if(i<0)throw new Error('Missing time baseline '+candidate.id);LEVELS[i]=candidate;});
+  timeNext.forEach(function(candidate){var i=LEVELS.findIndex(function(lv){return lv.id===candidate.id;});if(i<0)throw new Error('Missing time baseline '+candidate.id);if(candidate.id==='1-16-5'&&LEVELS[i].postFinale)candidate.postFinale=LEVELS[i].postFinale;LEVELS[i]=candidate;});
 
   // 按章节、门号、小关排序，保证流程与选关顺序一致（数据追加顺序不影响）
   LEVELS.sort(function (a, b) {
