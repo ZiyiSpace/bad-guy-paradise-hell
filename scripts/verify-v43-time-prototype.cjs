@@ -4,19 +4,27 @@ const base='../2026-11-20/only-one-door-replica/';
 const levels=require(base+'outputs/js/levels.js'),core=require(base+'outputs/js/core.js'),condition=require(base+'tests/route-condition.js'),input=require(base+'tests/route-input.js');
 const level=levels.find(l=>l.id==='1-16-1');
 assert.equal(levels.length,222);
-assert.equal(levels.filter(l=>l.hellOriginal).length,78);
+assert.equal(levels.filter(l=>l.hellOriginal).length,80);
 function replay(l,rate,route=l.route,check){
  const rt=core.createRuntime(l);let phase=0,start=0,keys={};
  for(let f=0;f<12*120;f++){
   if(f%(120/rate)===0){while(phase<route.length&&condition(rt,route[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<route.length?input(rt,route[phase],rt.time-start):{};}
-  const prev={value:rt.timeRail.value,ground:rt.player.onGround,lastGround:rt.timeRail.lastGround,x:rt.player.x};
+  const cfgs=l.timeRails||[l.timeRail];
+  const prev=rt.timeRails.map(t=>({value:t.value,ground:rt.player.onGround?rt.player.groundId:null,lastGround:t.lastGround,x:rt.player.x,lastX:t.lastX}));
   rt.step(1/120,keys);
-  const t=rt.timeRail;
-  assert.ok(t.value>=0&&t.value<=1);
-  for(const [id,track] of Object.entries(l.timeRail.tracks))for(const axis of ['x','y']){
-   if(track[axis])assert.ok(Math.abs(rt.findById(id)[axis]-(track[axis][0]+(track[axis][1]-track[axis][0])*t.value))<1e-8);
+  for(let i=0;i<cfgs.length;i++){
+   const cfg=cfgs[i],t=rt.timeRails[i],p=prev[i];
+   assert.ok(t.value>=0&&t.value<=1);
+   for(const [id,track] of Object.entries(cfg.tracks))for(const axis of ['x','y']){
+    if(track[axis])assert.ok(Math.abs(rt.findById(id)[axis]-(track[axis][0]+(track[axis][1]-track[axis][0])*t.value))<1e-8);
+   }
+   if(p.ground!==cfg.surface||p.lastGround!==cfg.surface)assert.equal(t.value,p.value);
+   else {
+    const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+    const dx=clamp(p.x,...cfg.range)-clamp(p.lastX,...cfg.range);
+    assert.ok(Math.abs(t.value-clamp(p.value+dx/cfg.distance,0,1))<1e-10);
+   }
   }
-  if(!prev.ground||prev.lastGround!==l.timeRail.surface)assert.equal(t.value,prev.value);
   if(check)check(rt,prev);
   if(rt.status!=='playing')break;
  }
@@ -81,3 +89,33 @@ for(const rate of [30,60,120]){
  assert.equal(noFixedJump.status,'dead');assert.equal(noFixedJump.deathCause,'spike');assert.ok(noFixedJump.timeRail.value>.95);
 }
 console.log('77–78: 162 joint variants, extreme clock and missed control/ordinary hazard checks.');
+
+for(const rate of [30,60,120]){
+ const l79=levels.find(l=>l.id==='1-16-4'),l80=levels.find(l=>l.id==='1-16-5');
+ assert.equal(l80.postFinale?.id,'post-finale');
+ for(const baseLevel of [l79,l80]){
+  let n=0,total=0;
+  for(const spawn of [-5,0,5])for(const turn of [-7,0,7])for(const launch of [-8,0,8])for(const reverse of baseLevel.stage===5?[-10,0,10]:[0]){
+   const l=structuredClone(baseLevel);l.spawn.x+=spawn;l.route[0].untilX+=turn;
+   if(l.stage===4)l.route[1].untilX+=launch;
+   else {l.route[2].untilX+=launch;l.route[4].untilX+=reverse;}
+   const r=replay(l,rate);total++;
+   assert.equal(r.status,'won',l.id+' '+rate+' '+spawn+' '+turn+' '+launch+' '+reverse+' '+JSON.stringify({x:r.player.x,y:r.player.y,clocks:r.timeRails,cause:r.deathCause,ground:r.player.groundId}));
+   assert.ok(r.timeRails[0].value<.05);assert.ok(r.timeRails[1].value>.95);
+   if(l.stage===5)assert.equal(r.player.groundId,'return-upper');
+   n++;r.reset();assert.deepEqual(r.timeRails.map(t=>t.value),[1,0]);
+   assert.ok(r.timeRails.every(t=>t.forward===0&&t.backward===0));
+  }
+  console.log(baseLevel.id+' '+rate+'Hz '+n+'/'+total+' joint positive replays');
+  const blind=replay(baseLevel,rate,[{run:'right',for:10}]);assert.notEqual(blind.status,'won');
+  const bypass=replay(baseLevel,rate,[...baseLevel.route.slice(0,2),{run:'right',untilX:508},{run:'right',jump:true,untilX:685},{run:'right',for:6}]);
+  assert.notEqual(bypass.status,'won');assert.ok(bypass.timeRails[1].value<.5);
+ }
+ const noReturn=replay(l80,rate,[...l80.route.slice(0,4),{run:'right',for:6}]);
+ assert.notEqual(noReturn.status,'won');
+}
+for(let stage=1;stage<=5;stage++){
+ const l=levels.find(l=>l.id==='1-16-'+stage),r=replay(l,60);
+ assert.equal(r.status,'won');console.log('Time stage '+stage+' reference time '+r.time.toFixed(2)+'s, clocks '+r.timeRails.map(t=>t.value.toFixed(3)).join('/'));
+}
+console.log('79–80: 324 joint route variants; independent displacement, missed rail, reversal, reset and chapter transition metadata checked.');
