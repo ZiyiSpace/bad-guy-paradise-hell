@@ -554,9 +554,12 @@
 
     // Local timeline: actual grounded displacement on a designated strip,
     // not input duration, drives bounded reversible object positions.
-    var rail = L.timeRail;
-    this.timeRail = rail ? { value: clamp(rail.initial,0,1), lastX:this.player.x,
-      lastGround:null, forward:0, backward:0 } : null;
+    var rails = L.timeRails || (L.timeRail ? [L.timeRail] : []);
+    this.timeRails = rails.map(function(rail){
+      return { value: clamp(rail.initial,0,1), lastX:self.player.x,
+        lastGround:null, forward:0, backward:0 };
+    });
+    this.timeRail = this.timeRails[0] || null;
     if (this.timeRail) this.platforms.concat(this.spikes).forEach(function(e){
       self.positionTimeRail(e);
     });
@@ -626,26 +629,31 @@
 
   Runtime.prototype.positionTimeRail = function (e) {
     if (!this.timeRail) return;
-    var track = this.level.timeRail.tracks[e.id];
-    if (!track) return;
-    var t=this.timeRail.value;
-    if (track.x) e.x=track.x[0]+(track.x[1]-track.x[0])*t;
-    if (track.y) e.y=track.y[0]+(track.y[1]-track.y[0])*t;
+    var configs=this.level.timeRails || [this.level.timeRail];
+    for(var i=0;i<configs.length;i++){
+      var track=configs[i].tracks[e.id];
+      if(!track)continue;
+      var t=this.timeRails[i].value;
+      if(track.x)e.x=track.x[0]+(track.x[1]-track.x[0])*t;
+      if(track.y)e.y=track.y[0]+(track.y[1]-track.y[0])*t;
+    }
   };
 
   Runtime.prototype.stepTimeRail = function () {
-    var state=this.timeRail;
-    if (!state) return;
-    var cfg=this.level.timeRail,p=this.player;
+    if(!this.timeRail)return;
+    var configs=this.level.timeRails || [this.level.timeRail],p=this.player;
     var ground=p.onGround?p.groundId:null;
-    if (ground===cfg.surface && state.lastGround===cfg.surface) {
-      var dx=clamp(p.x,cfg.range[0],cfg.range[1])-clamp(state.lastX,cfg.range[0],cfg.range[1]);
-      var next=clamp(state.value+dx/cfg.distance,0,1),change=next-state.value;
-      if (change>0) state.forward+=change;
-      if (change<0) state.backward-=change;
-      state.value=next;
+    for(var i=0;i<configs.length;i++){
+      var state=this.timeRails[i],cfg=configs[i];
+      if(ground===cfg.surface && state.lastGround===cfg.surface){
+        var dx=clamp(p.x,cfg.range[0],cfg.range[1])-clamp(state.lastX,cfg.range[0],cfg.range[1]);
+        var next=clamp(state.value+dx/cfg.distance,0,1),change=next-state.value;
+        if(change>0)state.forward+=change;
+        if(change<0)state.backward-=change;
+        state.value=next;
+      }
+      state.lastX=p.x;state.lastGround=ground;
     }
-    state.lastX=p.x;state.lastGround=ground;
   };
 
   Runtime.prototype.movers = function () {
