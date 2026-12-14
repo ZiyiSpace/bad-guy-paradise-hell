@@ -1,14 +1,14 @@
 {
   "name": "bad-guy-paradise-hell",
-  "version": "4.3.0-alpha.9",
-  "description": "坏蛋乐园地狱模式：前75关原创实验，其余147关为基线",
+  "version": "4.3.0-alpha.10",
+  "description": "坏蛋乐园地狱模式：前80关原创实验，其余142关为基线",
   "private": true,
   "engines": {
     "node": ">=18"
   },
   "scripts": {
     "start": "node .trae/environments/scripts/run-only-one-door.mjs",
-    "test": "node scripts/verify-routes.cjs && node scripts/verify-hell-first-five.cjs && node scripts/verify-pilot-hazards.cjs && node scripts/verify-thumb-rocker.cjs && node scripts/verify-first-room-forgiveness.cjs && node scripts/verify-near-spike-timing.cjs && node scripts/verify-hell-second-five.cjs && node scripts/verify-hell-third-fourth.cjs && node scripts/verify-hell-fifth-sixth.cjs && node scripts/verify-v41-quality.cjs && node scripts/verify-v43-topology-prototype.cjs && node scripts/verify-v43-phase-prototype.cjs",
+    "test": "node scripts/verify-routes.cjs && node scripts/verify-hell-first-five.cjs && node scripts/verify-pilot-hazards.cjs && node scripts/verify-thumb-rocker.cjs && node scripts/verify-first-room-forgiveness.cjs && node scripts/verify-near-spike-timing.cjs && node scripts/verify-hell-second-five.cjs && node scripts/verify-hell-third-fourth.cjs && node scripts/verify-hell-fifth-sixth.cjs && node scripts/verify-v41-quality.cjs && node scripts/verify-v43-topology-prototype.cjs && node scripts/verify-v43-phase-prototype.cjs && node scripts/verify-v43-time-prototype.cjs",
     "build": "node scripts/build.mjs"
   },
   "repository": {
