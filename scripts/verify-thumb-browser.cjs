@@ -365,6 +365,41 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
     await page.waitForFunction(id=>__OOD__.runtime.level.id===id,id);
     await page.screenshot({path:path.join(out,id+'-desktop.png')});
   }
+  // Exercise the actual application progression after a real final-room win.
+  // Deterministic route replay advances the live runtime, not a detached copy;
+  // the app's normal animation loop handles completion, unlock and handoff.
+  const finale=await page.evaluate(({conditionSource,inputSource})=>{
+    const load=src=>{const m={exports:{}};new Function('module',src)(m);return m.exports;};
+    const condition=load(conditionSource),input=load(inputSource);
+    const index=__OOD__.levels.findIndex(l=>l.id==='1-16-5');
+    __OOD__.startLevel(index);
+    const rt=__OOD__.runtime,l=rt.level;let phase=0,start=0,keys={};
+    for(let f=0;f<120*12&&rt.status==='playing';f++){
+      if(f%2===0){while(phase<l.route.length&&condition(rt,l.route[phase],rt.time-start+1e-9)){phase++;start=rt.time;}keys=phase<l.route.length?input(rt,l.route[phase],rt.time-start):{};}
+      rt.step(1/120,keys);
+    }
+    return {status:rt.status,index,next:__OOD__.levels[index+1]?.id};
+  },{conditionSource,inputSource});
+  assert.equal(finale.status,'won');assert.equal(finale.next,'2-1-1');
+  await page.waitForFunction(()=>__OOD__.state.postFinale&&__OOD__.runtime.level.id==='post-finale',{},{timeout:15000});
+  assert.ok(await page.evaluate(()=>__OOD__.save.completed['1-16-5']));
+  assert.ok(await page.evaluate(()=>__OOD__.save.unlocked)>=finale.index+1);
+  await page.screenshot({path:path.join(out,'chapter-one-post-finale.png')});
+  const epilogue=await page.evaluate(()=>{
+    const rt=__OOD__.runtime,portal=rt.findById('landscape-rejection');
+    for(let f=0;f<120*8&&rt.status==='playing'&&portal.uses===0;f++)rt.step(1/120,{right:true});
+    for(let f=0;f<120*3&&rt.status==='playing'&&(rt.portalTransit||!rt.player.onGround);f++)rt.step(1/120,{});
+    for(let f=0;f<120*8&&rt.status==='playing';f++)rt.step(1/120,{left:true});
+    return {status:rt.status,uses:portal.uses,doorHidden:rt.door.hidden};
+  });
+  assert.equal(epilogue.uses,1);assert.equal(epilogue.doorHidden,false);assert.equal(epilogue.status,'won');
+  await page.waitForFunction(()=>__OOD__.state.paused&&!document.querySelector('#menu').classList.contains('hidden'),{},{timeout:15000});
+  const next=page.locator('.level-btn').filter({hasText:/^2-1-1$/});
+  assert.equal(await next.count(),1);assert.ok(await next.isEnabled());
+  await page.screenshot({path:path.join(out,'chapter-two-unlocked-menu.png')});
+  await next.click();await page.waitForFunction(()=>!__OOD__.state.postFinale&&__OOD__.runtime.level.id==='2-1-1'&&!__OOD__.state.paused);
+  await page.screenshot({path:path.join(out,'chapter-two-entry.png')});
+  checks.push('actual room 80 victory, epilogue portal, chapter two unlock and selectable entry');
   checks.push('all original doors after opening canvas hazard pixel checks and snapshots');
   checks.push('desktop keyboard unchanged');await desktop.close();console.log(checks);await fs.writeFile(path.join(out,'results.json'),JSON.stringify(checks,null,2));
  }finally{if(browser)await browser.close();server.close();}
