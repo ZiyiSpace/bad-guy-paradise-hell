@@ -13,7 +13,9 @@ function replay(l,rate,route=l.route,check){
   rt.step(1/120,keys);
   const t=rt.timeRail;
   assert.ok(t.value>=0&&t.value<=1);
-  assert.ok(Math.abs(rt.findById('past-bridge').y-(360+160*t.value))<1e-8);
+  for(const [id,track] of Object.entries(l.timeRail.tracks))for(const axis of ['x','y']){
+   if(track[axis])assert.ok(Math.abs(rt.findById(id)[axis]-(track[axis][0]+(track[axis][1]-track[axis][0])*t.value))<1e-8);
+  }
   if(!prev.ground||prev.lastGround!==l.timeRail.surface)assert.equal(t.value,prev.value);
   if(check)check(rt,prev);
   if(rt.status!=='playing')break;
@@ -50,3 +52,32 @@ for(const rate of [30,60,120]){
  assert.equal(r.timeRail.backward,backward);
 }
 console.log('76: 27 joint positive variants; wrong route, actual displacement, idle, reversal, clipping and reset assertions.');
+
+for(const rate of [30,60,120]){
+ const l77=levels.find(l=>l.id==='1-16-2'),l78=levels.find(l=>l.id==='1-16-3');
+ for(const baseLevel of [l77,l78]){
+  let n=0;
+  for(const spawn of [-5,0,5])for(const turn of [-5,0,5])for(const jump of [-8,0,8]){
+   const l=structuredClone(baseLevel);l.spawn.x+=spawn;l.route[0].untilX+=turn;
+   l.route[l.stage===2?2:1].untilX+=jump;
+   const r=replay(l,rate,l.route,rt=>{
+    if(l.stage===3)assert.equal(rt.findById('fixed-spike').y,335);
+   });
+   assert.equal(r.status,'won',l.id+' '+rate+' '+spawn+' '+turn+' '+jump+' '+JSON.stringify({x:r.player.x,y:r.player.y,clock:r.timeRail,cause:r.deathCause}));
+   if(l.stage===2)assert.ok(r.timeRail.value>.25&&r.timeRail.value<.65);
+   else assert.ok(r.timeRail.value>.95);
+   n++;r.reset();assert.equal(r.timeRail.value,l.timeRail.initial);
+  }
+  console.log(baseLevel.id+' '+rate+'Hz '+n+'/27 joint positive replays');
+ }
+ for(const endpoint of [75,200]){
+  const l=structuredClone(l77);l.route[0].untilX=endpoint;
+  const r=replay(l,rate);assert.notEqual(r.status,'won','77 extreme clock '+endpoint);
+ }
+ const noForward=replay(l78,rate,[{run:'right',for:6}]);assert.equal(noForward.status,'dead');assert.equal(noForward.deathCause,'spike');
+ const skipRail=replay(l78,rate,[l78.route[0],{run:'right',jump:true,untilX:245},{run:'right',for:6}]);
+ assert.equal(skipRail.status,'dead');assert.equal(skipRail.deathCause,'spike');
+ const noFixedJump=replay(l78,rate,[l78.route[0],{run:'right',for:6}]);
+ assert.equal(noFixedJump.status,'dead');assert.equal(noFixedJump.deathCause,'spike');assert.ok(noFixedJump.timeRail.value>.95);
+}
+console.log('77–78: 162 joint variants, extreme clock and missed control/ordinary hazard checks.');
