@@ -1680,36 +1680,44 @@
       }
       }
       drawMechanismFX(ctx,rt,false);
-      // Local time rail: a marked walkable strip and actual object paths.
+      // Local time rail: each independent strip and trajectory has its own
+      // number, color and clock readout. Physics is the source of truth.
       if (rt.timeRail) {
-        ctx.save();
-        var tc=rt.level.timeRail,ts=rt.timeRail,railSurface=rt.findById(tc.surface);
-        ctx.strokeStyle='#78a9ad';ctx.fillStyle='#78a9ad';ctx.lineWidth=2;
-        if(railSurface){
-          var ry=railSurface.y-6,rx=tc.range[0],rw=tc.range[1]-rx;
-          ctx.beginPath();ctx.moveTo(rx,ry);ctx.lineTo(rx+rw,ry);ctx.stroke();
-          for(var tick=0;tick<=4;tick++)ctx.fillRect(rx+rw*tick/4-1,ry-6,2,7);
-          ctx.fillStyle='#17202f';ctx.fillRect(rx,ry-29,rw,18);
-          ctx.font='600 12px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
-          ctx.fillStyle='#d4f0ed';ctx.fillText('← 倒退   前进 →',rx+rw/2,ry-20);
-        }
-        Object.keys(tc.tracks).forEach(function(id){
-          var e=rt.findById(id),track=tc.tracks[id];
-          if(!e)return;
-          var x0=track.x?track.x[0]:e.x,y0=track.y?track.y[0]:e.y;
-          var x1=track.x?track.x[1]:e.x,y1=track.y?track.y[1]:e.y;
-          ctx.strokeStyle='#78a9ad';ctx.globalAlpha=.75;ctx.setLineDash([5,5]);
-          ctx.beginPath();ctx.moveTo(x0+e.w/2,y0);ctx.lineTo(x1+e.w/2,y1);ctx.stroke();
-          ctx.strokeRect(x0+1,y0+1,Math.max(1,e.w-2),Math.max(1,e.h-2));
-          ctx.strokeRect(x1+1,y1+1,Math.max(1,e.w-2),Math.max(1,e.h-2));
-          ctx.setLineDash([]);ctx.globalAlpha=1;
+        var timeConfigs=rt.level.timeRails||[rt.level.timeRail];
+        timeConfigs.forEach(function(tc,idx){
+          ctx.save();
+          var ts=rt.timeRails[idx],railSurface=rt.findById(tc.surface);
+          var col=idx===0?'#78a9ad':'#bd9868';
+          ctx.strokeStyle=col;ctx.fillStyle=col;ctx.lineWidth=2;
+          if(railSurface){
+            var ry=railSurface.y-6,rx=tc.range[0],rw=tc.range[1]-rx;
+            ctx.beginPath();ctx.moveTo(rx,ry);ctx.lineTo(rx+rw,ry);ctx.stroke();
+            for(var tick=0;tick<=4;tick++)ctx.fillRect(rx+rw*tick/4-1,ry-6,2,7);
+            ctx.fillStyle='#17202f';ctx.fillRect(rx,ry-29,rw,18);
+            ctx.font='600 12px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+            ctx.fillStyle='#e6efea';ctx.fillText((idx+1)+'  ← 倒退  前进 →',rx+rw/2,ry-20);
+          }
+          Object.keys(tc.tracks).forEach(function(id){
+            var e=rt.findById(id),track=tc.tracks[id];if(!e)return;
+            var x0=track.x?track.x[0]:e.x,y0=track.y?track.y[0]:e.y;
+            var x1=track.x?track.x[1]:e.x,y1=track.y?track.y[1]:e.y;
+            ctx.strokeStyle=col;ctx.globalAlpha=.75;ctx.setLineDash([5,5]);
+            ctx.beginPath();ctx.moveTo(x0+e.w/2,y0);ctx.lineTo(x1+e.w/2,y1);ctx.stroke();
+            ctx.strokeRect(x0+1,y0+1,Math.max(1,e.w-2),Math.max(1,e.h-2));
+            ctx.strokeRect(x1+1,y1+1,Math.max(1,e.w-2),Math.max(1,e.h-2));
+            ctx.setLineDash([]);ctx.globalAlpha=1;
+            ctx.fillStyle='#17202f';ctx.fillRect(e.x+e.w/2-8,Math.max(0,e.y-17),16,15);
+            ctx.font='600 11px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+            ctx.fillStyle=col;ctx.fillText(String(idx+1),e.x+e.w/2,Math.max(7,e.y-9));
+          });
+          var hudX=20+idx*166;
+          ctx.fillStyle='#17202f';ctx.fillRect(hudX,20,156,36);
+          ctx.font='600 12px sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
+          ctx.fillStyle='#d4f0ed';ctx.fillText('时间 '+(idx+1)+'  '+Math.round(ts.value*100)+'%',hudX+8,30);
+          ctx.fillStyle='#35484d';ctx.fillRect(hudX+8,43,140,5);
+          ctx.fillStyle=col;ctx.fillRect(hudX+8,43,140*ts.value,5);
+          ctx.restore();
         });
-        ctx.fillStyle='#17202f';ctx.fillRect(20,20,156,36);
-        ctx.font='600 12px sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
-        ctx.fillStyle='#d4f0ed';ctx.fillText('局部时间 '+Math.round(ts.value*100)+'%',28,30);
-        ctx.fillStyle='#35484d';ctx.fillRect(28,43,140,5);
-        ctx.fillStyle='#78a9ad';ctx.fillRect(28,43,140*ts.value,5);
-        ctx.restore();
       }
       // Phase state is collision-backed. Inactive matter remains a readable
       // dashed outline; the letter glyph is redundant with color.
